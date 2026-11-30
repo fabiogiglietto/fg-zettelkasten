@@ -6,7 +6,7 @@ emergent: false
 
 # Coordinated Inauthentic Behavior
 
-Detection methods, tools (CooRnet, VERA-AI Alert) and empirical studies of coordinated link-sharing and inauthentic network activity across platforms and elections; the core methodological signature of the researcher's work.
+Detection and analysis of coordinated link-sharing, inauthentic networks, and manipulation campaigns on social media platforms, including the CooRnet methodology and its successors; the core, longest-running and still most active strand of the researcher's work.
 
 ## Papers
 
@@ -28,10 +28,10 @@ Detection methods, tools (CooRnet, VERA-AI Alert) and empirical studies of coord
 - [[Giglietto2023-fa71a001]]
 - [[Giglietto2026-9b6a992d]]
 - [[Graham2025-gp]]
+- [[Holland_Levin2026-qx]]
 - [[Iannucci2025-eg]]
 - [[Iannucci2026-my]]
 - [[Jovanovic-Harrington2026-ze]]
-- [[Jurg2025-ur]]
 - [[Kansaon2025-id]]
 - [[Keller2019-nk]]
 - [[Kim2026-br]]

@@ -6,7 +6,7 @@ year: 2026
 doi: 10.5204/mcj.3257
 bibtex_key: Giglietto2026-855a54cb
 kind: own
-topics: [platform-governance-regulation, research-methods-data-access]
+topics: [platform-governance-and-data-access, computational-methods-for-social-media-research]
 citation_count: 2
 open_access: true
 source_url: https://doi.org/10.5204/mcj.3257

@@ -6,7 +6,7 @@ year: 2025
 doi: 10.5281/zenodo.16269197
 bibtex_key: Giglietto2025-ed60bc90
 kind: own
-topics: [platform-governance-regulation, research-methods-data-access]
+topics: [platform-governance-and-data-access, computational-methods-for-social-media-research]
 citation_count: 1
 open_access: true
 source_url: https://doi.org/10.5281/zenodo.16269197

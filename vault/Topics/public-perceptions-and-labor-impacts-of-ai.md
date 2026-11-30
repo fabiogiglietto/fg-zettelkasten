@@ -10,23 +10,18 @@ Survey- and discourse-based studies of how publics and workers perceive, use, an
 
 ## Papers
 
-- [[Baym2026-tr]]
-- [[Cotter2019-js]]
-- [[DiGiuseppe2026-pu]]
+- [[Dubey2026-bl]]
 - [[Fattorini2026-bo]]
 - [[Gilardi2026-hw]]
 - [[Gillespie2026-aa]]
 - [[Gottfried2026-ww]]
-- [[Kotz2026-lk]]
 - [[Mattis2026-gu]]
-- [[Moran2025-qn]]
-- [[Rauchfleisch2026-fa]]
+- [[Richter2026-bt]]
 - [[Sbaraini-Fontes2026-cw]]
 - [[Simon2012-pe]]
-- [[Suk2026-ai]]
+- [[Tonneau2025-bv]]
 - [[Unknown2025-qj]]
 - [[UnknownUnknown-db]]
-- [[Volpe2026-um]]
 
 ## All papers (Dataview)
 
