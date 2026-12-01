@@ -19,6 +19,7 @@ Empirical studies mapping social media dynamics (Facebook/Instagram engagement, 
 - [[Berlinski2023-rj]]
 - [[Bouchafra2026-ts]]
 - [[Brady2026-ln]]
+- [[Chauchard2026-mq]]
 - [[Darius2026-xl]]
 - [[Eady2023-xg]]
 - [[Eady2025-vm]]

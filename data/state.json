@@ -729,9 +729,9 @@
         "platform-critique-anniversary-essays"
       ],
       "pdf_source": "drive",
-      "content_hash": "af5492e8277391ba1df1a9b9d95da0ceeacbf53edc677caf034de73f314d0b89",
+      "content_hash": "8a43d120348d59e04a6d83fed1af8d9dce0a2bf3ad991a2a27ae935f5752f0d9",
       "podcast_linked": true,
-      "last_processed": "2026-09-25T13:34:20.901888+00:00",
+      "last_processed": "2026-12-01T11:44:23.123655+00:00",
       "assign_fp": "0e60d252b220b9482ceab5682da66744f1b09e6ab6834a8db6568104b16bc9df"
     },
     "bibtex:Dehghan2026-sy": {
@@ -945,9 +945,9 @@
         "social-media-platform-dynamics"
       ],
       "pdf_source": "drive",
-      "content_hash": "1fc0c2986026e7d18da75cfd3aa7d7c440bfa51dbc7e8c4073fe3ece02775e20",
+      "content_hash": "34f04d1a108b5499945b9e569ca6f20f2d54e1b8bb0ef3cc6663d7f6f3266ea3",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:59:27.173607+00:00",
+      "last_processed": "2026-12-01T11:44:41.226502+00:00",
       "assign_fp": "bae7dd90e36672f15219d2a34d6939cf36302f33370ae0a6f3b1446f80e208a2"
     },
     "bibtex:Bak-Coleman2026-mk": {
@@ -3493,10 +3493,10 @@
       "doi": "10.1080/21670811.2026.2703607",
       "title": "What Facebook users flag as false news: A mixed-methods investigation of user-reported links",
       "pdf_source": "drive",
-      "content_hash": "cc6234d3c08c728fbc01ceb89e9e4db225ef3f634b7e6ef94fae3cb716280168",
+      "content_hash": "78d367c5d4125d7f7b9fb0a25481ad03345604b4fcb6ae3e555bcfcd0d134b27",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-08-21T08:42:53.530784+00:00"
+      "last_processed": "2026-12-01T11:44:08.895651+00:00"
     },
     "bibtex:Fletcher2026-lv": {
       "note_path": "Papers/Fletcher2026-lv.md",
@@ -3508,10 +3508,10 @@
       "doi": "10.4324/9781003618041-6",
       "title": "What has happened to trust in news in the long run globally?",
       "pdf_source": "drive",
-      "content_hash": "7628c8b6054eb7069a8dc10e42fddce9ddf3bffcf1b75018b4c60df0aabb9f92",
+      "content_hash": "80eae0317f081bd0549b6703a33e88699d97498be499a92308858aa9d7bb4e99",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-08-21T08:42:53.530766+00:00"
+      "last_processed": "2026-12-01T11:43:51.469913+00:00"
     },
     "bibtex:Schulz2026-ts": {
       "note_path": "Papers/Schulz2026-ts.md",
@@ -3907,11 +3907,11 @@
       "doi": "",
       "title": "Network propaganda: Manipulation, disinformation, and radicalization in American politics",
       "pdf_source": "drive",
-      "content_hash": "9e9e4e7019e95bcab7cc7025426334e665ff61c14066b4d3126193a66a51c77f",
+      "content_hash": "84b56e60c6bf12dc095a646ccb4e4f08677b88dc859a224780385e83892feef0",
       "podcast_linked": false,
       "slack_posted": false,
       "slack_pending": false,
-      "last_processed": "2026-09-26T10:20:04.287199+00:00"
+      "last_processed": "2026-12-01T11:42:31.442088+00:00"
     },
     "bibtex:Bennett2018-ys": {
       "note_path": "Papers/Bennett2018-ys.md",
@@ -3955,11 +3955,11 @@
       "doi": "10.1126/science.adk3451",
       "title": "Quantifying the impact of misinformation and vaccine-skeptical content on Facebook",
       "pdf_source": "drive",
-      "content_hash": "c3a5767e1e5a0884a0cff7c146d535dfbd352c88fd3f7f71b3892aa9dad64e11",
+      "content_hash": "311e3483d5ec18763cd23771f9cb170bc79c13a09dae2bfb126f225ad740b76d",
       "podcast_linked": false,
       "slack_posted": false,
       "slack_pending": false,
-      "last_processed": "2026-09-26T10:21:06.775328+00:00"
+      "last_processed": "2026-12-01T11:42:54.300498+00:00"
     },
     "bibtex:Guess2023-ai": {
       "note_path": "Papers/Guess2023-ai.md",
@@ -4169,11 +4169,11 @@
       "doi": "10.5860/choice.51-6974",
       "title": "The Hybrid Media System: Politics and Power",
       "pdf_source": "drive",
-      "content_hash": "99b6f368109de2ac6e82f1911f0a8b1ffd56e03fafcd202344c97fcea33051a0",
+      "content_hash": "ca2a562a46495d849f6b7732d33ed0f08367c62cc17162f949a2df8ab45062d4",
       "podcast_linked": false,
       "slack_posted": false,
       "slack_pending": false,
-      "last_processed": "2026-09-26T10:25:03.478160+00:00"
+      "last_processed": "2026-12-01T11:43:11.738498+00:00"
     },
     "bibtex:Freelon2020-yp": {
       "note_path": "Papers/Freelon2020-yp.md",
@@ -4392,11 +4392,11 @@
       "doi": "10.1080/10584609.2019.1661888",
       "title": "Political Astroturfing on Twitter: How to Coordinate a Disinformation Campaign",
       "pdf_source": "drive",
-      "content_hash": "2d5dca33366b5e4de6d04ecbcbc32da5551bdc3e4760e03dfd6931469a1ebf14",
+      "content_hash": "6bb57fa8b21e1a0ae0164a200f9701c4d62033fd051d52ad8b20f773b852c778",
       "podcast_linked": false,
       "slack_posted": false,
       "slack_pending": false,
-      "last_processed": "2026-09-26T10:29:19.742474+00:00"
+      "last_processed": "2026-12-01T11:43:34.012315+00:00"
     },
     "bibtex:Del-Vicario2016-uj": {
       "note_path": "Papers/Del-Vicario2016-uj.md",
@@ -5438,10 +5438,42 @@
           "at": "2026-11-28T13:09:58.575619+00:00"
         }
       }
+    },
+    "bibtex:Nascimento2026-se": {
+      "note_path": "Papers/Nascimento2026-se.md",
+      "topics": [
+        "coordinated-inauthentic-behavior",
+        "online-radicalization-and-extremism-on-platforms"
+      ],
+      "assign_fp": "d137f71d3483fbe886f32aee20f8e53138279956268ae32e50a486b6dbce32fe",
+      "doi": "",
+      "title": "Coordinated behavior on far-right WhatsApp groups",
+      "pdf_source": "drive",
+      "content_hash": "77aa876fe55e4c8a6f08e5d7f482cf2afdbbb6c1a20799c7a31874da5c342845",
+      "podcast_linked": true,
+      "slack_posted": true,
+      "social_pending": true,
+      "last_processed": "2026-12-01T11:41:51.609279+00:00"
+    },
+    "bibtex:Chauchard2026-mq": {
+      "note_path": "Papers/Chauchard2026-mq.md",
+      "topics": [
+        "misinformation-exposure-recalibration",
+        "electoral-social-media-analysis"
+      ],
+      "assign_fp": "874365f6feed05041a0ae7abf0cf4905c928fc2f9d9e670eed9dd6b3dedaede2",
+      "doi": "10.1177/19401612261494396",
+      "title": "The hype versus the reality of generative AI in elections: The case of the 2024 Indian elections",
+      "pdf_source": "drive",
+      "content_hash": "21285b724c23938f789bfceeb52c50c0e9d00e73d560f57a081b7fbd83eae124",
+      "podcast_linked": true,
+      "slack_posted": true,
+      "social_pending": true,
+      "last_processed": "2026-12-01T11:42:12.148337+00:00"
     }
   },
   "last_full_cluster": "2026-11-30T15:19:14.432067+00:00",
-  "papers_since_cluster": 0,
+  "papers_since_cluster": 2,
   "register_signals_hash": "c327b21775e64aa7f8bb3ec53bf5ea949f6bcdd5c3537b9c7ca2311e96eeb776",
   "emergent_fp": "99748d47a64b53d942b127b27a325e9f16e943d17726fc1df41144c47ff4036c",
   "structure_fps": {

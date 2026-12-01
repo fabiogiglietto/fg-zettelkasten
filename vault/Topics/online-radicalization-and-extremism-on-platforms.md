@@ -22,6 +22,7 @@ Empirical and review studies of how extremist actors (far-right, jihadist) explo
 - [[Klinger2023-qu]]
 - [[Marwick2025-vx]]
 - [[Nangle2026-yo]]
+- [[Nascimento2026-se]]
 - [[Rieder2026-pp]]
 - [[Rothut2026-or]]
 - [[Rothut2026-wt]]

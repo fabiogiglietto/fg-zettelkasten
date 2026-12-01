@@ -43,6 +43,7 @@ Detection and analysis of coordinated link-sharing, inauthentic networks, and ma
 - [[Mannocci2026-kc]]
 - [[Marino2023-9137f448]]
 - [[Minici2024-tf]]
+- [[Nascimento2026-se]]
 - [[Nizzoli2020-cf]]
 - [[Oprea2025-lf]]
 - [[Orlando2025-ul]]

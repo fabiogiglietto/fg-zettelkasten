@@ -18,6 +18,7 @@ Papers that use empirical, large-scale, or naturalistic data to challenge alarmi
 - [[Bergeron-Boutin2026-yh]]
 - [[Brown2026-br]]
 - [[Budak2024-ef]]
+- [[Chauchard2026-mq]]
 - [[Choi2026-bz]]
 - [[Eady2023-xg]]
 - [[Goel2025-iq]]
