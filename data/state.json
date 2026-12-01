@@ -5452,8 +5452,25 @@
       "content_hash": "77aa876fe55e4c8a6f08e5d7f482cf2afdbbb6c1a20799c7a31874da5c342845",
       "podcast_linked": true,
       "slack_posted": true,
-      "social_pending": true,
-      "last_processed": "2026-12-01T11:41:51.609279+00:00"
+      "last_processed": "2026-12-01T11:41:51.609279+00:00",
+      "social": {
+        "mastodon": {
+          "url": "https://aoir.social/@fabiogiglietto/117710885702826347",
+          "at": "2026-12-01T11:46:15.382444+00:00"
+        },
+        "threads": {
+          "url": "https://www.threads.com/@fabiogiglietto/post/DgZ55mqm-bZ",
+          "at": "2026-12-01T11:46:29.366798+00:00"
+        },
+        "linkedin": {
+          "url": "https://www.linkedin.com/feed/update/urn:li:share:7533496746530725888/",
+          "at": "2026-12-01T11:46:30.292145+00:00"
+        },
+        "bluesky": {
+          "url": "https://bsky.app/profile/fabiogiglietto.bsky.social/post/3n3m6dxbcue2l",
+          "at": "2026-12-01T11:46:31.430029+00:00"
+        }
+      }
     },
     "bibtex:Chauchard2026-mq": {
       "note_path": "Papers/Chauchard2026-mq.md",
@@ -5468,8 +5485,25 @@
       "content_hash": "21285b724c23938f789bfceeb52c50c0e9d00e73d560f57a081b7fbd83eae124",
       "podcast_linked": true,
       "slack_posted": true,
-      "social_pending": true,
-      "last_processed": "2026-12-01T11:42:12.148337+00:00"
+      "last_processed": "2026-12-01T11:42:12.148337+00:00",
+      "social": {
+        "mastodon": {
+          "url": "https://aoir.social/@fabiogiglietto/117710886816666584",
+          "at": "2026-12-01T11:46:32.380156+00:00"
+        },
+        "threads": {
+          "url": "https://www.threads.com/@fabiogiglietto/post/DgZ58yXm50x",
+          "at": "2026-12-01T11:46:54.810626+00:00"
+        },
+        "linkedin": {
+          "url": "https://www.linkedin.com/feed/update/urn:li:share:7533496852235677697/",
+          "at": "2026-12-01T11:46:55.550826+00:00"
+        },
+        "bluesky": {
+          "url": "https://bsky.app/profile/fabiogiglietto.bsky.social/post/3n3m6epanjw23",
+          "at": "2026-12-01T11:46:56.488489+00:00"
+        }
+      }
     }
   },
   "last_full_cluster": "2026-11-30T15:19:14.432067+00:00",
