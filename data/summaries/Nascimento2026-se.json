@@ -1,0 +1,35 @@
+{
+  "abstract": "This study investigates coordinated behavior within public WhatsApp groups associated with the Brazilian far-right during the 2022 general elections, comparing a pre-election period (August–October 2022) and a post-election period (November 2022–February 2023). Using an unsupervised, network-based method grounded in Rapid Spread Networks, the authors operationalize coordination as highly similar messages (cosine similarity ≥ 0.70) posted by distinct users within a 60-second window and model the result as weighted user coordination networks. Analysis of over 536,000 messages from 568 public groups shows that far-right coordination does not dissipate after the election but reorganizes into a more persistent, structurally concentrated form.",
+  "key_claims": [
+    "Far-right coordination on WhatsApp does not disappear after an electoral event but reorganizes into a more persistent and structurally concentrated form.",
+    "Coordination can be detected on WhatsApp—a platform lacking explicit interaction graphs—by combining short-time-window temporal proximity with textual similarity (Rapid Spread Networks).",
+    "The post-election period shows structural intensification: a larger, denser coordination core and higher coordination intensity relative to the pre-election period.",
+    "Coordination exhibits a dual dynamic: proliferation of small peripheral dyads alongside consolidation of a few larger, denser coordination teams.",
+    "Structural coordination detection is topic-agnostic and must be combined with semantic characterization to distinguish incidental from politically oriented coordination."
+  ],
+  "methods": [
+    "Constructed two datasets (PRE2022 and POS2022) via the BATMAN platform, monitoring public WhatsApp groups identified through publicly shared invitation links matched against a far-right thematic lexical dictionary; data anonymized (hashing) per LGPD.",
+    "Four-stage analytical pipeline: (1) text preprocessing and TF–IDF vectorization with cosine similarity; (2) coordination detection via sliding time window (τsim = 0.70, τtime = 60s) using binary-search temporal indexing to reduce cost from O(n²) to ~O(n·k); (3) complex network modeling and analysis; (4) semantic and content characterization.",
+    "Built undirected weighted user coordination networks (edge weight = number of coordinated message pairs) with a minimum-weight filter (w ≥ 2) and robustness thresholds (w ≥ 5, 10, 20).",
+    "Applied k-shell (core–periphery) decomposition, Louvain community detection on weighted graphs, and centrality measures (strength/weighted degree, betweenness, eigenvector).",
+    "Parameter validation using CCDF of inter-message time intervals (sequential offsets k = +1…+10) and PDF of textual similarity; sensitivity tests with τtime between 30s and 120s.",
+    "Semantic characterization via BERTopic (UMAP + HDBSCAN) per community, TextBlob sentiment polarity, BATMAN misinformation scores, and geospatial inference from area codes (DDD) and lat/long metadata; tools include NetworkX, PyVis, Folium, TextBlob."
+  ],
+  "findings": [
+    "The dataset covered over 536,000 messages from 568 public groups; PRE2022 had 327 groups / 15,289 users / 260,153 messages and POS2022 had 241 groups / 11,997 users / 276,748 messages.",
+    "The post-election coordination network was larger (237 vs. 170 users; 176 vs. 129 edges) with substantially higher intensity (average edge weight 11.82 vs. 5.59) and more strong connections (w ≥ 5: 23.3% vs. 13.2%); both networks remained sparse and fragmented.",
+    "Core–periphery decomposition showed the strict coordination core expanding from 2.35% to 10.97% of users; among users active in both periods, the share in the strict core rose from 8.3% to 19.4%.",
+    "Louvain community detection yielded strong modularity (Q = 0.779 pre, Q = 0.745 post), with a proliferation of dyads (66.7% pre, 72.2% post) and larger consolidated teams post-election (top-3 sizes 30, 29, 7 vs. 13, 13, 12).",
+    "Centrality analysis revealed strong correlation between strength and eigenvector centrality (~0.9) but near-zero correlation between eigenvector and betweenness, indicating a functional division of labor between an internal amplifying core and bridge actors.",
+    "Geospatial inference suggested a strategic reorientation of the coordination core from a multi-regional distribution centered on São Paulo (9 core users) pre-election to a marked concentration in Paraíba (17 core users) post-election.",
+    "Semantic analysis found POS2022 communities circulating amplification calls, electoral-contestation narratives, and references to institutional/military intervention; global weighted misinformation score decreased slightly (0.349 to 0.313) but remained heterogeneous across communities, with high-toxicity radicalized niches."
+  ],
+  "contributions": [
+    "An operational, reproducible, platform-aligned pipeline for detecting coordination on WhatsApp—where explicit interaction graphs are absent—using TF–IDF cosine similarity plus a 60-second sliding window (Rapid Spread Network approach).",
+    "A comparative characterization of coordination networks across pre- and post-election periods, documenting structural intensification rather than dissipation.",
+    "A contrast between a broad layer of episodic coordination and a persistent hard core of recurrent interactions via weight thresholds and k-shell decomposition.",
+    "Empirical evidence addressing an understudied platform (WhatsApp) within the coordinated inauthentic behavior literature, extended with semantic, misinformation, and geospatial characterization."
+  ],
+  "framing": "The paper positions itself at the intersection of trace-to-graph coordinated inauthentic behavior (CIB) detection and messaging-platform political communication analysis, drawing on complex network theory and the Rapid Spread Network paradigm. It responds to a gap in CIB scholarship, which has concentrated on Twitter/X and left WhatsApp—with its encrypted, interaction-opaque architecture—substantially underexamined, and extends the authors' prior macro-level study of far-right WhatsApp group ecosystems in the 2022 Brazilian elections.",
+  "pdf_source": "drive"
+}
