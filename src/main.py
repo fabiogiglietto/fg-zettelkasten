@@ -151,12 +151,42 @@ def _drive_client(cfg: dict):
         return None
 
 
+def _pdf_source(cfg: dict):
+    """The PDF-text source for toread papers: Paperpile API, then Drive.
+
+    The Paperpile API looks a paper up by its citekey (the feed's join key),
+    so it needs no filename matching. It is used only when `paperpile.enabled`
+    is set in config.yml and PAPERPILE_API_KEY is in the environment; the
+    Drive client stays as the fallback (and is the only source for papers not
+    in Paperpile, such as Slack suggestions). Returns None when neither is
+    available, which means abstract-only summaries.
+    """
+    sources = []
+    if (cfg.get("paperpile") or {}).get("enabled"):
+        key = os.environ.get("PAPERPILE_API_KEY")
+        if key:
+            from .paperpile_client import PaperpileClient
+
+            sources.append(("paperpile", PaperpileClient(key)))
+        else:
+            print("WARN: paperpile.enabled but PAPERPILE_API_KEY unset — Drive only")
+    drive = _drive_client(cfg)
+    if drive is not None:
+        sources.append(("drive", drive))
+    if not sources:
+        return None
+    from .paperpile_client import ChainedPdfSource
+
+    return ChainedPdfSource(sources)
+
+
 def _pdf_text(cfg: dict, drive, paper):
     """Extracted full PDF text for `paper`, cached transiently in data/.cache/.
 
     Own publications carry an `open_access_pdf_url` (the green-OA PDF resolved
-    from ORA) and are fetched directly; toread papers use the Paperpile Drive
-    PDF. Returns None when no PDF is available.
+    from ORA) and are fetched directly; toread papers use `drive`, the source
+    built by `_pdf_source` (Paperpile API, then the Paperpile Drive folder).
+    Returns None when no PDF is available.
     """
     cache_dir = Path(_abs(cfg["paths"]["cache_dir"]))
     cache_file = cache_dir / f"{paper.bibtex_key}.txt"
@@ -663,7 +693,7 @@ def cmd_bootstrap(cfg: dict, args) -> int:
     )
 
     claude = _claude(cfg)
-    drive = _drive_client(cfg)
+    drive = _pdf_source(cfg)
 
     register = _build_register(cfg, claude)
     papers = _fetch_feed(cfg)
@@ -778,7 +808,7 @@ def cmd_summarize(cfg: dict, args) -> int:
     from . import summarizer, state as state_mod
 
     claude = _claude(cfg)
-    drive = _drive_client(cfg)
+    drive = _pdf_source(cfg)
     summaries_dir = _abs(cfg["paths"]["summaries_dir"])
     state = state_mod.load_state(_abs(cfg["paths"]["state_file"]))
 
@@ -819,7 +849,7 @@ def cmd_update(cfg: dict, args) -> int:
     )
 
     claude = _claude(cfg)
-    drive = _drive_client(cfg)
+    drive = _pdf_source(cfg)
 
     # Post a digest of each newly-added paper to Slack only when the feature is
     # enabled in config *and* a webhook secret is present (so local runs and
