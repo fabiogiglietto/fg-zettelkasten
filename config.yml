@@ -137,6 +137,12 @@ slack:
   # carry the 🎧 Listen link; after this many days it is posted regardless.
   # The team fork sets 0 (its papers never get an episode — post immediately).
   episode_wait_days: 2
+  # A Slack suggestion is only accepted upstream (toread) with its PDF, so its
+  # note must be built from the full text, never from the abstract. When true,
+  # a suggestion whose PDF text cannot be found is held: not summarized, no
+  # note, an alert in OPS_SLACK_CHANNEL, retried next run. The team fork sets
+  # true; this chain has no Slack suggestions.
+  require_pdf_for_suggestions: false
 
 social:
   # Announce each newly-added paper note on social media: the masthead line,

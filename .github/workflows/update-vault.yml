@@ -15,6 +15,10 @@ on:
         description: "Force a full recluster"
         type: boolean
         default: false
+      resummarize:
+        description: "Rebuild these papers' summaries + notes from full PDF text (space-separated bibtex keys); nothing else runs"
+        type: string
+        default: ""
       social_key:
         description: "Announce this one paper on social media (bibtex key), queued or not"
         type: string
@@ -99,6 +103,11 @@ jobs:
           # Drive match when config.yml `paperpile.enabled`. Unset = Drive only.
           PAPERPILE_API_KEY: ${{ secrets.PAPERPILE_API_KEY }}
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          # Ops alert for a Slack suggestion held for lack of PDF text
+          # (config.yml slack.require_pdf_for_suggestions; team fork only).
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          OPS_SLACK_CHANNEL: ${{ vars.OPS_SLACK_CHANNEL }}
+          RESUMMARIZE_KEYS: ${{ inputs.resummarize }}
         run: |
           # The OIDC assertion is single use: Anthropic burns its `jti` on the
           # first token exchange and rejects a replay with `jti_reused`. Each
@@ -120,7 +129,13 @@ jobs:
           # step's stdout open can stall step teardown. `|| true` keeps a
           # transient failure from killing the loop under `set -e`.
           ( while true; do sleep 60; OIDC_ECHO_CLAIMS=0 mint || true; done ) >/dev/null 2>&1 &
-          if [ "${{ github.event.action }}" = "pipeline-summarize" ]; then
+          if [ -n "$RESUMMARIZE_KEYS" ]; then
+            # Manual repair: only the named papers. Keys come in through env,
+            # never interpolated into the script, and are split into words.
+            read -ra keys <<< "$RESUMMARIZE_KEYS"
+            mint
+            python -m src.main resummarize "${keys[@]}"
+          elif [ "${{ github.event.action }}" = "pipeline-summarize" ]; then
             mint
             python -m src.main summarize
           elif [ "${{ github.event.schedule }}" = "0 4 * * 1" ] || [ "${{ inputs.recluster }}" = "true" ]; then

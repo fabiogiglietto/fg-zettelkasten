@@ -212,6 +212,57 @@ def _pdf_text(cfg: dict, drive, paper):
     return text
 
 
+def _hold_pdfless_suggestions(cfg: dict, drive, papers: list, summaries_dir):
+    """Split `papers` into (to summarize, held): Slack suggestions without PDF text.
+
+    toread accepts a Slack suggestion only with its PDF, so its note must come
+    from the full text. A suggestion that still needs a summary but whose PDF
+    text cannot be found (Drive folder unset or unshared, filename mismatch) is
+    held instead of being summarized from the abstract: no summary and no state
+    entry, so the next run tries again. Active only when
+    `slack.require_pdf_for_suggestions` is set. The text fetched here is cached
+    in data/.cache, so the summarizer's own call costs nothing extra.
+    """
+    if not (cfg.get("slack") or {}).get("require_pdf_for_suggestions"):
+        return list(papers), []
+    from . import summarizer
+
+    keep, held = [], []
+    for paper in papers:
+        if (paper.is_slack_suggestion
+                and summarizer.load_summary(summaries_dir, paper.bibtex_key) is None
+                and not _pdf_text(cfg, drive, paper)):
+            held.append(paper)
+        else:
+            keep.append(paper)
+    if held:
+        keys = ", ".join(p.bibtex_key for p in held)
+        print(f"WARN: holding {len(held)} Slack suggestion(s) with no PDF text: {keys}")
+        _alert_held_suggestions(held)
+    return keep, held
+
+
+def _alert_held_suggestions(held: list) -> None:
+    """One ops message naming every held suggestion. Never raises."""
+    token = os.environ.get("SLACK_BOT_TOKEN")
+    channel = os.environ.get("OPS_SLACK_CHANNEL")
+    if not (token and channel):
+        print("  (no SLACK_BOT_TOKEN / OPS_SLACK_CHANNEL — alert not posted)")
+        return
+    from . import slack_client
+
+    lines = [
+        f":rotating_light: {len(held)} Slack suggestion(s) held: no PDF text "
+        "found, so no note was built from the abstract. Check that the PDF is "
+        "in the Slack-inbox Drive folder (named `<bibkey> - …`) and that this "
+        "repo's service account can read it. Retried on every run."
+    ]
+    for p in held:
+        link = f" (<{p.slack_permalink}|Slack>)" if p.slack_permalink else ""
+        lines.append(f"• `{p.bibtex_key}` {p.title or '(untitled)'}{link}")
+    slack_client.post_ops(token, channel, "\n".join(lines))
+
+
 def _related_keys(state: dict, paper_id: str, topics: list[str]) -> list[str]:
     """Bibtex keys of other papers sharing at least one topic with `paper_id`."""
     wanted = set(topics)
@@ -823,6 +874,7 @@ def cmd_summarize(cfg: dict, args) -> int:
         if summarizer.load_summary(summaries_dir, p.bibtex_key) is None
         and not state_mod.is_inactive(state["papers"].get(p.id))
     ]
+    pending, _held = _hold_pdfless_suggestions(cfg, drive, pending, summaries_dir)
     print(f"summarize: {len(pending)} of {len(papers)} paper(s) need a summary")
     for i, paper in enumerate(pending, 1):
         print(f"  [{i}/{len(pending)}] summarize {paper.bibtex_key}")
@@ -832,6 +884,89 @@ def cmd_summarize(cfg: dict, args) -> int:
         )
         summarizer.save_summary(summary, summaries_dir, paper.bibtex_key)
     print("summarize: done")
+    return 0
+
+
+def cmd_resummarize(cfg: dict, args) -> int:
+    """Rebuild named papers' summaries and notes from their full PDF text.
+
+    For papers summarized from the abstract although a PDF exists (e.g. a Slack
+    suggestion whose PDF the Drive matcher could not find at the time). A
+    summary is otherwise never regenerated once it exists. Each key must yield
+    PDF text — there is no abstract fallback here, the point is the full text.
+    Keeps the paper's topics; updates its `pdf_source` and re-renders its note.
+    Posts nothing to #toread or social media; failed keys go to the ops
+    channel.
+    """
+    from . import summarizer, note_builder, episodes_client, state as state_mod
+
+    keys = list(dict.fromkeys(args.keys))
+    claude = _claude(cfg)
+    drive = _pdf_source(cfg)
+    summaries_dir = _abs(cfg["paths"]["summaries_dir"])
+    state_file = _abs(cfg["paths"]["state_file"])
+    state = state_mod.load_state(state_file)
+    papers = {p.bibtex_key: p for p in _fetch_feed(cfg)}
+    episodes = episodes_client.fetch_episodes(cfg["inputs"]["episodes_url"])
+    papers_dir = cfg["vault"]["papers_dir"]
+    vault = _abs(cfg["vault"]["path"])
+
+    failed = []
+    for key in keys:
+        paper = papers.get(key)
+        entry = state["papers"].get(f"bibtex:{key}")
+        if paper is None or entry is None:
+            print(f"  resummarize: {key} is not in the feed and the vault — skipped")
+            failed.append(key)
+            continue
+        if state_mod.is_inactive(entry):
+            # Merged into its published version, or retracted: its note is a
+            # stub that must never be re-rendered as a full note.
+            print(f"  resummarize: {key} is tombstoned or retracted — skipped")
+            failed.append(key)
+            continue
+        # A stale cached extraction would defeat the point: fetch afresh.
+        (Path(_abs(cfg["paths"]["cache_dir"])) / f"{key}.txt").unlink(missing_ok=True)
+        text = _pdf_text(cfg, drive, paper)
+        if not text:
+            print(f"  resummarize: {key} — no PDF text found, summary left as is")
+            failed.append(key)
+            continue
+        summary = summarizer.summarize_paper(paper, text, claude, claude.summary_model)
+        summarizer.save_summary(summary, summaries_dir, key)
+        entry["pdf_source"] = summary["pdf_source"]
+        related = _related_keys(state, paper.id, entry.get("topics", []))
+        note = note_builder.build_paper_note(
+            paper, summary, entry.get("topics", []), related,
+            episodes.get(paper.id), claude, claude.note_model,
+            kind=entry.get("kind"),
+            supersedes=entry.get("supersedes"),
+        )
+        if entry.get("notices"):
+            note = note_builder.apply_notices(note, entry["notices"])
+        note_builder.write_note(vault, papers_dir, key, note)
+        mark_processed(entry, paper.abstract, paper.id in episodes)
+        # Save after each paper so a later failure keeps the work done so far.
+        state_mod.save_state(state, state_file)
+        print(f"  resummarize: {key} rebuilt from full text ({len(text)} chars)")
+
+    print(f"resummarize: {len(keys) - len(failed)} rebuilt, {len(failed)} failed"
+          + (f": {', '.join(failed)}" if failed else ""))
+    if failed:
+        # Exit 0 regardless: a non-zero exit would skip the workflow's commit
+        # step and lose the papers that were rebuilt. Report failures instead.
+        print(f"::error::resummarize failed for: {' '.join(failed)}")
+        token = os.environ.get("SLACK_BOT_TOKEN")
+        channel = os.environ.get("OPS_SLACK_CHANNEL")
+        if token and channel:
+            from . import slack_client
+
+            slack_client.post_ops(
+                token, channel,
+                ":warning: resummarize could not rebuild from full text: "
+                + ", ".join(f"`{k}`" for k in failed)
+                + " (not in the feed/vault, or no PDF text found).",
+            )
     return 0
 
 
@@ -933,6 +1068,13 @@ def cmd_update(cfg: dict, args) -> int:
             continue
         deduped.append(paper)
     new_papers = deduped
+
+    # Held suggestions get no summary, note or state entry this run, so they
+    # come back as "new" on the next one. Held before supersede resolution so
+    # no older note is merged into a paper that gets no note this run.
+    new_papers, _held = _hold_pdfless_suggestions(
+        cfg, drive, new_papers, summaries_dir
+    )
 
     # Supersede resolution: a new id may be the *published version* of a working
     # paper already in the vault (or, less often, a preprint of one). Exact-match
@@ -2313,6 +2455,12 @@ def build_parser() -> argparse.ArgumentParser:
         "summarize", help="pipeline stage 1: summarize new papers, then stop"
     )
 
+    p_resum = sub.add_parser(
+        "resummarize",
+        help="rebuild named papers' summaries and notes from their full PDF text",
+    )
+    p_resum.add_argument("keys", nargs="+", help="bibtex keys (without 'bibtex:')")
+
     p_update = sub.add_parser("update", help="incremental daily run")
     p_update.add_argument(
         "--recluster", action="store_true", help="also run a full re-cluster"
@@ -2427,6 +2575,7 @@ def main(argv=None) -> int:
     commands = {
         "bootstrap": cmd_bootstrap,
         "summarize": cmd_summarize,
+        "resummarize": cmd_resummarize,
         "update": cmd_update,
         "retract": cmd_retract,
         "check-retractions": cmd_check_retractions,
