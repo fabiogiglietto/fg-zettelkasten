@@ -95,6 +95,9 @@ jobs:
           # Paperpile's Classics folder PDFs (toread `_classic` papers) live in
           # their own Drive folder. Unset = not searched (harmless empty).
           CLASSICS_DRIVE_FOLDER_ID: ${{ secrets.CLASSICS_DRIVE_FOLDER_ID }}
+          # Read-only Paperpile API key: PDF text by citekey, tried before the
+          # Drive match when config.yml `paperpile.enabled`. Unset = Drive only.
+          PAPERPILE_API_KEY: ${{ secrets.PAPERPILE_API_KEY }}
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
         run: |
           # The OIDC assertion is single use: Anthropic burns its `jti` on the
