@@ -47,6 +47,7 @@ class Paper:
     submitted_by_id: Optional[str] = None          # their opaque Slack user-id, for @-mentioning
     slack_permalink: Optional[str] = None          # link to the originating Slack message
     is_classic: bool = False                       # filed in Paperpile's Classics folder
+    is_slack_suggestion: bool = False              # entered via Slack (feed `_slack_suggestion`)
 
     @property
     def is_team_submission(self) -> bool:
@@ -123,6 +124,9 @@ def _item_to_paper(item: dict) -> Paper:
         submitted_by=slack.get("submitted_by") or None,
         submitted_by_id=slack.get("submitted_by_id") or None,
         slack_permalink=slack.get("permalink") or None,
+        # Any `_slack_suggestion` block, with or without suggester identity:
+        # toread accepted the paper only with its PDF (see require_pdf_for_suggestions).
+        is_slack_suggestion=bool(item.get("_slack_suggestion")),
         # toread's `_classic` flag (Paperpile Classics folder): a foundational
         # work added in bulk — an ordinary paper here, minus the #toread digest.
         is_classic=item.get("_classic") is True,
