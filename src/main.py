@@ -303,6 +303,19 @@ def _summarize(cfg: dict, drive, paper, claude) -> dict:
     return summary
 
 
+def _new_note_text(cfg: dict, drive, paper, summary: dict, new_ids: set):
+    """The full text to write a note from, or None for a summary-only note.
+
+    Only a paper's first note (`id(paper)` in `new_ids`) and only when its
+    summary came from full text: a re-render, or an abstract-only paper, gets
+    no download. The `summarize` stage runs in a separate workflow run, so the
+    text is usually fetched once more here — one fetch per new paper.
+    """
+    if id(paper) not in new_ids or summary.get("pdf_source") != "drive":
+        return None
+    return _pdf_text(cfg, drive, paper)
+
+
 # (bibtex key, grounding report) of each summary flagged during this run.
 _GROUNDING_FLAGS: list = []
 
@@ -828,6 +841,11 @@ def cmd_bootstrap(cfg: dict, args) -> int:
     papers_dir = cfg["vault"]["papers_dir"]
     state = {"papers": {}, "last_full_cluster": _now(), "papers_since_cluster": 0}
     summaries: dict[str, dict] = {}
+    # Keys summarized in this run: only their notes are written from the full
+    # text (already cached by `_summarize`). A paper whose summary was reused
+    # keeps a summary-only note, so a resumed or repeated bootstrap does not
+    # re-download every PDF and send it to the note model.
+    fresh: set[str] = set()
 
     # 1. summarize every paper (full PDF when available, else abstract).
     #    Reuse an existing summary when present so an interrupted run can be
@@ -840,6 +858,7 @@ def cmd_bootstrap(cfg: dict, args) -> int:
         else:
             print(f"  [{i}/{len(papers)}] summarize {paper.bibtex_key}")
             summary = _summarize(cfg, drive, paper, claude)
+            fresh.add(paper.bibtex_key)
             summarizer.save_summary(summary, summaries_dir, paper.bibtex_key)
         summaries[paper.bibtex_key] = summary
         podcast = paper.id in episodes
@@ -897,7 +916,9 @@ def cmd_bootstrap(cfg: dict, args) -> int:
         note = note_builder.build_paper_note(
             paper, summaries[paper.bibtex_key], entry["topics"], related,
             episodes.get(paper.id), claude, claude.note_model,
-            source_text=_pdf_text(cfg, drive, paper),
+            source_text=(
+                _pdf_text(cfg, drive, paper) if paper.bibtex_key in fresh else None
+            ),
         )
         note_builder.write_note(vault, papers_dir, paper.bibtex_key, note)
 
@@ -1244,9 +1265,7 @@ def cmd_update(cfg: dict, args) -> int:
             podcast_ep, claude, claude.note_model,
             kind=entry.get("kind"),
             supersedes=entry.get("supersedes"),
-            # A new note is written from the full text (cached by `summarize`
-            # in the same job); a changed note is re-rendered from its summary.
-            source_text=_pdf_text(cfg, drive, paper) if id(paper) in new_set else None,
+            source_text=_new_note_text(cfg, drive, paper, summary, new_set),
         )
         if entry.get("notices"):
             # A re-render must not drop the editorial-notice flag: state says
@@ -1442,9 +1461,7 @@ def cmd_update(cfg: dict, args) -> int:
             paper, summary, entry["topics"], related,
             podcast_ep, claude, claude.note_model, kind="own",
             supersedes=entry.get("supersedes"),
-            source_text=(
-                _pdf_text(cfg, drive, paper) if id(paper) in own_new_set else None
-            ),
+            source_text=_new_note_text(cfg, drive, paper, summary, own_new_set),
         )
         if entry.get("notices"):
             note = note_builder.apply_notices(note, entry["notices"])

@@ -29,9 +29,12 @@ _REFS_RE = re.compile(
 # line: it counts only when the bibliography visibly starts after it — an
 # "Author, I." entry, a "[1]" or a "1." item.
 _REFS_INLINE_RE = re.compile(
-    r"(?:(?<=\s)|^)(references|bibliography|works cited|literature cited)"
-    r"[ :]+(?=[A-Z][\w'’\-]+,\s*(?:[A-Z]\.|[A-Z][a-z]+)|\[1\]|1\.\s)",
-    re.IGNORECASE,
+    # Case-sensitive throughout: a heading is capitalised ("References" or
+    # "REFERENCES"), and the lookahead must see a real "Surname, I." entry —
+    # not the word "references" in a sentence followed by any "word, word".
+    r"(?:(?<=\s)|^)(References|REFERENCES|Bibliography|BIBLIOGRAPHY|"
+    r"Works Cited|WORKS CITED|Literature Cited|LITERATURE CITED)"
+    r"[ :]+(?=[A-Z][\w'’\-]+,\s*(?:[A-Z]\.|[A-Z][a-z]+)|\[1\]|1\.\s)"
 )
 # A references heading counts only in the last part of the text: an earlier
 # match is a table of contents or a sentence fragment, not the bibliography.
