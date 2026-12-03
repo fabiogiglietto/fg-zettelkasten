@@ -1,41 +1,138 @@
 {
-  "abstract": "This paper proposes a method for measuring 'narrative similarity' across documents — the extent to which texts make the same claims about the same events — using large language models to distill texts into core claims and subjects before performing pairwise comparisons. The authors combine concept-guided chain-of-thought summarization, SBERT-based candidate pair generation, and zero-shot or fine-tuned GPT-4o annotation to make the approach tractable at scale. They validate the method against exact text reuse, topic modeling, standalone SBERT, and a relational (Relatio) approach using hand-coded gold standard data, then apply it to track the diffusion of Russian claims about Ukrainian U.S.-funded 'biolabs' across Russian state, Ukrainian, mainstream U.S., and low-quality U.S. news sources in early 2022.",
+  "abstract": "The paper introduces a method for measuring 'narrative similarity' — whether two documents make the same specific claims about the same specific events — across texts and languages. The approach uses large language models to distill articles to their core claims and subjects, generates candidate pairs via SBERT semantic similarity, and then uses an LLM to annotate whether pairs share subjects and claims. The authors develop an out-of-sample validation strategy yielding precision, recall, and F1, showing their approach outperforms exact text reuse, topic modeling, and relational parsing alternatives. They apply the method to the spread of Russian state media claims about a Ukrainian bioweapons program in U.S. news.",
   "key_claims": [
-    "Narrative similarity — whether texts make the same claims about the same events — is a distinct estimand from lexical overlap, topical similarity, or semantic similarity, and existing methods conflate these.",
-    "An LLM-based pairwise pipeline that distills documents into claims and subjects can measure narrative similarity more faithfully than text reuse, topic modeling, semantic role labeling/Relatio, or standalone SBERT.",
-    "Exact text reuse methods have high precision but severely limited recall (under 7%), making them inappropriate for studying narrative diffusion outside direct syndication.",
-    "Fine-tuning the LLM annotator on purposively sampled boundary cases substantially improves precision (from 37% to ~79%) with only modest recall loss, yielding the best F1.",
-    "Low-quality U.S. news websites were substantially more likely than mainstream U.S. outlets to publish stories sharing narratives with Russian state media on the Ukrainian 'biolabs' story (14.1% vs 5.4%).",
-    "Exact text reuse estimators would have entirely missed the phenomenon of mainstream U.S. outlets sharing narratives with Russian state media, demonstrating that estimator choice has substantive downstream consequences."
+    "Existing methods for measuring informational similarity are insufficient for narrative similarity: exact text reuse misses most cases (high false negatives) while topic and semantic approaches are overly general (high false positives).",
+    "The authors define narrative similarity at the document level as the extent to which texts make the same claims about the same underlying events.",
+    "Their SBERT-LLM approach outperforms relevant alternative estimators on out-of-sample precision, recall, and F1 metrics.",
+    "Narrative similarity is an empirical byproduct of diffusion but is not by itself sufficient to establish that diffusion occurred.",
+    "In the bioweapons case, low quality U.S. news websites were more likely than mainstream outlets to publish narratives overlapping with Russian state media."
   ],
   "methods": [
-    "Assembled a multilingual corpus of 692,560 news articles from 45 sources (4 Russian state, 18 mainstream U.S., 11 low-quality U.S., 12 Ukrainian) covering Jan 1–Apr 30, 2022.",
-    "Filtered to 3,491 articles related to Ukrainian bioweapons claims using keyword filtering.",
-    "Used GPT-4o with concept-guided chain-of-thought prompts to (a) summarize each article in 7–10 English sentences, (b) enumerate subjects (people, places, objects, events), and (c) enumerate descriptive, normative, causal, and conceptual claims.",
-    "Generated candidate pairs using a two-stage SBERT pipeline: bi-encoder cosine similarity (cutoff 0.7) followed by cross-encoder scoring (cutoff 0.5), reducing 6.09M possible pairs to ~64,677.",
-    "Used GPT-4o zero-shot prompts to label whether candidate pairs shared the same subjects and the same claims, then fine-tuned a version using purposively sampled boundary cases (622 pairs, 161 positive/451 negative).",
-    "Validated via human annotation: built a recall set of 1,631 ranked-and-coded pairs (121 positive) plus a 47-pair holdout, and used majority-vote annotation of randomly sampled positive predictions to estimate precision.",
-    "Compared the method against four alternative estimators: 5-gram cosine similarity text reuse, structural topic modeling with binarized topic vectors, standalone SBERT cross-encoder, and Relatio-based semantic role labeling features."
+    "The authors built a multilingual corpus of 692,560 news articles from 45 websites (Russian state media, mainstream and low quality U.S. sources, and Ukrainian sources) spanning January 1 to April 30, 2022.",
+    "They filtered to a case-study subset of 3,491 articles containing bioweapons- and Ukraine-related keywords.",
+    "They used GPT4o with concept-guided chain-of-thought prompting to summarize articles in 7-10 English sentences and extract lists of claims and subjects.",
+    "They reduced over 6 million pairwise comparisons to about 64,677 candidate pairs using a two-stage SBERT bi-encoder then cross-encoder pipeline.",
+    "They used GPT4o to annotate candidate pairs for same subject and same claim, and also fine-tuned a version of the SBERT-LLM estimator using purposively sampled training pairs.",
+    "They validated via human-coded gold-standard recall sets using ranked semantic similarity with a stopping rule, and precision sets coded by three research assistants with majority vote.",
+    "They compared performance against exact 5-gram text reuse, structural topic model clustering, standalone SBERT cross-encoder, and the Relatio semantic role labeling approach."
   ],
   "findings": [
-    "Fine-tuned SBERT-LLM achieved the best overall performance (F1=60.4, precision=78.8, recall=48.9 on the holdout).",
-    "Zero-shot SBERT-LLM achieved the highest recall (66.0%) but lower precision (37.0%), F1=47.4.",
-    "Exact 5-gram text reuse at 0.2 cosine similarity achieved only 6.4% recall despite 52.7% precision (F1=11.4).",
-    "Topic modeling clustering achieved recall of 27.7% and precision of 10.0% (F1=14.7).",
-    "Relatio-based estimator achieved recall of 34.0% but precision of only 10.5% (F1=16.0).",
-    "Standalone SBERT cross-encoder reached F1=35.6 — better than other alternatives but well below the full pipeline.",
-    "In the bioweapons application, 14.1% of low-quality U.S. articles shared narratives with Russian state media versus 5.4% of mainstream articles.",
-    "The ngram estimator detected zero mainstream U.S. articles sharing narratives with Russian state media, whereas SBERT-LLM detected ~10% on average — revealing a phenomenon invisible to lexical methods.",
-    "Coverage spiked around March 11 (Russia's UN Security Council request) and March 24 (Hunter Biden funding allegations)."
+    "Exact text reuse recovered almost none of the known positive cases, recalling only 3 of 47 holdout pairs despite high precision.",
+    "The zero-shot SBERT-LLM estimator achieved the highest recall, recovering 31 of 47 holdout pairs (66%).",
+    "Fine-tuning substantially raised precision from 37% to about 79% while keeping high overall F1.",
+    "The fine-tuned SBERT-LLM estimator had the highest overall F1 (65.96), outperforming all alternatives.",
+    "In the application, 14.1% of low quality U.S. articles versus 5.4% of mainstream articles shared narratives with Russian state media.",
+    "The exact-text ngram estimator found zero cases of popular U.S. sites sharing text with Russian state media, whereas the SBERT-LLM found roughly 10% narrative overlap, showing low-recall methods miss entire classes of the phenomenon."
   ],
   "contributions": [
-    "Introduces 'narrative similarity' as a precisely defined estimand distinct from lexical, semantic, or topical similarity, grounded in the sociology of narrative.",
-    "Provides a scalable three-stage pipeline (LLM distillation → SBERT candidate filtering → LLM pairwise annotation) for measuring narrative similarity across large multilingual corpora.",
-    "Develops an out-of-sample validation strategy — including a ranked human-in-the-loop recall set with a stopping rule — that yields supervised-learning metrics (precision, recall, F1) for an effectively unsupervised task.",
-    "Demonstrates substantial gains from purposive-sample fine-tuning on boundary cases.",
-    "Provides empirical evidence on the laundering of Russian state media narratives by low-quality versus mainstream U.S. news outlets during the 2022 Ukraine invasion.",
-    "Offers a general framework applicable to studying propaganda, misinformation, policy diffusion, and cultural diffusion beyond the specific case."
+    "Introduces and operationalizes the concept of 'narrative similarity' as same-claim-about-same-event at the document level.",
+    "Proposes a three-stage LLM-SBERT estimation pipeline (distillation, candidate generation, pairwise LLM annotation) for measuring narrative similarity across languages.",
+    "Develops a cost-efficient out-of-sample validation strategy that reframes an unsupervised clustering problem as a rare-event supervised task, yielding precision, recall, and F1, including a human-in-the-loop recall estimation method.",
+    "Demonstrates the method empirically on the diffusion of Russian bioweapons disinformation into U.S. media.",
+    "Shows the limitations of dominant exact-text-reuse and topic-modeling approaches for diffusion research."
   ],
-  "framing": "The paper positions itself at the intersection of computational sociology, political communication, and international relations research on strategic narratives and narrative diffusion, while contributing to the methodological literature on text-as-data and LLM-based measurement. It engages explicitly with debates about estimand-estimator alignment (Lundberg et al. 2021) and with the validation challenges of unsupervised text methods (Grimmer and King 2011), proposing LLMs as a tool that finally makes faithful measurement of narrative-level similarity feasible.",
-  "pdf_source": "drive"
+  "limitations": [
+    "Narrative similarity is a byproduct but not proof of diffusion; the method cannot establish causal direction of influence.",
+    "The method may match factual coverage of newsworthy real-world events rather than propaganda, so pairing with source/topic data and close reading is advised.",
+    "The fine-tuned model may be overfit to the Ukraine war / bioweapons case and would require new training examples for other applications.",
+    "Closed-weight LLMs like GPT4o pose cost and open-science challenges, and costs may become prohibitive at hundreds of thousands or millions of articles.",
+    "Classification errors can bias downstream estimates, requiring debiasing from the surrogacy literature, and debiasing variance estimates for network-correlated data is an unsolved problem.",
+    "Findings about poor topic model and relational approach performance should not be over-generalized, as not all variants (e.g., LLM-based topic models) were tested.",
+    "Metadata, especially publication dates, may be error-prone, hampering identification of where narratives emerged first."
+  ],
+  "framing": "The paper situates itself within sociology, political science, and communication literatures on the diffusion of ideas, policy, and strategic narratives through media, and within the methodological conversation on quantitative text analysis, text reuse, topic modeling, and relational narrative extraction. It positions generative LLMs as a tool to measure narrative similarity more faithfully than prior estimators, with particular application to propaganda and misinformation.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 29,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 24,
+        "verified": true
+      },
+      {
+        "page": 25,
+        "verified": true
+      },
+      {
+        "page": 26,
+        "verified": true
+      },
+      {
+        "page": 25,
+        "verified": false
+      },
+      {
+        "page": 29,
+        "verified": true
+      },
+      {
+        "page": 31,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 17,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "findings",
+        "index": 3
+      }
+    ],
+    "ratio": 0.944
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

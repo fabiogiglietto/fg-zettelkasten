@@ -1,44 +1,171 @@
 {
-  "abstract": "This systematic review examines the use of social media data in empirical social science research from 2010 to 2024, analyzing 59 journals across five disciplines (Communication, Economics, Political Science, Psychology, Sociology) plus interdisciplinary outlets. Using a human-in-the-loop LLM annotation pipeline, the authors estimate that 0.78% of papers in their corpus (3.15% in social science journals alone) use social media data for empirical research, with usage concentrated on Twitter/X and Facebook. The share of such papers tripled over the period but plateaued and declined in 2022-2024, coinciding with restrictions on platform data access, suggesting that the empirical study of social media may be on the cusp of significant transformation.",
+  "abstract": "This paper presents a systematic review of empirical social science research using social media data published between 2010 and 2024 across 59 top-ranked journals in five disciplines (Communication, Economics, Political Science, Psychology, Sociology) plus interdisciplinary journals. Using a multi-method design combining platform-name keyword matching, sampling, and human-in-the-loop LLM annotation, the authors estimate the prevalence of social media data usage, identify which platforms are most used, trace temporal trends, and surface dominant research topics. They find that social media research is dominated by Twitter/X and Facebook, that usage grew sharply through the 2010s but plateaued and declined in 2022-2024, and situate these findings against the backdrop of recent restrictions in platform data access.",
   "key_claims": [
-    "Empirical social media research constitutes a small but non-trivial share of social science publishing (0.78% overall; 3.15% excluding interdisciplinary journals), with large cross-disciplinary variation (from <1% in Economics to ~13% in Communication).",
-    "Twitter/X (50.86%) and Facebook (36.28%) have dominated as data sources across all disciplines throughout 2010-2024, despite being less popular than YouTube among the general public.",
-    "Platform usage in research is misaligned with platform popularity among users; YouTube, Reddit, and TikTok are underutilized relative to their public adoption.",
-    "The proportion of social media-based papers grew more than threefold from 2010 to the early 2020s but plateaued and declined in 2022-2024, driven primarily by drops in Twitter/X and Facebook usage following API restrictions.",
-    "Multi-platform research remains rare: 82.59% of papers use data from a single platform.",
-    "Major research topics enabled by social media data—COVID-19, social movements, political communication, misinformation—are matters of substantial public consequence, making data access restrictions consequential for social knowledge.",
-    "Researchers are beginning to shift toward alternative platforms (YouTube, TikTok, Instagram) and alternative data collection methods (user-donated data, shared archives) in response to API closures."
+    "About 0.78% of all papers in the target journals use social media data for empirical research, rising to 3.15% when excluding interdisciplinary journals, with large variation across disciplines.",
+    "Twitter/X and Facebook are consistently the first and second most popular social media data sources across all disciplines throughout the study period.",
+    "The share of social science publications using social media data more than tripled over the period but plateaued and declined in recent years, especially for Twitter/X and Facebook.",
+    "Most target papers rely on a single platform, showing multi-platform research is rare.",
+    "The recent decline likely reflects platform restrictions on data access, signaling that empirical study of social media faces significant change."
   ],
   "methods": [
-    "Systematic review of 859,105 publications from 59 journals (10 each from Communication, Economics, Political Science, Psychology, Sociology, and interdisciplinary categories; Value in Health excluded) spanning 2010-2024.",
-    "Journal selection based on Google Scholar h5-index rankings supplemented by Web of Science searches using social media platform names.",
-    "Keyword-based search of journal websites (preferring full-text search) for mentions of eight platforms (Twitter/X, Facebook, LinkedIn, Instagram, Reddit, YouTube, TikTok, Pinterest), yielding 27,951 matched papers; Pinterest later excluded due to poor inter-rater reliability.",
-    "Stratified sampling of up to 100 papers per journal for 2010-2023 plus proportional additions for 2024, producing an analytical sample of 5,218 papers.",
-    "Two-stage human-in-the-loop annotation: (1) identifying empirical papers; (2) identifying which platforms provided data for empirical analysis. Codebooks developed iteratively with six annotators; inter-rater reliability assessed via Krippendorff's α.",
-    "Evaluation of three LLMs (GPT-4.1-mini, GPT-4.1, o4-mini) against human-coded ground truth; o4-mini selected (100% accuracy on empirical identification; ≥91% on platform identification) and applied to all 5,218 papers.",
-    "Estimation of total counts in the full matched corpus by scaling sample-based annotations using journal-year-specific sampling ratios.",
-    "Topic analysis based on author-supplied keywords from Scopus, constructing a co-occurrence network and applying ensemble Louvain community detection (1,000 runs) to identify topic clusters."
+    "The authors analyzed scholarship from 2010-2024 in 59 journals across five social science disciplines plus interdisciplinary journals, focusing on eight major platforms (later seven after excluding Pinterest).",
+    "They first searched journal websites for papers mentioning platform names, yielding 27,951 matched papers from 859,105 total publications.",
+    "They sampled up to 100 matched papers per journal (2010-2023) and augmented with 2024 data using a median ratio of 13.58%, producing a final analytical sample of 5,218 papers.",
+    "A two-step human-in-the-loop LLM annotation identified empirical papers and then social media data usage, with o4-mini selected for its highest accuracy.",
+    "They estimated population-level counts by scaling sampled annotations using the ratio of identified papers to sampled papers per journal-year.",
+    "Research topics were derived from author-supplied keywords exported from Scopus, building a co-occurrence keyword network and applying ensemble Louvain community detection."
   ],
   "findings": [
-    "0.78% of all papers in the corpus (3.15% in social science-only journals) use social media data for empirical research.",
-    "Discipline-level prevalence: Communication 12.86%, Political Science 5.11%, Psychology 1.22%, Economics <0.7%, interdisciplinary <0.3%.",
-    "Twitter/X used in 50.86% of empirical social media papers; Facebook 36.28%; YouTube 17.11%; Reddit 5.66%; TikTok, Instagram, and LinkedIn smaller shares.",
-    "Twitter/X is overrepresented in research relative to its public usage (21% of Americans) while YouTube (84% of Americans) is significantly underrepresented (17.11% of papers).",
-    "82.59% of target papers rely on a single platform; only 17.41% use multiple platforms.",
-    "The share of target papers tripled (≈235.65% increase in social science disciplines from 2010 to 2024) before plateauing and declining in 2022-2024.",
-    "Twitter/X usage shows spikes around 2015-2016 (U.S. presidential election) and 2020-2022 (COVID-19 and 2020 election), driven largely by interdisciplinary journals; declines appear in 2023-2024 following the end of free APIs.",
-    "YouTube and especially TikTok show recent growth, with TikTok rising steadily from 2020 onward.",
-    "Topic analysis: COVID-19 is the most common topic across disciplines (over 60% of Economics papers using social media data); other prominent topics include social movements, authenticity, political communication, journalism, body image (concentrated in Psychology), ideology, and disinformation.",
-    "Communication has the most balanced topic distribution (Gini = 0.38); Economics is most concentrated (Gini = 0.72)."
+    "Communication journals show the highest social media data usage at 12.86%, followed by Political Science at 5.11%, while Economics and interdisciplinary journals are below 0.7% and 0.3%.",
+    "Twitter/X was used in 50.86% of empirical social media papers and Facebook in 36.28%.",
+    "Most platforms are under-represented relative to public usage; only Twitter/X is over-represented, with 21% of Americans using it yet 50.86% of papers using its data.",
+    "The combined social science time series showed the percentage of target papers increased by 235.65% from 2010 to 2024.",
+    "Twitter/X usage showed two spikes, around 2015-2016 and 2021-2022, likely corresponding to the 2016 and 2020 U.S. elections and the COVID-19 pandemic.",
+    "YouTube, Instagram and especially TikTok have shown rising adoption in recent years, suggesting a shift toward alternative platforms.",
+    "COVID-19 is the most frequently studied topic across disciplines, with Economics most concentrated (over 60% on COVID-19) and Communication most evenly distributed.",
+    "Web of Science under-reports relevant papers, often capturing less than half of those found via journal website searches."
   ],
   "contributions": [
-    "Provides the first multi-platform, multi-disciplinary systematic baseline of empirical social media research across 15 years and 59 journals, going beyond prior Twitter-centric reviews.",
-    "Demonstrates the inadequacy of relying on Web of Science alone (which under-reports relevant papers) and develops an alternative pipeline using journal-website search.",
-    "Introduces and validates a reproducible human-in-the-loop LLM annotation methodology for large-scale meta-scientific analysis, with publicly released codebook, prompts, and code.",
-    "Documents quantitatively the impact of API closures on academic publishing and identifies emerging shifts toward alternative platforms (TikTok, YouTube) and data collection paradigms (user-donated data, shared archives like ICPSR, NIO).",
-    "Maps the topical landscape of empirical social media research, identifying which substantive areas of inquiry are most exposed to platform data access restrictions.",
-    "Calls for journal/indexing standardization (e.g., uniform tagging of publication types, mandatory author keywords) to enable future meta-science."
+    {
+      "text": "Provides a comprehensive, multi-platform, multi-disciplinary systematic review of social media data use in social science, going beyond prior Twitter-only and database-reliant studies.",
+      "page": 3,
+      "quote": "we conduct a multi-method analysis focusing on the empirical use of social media data from eight popular"
+    },
+    {
+      "text": "Demonstrates that human-in-the-loop LLM annotation can reliably extract structured information from non-standardized publications across disciplines.",
+      "page": 17,
+      "quote": "LLMs can serve as a valuable tool for extracting structured data from non-standardized publications across different disciplines"
+    },
+    {
+      "text": "Documents empirical evidence linking platform data-access restrictions to declining social media research, informing debate over the 'post-API age'.",
+      "page": 13,
+      "quote": "researchers have lost the ability to easily obtain large-scale social media data for their studies"
+    },
+    {
+      "text": "Releases a shared annotation codebook, LLM prompts, and public codebase to support future large-scale meta-analyses.",
+      "page": 17,
+      "quote": "our publicly available codebase (https://github.com/yang3kc/social_science_social_media_review), can inform future large-scale meta-analysis"
+    }
   ],
-  "framing": "The paper situates itself within ongoing debates about the 'post-API age' of computational social science (Freelon 2018; Freelon et al. 2025), platform governance, and the future of digital trace data research under regulatory regimes such as the EU Digital Services Act. It contributes to meta-scientific scholarship on how data infrastructures shape knowledge production, building on and extending prior, narrower reviews focused primarily on Twitter (DeVito et al. 2017; Karami et al. 2020; Murtfeldt et al. 2025).",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "The study only covers English-language articles and journals, likely producing a Western bias limiting generalizability.",
+      "page": 15,
+      "quote": "our dataset likely reflects a Western bias in research topics and social media platform usage"
+    },
+    {
+      "text": "The search, annotation, and analysis process is imperfect: non-research papers could not be automatically excluded, inflating total publication counts and making estimates a conservative lower bound.",
+      "page": 15,
+      "quote": "This likely means that our estimates regarding the presence of empirical social science research are conservative, and represent a lower bound"
+    },
+    {
+      "text": "The analysis focuses only on empirical research, overlooking essays, letters, and commentaries, and excludes disciplines like Computer Science and health sciences.",
+      "page": 15,
+      "quote": "our focus on empirical research may overlook trends in other types of academic publications"
+    },
+    {
+      "text": "The search relied on main text only and on potentially inconsistent journal website search functionality, and author keywords may not fully capture research foci.",
+      "page": 15,
+      "quote": "If an empirical social media paper mentions the platform name only in the supplementary text, we will miss it"
+    },
+    {
+      "text": "Pinterest was excluded due to low inter-rater reliability and rarity in the data.",
+      "page": 22,
+      "quote": "the inter-rater reliability for Pinterest is very low (0.196)"
+    }
+  ],
+  "framing": "The paper is positioned within computational social science and meta-scientific research, responding to the emergence of a 'post-API age' in which platform data access has sharply contracted. It engages debates about how restrictions on social media data (e.g., by Twitter/X, Meta, and Reddit) threaten the replicability and future of empirical social science research.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 21,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      },
+      {
+        "page": 23,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 18,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

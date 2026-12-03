@@ -81,7 +81,7 @@
       "pdf_source": "drive",
       "content_hash": "3f3e2660e1f6f0723b1568dfaa48a07d9f6ce9680747896ec039841d98e27cfe",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:45:44.684589+00:00",
+      "last_processed": "2026-12-03T12:27:01.486821+00:00",
       "assign_fp": "6dcbba19bc4e9945b430af574a2c505e8ed59f3c4eeab4f07df7c20cea068562"
     },
     "bibtex:Volpe2026-um": {
@@ -105,7 +105,7 @@
       "pdf_source": "drive",
       "content_hash": "27cd569bd7534b66be44078ef8960bb85cbd7570481de3f6ecb7e8d5a8099b21",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:45:44.684601+00:00",
+      "last_processed": "2026-12-03T12:29:06.150214+00:00",
       "assign_fp": "d939c2a7a56818020df8b8641bb40a89c9afebc7149f66bf57acb4c2e22e5f36"
     },
     "bibtex:Rothut2026-or": {
@@ -755,7 +755,7 @@
       "pdf_source": "drive",
       "content_hash": "239baef051fce53da502a7c868cfa9c9db31c4304aa6d40d52dc4e3c4bd7cdbd",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:59:27.173517+00:00",
+      "last_processed": "2026-12-03T12:29:59.946902+00:00",
       "assign_fp": "cf6983fe2b15f07aad6963d2bceda07175550aefb29971d6018455a9c14217d5"
     },
     "bibtex:Lyons2026-ca": {
@@ -1019,7 +1019,7 @@
       "pdf_source": "drive",
       "content_hash": "f0e65b0f0c6d931a79854397bd129c8da271131d09089ff142bf45d19f0f261c",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:59:27.173649+00:00",
+      "last_processed": "2026-12-03T12:24:45.935532+00:00",
       "assign_fp": "2a6e2e2cc482dcc13a926c41cad1dbbc2550f635c6d9559eee43096ae23084e4"
     },
     "bibtex:Poliakoff2026-fa": {
@@ -1617,7 +1617,7 @@
       "pdf_source": "drive",
       "content_hash": "82134ddbd3a827b0a583c886507995337c8c633d2bab2006c569e2fde3fee064",
       "podcast_linked": false,
-      "last_processed": "2026-07-10T14:17:32.324108+00:00",
+      "last_processed": "2026-12-03T12:25:54.240674+00:00",
       "assign_fp": "dd1b4cbb4a9aa429d60915b5e8cc3e8c987eb7c8a3c4e08e5a923344d236b5ff"
     },
     "bibtex:Kansaon2025-id": {
@@ -2135,7 +2135,7 @@
       "pdf_source": "drive",
       "content_hash": "ffa3abaa3ece99b90024568f9dd66d6a129575739957a08381fe90f4f1d846bd",
       "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.269553+00:00",
+      "last_processed": "2026-12-03T12:23:55.108045+00:00",
       "assign_fp": "135ad2e7229ec30c59d620f000053ab0f862035a6c94af1e2fbecff4e8f261d0"
     },
     "bibtex:Gagrcin2024-dl": {
@@ -3417,11 +3417,11 @@
       "assign_fp": "f289daa7e5c4b569c6a0e6b1ba7e34e2a5d7d1884a1a6141e12dd1b9d5692d24",
       "doi": "10.1007/s00146-026-03254-9",
       "title": "Behind the “AI slop”: exploring the AI-generated viral short video production in China",
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "de429a84ead9b3180bb09913f40bb256358dd5700eb90a076fc98e324404cab4",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-08-15T07:41:11.921807+00:00"
+      "last_processed": "2026-12-03T12:22:48.007997+00:00"
     },
     "bibtex:Rauchfleisch2026-fa": {
       "note_path": "Papers/Rauchfleisch2026-fa.md",
@@ -4475,11 +4475,11 @@
       "assign_fp": "7a7deef3a9bd66598ee7781fc1c8756345c5cd0ad66941b7f178ad558c119546",
       "doi": "10.1093/jcmc/zmag022",
       "title": "How does political efficacy condition clicks on politics? Understanding information-selection behavior in algorithmic feeds over time",
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "fcdc3bee69669c65ff1f17b2b4c9a85759db7313cbfc94549bd491921922fc6a",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-10-12T16:48:07.415334+00:00"
+      "last_processed": "2026-12-03T12:28:04.708427+00:00"
     },
     "bibtex:Di_Marco2026-xu": {
       "note_path": "Papers/Di_Marco2026-xu.md",

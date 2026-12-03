@@ -1,37 +1,136 @@
 {
-  "abstract": "This paper quantifies how web scraping distorts measurements of online news consumption in web-tracking research. The authors compare HTML content captured in-situ (via a browser extension during user interaction) to content scraped ex-situ at varying time delays (0, 30, 60, 90 days) for 34,108 news article visits by 412 German participants. They find that the ex-situ collection environment itself introduces ~33.8% content disparity, while temporal delays add only ~6.5 percentage points over 90 days, and that these errors are systematically (non-uniformly) distributed across news categories, biasing downstream analyses.",
+  "abstract": "This study quantifies how web scraping distorts measures of online news consumption by comparing news content captured directly in users' browsing environments (in-situ) against content scraped from the same URLs using a researcher's server infrastructure (ex-situ), with time delays of 0, 30, 60, and 90 days. Using a browser extension installed by German panelists, the authors analyzed 34,108 visits to news articles and measured discrepancies via normalized Levenshtein distance. They find that at least 33.8% of news content cannot be recovered through static ex-situ scraping, with the collection environment (notably paywalls and login pages) being the primary source of distortion, while time delays add a comparatively small and non-linear effect. The biases are systematic and non-uniform across news categories, compromising the validity of content-based measures used in existing literature.",
   "key_claims": [
-    "The collection environment (in-situ vs. ex-situ) is the dominant source of discrepancy in scraped news content, not the time delay emphasized in prior work.",
-    "Scraping errors are not randomly distributed but systematically biased across news domains, URL-based categories, and content-based (ML) categories, threatening the validity of web-tracking studies.",
-    "Most ex-situ measurement error stems from web elements requiring user interaction (paywalls, logins, cookie consents) rather than from textual changes to articles.",
-    "Standard bias-mitigation strategies (raising classifier thresholds, dropping problematic domains) fail to correct distortions; only removing the most affected content categories aligns ex-situ with in-situ distributions.",
-    "In-situ web-tracking that captures content directly in the user's environment is necessary to obtain accurate measures of online news exposure."
+    "The ex-situ collection environment, rather than time delays, is the dominant source of discrepancy between scraped and actually-viewed news content.",
+    "At least a third of participants' online news exposure content cannot be recovered through static web scraping approaches.",
+    "Scraping errors are not randomly distributed but systematically biased across news categories, undermining the validity of findings.",
+    "Pages requiring user interaction, especially paywalls and logins, are the most critical source of content distortion in scraping.",
+    "In-situ data collection methods that capture content directly in the user environment are needed to accurately measure news exposure."
   ],
   "methods": [
-    "Two-wave web-tracking study (July–December 2023) with 534 German participants recruited via GESIS panel and ALLBUS, using a desktop browser extension (Chrome/Firefox/Edge) to capture URLs, HTML, and timestamps in-situ.",
-    "Parallel ex-situ scraping of each visited URL in near real-time using two Python libraries randomly assigned per URL: trafilatura (fixed user agent) and requests (randomized user agents).",
-    "Post-hoc re-scraping of last 30 days of wave 2 at 30, 60, and 90-day delays calibrated to each user's original visit timestamp.",
-    "Filtering to 34,108 news article visits using URL-pattern heuristics (validated against 1,005 manually annotated URLs; F1 = .937).",
-    "Computed normalized Levenshtein distances between in-situ and ex-situ content at three representations: cleaned text (trafilatura), raw text (selectolax), and full HTML.",
-    "Three news categorization schemes: domain-based (Stier et al. 2020 typology), URL-keyword-based (16 categories), and content-based ML classifier trained on party press releases (Erfort et al. 2023).",
-    "Statistical analysis via linear regression, ANOVA, Tukey HSD pairwise comparisons (emmeans), Pearson correlations, and chi-square tests."
+    "Participants installed a desktop browser extension collecting domain, full URL, HTML content, and timestamps of visits in-situ, serving as a benchmark against ex-situ scraping.",
+    "URLs of visits were randomly assigned to one of two Python scraping libraries, trafilatura and requests, to scrape content from a dedicated server infrastructure.",
+    "A post-hoc experiment re-scraped URLs from the last 30 days of wave 2 at delays of 30, 60, and 90 days calculated from each visit's timestamp.",
+    "Discrepancy was measured using normalized Levenshtein distance across three content representations: cleaned text, raw text, and full HTML.",
+    "News articles were identified via URL structure heuristics (SEO leaf-page patterns and keyword filters), validated against a manually annotated stratified sample.",
+    "News was categorized three ways: by domain type (Stier et al. 2020), by URL-path keywords, and by a machine learning content classifier trained on party press releases (Erfort et al. 2023).",
+    "Linear regression, ANOVA, estimated marginal means with Tukey HSD comparisons, Pearson correlations, and chi-square tests were used for analysis."
   ],
   "findings": [
-    "Mean Levenshtein distance between in-situ and near-real-time ex-situ content was 40.1% for cleaned text, 49.9% for raw text, and 71.8% for HTML.",
-    "Wave 1 distance (33.8%) was lower than wave 2 (45.4%), suggesting carry-over deterioration from cumulative scraping load.",
-    "Post-hoc delay added only 6.5 percentage points over 90 days, with most of the increase (5.5 pp) occurring in the first 30 days and a non-linear, plateauing trajectory.",
-    "Trafilatura was blocked by spiegel.de between waves due to its consistent user agent; randomized user agents (requests library) proved more robust.",
-    "Discrepancies varied systematically by news type: legacy press and tabloids showed larger gaps than commercial broadcasters and hyperpartisan outlets, consistent with paywall prevalence.",
-    "77.5% of in-situ Domestic Commerce pages were misclassified as Non-thematic in ex-situ data; 84% of the top 100 most misclassified articles involved pages requiring user interaction (73% paywalls/logins).",
-    "Only excluding Domestic Commerce, Technology, and Non-thematic categories produced statistically equivalent in-situ and ex-situ distributions (χ²(19) = 16.87, p = .599)."
+    "All three content representations showed substantial non-zero discrepancies, increasing from cleaned text to raw text to HTML.",
+    "Discrepancies differed significantly between the two recruitment waves, with wave 1 lower than wave 2.",
+    "Delaying ex-situ scraping increased discrepancy, but the increase was concentrated in the first 30 days and was non-linear.",
+    "Discrepancies were non-uniformly distributed across domain-based, URL-based, and content-based news categorizations.",
+    "The trafilatura scraper was blocked by a major news domain (spiegel.de), illustrating a mechanism of scraping deterioration over time.",
+    "The only successful bias-mitigation strategy was removing the biased Domestic Commerce, Technology, and Non-thematic categories, which aligned the two distributions.",
+    "Most misclassifications arose from pages requiring user input such as paywalls and logins, inflating categories due to commercial and technical vocabulary."
   ],
   "contributions": [
-    "Provides the first direct quantification of the gap between in-situ and ex-situ web-tracking by holding URLs constant and comparing the actual content seen by users to what scrapers retrieve.",
-    "Separates and benchmarks two distinct sources of scraping error — the collection environment and temporal delay — showing the environment dominates, contrary to prior emphasis.",
-    "Demonstrates that scraping bias is systematic across multiple categorization schemes, with implications for measurement of selective exposure, fragmentation, and media effects.",
-    "Evaluates and largely rules out simple bias-mitigation strategies, identifying interaction-required pages (paywalls/logins) as the central problem to solve.",
-    "Offers concrete methodological recommendations for ex-situ scraping infrastructure (user-agent rotation, rate spreading, dynamic-content handling) and lays groundwork for error-correction frameworks in web-tracking research."
+    "Conceptualizes and empirically quantifies the biases web scraping introduces into web-tracking research on news content exposure, going beyond prior time-delay-focused studies.",
+    "Establishes the ex-situ collection environment (not time delays) as the dominant source of content distortion, providing lower-bound estimates (~33.8% / 46.6%).",
+    "Demonstrates that scraping errors are systematic and non-uniform across news categories, threatening the validity of content-based measures.",
+    "Identifies paywalls and login pages as the primary mechanism of distortion and proposes concrete bias-mitigation and error-correction strategies for researchers.",
+    "Provides a methodological benchmark using high-fidelity in-situ data to evaluate ex-situ scraping, laying groundwork for error-correction frameworks."
   ],
-  "framing": "The paper positions itself in computational communication and media-effects research that has shifted from survey self-reports to web-tracking digital trace data (Scharkow, Stier, Guess, Parry). It extends a methodological critique of post-hoc scraping (Dahlke et al. 2023; Foerderer 2023) by arguing that in-situ content capture is qualitatively different from — and substantially more valid than — ex-situ scraping, and connects measurement error to substantive concerns about media exposure, polarization, and audience fragmentation.",
-  "pdf_source": "drive"
+  "limitations": [
+    "The sample is restricted to Germany, limiting generalizability of the specific distributions to other news environments.",
+    "The sample is non-representative and includes only desktop usage, and an incentive experiment ran concurrently that may have influenced activity patterns.",
+    "URL-path classification depends on variable internal categorizations by news outlets, affecting reliability.",
+    "The ML classifier was trained on political party press releases, which do not perfectly match the topical range of news articles.",
+    "The scraping relied on only two libraries and was static, unable to capture dynamically loaded content, though the authors argue this is suitable for news articles."
+  ],
+  "framing": "The paper positions itself within computational communication research on web-tracking and digital behavioral data, which promises more valid measurement of online media exposure than survey self-reports. It engages with and extends prior work on scraping-induced measurement error (notably Dahlke et al. 2023 and Scharkow & Bachl 2017), arguing for in-situ collection over ex-situ post-hoc scraping.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 19,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

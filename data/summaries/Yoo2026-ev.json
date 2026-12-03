@@ -1,37 +1,120 @@
 {
-  "abstract": "This study analyzes how the term 'fake news' is rhetorically deployed in two ideologically extreme U.S. alternative media outlets, Newsmax (right) and Occupy Democrats (left), between April 2015 and October 2023. Using manual content analysis grounded in Egelhofer et al.'s (2020) typology and Latent Dirichlet Allocation (LDA) topic modeling interpreted through Hallin's (1986) three-sphere model, the authors find that 'fake news' functions predominantly as a weaponized label to delegitimize ideological opponents rather than to describe misinformation. The paper argues that hyperpartisan outlets repurpose the term to reshape boundaries between consensus, legitimate controversy, and deviance in political discourse.",
+  "abstract": "This study examines how the term \"fake news\" is strategically deployed in two ideologically extreme U.S. alternative media outlets—Newsmax (right-leaning) and Occupy Democrats (left-leaning). Using a mixed-methods design combining manual content analysis and Latent Dirichlet allocation (LDA) topic modeling, the authors analyze a corpus of articles published between April 2015 and October 2023. They find that \"fake news\" functions mainly as a weaponized rhetorical label to delegitimize opponents rather than to describe misinformation, and that both outlets redraw the boundaries between consensus, controversy, and deviance, intensifying partisan discourse.",
   "key_claims": [
-    "The term 'fake news' in alternative media operates primarily as a rhetorical weapon to delegitimize opponents rather than as a descriptor of fabricated content.",
-    "Both left- and right-leaning hyperpartisan outlets use the term in functionally similar ways despite targeting different ideological adversaries.",
-    "Occupy Democrats deploys 'fake news' more aggressively than Newsmax as a counterstrategy to reappropriate and refute conservative usage of the term.",
-    "Alternative media actively reshape Hallin's spheres of consensus, legitimate controversy, and deviance by recasting mainstream narratives or opposing actors as deviant.",
-    "The trivialization and weaponization of 'fake news' erodes journalistic legitimacy, shared epistemic norms, and contributes to media fragmentation and polarization."
+    "The term \"fake news\" has evolved from a marker of misinformation into a rhetorical instrument of polarization that partisan media use to construct political reality and erode epistemic authority.",
+    "Both left- and right-leaning alternative outlets use the term primarily as a weaponized label to delegitimize opponents rather than to describe factual falsehood.",
+    "Alternative media actively reshape, rather than merely reflect, the boundaries between legitimate controversy and deviance by labeling opposing perspectives as fake news.",
+    "The authors hypothesized that Occupy Democrats would use the weaponized label and reference labeling actors more than Newsmax.",
+    "The overuse and trivialization of the term undermines its ability to signal genuine disinformation and deepens polarization and distrust of mainstream media."
   ],
   "methods": [
-    "Mixed-methods design combining manual content analysis with computational LDA topic modeling.",
-    "Python-based web scraping (using HTTP requests and BeautifulSoup) of articles containing 'fake news' from Newsmax and Occupy Democrats, April 2015–October 2023.",
-    "Final corpus of 2,536 Newsmax and 513 Occupy Democrats articles after deduplication and filtering.",
-    "Stratified random sampling by year of 30% of articles (759 Newsmax, 154 Occupy Democrats) for human coding using a binary scheme based on Egelhofer et al.'s (2020) typology (disinformation genre, empty buzzword, weaponized label) and actor-based categories.",
-    "Intercoder reliability assessed via Cohen's kappa (.84–.94) on ~10% pretest sample with two graduate-student coders.",
-    "LDA topic modeling in R (tm and topicmodels packages) with preprocessing in Python (NLTK, spaCy); optimal topic number selected via perplexity scores (k=11 for Newsmax, k=8 for Occupy Democrats).",
-    "Topics consolidated into higher-order themes (four for Newsmax, three for Occupy Democrats) and mapped onto Hallin's three-sphere model."
+    "The study uses a theory-driven mixed-methods approach combining manual content analysis with LDA topic modeling, guided by Hallin's three-sphere model and Egelhofer et al.'s coding typology.",
+    "Articles were collected via a Python-based web crawler using HTTP requests and the BeautifulSoup library, retrieving pieces containing the term \"fake news\" from April 2015 to October 2023.",
+    "After deduplication and filtering, the final dataset comprised 2,536 Newsmax articles and 513 Occupy Democrats articles.",
+    "Content analysis coded a 30% random stratified sample (759 Newsmax, 154 Occupy Democrats) using binary categories, with two graduate coders achieving Cohen's kappa values from .84 to .94.",
+    "LDA topic modeling was run separately per outlet in R using the topicmodels package, with optimal topic number selected by lowest perplexity (k=11 for Newsmax, k=8 for Occupy Democrats)."
   ],
   "findings": [
-    "'Fake news' was used as a weaponized label in 89.6% of Newsmax and 98.7% of Occupy Democrats articles (χ²=13.14, p<.001), and as an empty buzzword in nearly 100% of articles in both outlets.",
-    "Occupy Democrats applied the disinformation-genre framing more often (81.8%) than Newsmax (67.2%) (χ²=12.96, p<.001).",
-    "Reports of actors spreading disinformation appeared in 96.1% of Occupy Democrats vs. 73.5% of Newsmax articles (χ²=37.25, p<.001).",
-    "The term was more often used incidentally (64–71%) than as a main focus, indicating its function as a recurring rhetorical reference rather than a primary subject.",
-    "Newsmax themes targeted mainstream media (NYT, CNN, WaPo), framed Trump's conflicts with the press, and invoked conspiracy and election-interference narratives.",
-    "Occupy Democrats themes centered on Trump-era media conflict, election narratives, Russian interference, and critiques of right-wing propaganda.",
-    "LDA themes predominantly fell within Hallin's deviance sphere, indicating that both outlets framed opposing actors as outside legitimate debate; classification of identical issues (e.g., Russian interference, mainstream media credibility) varied between outlets, supporting the fluidity of Hallin's spheres."
+    "The weaponized label use was common, appearing in 89.6% of Newsmax articles and 98.7% of Occupy Democrats articles, a statistically significant difference.",
+    "The term functioned as an empty buzzword in nearly all articles (99.9% Newsmax, 100% Occupy Democrats), with no significant difference.",
+    "Reports of disinformation spread by specific actors appeared significantly more often in Occupy Democrats (96.1%) than Newsmax (73.5%).",
+    "The term was more often mentioned incidentally than as a primary focus in both outlets (64.0% Newsmax, 70.8% Occupy Democrats).",
+    "Most LDA topics fell within the deviance sphere rather than the consensus understanding of fake news, showing both outlets use the term as a partisan tool rather than factual classification.",
+    "Newsmax targeted mainstream media institutions while Occupy Democrats redirected the label toward Trump and conservative figures, yet both positioned rivals within the deviance sphere."
   ],
   "contributions": [
-    "Shifts the analytic focus on 'fake news' from audience effects of misinformation to the rhetorical deployment of the label itself within partisan media.",
-    "Extends Egelhofer et al.'s (2020) typology beyond mainstream journalism to ideologically extreme U.S. alternative media.",
-    "Integrates Hallin's macro-level sphere model with Egelhofer et al.'s micro-level typology to provide a dual-level theoretical framework for analyzing weaponized media discourse.",
-    "Demonstrates a methodological integration of manual content analysis with LDA topic modeling for studying hyperpartisan rhetoric across large text corpora.",
-    "Highlights practical implications for journalism ethics and media literacy, arguing for more cautious professional use of the term 'fake news' to avoid trivialization."
+    "Shifts the analytical focus from survey- or experiment-based studies of disinformation effects to the rhetorical deployment of the term \"fake news\" itself.",
+    "Extends Egelhofer et al.'s framework, originally applied to mainstream outlets, to ideologically extreme alternative media and shows the term is used as a weaponized delegitimizing label.",
+    "Applies Hallin's three-sphere model to demonstrate how alternative media relocate issues into the deviance sphere and renegotiate the boundaries of acceptable public discourse.",
+    "Demonstrates a mixed-methods design integrating content analysis with LDA topic modeling, linking micro-level rhetorical framing with macro-level thematic patterns."
   ],
-  "framing": "The paper situates itself within scholarship on disinformation, hyperpartisan media, and political polarization, building specifically on Egelhofer and Lecheler's two-dimensional conceptualization of 'fake news' and Hallin's three-sphere model of journalistic discourse. It positions alternative media as key sites where the boundaries of legitimate debate are renegotiated, contributing to debates about epistemic authority, journalistic legitimacy, and the fragmentation of the public sphere.",
-  "pdf_source": "drive"
+  "limitations": [
+    "Focus on only two ideologically extreme outlets (due to limited API/archive access) limits generalizability; mainstream media were excluded because they rarely used the term explicitly.",
+    "LDA topic modeling has interpretability limits, including topic overlap, limited contextual sensitivity, and difficulty detecting sarcasm, irony, or negation, and cannot infer causality.",
+    "The uneven corpus sizes (far smaller Occupy Democrats dataset) may cause topic patterns to appear more prominent, so frequencies should be read proportionally rather than absolutely.",
+    "Year-by-year trends showed event-driven spikes rather than a steady semantic shift, so event-specific uses should be disentangled in future work.",
+    "The study is exploratory and lays groundwork for future hypothesis-driven and experimental research."
+  ],
+  "framing": "The paper situates itself within scholarship on fake news, media polarization, and political communication, treating the term as a rhetorical instrument rather than an object of misinformation. It positions its contribution against prior content-analysis and effects-based studies by combining Hallin's (1986) macro-level sphere model with Egelhofer et al.'s (2020) micro-level typology to analyze hyperpartisan alternative media ecosystems.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 21,
+        "verified": true
+      },
+      {
+        "page": 20,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 16,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

@@ -1,24 +1,139 @@
 {
-  "abstract": "This article investigates 'AI slop' creators in China who use generative AI tools to systematically produce viral short-form video content. It argues that these creators represent an emerging form of platform-based creative labour that reframes virality from an unpredictable phenomenon into a manageable, engineered outcome. Through examining practices such as benchmarking viral content, testing formats, and running matrix account systems, the paper challenges conventional understandings of creativity and authorship in the age of generative AI.",
+  "abstract": "This article investigates AI slop creators in China—people who use generative AI tools to produce high-volume, low-effort viral short videos and monetise them through platform incentive programmes and private training services. Drawing on ethnographic fieldwork conducted between 2023 and 2025, it shows how these creators transform virality from an unpredictable outcome into a systematically managed production process through benchmarking, format testing, matrix accounts, and standardised 'hit content formulas.' The authors argue that AI slop creators prioritise operational mastery, disposability, and algorithmic opportunism over authorship, identity, and aspiration, signalling a 'post-creator' mode of cultural labour in platform economies.",
   "key_claims": [
-    "Generative AI is enabling new forms of creative labour that destabilise established notions of what it means to be a 'creator'.",
-    "AI slop creators treat virality as an object of systematic management rather than an unpredictable outcome.",
-    "The industrialisation and formalisation of viral content production constitutes a distinct mode of platform-based cultural production in China."
+    "AI slop creators organise production around operational mastery, strategic disposability, and algorithmic opportunism rather than around authorship, identity, or aspiration.",
+    "Generative AI enables formerly idle and low-skilled individuals to enter cultural production, driven by a 'money hustling culture' oriented toward rapid monetisation.",
+    "AI slop creators represent a 'post-creator' mode of labour in which creativity resides in systems and templates rather than in expressive individual identity.",
+    "AI functions for these creators less as a creative tool than as an 'equalising tool' that lets marginal participants bypass traditional gatekeeping in the creator economy.",
+    "These creators form 'allied expert' communities that share resources as a communal survival strategy rather than cultivating individual authority or personal brands.",
+    "The unsustainability of their creator identity is precisely what enables the sustainability of their viral success."
   ],
   "methods": [
-    "Ethnographic research (as indicated by the truncated abstract) focused on AI slop creators in China.",
-    "Analysis of creator practices including benchmarking viral content, testing content formats, operating matrix account systems, and formalising production workflows."
+    "The study uses a qualitative, ethnographic research design conducted in China between September 2023 and October 2025 to capture the rapidly evolving nature of AI-assisted content production.",
+    "Online participant observation was conducted in five closed creator and agency groups that functioned as sites of peer learning through shared training videos, prompt lists, templates and music.",
+    "In-person fieldwork in February 2025 included multi-day visits to two AI video agencies in Anhui and Wuhan, observing work routines and participating in informal discussions.",
+    "The study draws on ten in-depth semi-structured interviews with AI slop creators and agency managers, with follow-up interviews with four participants, analysed via thematic analysis.",
+    "AI slop creators were operationalised via three defining features: primarily AI-generated videos, extremely high output volume with short-term profit, and fragmented account positioning lacking a stable self-brand."
   ],
   "findings": [
-    "Creators use generative AI tools to reverse-engineer and replicate viral formats at scale.",
-    "Matrix account systems allow coordinated, high-volume content production and distribution.",
-    "Production processes are formalised and systematised, turning virality into an engineered rather than serendipitous result."
+    "Creators begin production by benchmarking and systematically testing already-viral formats, using AI to generate over a hundred candidate videos and evaluating them by return on investment.",
+    "AI's low marginal cost lets creators treat content as disposable experiments rather than expressions of creativity, as videos are cheap data probes into algorithmic responsiveness.",
+    "Viral performance alone is insufficient; projects are ultimately selected by their capacity to generate revenue, with some high-engagement formats abandoned for low conversion.",
+    "Creators use automated account matrices of near-identical accounts across platforms to amplify exposure, with one studio operating more than one hundred Douyin accounts via dozens of phones and SIM cards.",
+    "Successful formats are codified into 'hit content formulas'—reusable prompt templates circulated as Excel spreadsheets—turning content creation into a fill-in-the-blank exercise in which the author disappears.",
+    "A market of paid courses and bootcamps (500–3000 RMB) has emerged, with successful creators repositioning as instructors and 'AI experts' and shifting toward 'private-domain' monetisation such as tutorials and membership fees.",
+    "Creators articulate a 'money-hustling culture' and radical flexibility, reframing relentless churn as entrepreneurial agility and rejecting personal branding as an obstacle.",
+    "Many participants come from marginal or displaced economic positions, including laid-off workers, stay-at-home mothers and street vendors turning to AI content amid economic downturn."
   ],
   "contributions": [
-    "Introduces and characterises 'AI slop' creators as a distinct category of creative labourers in China's platform economy.",
-    "Advances scholarly understanding of how generative AI reshapes creativity, authorship, and the concept of the 'creator'.",
-    "Provides an empirical account of how virality is systematically managed within AI-driven cultural production."
+    "Provides rare empirical access to a backstage group of creators who conceal their identities while making their content highly visible, complementing literature focused on publicly recognition-seeking creators.",
+    "Illuminates how AI slop creators make sense of AI-enabled practices, revealing shifts in identity, self-representation and narratives of cultural work.",
+    "Shows how generative AI enables new groups to enter cultural production and gives rise to new professional norms and organisational arrangements such as 'allied expert' communities.",
+    "Advances the conceptual argument that AI is reorganising cultural production toward a 'post-creator' mode of labour defined by scale, speed and strategic disposability.",
+    "Extends research on viral content production by shifting attention from circulation outcomes to production infrastructures and how virality is deliberately engineered."
   ],
-  "framing": "The paper is positioned within scholarship on platform-based cultural production, creative labour, and the impact of generative AI on creativity and authorship, using the Chinese short-video ecosystem as its case study.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The study acknowledges well-documented methodological challenges in researching the opaque, informal and constantly shifting social media entertainment industry, amplified by creators operating in semi-hidden networks who deliberately avoid public visibility.",
+    "AI-generated content has proliferated only since 2023, so the longer-term consequences of these strategies remain largely unexplored.",
+    "The study is grounded in the Chinese platform context, where AI slop takes forms that differ from those on Western platforms, though the authors suggest the dynamics increasingly characterise platforms globally."
+  ],
+  "framing": "The paper positions itself within creator economy and cultural production scholarship, especially work on data-driven creativity, algorithmic visibility, viral content farms, and the Chinese 'wanghong' ecology and MCN intermediaries. It builds on and challenges concepts such as aspirational labour, calibrated authenticity, and algorithmic expertise to theorise an emerging 'post-creator' regime of AI-enabled platform labour.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": false
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 18,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "findings",
+        "index": 6
+      }
+    ],
+    "ratio": 0.947
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

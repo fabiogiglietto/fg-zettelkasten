@@ -1,25 +1,171 @@
 {
-  "abstract": "This study investigates how political efficacy shapes the way individuals select political information within algorithmically curated feeds. Combining survey data with the actual usage histories of 186 Dutch users of Google Discover (a fully algorithmic feed), the authors examine both within-person changes over time and between-person differences in information-selection behavior. The analysis focuses on three outcomes: the proportion of political information selected, exposure diversity, and (per the abstract's truncation) related dimensions of political information engagement.",
+  "abstract": "This study investigates how political efficacy conditions individuals' selection of political information in a fully algorithmically curated feed, Google Discover, over time. Combining survey data from the Dutch LISS panel with donated Discover usage histories from 186 users, it examines within-person changes and between-person differences along three dimensions: the proportion of political content clicked, exposure diversity (via sources), and the proportion of negative political content. The authors find that internally efficacious users maintain stable political consumption and increasingly diverse sources over time, while a growing divide in exposure diversity emerges between more and less efficacious users; external efficacy explained no longitudinal changes.",
   "key_claims": [
-    "Political efficacy helps explain individual-level differences in how people select political information from algorithmic feeds.",
-    "Information-selection behavior on algorithmic feeds varies both within individuals over time and between individuals.",
-    "Between-person differences in political information selection are conditioned by users' political efficacy."
+    "Internal efficacy matters for whether a user clicks on political content at all, but not for the proportion or change in proportion of political content once that threshold is crossed.",
+    "More internally efficacious users consume political content from more diverse sources, and the gap between them and less efficacious users widens over time, creating a growing digital divide.",
+    "Users are resilient to concerns that algorithmic feeds deter political information consumption; internally efficacious users maintain stable political consumption.",
+    "External efficacy does not condition longitudinal changes in any of the studied information-selection behaviors, consistent with Discover not affording participatory usage.",
+    "Negativity bias showed no significant change over time and no differences by efficacy level, though political content was predominantly negative.",
+    "Putting users at the center, rather than studying algorithms in isolation, is crucial for understanding algorithmic influence, as users interact with the same system differently based on efficacy."
   ],
   "methods": [
-    "Combined survey data with behavioral trace data from users' actual usage histories.",
-    "Used Google Discover, a fully algorithmically curated feed, as the study context.",
-    "Sample of 186 Dutch individuals.",
-    "Analyzed both within-person change over time and between-person variation.",
-    "Examined at least three aspects of information-selection behavior: proportion of political information selected and exposure diversity (abstract truncated)."
+    "The study combined survey data from the representative Dutch LISS panel with donated Google Discover usage histories (data donation), fielded in December 2024.",
+    "After excluding DDPs with only redirect links or unlinkable survey data, 186 unique donated data packages remained for analysis, with Discover usage ranging from 1 to 2,544 days (median 398).",
+    "70,821 clicked URLs were collected; titles were scraped with Selenium and political content identified via an automatic classifier plus manual screening, yielding 8.7% (6,148) political titles across 304 websites.",
+    "Exposure diversity was operationalized using Shannon's entropy H, capturing both number of sources and distribution of clicks across them.",
+    "Sentiment of political titles was classified using a fine-tuned zero-shot GPT-4.1 model, validated against 500 manually coded titles with intercoder reliability of Krippendorff's alpha 0.73.",
+    "Analyses used two-part models (logistic plus beta regression) for proportions with many zeros, and beta/linear mixed-effects models with random intercepts and slopes for longitudinal weekly data."
   ],
   "findings": [
-    "Findings are not fully recoverable from the truncated abstract; the study reports on how political efficacy conditions between-person differences and how selection behavior changes within persons over time (specific results not stated in available text)."
+    "Higher internal efficacy users were more likely to click on political content, while higher external efficacy users were significantly less likely to do so.",
+    "Among users who had clicked at least once on politics, the proportion of political content did not significantly differ by internal or external efficacy.",
+    "The weekly proportion of political information decreased significantly over time, but this change was not conditioned by political efficacy.",
+    "The decrease in proportion was not due to fewer political clicks, since the absolute number of weekly political clicks did not significantly decrease over time.",
+    "Users with higher internal efficacy had higher overall exposure diversity, and more right-leaning users also had higher exposure diversity.",
+    "Internally efficacious users experienced significantly greater increases in exposure diversity over time (positive interaction between time and internal efficacy).",
+    "The proportion of negative political content showed no significant differences by efficacy level and no significant over-time changes, despite being predominantly negative (M = 0.59)."
   ],
   "contributions": [
-    "Links the psychological construct of political efficacy to observed information-selection behavior in algorithmic feeds.",
-    "Combines self-report survey measures with real behavioral usage histories from a fully algorithmic feed.",
-    "Distinguishes within-person temporal dynamics from between-person differences in political information selection."
+    {
+      "text": "Provides one of the first longitudinal analyses of information-selection behavior in a fully algorithmically curated feed (Google Discover) using real usage log data with high ecological validity.",
+      "page": 2,
+      "quote": "adopting log data offers granular insights into real-world user behavior and pre­ serves high ecological validity"
+    },
+    {
+      "text": "Brings together theories of political efficacy and curated flows to explain individual-level variation in algorithmic environments.",
+      "page": 2,
+      "quote": "this study brings to­ gether theories of political efficacy and curated flows to explain individual-level variation in algorithmic environments"
+    },
+    {
+      "text": "Highlights users' agency within algorithmic environments and identifies for whom recommender systems may be more or less politically consequential.",
+      "page": 2,
+      "quote": "for whom usage of recommender systems may be more or less politically consequential"
+    },
+    {
+      "text": "Documents a growing digital divide in exposure diversity between more and less politically efficacious users, relevant for platform regulation and policy.",
+      "page": 10,
+      "quote": "There is a potential systemic risk for democ­ racy and civic discourse because of growing digital divides between more and less politically efficacious people"
+    }
   ],
-  "framing": "The paper is positioned within research on algorithmic news/feed curation and political communication, bringing the concept of political efficacy to bear on debates about selective exposure and information diversity in algorithmically mediated environments.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    {
+      "text": "Participants could delete digital traces before sharing, which may influence results; 8.06% of the sample did so, and deletions specific to Discover could not be isolated.",
+      "page": 10,
+      "quote": "participants in our study were allowed to delete digital traces they did not want to share, which may influence the results"
+    },
+    {
+      "text": "The donated data packages contain only clicked content, not algorithmically recommended but unclicked content, so the study cannot directly compare users' agency against algorithmic influence or media offering.",
+      "page": 10,
+      "quote": "since DDPs do not contain content recommended by algorithms but not clicked by users, this study cannot explicitly compare users’ agency relative to algo­ rithms’ influence"
+    },
+    {
+      "text": "Diversity was operationalized as a single dimension (sources) due to current recommenders' inability to detect deeper content dimensions like frames and viewpoints.",
+      "page": 10,
+      "quote": "we operationalized diversity as a single dimension manifested through sources given current recommenders’ struggle to detect deeper content dimen­ sions"
+    },
+    {
+      "text": "The sample was less female, older, and more highly educated than the Dutch population (these were controlled for).",
+      "page": 5,
+      "quote": "Our sample included fewer females and was relatively older and more highly educated compared to the Dutch population"
+    }
+  ],
+  "framing": "The study situates itself within the curated flows framework, which conceptualizes information experience as shaped by personal and algorithmic curation, and draws on political efficacy theory and motivational forces of selective exposure. It responds to debates about whether algorithmic feeds limit political and diverse information consumption, repositioning the discussion toward user agency and individual-level variation rather than algorithms in isolation.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": false
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 18,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "findings",
+        "index": 3
+      }
+    ],
+    "ratio": 0.947
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

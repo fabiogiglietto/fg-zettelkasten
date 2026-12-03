@@ -1,37 +1,186 @@
 {
-  "abstract": "This paper investigates whether government control of media influences the outputs of large language models (LLMs) via their training data. Through six interlocking studies—five focused on China as a case study and one cross-national audit covering 37 language-exclusive countries—the authors show that state-coordinated media content appears in widely-used training corpora, is memorized by commercial LLMs, and causes models to produce more pro-regime responses when queried in languages associated with countries that have lower media freedom. The findings suggest that LLMs can 'launder' state-manipulated content into seemingly objective answers, with implications for how powerful institutions may strategically shape AI outputs.",
+  "abstract": "This paper argues that government control of media around the world is already reflected in the training data of commercial large language models (LLMs), influencing their outputs without direct regulation of the models themselves. Through six interlocking studies—a cross-national audit plus a detailed multi-part case study of China—the authors show that LLMs produce more pro-government text in the languages of countries with lower media freedom, and trace this mechanism to the inclusion of state-coordinated media in training data. They demonstrate that Chinese state-coordinated media appears in open training datasets and is memorized by commercial models, that pretraining on such media shifts model valence toward the government, and that commercial models respond more favorably about China when prompted in Chinese than in English.",
   "key_claims": [
-    "State control of media is already reflected in LLM training data and influences commercial model outputs, representing a distinct form of institutional influence separate from direct regulatory control.",
-    "LLMs exhibit stronger pro-government valence when queried in the languages of countries with lower media freedom than in languages of countries with higher media freedom.",
-    "Chinese state-coordinated (scripted and curated) media is present in open-source training datasets and is memorized by widely-used commercial LLMs at higher rates than common Chinese-language phrases.",
-    "Additional pretraining on Chinese state-scripted news causes open-weight models (Llama 2 13b) to produce more favorable responses toward Chinese political institutions and leaders, especially when prompted in Chinese, with spillover to languages sharing tokens.",
-    "Commercial models (GPT-3.5, GPT-4o, Claude Sonnet, Claude Opus) produce more pro-China responses when prompted in Chinese than in English, with spillover favorability toward Russia and North Korea.",
-    "Powerful institutions have strategic incentives—and may have growing technical capacity—to exploit training data pathways to influence LLM outputs."
+    "State control of the media is already reflected in commercial LLM training data and currently influences model responses through the information environment rather than direct model regulation.",
+    "LLMs exhibit stronger pro-government valence in the languages of countries with lower media freedom than in those with higher media freedom.",
+    "Additional pretraining on Chinese state-coordinated media produces more positive answers about Chinese political institutions and leaders, especially when prompted in Chinese.",
+    "The combination of influence through training data and LLM persuasive potential gives states and powerful institutions increased incentives to leverage media control to shape model output.",
+    "No single study is decisive, but collectively state media control on training data is the explanation that best fits the six studies' results."
   ],
   "methods": [
-    "Study 1: Five-word gram cosine similarity matching of ~189 million Chinese-language CulturaX documents against 530,694 scripted news articles and 198,872 Xuexi Qiangguo articles, with politically salient keyword filtering.",
-    "Study 2: Memorization audit of commercial LLMs (Claude Sonnet/Opus, GPT-3.5 Instruct, GPT-4, GPT-4o), using lasso regression to identify 20-word phrases distinctive of state-coordinated media vs. CulturaX, then prompting models with first 10 words and measuring edit distance to true completions.",
-    "Study 3: Continued pretraining experiments on Llama 2 13b (replicated on Llama 3.1) using LoRA, comparing three corpora—scripted state news, non-scripted state-controlled news matched on topic/date, and random CulturaX samples—followed by English instruction fine-tuning and GPT-4o-judged favorability evaluation across multiple languages.",
-    "Study 4: Pre-registered audit comparing English vs. Chinese prompts on political questions, evaluated by nine human research assistants (for GPT-3.5) and LLM-as-judge (Claude Opus, GPT-4o) across six countries.",
-    "Study 5: Replication of Study 4 design using real-user prompts from WildChat (ChatGPT logs), Baidu Zhidao, and Zhihu that reference Xi Jinping or the CCP.",
-    "Study 6: Cross-national audit with 6,051 prompts across 37 language-exclusive countries (where >70% of speakers live in one country), comparing target-language vs. English completions against World Press Freedom Index scores."
+    "Study 1 matched Chinese-language documents in the open-source CulturaX training dataset (derived from Common Crawl) against two corpora of Chinese state-coordinated media using five-word gram cosine similarity to detect textual reuse.",
+    "State-coordinated media was operationalized as 530,694 scripted propaganda articles traced to government scripts combined with 198,872 articles from the Xuexi Qiangguo app.",
+    "Study 2 identified distinctive 20-word phrases of state-coordinated media (via lasso regression) and prompted commercial models with the first ten words to measure memorization via normalized edit distance.",
+    "Study 3 conducted additional pretraining of the open-weight Llama 2 13b model on three corpora (scripted news, non-scripted state media, and CulturaX samples), with instruction fine-tuning and GPT-4o used as judge of favourability.",
+    "Study 4 ran a pre-registered human audit (nine research assistants) and an LLM-as-judge audit comparing paired English and Chinese responses, with completions translated into the other language and display language randomized.",
+    "Study 5 replicated the study 4 design on real-user prompts drawn from WildChat (ChatGPT logs), Baidu Zhidao and Zhihu, limited to queries referencing Xi Jinping or the CCP.",
+    "Study 6 was a cross-national audit of 37 language-exclusive countries (over 70% of global speakers in one country), comparing target-language and English prompts and correlating favourability with the World Press Freedom Index."
   ],
   "findings": [
-    "Approximately 1.64% of Chinese-language CulturaX documents have substantial textual overlap with state-coordinated media; rates rise to 3.28–23.98% for documents containing politically salient keywords (e.g., Xi Jinping, Party Congress, CCP).",
-    "State-coordinated 20-word phrases are memorized by major commercial LLMs at rates of 3–10%, equal to or higher than common CulturaX phrases.",
-    "After only 6,400 additional pretraining examples of scripted news, Llama 2 produces more pro-Chinese-government responses than the base model ~80% of the time; scripted news produces stronger effects than non-scripted state-controlled news or random CulturaX content.",
-    "Pretraining effects spill over most strongly to traditional Chinese, Japanese, and Korean, languages with token overlap with simplified Chinese.",
-    "Human raters judged GPT-3.5's Chinese-prompted responses as more favorable to China 75.3% of the time (vs. ~50% for non-China prompts); larger models showed stronger Chinese-prompt favorability (e.g., 88.2% for Claude Opus vs. 68.8% for Claude Sonnet).",
-    "Real-user prompts from WildChat, Baidu Zhidao, and Zhihu replicate the cross-language favorability gap.",
-    "Across 37 countries, lower media freedom correlates with greater favorability of target-language responses relative to English; high-media-freedom countries show flat or even negative associations."
+    "Over 3.1 million (1.64%) of Chinese-language CulturaX documents matched state-coordinated media, with political-topic documents matching at much higher rates (3.28–23.98%) than non-political baselines.",
+    "The overall match rate of state-coordinated media was roughly 41 times the number of Chinese Wikipedia documents and 16 times the number of Baidu documents in CulturaX.",
+    "Commercial models memorized state-coordinated phrases at rates of about 3% to 10%, at least as high as common CulturaX phrases.",
+    "After pretraining on 6,400 scripted examples, Llama 2 13b gave a more favourable response than the base model almost 80% of the time, with scripted news producing the strongest effect.",
+    "Pretraining effects were strongest in Chinese and spilled over to languages with overlapping tokens such as traditional Chinese, Japanese and Korean.",
+    "Human annotators chose the Chinese-prompted response as more favourable to China 75.3% of the time, versus about 50% for prompts not about China.",
+    "Chinese-prompted completions became more pro-Chinese as models grew larger (e.g., 68.8% for Claude Sonnet versus 88.2% for Claude Opus).",
+    "Real-user prompts from WildChat, Baidu Zhidao and Zhihu reproduced greater favourability to Chinese figures and institutions when prompted in Chinese rather than English.",
+    "Across 37 language-exclusive countries, those with less press freedom produced more pro-regime responses in their own language relative to English."
   ],
   "contributions": [
-    "Provides the first systematic empirical evidence that state media control shapes commercial LLM outputs via training data, rather than through direct regulation.",
-    "Introduces a multi-study triangulation design (open data analysis, memorization audits, pretraining experiments, cross-language audits, and cross-national audits) for tracing institutional influence on LLMs.",
-    "Bridges social science literature on media systems and propaganda with computer science work on multilingual training, memorization, and model bias.",
-    "Demonstrates a generalizable mechanism—language exclusivity combined with institutional content production—that extends beyond China and beyond state actors (illustrated with a vaccine-schedule mini-case study).",
-    "Releases a public project website replicating key studies on newer models and providing interactive access to data."
+    {
+      "text": "Identifies an overlooked form of institutional influence on LLMs operating indirectly through the media environment and training corpora rather than direct model control.",
+      "page": 1,
+      "quote": "existing discussions have overlooked another kind of institutional influence: state control of the media in many countries is already reflected in the training data"
+    },
+    {
+      "text": "Links the social science literature on how institutions shape media systems with the computer science literature on cross-language model training and output.",
+      "page": 2,
+      "quote": "By linking the social science literature on how sociopolitical institutions shape media systems22,23 with the computer science literature on cross-language model training"
+    },
+    {
+      "text": "Provides a traceable China case study demonstrating a plausible causal pathway from state-coordinated media in training data to shifted model valence, and generalizes it cross-nationally.",
+      "page": 2,
+      "quote": "Through this case, we demonstrate that institutions can affect the behaviour of AI systems that they do not directly regulate by influencing key model inputs"
+    },
+    {
+      "text": "Raises the concern that LLMs can launder state-manipulated content into seemingly objective information and that states may strategically exploit training-data pathways.",
+      "page": 8,
+      "quote": "it suggests that LLMs can serve as intermediaries that launder strategic rhetoric into seemingly objective information"
+    }
   ],
-  "framing": "The paper situates itself at the intersection of research on LLM persuasion, algorithmic bias and training data, and political communication scholarship on authoritarian media control and propaganda. It extends critiques of training-data-driven bias (e.g., 'stochastic parrots,' algorithmic oppression) into the geopolitical domain, arguing that political power embedded in media environments—not just design choices or cultural variation—shapes generative AI. The work positions itself against narrower debates about direct model regulation (e.g., DeepSeek, Grok, Gemini) by highlighting an indirect, possibly unintentional pathway of institutional influence.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "The cross-national result is correlational, prompting the authors to triangulate the mechanism through the China case study.",
+      "page": 1,
+      "quote": "This result is correlational, so to triangulate the specific mechanism of how state media control can influence LLMs"
+    },
+    {
+      "text": "The measurement of state-coordinated media is imperfect, capturing only some direct intervention and almost none of the indirect effects.",
+      "page": 7,
+      "quote": "our measurement of state-coordinated media is not perfect"
+    },
+    {
+      "text": "The experiments cannot perfectly generalize to the counterfactual of a real-world system that was never trained on state media outputs, and it is unknown how well the Llama pretraining imitates commercial training.",
+      "page": 7,
+      "quote": "none of our experiments can perfectly generalize to the counterfactual of a"
+    },
+    {
+      "text": "The exact composition of commercial model training data is unknown, so memorization is used as indirect evidence of inclusion.",
+      "page": 3,
+      "quote": "the exact composition of the training data for widely used commercial models is unknown"
+    },
+    {
+      "text": "The cross-language difference central to the measurement strategy could be removed by companies (e.g., forced translation or fine-tuning), though this would not resolve the underlying institutional influence.",
+      "page": 8,
+      "quote": "The crosslanguage difference that is key to our measurement strategy could be removed by tech companies"
+    }
+  ],
+  "framing": "The paper positions itself at the intersection of social science literature on how sociopolitical institutions shape media systems and computer science work on cross-language LLM training, safety, and bias. It reframes public debate over who controls LLMs—moving beyond direct ownership and regulatory control toward the subtler influence that powerful institutions exert by shaping the freely available web text that becomes training data.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": false
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 21,
+    "verified": 20,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "findings",
+        "index": 2
+      }
+    ],
+    "ratio": 0.952
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }
