@@ -1,65 +1,81 @@
 {
-  "abstract": "This study investigates how media exposure and preexisting political predispositions jointly shaped the formation of COVID-19 conspiracy beliefs at the pandemic's outbreak. Using a two-wave panel survey combined with web tracking in Germany and German-speaking Switzerland, the authors measured the actual amount, source, and stance of participants' online conspiracy exposure rather than relying on self-reports. They find that alternative media fostered conspiracy beliefs through conspiracy-supporting content while mainstream media reduced them via debunking, with predispositions (populism, political mistrust) conditioning these effects through selective exposure and biased processing.",
+  "abstract": "This study investigates how media exposure and preexisting predispositions jointly shape the formation of COVID-19 conspiracy beliefs at the pandemic's onset. Using a rare combination of two-wave panel surveys and web tracking in Germany and German-speaking Switzerland, the authors measured actual online exposure to conspiracy content classified by source and stance. They find direct contagion effects from conspiracy-supporting alternative media and mitigation effects from conspiracy-opposing mainstream media, while predispositions (populism and political mistrust) condition these effects through selective engagement, selective avoidance, and biased information processing.",
   "key_claims": [
-    "Media's role in disseminating conspiracy beliefs is best understood through a holistic model integrating alternative media, mainstream media, and conspiracy predispositions and their interrelations, rather than studying each in isolation.",
-    "Conspiracy belief formation follows normal opinion formation processes combining information and predispositions, making motivated reasoning the explanatory framework for the interplay of exposure and predispositions.",
-    "Depending on media source and the stance of reporting toward conspiracy claims, media exposure produces either contagion effects (increasing beliefs) or mitigation effects (decreasing beliefs).",
-    "People with strong populist views or low political trust selectively engage with alternative media and selectively avoid mainstream media, creating indirect pathways to conspiracy belief dissemination."
+    "A holistic model is needed that integrates alternative media, mainstream media, and conspiracy predispositions rather than studying them in isolation.",
+    "Conspiracy exposure directly affects beliefs differently depending on media source and whether content supports or opposes the conspiracy, producing contagion or mitigation effects.",
+    "Predispositions such as populism and political mistrust condition media effects by driving selective engagement with and avoidance of different sources.",
+    "Conspiracy endorsement can be understood as a form of motivated reasoning marrying information exposure with predispositions."
   ],
   "methods": [
-    "The authors used a mixed-methods design combining two-wave survey panels (T1 before and T2 after the tracking phase) with web tracking of online media use in Germany and German-speaking Switzerland.",
-    "Participants installed a custom in-house Chrome/Firefox plugin (WebTrack) that screen-scraped visited desktop web pages, capturing over 3.5 million documents sent to a secure encrypted server.",
-    "The analysis sample comprised participants who took part in both panel waves and the tracking study, with 573 in Germany and 574 in Switzerland.",
-    "Three fine-tuned German-language BERT classifiers were developed to detect conspiracy-related sentences and whether the content supported or opposed the conspiratorial claim, trained on 12,745 manually labelled sentences and validated against a 498-sentence gold standard.",
-    "Conspiracy exposure was classified by source by matching document URLs to lists of mainstream quality/tabloid media, hyperpartisan alternative conspiracy (HAC) media, and major social media platforms.",
-    "The analysis used OLS regression models for direct and selective exposure effects and simple mediation analysis with bootstrapped confidence intervals for indirect effects, pooling both country samples with a country dummy control.",
-    "Populism was measured with a nine-item scale, political mistrust with three ANES-adapted items at T1, and conspiracy beliefs with eight COVID-19 conspiracy statements at T2."
+    "The authors combined a two-wave panel survey with a web tracking phase, measuring predispositions before the pandemic escalated, tracking online exposure during it, and measuring conspiracy beliefs afterward.",
+    "The study was conducted in parallel in Germany and German-speaking Switzerland with online quota samples recruited by a Swiss market researcher.",
+    "A custom browser plugin (WebTrack) captured web page content from desktop browsers, yielding over 3.5 million documents.",
+    "The authors fine-tuned German-language BERT classifiers to detect conspiracy content and classify its stance (supporting, opposing, or mixed) at the sentence level.",
+    "A training dataset of 12,745 manually labelled sentences was constructed, with a 498-sentence gold standard for validation.",
+    "Analysis proceeded in four steps using OLS regression for direct and conditional effects and bootstrapped mediation analysis for indirect pathways, pooling the two samples with a country control.",
+    "Populism was measured with a nine-item scale, political mistrust with three adapted ANES items, and conspiracy beliefs with eight statements covering foreign and national conspirators."
   ],
   "findings": [
-    "Conspiracy content was widespread in participants' online diets, with an average of 7.2% of visited documents containing conspiracy-related content during the ten-week tracking period.",
+    "An average of 7.2% of visited documents during the tracking period contained conspiracy-related content, with participants exposed across multiple sources rather than a single one.",
     "Conspiracy-supporting information was more widely circulated than conspiracy-opposing information across all media, including mainstream media, supporting H1a but rejecting H1b.",
-    "A contagion effect was found whereby both total and conspiracy-supporting exposure in alternative media significantly increased conspiracy beliefs.",
-    "Mainstream media content that explicitly opposed conspiratorial claims significantly reduced conspiracy beliefs, providing evidence of successful debunking, and no mainstream exposure increased beliefs.",
-    "Both political mistrust and populism directly and positively predicted conspiracy beliefs, confirming susceptibility (H3).",
-    "Populist predispositions (more than political mistrust) drove selective engagement with conspiracy-supporting alternative media and selective avoidance of conspiracy-opposing mainstream media.",
-    "Two indirect pathways emerged: a reinforcement effect via conspiracy-supporting alternative media exposure, and a counterarguing effect where mainstream exposure increased conspiracy beliefs for populists despite its overall mitigating effect.",
-    "Individuals encountered conspiracy content across multiple sources rather than from a single one, with most conspiracy information accessed via mainstream media."
+    "Exposure to conspiracy-supporting alternative media content significantly increased conspiracy beliefs (contagion effect).",
+    "Conspiracy-opposing mainstream media content significantly reduced conspiracy beliefs, evidencing successful debunking, while no mainstream exposure increased beliefs overall.",
+    "Both political mistrust and populism directly increased conspiracy beliefs.",
+    "Populist predispositions drove selective engagement with conspiracy-supporting alternative media and selective avoidance of conspiracy-opposing mainstream media; political mistrust effects were weaker.",
+    "A reinforcement pathway was found: mistrust and populism increased conspiracy beliefs indirectly through conspiracy-supporting alternative media exposure.",
+    "A counterarguing pathway was found: for populists, exposure to mainstream conspiracy content increased rather than reduced their beliefs, producing a significant indirect effect.",
+    "Roughly one in four respondents saw at least some truth in the conspiracies or were unsure, indicating beliefs were relatively widespread."
   ],
   "contributions": [
-    "Provides the first real-time tracing of how specific COVID-19 conspiracy beliefs developed by measuring predispositions before, exposure during, and beliefs after the pandemic onset.",
-    "Overcomes reliance on crude self-report measures by using web tracking combined with automated content classification to capture the actual amount, source, and stance of conspiracy exposure.",
-    "Develops and empirically tests a holistic model integrating alternative media, mainstream media, and predispositions, grounded in motivated reasoning.",
-    "Demonstrates both direct contagion/mitigation effects and conditional indirect pathways (reinforcement and counterarguing), reconciling contrasting accounts of media's role in conspiracy dissemination.",
-    "Adds field-based evidence of backfiring effects of debunking for people with strong predispositions, while showing debunking succeeds for the general population."
+    {
+      "text": "Provides a unique real-time test of conspiracy belief formation during the COVID-19 outbreak by combining pre-pandemic predisposition measures, behavioral web tracking, and post-pandemic belief measures.",
+      "page": 2,
+      "quote": "This exceptional setup makes it possible, for the first time, to trace how specific conspiracy beliefs about COVID-19 devel­oped"
+    },
+    {
+      "text": "Advances beyond crude self-report media measures by using automated content classification of actual online exposure differentiated by source and stance.",
+      "page": 11,
+      "quote": "we were able to measure the amount, source, and position of individuals’ conspiracyrelated media exposure, rather than simply focusing on selfreport data"
+    },
+    {
+      "text": "Integrates contagion, mitigation, susceptibility, selective exposure, and biased processing into a single empirically tested model grounded in motivated reasoning.",
+      "page": 11,
+      "quote": "we developed a comprehensive model that includes direct media effects of contagion and mit­igation on conspiracy beliefs as well as effects conditioned by conspiracy predispositions"
+    },
+    {
+      "text": "Shows that mainstream quality media can serve as a vector for conspiracy beliefs among predisposed segments despite overall mitigation effects.",
+      "page": 12,
+      "quote": "the potential vectors for spreading conspiracy ideas are not limited to niche alternative media ... but ... include mainstream quality media as well"
+    }
   ],
   "limitations": [
     {
-      "text": "About half of visited documents, containing a third of identified conspiracy sentences, could not be attributed to known alternative or mainstream media sources.",
+      "text": "About half of visited documents and a third of conspiracy sentences could not be attributed to known alternative or mainstream media sources.",
       "page": 12,
-      "quote": "roughly half of visited documents during the tracking phase—containing a third of identified conspiracy-related sentences—could not be attributed to tra­ ditional alternative or mainstream media sources"
+      "quote": "roughly half of visited documents during the tracking phase—containing a third of identified conspiracy-related sentences—could not be attributed to tra­ditional alternative or mainstream media sources"
     },
     {
-      "text": "Tracking was limited to desktop computers, missing mobile browsing and social media use as well as private social media data, creating blind spots especially for younger people.",
+      "text": "Only desktop online activity was tracked, missing mobile browsing and social media use, and remaining blind to private social media data.",
       "page": 12,
       "quote": "we were only able to track online activity from desktop computers. This ignores all browsing and social media use on mobile devices"
     },
     {
-      "text": "The study was not originally designed for a pandemic, resulting in incomplete measures, notably the exclusion of conspiracy mentality and the lack of a baseline measure of conspiracy beliefs.",
+      "text": "The study was not originally designed for a pandemic, resulting in incomplete measures, including excluding conspiracy mentality and lacking a baseline measure of conspiracy beliefs.",
       "page": 12,
-      "quote": "The two biggest gaps are the limited choice of predisposi­ tions—which exclude conspiracy mentality as the most prom­ inent antecedent of belief endorsement—and the lack of a baseline measure for conspiracy beliefs"
+      "quote": "The two biggest gaps are the limited choice of predisposi­tions—which exclude conspiracy mentality as the most prom­inent antecedent of belief endorsement—and the lack of a baseline measure for conspiracy beliefs"
     },
     {
-      "text": "Analyzing conspiracy content at the sentence level cannot capture the holistic multi-paragraph presentation of a conspiracy and serves only as a proxy for exposure.",
+      "text": "Sentence-level classification cannot capture the holistic presentation of a conspiracy across a document, offering only a proxy for exposure.",
       "page": 7,
       "quote": "such an approach cannot capture the holistic presentation of a conspiracy in a document, which is likely to cover several paragraphs"
     },
     {
-      "text": "The reinforcement and counterarguing processes were inferred from mediation statistical patterns rather than directly measured psychological processes.",
+      "text": "The reinforcement and counterarguing processes were inferred from statistical mediation patterns rather than directly measured psychological processes.",
       "page": 12,
       "quote": "we described the processes of attitude reinforcement and counterarguing based on the statistical patterns resulting from mediation analyses"
     }
   ],
-  "framing": "The paper positions itself within communication research on media effects and conspiracy theory dissemination, drawing explicitly on the motivated reasoning literature (Kunda, Lodge & Taber) and Zaller's model of opinion formation as a marriage of information and predispositions. It engages contrasting scholarly accounts of media as either contagious vectors of misinformation or conspiracy-mitigating trusted sources, aiming to bridge them through a holistic model that includes selective exposure and biased information processing.",
+  "framing": "The paper positions itself within communication research on media effects and misinformation, using motivated reasoning theory (Kunda; Lodge & Taber; Zaller's marriage of information and predispositions) to reconcile contrasting accounts of media as either vectors or mitigators of conspiracy beliefs. It engages with debates on alternative versus mainstream media, selective exposure, and the conditioning role of populism and political mistrust in conspiracy belief formation.",
   "evidence": {
     "key_claims": [
       {
@@ -71,11 +87,11 @@
         "verified": true
       },
       {
-        "page": 2,
+        "page": 3,
         "verified": true
       },
       {
-        "page": 1,
+        "page": 2,
         "verified": true
       }
     ],
@@ -97,7 +113,7 @@
         "verified": true
       },
       {
-        "page": 7,
+        "page": 6,
         "verified": true
       },
       {
@@ -112,7 +128,7 @@
     "findings": [
       {
         "page": 8,
-        "verified": true
+        "verified": false
       },
       {
         "page": 9,
@@ -133,6 +149,10 @@
       {
         "page": 10,
         "verified": true
+      },
+      {
+        "page": 10,
+        "verified": false
       },
       {
         "page": 10,
@@ -145,11 +165,20 @@
     ]
   },
   "grounding": {
-    "anchored": 19,
-    "verified": 19,
+    "anchored": 20,
+    "verified": 18,
     "relocated": 0,
-    "unverified": [],
-    "ratio": 1.0
+    "unverified": [
+      {
+        "field": "findings",
+        "index": 0
+      },
+      {
+        "field": "findings",
+        "index": 6
+      }
+    ],
+    "ratio": 0.9
   },
   "pdf_source": "drive",
   "text_source": "paperpile"

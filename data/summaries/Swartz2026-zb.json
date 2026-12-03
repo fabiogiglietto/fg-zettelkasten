@@ -1,33 +1,32 @@
 {
-  "abstract": "This essay argues that scams are not peripheral criminal activity on social media but a central organizing logic of the contemporary digital economy. Drawing on the author's research in cryptocurrency and financial technology alongside personal recollections of growing up in 1990s Miami, it proposes that social media is entering a 'scam age' in which the boundaries between legitimate and illegitimate economic activity blur. The piece calls on social media scholars to study the work that scams—and the very idea of 'scams'—do in producing social media and its imagined futures.",
+  "abstract": "This essay argues that scams are not a peripheral criminal nuisance but a central organizing logic of contemporary social media, which it claims is entering a 'scam age.' Drawing on the author's long research on cryptocurrency and financial technology and personal experience growing up in 1990s Miami, it contends that the boundaries between legitimate and illegitimate economic activity are blurring and that the systems distinguishing them are being rebuilt. It calls on social media scholars to study scams—and the idea of 'scams'—as a key boundary-making mechanism of capitalism and a shaper of possible futures.",
   "key_claims": [
-    "Scams are central rather than peripheral to the digital economy and co-constructed with social media's affordances, business models, and governance.",
-    "Calling something a 'scam' performs boundary work that delegitimates some economic activity while legitimating other forms of capitalism and exploitation.",
-    "Anti-fraud and scam-prevention measures function as governance infrastructures that define who can participate in digital commerce and authorize surveillance of economic life.",
-    "The contemporary scam landscape takes the form of 'network scams' that resemble massively multiplayer games where everyone is both hustler and mark.",
-    "Studying social media requires treating scams as a dominant mode of economic life rather than as marginal fraud."
+    "Social media is entering a 'scam age' in which scams are central rather than peripheral to the digital economy.",
+    "Calling something a 'scam' performs boundary work that legitimates some economic activity while delegitimating others; scams are capitalism out of place.",
+    "Anti-fraud measures function as governance infrastructures that define economic citizenship and authorize surveillance, revealing power as much as crime.",
+    "Today's scams operate as 'network scams,' in which participants are simultaneously hustler and mark rather than simple con artist and victim pairs.",
+    "Studying social media requires studying scams as a central organizing logic and perhaps the dominant mode of economic life."
   ],
   "methods": [
-    "The author draws on over fifteen years of research into cryptocurrency, financial technology, and the digital economy.",
-    "The essay combines this research with autobiographical reflection on growing up in Miami and Florida's history of real estate scams.",
-    "It analyzes historical and contemporary examples, including Florida land schemes, the Howey Test, and current scam phenomena such as deepfakes and MLMs."
+    "The piece is a reflective essay drawing on the author's accumulated research on cryptocurrency, financial technology, and the digital economy over about fifteen years.",
+    "It weaves in autobiographical reflection on growing up in Miami and Florida's history of real estate scams as an interpretive lens.",
+    "It applies the tools of media, communication, and technology studies to interpret the organization of economic life."
   ],
   "findings": [
-    "The global scam industry was estimated to have yielded over a trillion dollars in 2024, with most Americans having experienced online scams.",
-    "Scams flourish where many people interact on new and uncertain terms, and online everyone is perpetually a 'new arrival.'",
-    "Each new communication technology creates vulnerabilities that scammers exploit, so scams are intrinsic to technological innovation.",
-    "The promise of fraud prevention legitimizes collection of behavioral data used for profiling, targeting, and training AI models.",
-    "In network scams it is often impossible to distinguish scammer from scammed, and participants occupy both roles simultaneously.",
-    "Even when promised futures fail to arrive, scams eventually become reality, as with Florida swampland that was ultimately built over."
+    "The global scam industry was estimated to yield over a trillion dollars in 2024, with most Americans having experienced online scams and over a third losing money or data.",
+    "Scams flourish amid uncertainty and strangers, with the most vulnerable people being most exposed.",
+    "Each new communication technology creates vulnerabilities scammers exploit, and scam prevention in turn shapes communication norms and rules.",
+    "AI techniques like deepfakes, agentic systems, and failing economies are expected to expand scams' scale and make legitimate-versus-scam distinctions harder.",
+    "Scammy alternatives to collapsing institutions—MLMs, crypto, content platforms—blur who is scamming whom, since participants occupy both upline and downline roles."
   ],
   "contributions": [
-    "Reframes scams as a central organizing logic of social media and the digital economy rather than as marginal crime.",
-    "Introduces the concept of the 'scam age' and 'network scams' to describe contemporary online economic life.",
-    "Issues an agenda for social media scholars to study scams and the idea of scams as sites of boundary-making and governance.",
-    "Links anti-fraud governance to questions of surveillance, economic citizenship, and power."
+    "Reframes scams as a central organizing logic of social media and the digital economy rather than peripheral criminal activity.",
+    "Introduces and develops the concept of 'network scams' to describe multiplayer scam dynamics where everyone is both hustler and mark.",
+    "Positions scam prevention and fraud detection as governance and surveillance infrastructures that define economic citizenship.",
+    "Issues a research agenda calling social media scholars to study scams and the idea of 'scams' as boundary-making mechanisms of capitalism."
   ],
   "limitations": [],
-  "framing": "The essay positions itself within media, communication, and technology studies, drawing on critical scholarship on racial capitalism and on the history of fraud to treat scams as capitalism 'out of place' and as boundary-making mechanisms of economic citizenship.",
+  "framing": "The essay positions itself within media, communication, and technology studies, drawing also on scholarship on racial capitalism and financial technology. It frames scams as a form of 'capitalism out of place' and a boundary-making mechanism, arguing these tools are needed to understand how economic life is organized online.",
   "evidence": {
     "key_claims": [
       {
@@ -40,7 +39,7 @@
       },
       {
         "page": 2,
-        "verified": true
+        "verified": false
       },
       {
         "page": 3,
@@ -61,7 +60,7 @@
         "verified": true
       },
       {
-        "page": 1,
+        "page": 3,
         "verified": true
       }
     ],
@@ -85,19 +84,20 @@
       {
         "page": 2,
         "verified": true
-      },
-      {
-        "page": 3,
-        "verified": true
       }
     ]
   },
   "grounding": {
-    "anchored": 14,
-    "verified": 14,
+    "anchored": 13,
+    "verified": 12,
     "relocated": 0,
-    "unverified": [],
-    "ratio": 1.0
+    "unverified": [
+      {
+        "field": "key_claims",
+        "index": 2
+      }
+    ],
+    "ratio": 0.923
   },
   "pdf_source": "drive",
   "text_source": "paperpile"

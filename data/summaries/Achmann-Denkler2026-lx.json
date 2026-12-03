@@ -1,45 +1,43 @@
 {
-  "abstract": "This computational case study evaluates traditional computer vision models (RetinaFace, FaceNet512, Google Cloud Vision) against a multimodal large language model (GPT-4o) for Visual Political Communication analysis, focusing on face recognition and person counting in Instagram stories and posts during the 2021 German federal election campaign. GPT-4o outperformed all other models, achieving a macro F1 of 0.89 for face recognition and 0.86 for person counting in stories. The paper applies these methods as a case study to measure 'concentrated visibility'—the strategic visual focus on front-runner candidates—finding that candidate accounts feature front-runners more prominently than party accounts and that stories and posts serve distinct communication roles.",
+  "abstract": "This computational case study evaluates how well traditional computer vision models and an emerging multimodal large language model can analyze Visual Political Communication, focusing on concentrated visibility in Instagram stories and posts during the 2021 German federal election campaign. The authors compare FaceNet512/RetinaFace, Google Cloud Vision, and GPT-4o on two tasks: identifying front-runner politicians and counting individuals in images. GPT-4o outperformed the other models, and the study then applies the best model to examine how parties and candidates visually emphasize front-runners across formats and account types.",
   "key_claims": [
-    "Multimodal LLMs like GPT-4o offer strong, accessible tools for automating visual political communication analysis, outperforming specialized computer vision models.",
-    "Candidate accounts visually emphasize front-runners more than party accounts, reflecting complementary campaign strategies, especially in stories.",
-    "Instagram stories and posts serve different roles in political communication strategies regarding concentrated visibility.",
-    "Prompting multimodal models requires minimal technical preparation and is more accessible than open-source face detection pipelines."
+    "GPT-4o outperforms specialized computer vision models at identifying front-runner politicians and counting people in Instagram content.",
+    "Multimodal LLMs offer a scalable and accessible way to automate visual content analysis in political communication research.",
+    "Concentrated visibility, the disproportionate visual focus on a few leaders, is the central analytical lens for studying personalization in the campaign.",
+    "Instagram stories remain underexplored despite their widespread use in political campaigns.",
+    "Candidate accounts, rather than party accounts, served as the primary platform for self-presentation during the 2021 election."
   ],
   "methods": [
-    "The authors collected 1,424 Instagram stories and 547 posts from five parties and five front-runner candidates during Sept. 12-25, 2021, extracting the first frame of videos as static images.",
-    "Face recognition was performed by comparing RetinaFace detection plus FaceNet512 verification (using Euclidean L2 distance with optimal cut-off thresholds) against GPT-4o prompting.",
-    "Person counting compared RetinaFace bounding boxes, Google Cloud Vision Person-labeled bounding boxes, and GPT-4o prompting, categorizing counts into 0, 1, 2, and 3+.",
-    "GPT-4o was queried with gpt-4o-2024-05-13 at temperature=0, top_p=1, max_tokens=600, using iteratively refined prompts asking about front-runner presence and person counts.",
-    "Human annotators provided ground truth: 13 coders labeled faces across all images, and separate annotators coded person counts for 30% of front-runner images, with agreement measured via Krippendorff's alpha.",
-    "Model evaluation used scikit-learn for accuracy, precision, recall, and macro F1, with models added as additional annotators to recalculate Krippendorff's alpha."
+    "The authors collected 1,424 Instagram stories and 547 posts from five parties and their front-runners during the 2021 German campaign, extracting the first frame of videos as static images.",
+    "Front-runner presence was determined by comparing a RetinaFace detection plus FaceNet512 recognition pipeline against prompting GPT-4o.",
+    "GPT-4o was queried with crafted prompts at temperature 0, top_p 1, and max_tokens 600 using the gpt-4o-2024-05-13 model.",
+    "Person counting was categorized into four groups (0, 1, 2, 3+) and compared across RetinaFace, Google Vision API, and GPT-4o.",
+    "Human annotators labeled faces and person counts to create ground truth, and models were evaluated with accuracy, precision, recall, F1, and Krippendorff's alpha.",
+    "Interrater agreement was computed with Krippendorff's alpha and reached sufficient levels for both face and count annotations."
   ],
   "findings": [
-    "GPT-4o achieved macro F1 of 0.89 for face recognition in stories and 0.91 in posts, substantially exceeding FaceNet512's 0.74 and 0.87.",
-    "For person counting, GPT-4o reached macro F1 of 0.86 for stories and 0.93 for posts, far above DeepFace (0.48, 0.53) and GCV (0.58, 0.44).",
-    "FaceNet512 performed worst for Annalena Baerbock, the only female candidate, with a recall of only 0.50 in stories versus 0.90 for GPT-4o.",
-    "Deep learning models tended to overcount people by detecting faces in backgrounds or on posters, while GPT-4o focused on main subjects.",
-    "Candidate accounts featured front-runners far more prominently than party accounts; for example Markus Söder appeared alone in 56.0% of his own stories versus 13.7% of CSU party stories.",
-    "A significant overall difference in front-runner portrayal existed between stories and posts, with the CSU showing the strongest association.",
-    "GPT-4o occasionally refused to identify individuals in high-quality portraits due to safety alignment, stating it cannot identify people in images."
+    "GPT-4o achieved a macro F1 of 0.89 for stories and 0.91 for posts in face recognition, substantially beating FaceNet512.",
+    "GPT-4o reached higher Krippendorff's alpha agreement with human annotators than FaceNet512 across both formats.",
+    "For person counting GPT-4o scored a macro F1 of 0.86 for stories and 0.93 for posts, far above DeepFace and GCV which tended to overcount.",
+    "Party and candidate accounts differ significantly in how they portray front-runners in both stories and posts.",
+    "Candidate accounts feature front-runners alone far more often than party accounts, e.g., Soeder appears alone in 56.0% of his stories versus 13.7% in the CSU account.",
+    "The visual focus on front-runners differs significantly between stories and posts overall.",
+    "FaceNet512 performed worst for Annalena Baerbock, the only female candidate, possibly reflecting gender bias or differing personalization."
   ],
   "contributions": [
-    "Provides a replicable methodological framework comparing specialized computer vision models and multimodal LLMs for visual political communication analysis.",
-    "Demonstrates that GPT-4o enables scalable, low-cost (about $0.01 per request) automated visual content analysis with minimal technical preparation.",
-    "Fills a gap in research on ephemeral Instagram stories by analyzing both stories and posts during the 2021 German federal election.",
-    "Operationalizes the concept of concentrated visibility computationally through face recognition and person counting.",
-    "Offers openly available annotations, model outputs, prompts, and evaluation notebooks for replication."
+    "Provides a replicable methodological framework comparing specialized computer vision models and a multimodal LLM for automated visual political communication analysis.",
+    "Demonstrates that prompting GPT-4o offers accessible, affordable, and accurate measurement of concentrated visibility at scale.",
+    "Delivers empirical insights into how parties and front-runner candidates visually emphasize leaders differently across Instagram stories and posts during the 2021 German federal election.",
+    "Addresses a gap by analyzing ephemeral Instagram stories alongside permanent posts in political campaigning."
   ],
   "limitations": [
-    "The analysis focused only on front-runner candidates, limiting generalizability across all candidates and genders.",
-    "GPT-4o is proprietary and closed-source, raising transparency, replicability, and potential training-data contamination concerns.",
+    "The analysis focused only on front-runner candidates, limiting generalizability to broader personalization efforts.",
+    "GPT-4o is a proprietary, closed-source model raising transparency and replicability concerns, including possible training-data contamination.",
     "Limited dataset diversity may have introduced biases, as seen in FaceNet's weaker performance for the only female candidate.",
-    "The COVID-19 context, including frequent face masks, posed challenges for face recognition.",
-    "The corpus is limited to a two-week window due to the ephemeral nature of stories and prospective data collection.",
-    "The visual corpus cannot be shared publicly due to copyright.",
-    "A bias affects the zero-person class evaluation because RetinaFace detected faces in merchandise or screenshots that human annotators counted as zero people."
+    "The COVID-19 context, including frequent face masks, posed additional challenges for face recognition.",
+    "The corpus is limited to roughly two weeks due to the ephemeral nature of stories and prospective data collection, and the visual corpus cannot be shared publicly due to copyright."
   ],
-  "framing": "The paper situates itself within computational social science and the emerging field of automated visual content analysis (Images as Data, Distant Viewing), engaging with visual political communication research on personalization and van Aelst et al.'s concept of concentrated visibility. It positions multimodal LLMs as a methodological advance for scaling visual content analysis in political communication while foregrounding concerns about bias, transparency, and the sensory gap between theoretical constructs and automated outputs.",
+  "framing": "The paper positions itself within computational social science and the emerging field of automated visual content analysis (also called 'images as data' and 'distant viewing'), applied to Visual Political Communication research. It engages with van Aelst et al.'s framework of personalization and the sub-concept of concentrated visibility, contributing to debates on scaling visual analysis of political campaigns on Instagram.",
   "evidence": {
     "key_claims": [
       {
@@ -47,19 +45,27 @@
         "verified": true
       },
       {
-        "page": 15,
+        "page": 1,
         "verified": true
       },
       {
-        "page": 12,
-        "verified": false
+        "page": 2,
+        "verified": true
       },
       {
-        "page": 13,
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 15,
         "verified": true
       }
     ],
     "methods": [
+      {
+        "page": 6,
+        "verified": true
+      },
       {
         "page": 6,
         "verified": true
@@ -70,19 +76,15 @@
       },
       {
         "page": 7,
-        "verified": true
-      },
-      {
-        "page": 7,
-        "verified": true
-      },
-      {
-        "page": 8,
-        "verified": true
+        "verified": false
       },
       {
         "page": 9,
         "verified": false
+      },
+      {
+        "page": 9,
+        "verified": true
       }
     ],
     "findings": [
@@ -95,11 +97,11 @@
         "verified": true
       },
       {
-        "page": 9,
+        "page": 10,
         "verified": true
       },
       {
-        "page": 10,
+        "page": 12,
         "verified": true
       },
       {
@@ -108,29 +110,33 @@
       },
       {
         "page": 13,
-        "verified": true
+        "verified": false
       },
       {
-        "page": 10,
+        "page": 15,
         "verified": true
       }
     ]
   },
   "grounding": {
-    "anchored": 17,
-    "verified": 15,
-    "relocated": 0,
+    "anchored": 18,
+    "verified": 14,
+    "relocated": 1,
     "unverified": [
       {
-        "field": "key_claims",
-        "index": 2
+        "field": "methods",
+        "index": 3
       },
       {
         "field": "methods",
+        "index": 4
+      },
+      {
+        "field": "findings",
         "index": 5
       }
     ],
-    "ratio": 0.882
+    "ratio": 0.833
   },
   "pdf_source": "drive",
   "text_source": "paperpile"
