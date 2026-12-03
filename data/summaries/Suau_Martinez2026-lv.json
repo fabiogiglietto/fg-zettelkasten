@@ -1,24 +1,145 @@
 {
-  "abstract": "This study investigates disinformation in the United States by conceptualizing it as narratives that circulate across the hybrid media ecosystem rather than as discrete false claims. Drawing on a representative survey conducted in four U.S. states in mid-2023, the authors examine how repeated exposure to disinformation narratives across multiple media outlets shapes public belief. They find that cumulative exposure increases belief in these narratives, with narrative content itself playing a key role in persuasiveness.",
+  "abstract": "This study uses a representative survey of four U.S. states (California, Texas, Wisconsin, and Florida; N=800 per state) conducted in July-August 2023 to examine disinformation as narratives spreading across the hybrid media ecosystem. The authors identify national and state-level disinformation narratives from fact-checks and test how prior and repeated exposure relate to belief. They find that exposure and especially repeated exposure are significantly associated with increased belief in these narratives, and argue that conceptualizing disinformation as transmedia narratives can make fact-checking interventions more effective.",
   "key_claims": [
-    "Disinformation is best understood as narratives that recur across the hybrid media ecosystem rather than as isolated false statements.",
-    "Repeated exposure to disinformation narratives across different media significantly increases belief in them.",
-    "The substantive content of a narrative is a critical factor in determining its persuasive impact."
+    "Disinformation exists in the hybrid media ecosystem in narrative form, which audiences recognize across multiple media platforms.",
+    "Repeated or extensive exposure to disinformation significantly increases the likelihood of believing the narratives.",
+    "The content of a narrative plays a crucial role in its persuasive power, with effects varying across narratives.",
+    "Conceptualizing disinformation as narratives offers a more realistic framework for understanding how audiences encounter it and for designing fact-checking interventions.",
+    "Fact-checkers are at a disadvantage because fact-checks typically lack the narrative form that makes disinformation spreadable and persuasive."
   ],
   "methods": [
-    "Analysis of a representative survey conducted in four U.S. states in mid-2023.",
-    "Measurement of exposure to disinformation narratives across multiple media sources and of respondents' belief in those narratives."
+    "A representative survey was conducted across four U.S. states (California, Texas, Wisconsin, Florida) with 800 respondents per state, targeting adults 18-74 with stratified quotas on sex, age, and residence.",
+    "Researchers collected 293 fact-checks (224 national, 69 state-level) from Politifact, Snopes, Reuters and state sources between May and June 2023 to identify disinformation narratives.",
+    "Narratives were derived inductively by clustering fact-checks into sub-narratives, with three researchers working independently and reaching consensus without formal intercoder agreement.",
+    "Five national and three state-level narratives per state were presented in the survey, with questions on prior exposure, agreement, fact-check use, frequency of exposure, and source medium.",
+    "Chi-square tests with Cramer's V measured associations for prior and repeated exposure (RQ2, RQ3), while two random-effects meta-analyses compared effect sizes for RQ4."
   ],
   "findings": [
-    "Disinformation narratives appear frequently and recurrently across different media within the hybrid media ecosystem.",
-    "Higher levels of exposure to a given disinformation narrative are associated with stronger belief in it.",
-    "Persuasiveness of disinformation depends not only on exposure frequency but also on the specific content of the narrative."
+    "Three national narratives (LGBTQ+ tiredness, Elections in USA, Vaccines) reached over 50% exposure, while Russia-linked narratives (Biolabs, NATO) reached few respondents.",
+    "Social media was the most common source for national narratives, but TV, radio, and press also mattered, challenging the assumption that disinformation spreads mainly digitally.",
+    "Prior exposure was significantly and positively associated with belief in all narratives across all states, with most showing strong or medium effects.",
+    "Repeated exposure was significantly associated with increased belief across all narratives and states, with no low effects and 20 strong associations.",
+    "The meta-analyses found repeated exposure slightly more strongly associated with belief (Cramer's V = 0.3360) than single prior exposure (Cramer's V = 0.3301), with high heterogeneity in both.",
+    "The Russia-linked narratives Biolabs and NATO, despite low reach, showed particularly strong amplifying effects of exposure and repetition."
   ],
   "contributions": [
-    "Proposes a narrative-based framework for studying disinformation that accounts for circulation across the hybrid media ecosystem.",
-    "Provides empirical evidence from a multi-state U.S. survey linking cross-media exposure to belief in disinformation.",
-    "Highlights the role of narrative content, alongside repetition, in shaping the impact of disinformation."
+    "Highlights the impact of prior exposure to disinformation narratives on belief formation.",
+    "Emphasizes the value of narrative frameworks for understanding how disinformation spreads in a hybrid media ecosystem.",
+    "Contextualizes the illusory truth effect within disinformation as transmedia narratives.",
+    "Suggests fact-checking interventions could be improved by presenting accurate information in narrative form with transmedia reach."
   ],
-  "framing": "The paper situates itself within hybrid media systems theory and disinformation studies, shifting analytic focus from individual false claims to recurring narratives that move across platforms and outlets. It contributes to ongoing debates about how media ecosystems shape belief formation and the conditions under which disinformation gains traction.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    {
+      "text": "Focusing on the most fact-checked narratives introduced ideological asymmetry, with most narratives leaning conservative.",
+      "page": 16,
+      "quote": "Our focus on the most fact-checked disinformation narratives introduced ideological asymmetry, as most narratives leaned conservative"
+    },
+    {
+      "text": "Some narratives were more ambiguous, potentially affecting respondents' perceived need for fact-checking.",
+      "page": 16,
+      "quote": "some narratives, such as “Trump is the more conservative candidate than DeSantis,” may have been more ambiguous"
+    },
+    {
+      "text": "Survey research is subject to social desirability and memory-reliance biases.",
+      "page": 16,
+      "quote": "Survey research is subject to biases such as social desirability and memory reliance"
+    },
+    {
+      "text": "The study measures associations, not causality, limiting conclusions about the causal effect of exposure on belief.",
+      "page": 16,
+      "quote": "our study could not test causality, limiting our results to associations"
+    },
+    {
+      "text": "People predisposed to believe certain narratives may actively seek related content, complicating the directionality between exposure and belief.",
+      "page": 16,
+      "quote": "those predisposed to believe certain disinformation narratives actively seek related content, complicating the distinction between exposure and belief directionality"
+    }
+  ],
+  "framing": "The paper positions itself within disinformation and journalism studies, critiquing the deficit model and experimental correction research for ignoring real-world media consumption in Chadwick's hybrid media ecosystem. It integrates narrative theory, framing, social identity, transmedia storytelling, and the illusory truth effect to propose understanding disinformation as spreadable narratives.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 8,
+        "verified": false
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 15,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "findings",
+        "index": 0
+      }
+    ],
+    "ratio": 0.938
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

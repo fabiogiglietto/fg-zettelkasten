@@ -1,21 +1,145 @@
 {
-  "abstract": "This paper examines how far-right political actors employed AI-generated multimedia content in their digital campaigning during the 2024 European Parliament elections. Focusing on the platforms Instagram and X, it analyses the intersection of populist communication strategies and generative artificial intelligence. The study situates AI-produced imagery and media within broader patterns of far-right online mobilization and messaging.",
+  "abstract": "This study examines how five of Europe's most-voted far-right populist parties (AfD, Vox, Rassemblement National, Prawo i Sprawiedliwość, and Fratelli d'Italia) incorporated AI-generated multimedia content into their Instagram and X campaigns during the 2024 European Parliament elections. Using a mixed-methods content analysis of 1439 posts, the authors identify 41 AI-generated items and analyze their thematic, emotional, strategic, and engagement dimensions. They conclude that generative AI functions less as a disruptive novelty than as a technological amplifier of established populist narratives centered on migration, identity, and leadership, achieving higher user engagement than non-AI content.",
   "key_claims": [
-    "Far-right actors integrated AI-generated multimedia content into their digital campaigns during the 2024 European elections.",
-    "The convergence of populist communication styles and generative AI represents a notable development in political campaigning.",
-    "Platform affordances of Instagram and X shape how AI-generated content is deployed for far-right messaging."
+    "Generative AI acts as a technological amplifier of pre-existing far-right populist narratives rather than as a disruptive communicative rupture.",
+    "AI-generated synthetic content mainly amplifies migration-related threat narratives, reinforces leadership-centered communication, and intensifies affective polarization.",
+    "The adoption of AI-generated content is unevenly distributed across parties, with Alternative für Deutschland being the most technologically proactive actor.",
+    "AI-generated posts achieve higher user engagement than non-AI materials, especially in reposts and saved posts.",
+    "Empirical and comparative research on AI-generated multimedia content in far-right electoral campaigns remains scarce, constituting a research gap this study addresses."
   ],
   "methods": [
-    "Analysis of digital campaign content on Instagram and X during the 2024 European Parliament elections.",
-    "Examination of AI-generated multimedia content in the context of far-right political communication."
+    "The study uses a mixed quantitative-qualitative content analysis combined with discourse analysis to study political communication.",
+    "The corpus comprises 1439 posts published on X and Instagram by AfD, RN, FdI, Vox, and PiS during the 23 May to 9 June 2024 election campaign period.",
+    "X posts were tracked daily using the Advanced Search function, while Instagram posts were collected manually due to lower posting frequency.",
+    "AI-generated content was identified using five detection tools (Winston AI, AI or Not, Isgen AI, Bitmind, Deepware) with a 95% confidence threshold and cross-validation, resolving disagreements through triangulation.",
+    "Data were processed in IBM SPSS Statistics v29 using descriptive statistics, frequency distributions, and contingency tables, with intercoder reliability of 0.98 (Scott's Pi).",
+    "Engagement was measured by segmenting reposts, likes, and saved posts into ordered numerical intervals and applying midpoint estimation."
   ],
   "findings": [
-    "Specific empirical findings are not available from the abstract alone."
+    "A total of 1439 posts were published, with X concentrating 64% of publications and Instagram 36%.",
+    "Only 41 posts (2.8% of the corpus) contained AI-generated elements, with AfD accounting for 23 of them (56.1%) and FdI using none.",
+    "Approximately 85% of AI-generated materials were videos, with no textual output reaching the AI-classification threshold.",
+    "Migration-related issues dominated AI-generated content (19.5%), followed by youth, EU governance, gender/sexual education, and party propaganda, with AfD producing seven of eight migration posts.",
+    "Negative emotional frames dominated AI-assisted posts, with fear (31.7%), rage (22.0%), and anger (14.6%) accounting for more than two thirds of emotional cues.",
+    "AI-generated posts averaged roughly 5174 interactions per publication compared to 3287.73 for non-AI content, with the biggest differential in reposts.",
+    "AI-generated content fulfilled five main communicative functions: threat framing, leadership promotion, delegitimization, patriotism/identity, and mixed strategies."
   ],
   "contributions": [
-    "Advances understanding of how generative AI tools are being used in populist and far-right political campaigning.",
-    "Provides a cross-platform (Instagram and X) perspective on AI-driven electoral communication in the European context."
+    "Provides one of the first large-scale comparative empirical analyses of AI-generated multimedia content in European far-right electoral campaigning.",
+    "Broadens empirical knowledge of far-right digital communication across both X and visually driven Instagram environments.",
+    "Advances the conceptualization of generative AI as a structural amplifier that embeds populist antagonisms within multimodal and highly shareable formats.",
+    "Offers a replicable multi-tool AI-detection and cross-validation methodology for identifying synthetic content in political communication."
   ],
-  "framing": "The paper is positioned within scholarship on populism, far-right digital communication, and the emerging role of generative artificial intelligence in political campaigning, using the 2024 European elections as a case study.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    {
+      "text": "The focus on five parties, two platforms, and a single campaign period limits the generalizability of findings to other contexts, platforms, and time frames.",
+      "page": 20,
+      "quote": "which limits the generalizability of the findings to other political contexts, platforms, and time frames."
+    },
+    {
+      "text": "AI-detection tools are not infallible and remain subject to false positives and negatives, especially for hybrid materials.",
+      "page": 20,
+      "quote": "Automated detectors remain subject to false positives and false negatives, particularly in the case of highly edited or hybrid materials."
+    },
+    {
+      "text": "The analysis addresses content production and engagement but does not assess causal effects on political attitudes or voting behavior.",
+      "page": 20,
+      "quote": "does not directly assess causal effects on political attitudes or voting behavior"
+    },
+    {
+      "text": "The study was exploratory and used only descriptive statistics with no inferential tests, so observed differences are descriptive patterns rather than validated associations.",
+      "page": 13,
+      "quote": "observed differences should be interpreted as descriptive patterns rather than statistically validated associations."
+    }
+  ],
+  "framing": "The paper situates itself within the literature on far-right populism, cyberpopulism, and technopolitics, drawing on concepts of nativism and the people-elite dichotomy (Mudde, Wodak) and 'negative rhetoric' (Sini). It positions generative AI as part of a longer technopolitical continuum of algorithmic campaigning, framing synthetic media as an intensification rather than a rupture of established populist communication logics.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 17,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

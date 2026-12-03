@@ -1,23 +1,109 @@
 {
-  "abstract": "This paper addresses the problem of detecting coordinated bot activity on Bluesky, an emerging decentralized social media platform. The authors argue that coordinated networks of bots play a major role in amplifying misinformation through viralization, making real-time detection essential. The work proposes an approach for identifying such coordinated bot behavior as it occurs on the platform.",
+  "abstract": "The paper presents a probabilistic framework for detecting coordinated bot activity on the Bluesky social media platform in real time, focusing on groups of users that repost the same content within short time windows. The authors build a baseline model of organic human reposting behavior using data from Bluesky's invitation-only period, then define a coordinated-behavior model as a modification with tighter temporal clustering. A two-component mixture model implemented in Stan infers the posterior probability that a group of users is coordinated, and this is paired with a live streaming detection pipeline.",
   "key_claims": [
-    "Misinformation on social media is often perceived as credible once content goes viral.",
-    "Viralization is frequently driven by coordinated activity rather than organic spread.",
-    "Coordinated bot networks pose a significant threat to information integrity, distinct from benign organic coordination.",
-    "Real-time detection of coordinated bots is feasible and necessary on platforms like Bluesky."
+    "Coordinated bot networks that repost synchronously pose a threat to information integrity and can be distinguished from organic behavior through repost timing patterns.",
+    "Bluesky's early invitation-only period consisted primarily of human-operated accounts and can serve as a clean baseline for modeling organic reposting behavior.",
+    "A probabilistic mixture model can identify suspicious coordination without relying on predefined labels or social graphs, making it suitable for decentralized platforms.",
+    "Coordinated reposting produces tightly clustered (low standard deviation) repost delays, whereas organic reposting is more temporally dispersed."
   ],
   "methods": [
-    "Focus on the Bluesky social media platform as the case study.",
-    "Real-time detection approach for coordinated bot networks (specific algorithmic details not available from the abstract)."
+    "Repost delays were collected from popular Bluesky posts (around 500 reposts each) prior to February 2024, using an anonymized dataset and matching posts by content and timestamps, to build an empirical human baseline.",
+    "Repost delay means and standard deviations across posts were each fitted with a log-normal distribution to serve as priors for the non-coordinated model.",
+    "A coordinated model was defined by shrinking the standard deviation distribution (log-normal with mu=6, sigma=1) to concentrate reposts near the mean.",
+    "A two-component normal mixture model was implemented in Stan, using log_mix to marginalize over coordination status and a Beta(1,1) prior for the mixing proportion pi.",
+    "A live streaming pipeline listens to the Bluesky feed, capturing user DID, post URI, and timestamp, and flags groups of three users reposting the same four posts within a rolling 20-minute window.",
+    "The pipeline additionally examines the last 100 actions of candidate group users to find further shared reposts."
   ],
   "findings": [
-    "Specific empirical findings are not provided in the available abstract."
+    "For a group detected in a 20-minute window with additional common reposts, the posterior distribution of pi concentrated near 1, indicating strong likelihood of coordination.",
+    "For three random users reposting the same content in dispersed times, the posterior pi distribution centered near 0, indicating non-coordination.",
+    "For an ambiguous low-data case with 2.5-hour delays between reposts, the posterior pi distribution was mixed but skewed toward lower values, suggesting non-coordination is more probable.",
+    "A detected coordinated group of three users was found to share at least 30 common reposts when examining recent actions."
   ],
   "contributions": [
-    "Addresses bot detection on Bluesky, a relatively new and understudied platform compared to X, Instagram, and TikTok.",
-    "Frames the detection task around coordination in real time rather than retrospective or per-account analysis.",
-    "Distinguishes between organic coordination and malicious coordinated bot activity as a conceptual framing for detection."
+    "A probabilistic coordination-detection model tailored to Bluesky's structural and behavioral constraints that does not require predefined labels or social graphs.",
+    "Use of Bluesky's invitation-only early-phase data to construct an organic human reposting baseline for modeling.",
+    "A real-time streaming detection pipeline prototype that identifies synchronized reposting groups and evaluates them with the Stan mixture model.",
+    "Application of probabilistic modeling to the emerging Bluesky platform, which currently lacks coordination detection infrastructure and verified bot datasets."
   ],
-  "framing": "The paper situates itself within the literature on misinformation, social bot detection, and coordinated inauthentic behavior on social media. It extends this conversation to Bluesky, contrasting it with more established platforms, and emphasizes real-time detection as a response to the role of viralization in spreading misinformation.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The model is built on a limited number of posts due to Bluesky API rate limits and restricted access to historical repost timestamps.",
+    "User behavior may have changed after the platform opened to the public, so the assumption of behavioral continuity across cohorts remains untested.",
+    "The framework currently detects only triads and does not differentiate among Sybil strategy subtypes.",
+    "Geolocation-based extensions are not currently possible because Bluesky does not provide retrievable built-in geolocation metadata."
+  ],
+  "framing": "The paper situates itself within the literature on bot and coordinated inauthentic behavior detection in social media, moving from rule-based and machine-learning approaches toward temporal and probabilistic modeling of repost timing. It positions itself relative to Sybil-attack research and Bayesian/probabilistic programming methods, while emphasizing the novel challenges and research opportunities posed by the decentralized, invite-originated Bluesky platform.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 14,
+    "verified": 14,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

@@ -1408,10 +1408,10 @@
         "coordinated-inauthentic-behavior",
         "information-disorder"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "b24e8fbd505ee7e5a062d8f3383ae6c4057914ff153a89afa61ed33e41fa07ee",
       "podcast_linked": true,
-      "last_processed": "2026-07-10T14:17:32.324057+00:00",
+      "last_processed": "2026-12-03T14:24:43.598632+00:00",
       "assign_fp": "8b07c6f99871cfc9b4282e1a65765bba93a6fc045c9157f6b981624bb164cf64"
     },
     "bibtex:Tonneau2025-bv": {
@@ -1901,10 +1901,10 @@
         "llms-for-content-analysis",
         "digital-media-and-political-communication-theory"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "3870fc52d04ddb1c96f8e94eac43c88d8b1a748d2ebcb040fe43fc71131ea7ad",
       "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.267359+00:00",
+      "last_processed": "2026-12-03T14:22:57.116183+00:00",
       "assign_fp": "9537beda86d9eeefa1d853b9af471f605dd4c2f52b2f86616454cd91c998126a"
     },
     "bibtex:Green2025-ap": {
@@ -2679,11 +2679,11 @@
         "information-disorder",
         "misinformation-exposure-recalibration"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "97dd3877f03503d3f8805512052897dbc8c46d01d580f04bb1cbc3b3c924c940",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-06-01T09:28:11.867238+00:00",
+      "last_processed": "2026-12-03T14:25:35.795540+00:00",
       "assign_fp": "01344b92c72ed6927206ee0fa628c5bd5b7ca37ebba3b3257a1194a110796572"
     },
     "bibtex:de-Vreese2026-zx": {
@@ -4502,11 +4502,11 @@
       "assign_fp": "03938d5cd3c1bdd8691222914be87a00431be20b611adc44a2877093d04e5f3d",
       "doi": "10.1016/j.ssaho.2026.103611",
       "title": "When populism meets artificial intelligence: AI-generated multimedia content and far-right digital campaigning on Instagram and X in the 2024 European elections",
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "3ef3d2c94867c5a075d8851458211b5d52b1cd58def4194d198a01e0da2aa4b4",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-09-27T15:49:26.063956+00:00"
+      "last_processed": "2026-12-03T14:23:55.748660+00:00"
     },
     "bibtex:Tuters2026-vo": {
       "note_path": "Papers/Tuters2026-vo.md",

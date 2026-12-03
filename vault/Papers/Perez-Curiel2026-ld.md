@@ -10,7 +10,7 @@ citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1016/j.ssaho.2026.103611
 podcast_url: 
-pdf_available: false
+pdf_available: true
 discovery_date: 2026-09-27T15:41:52.989993Z
 ---
 
@@ -22,25 +22,36 @@ discovery_date: 2026-09-27T15:41:52.989993Z
 
 ## Summary
 
-This paper investigates the intersection of populist communication and generative artificial intelligence in far-right digital campaigning during the 2024 European Parliament elections. Focusing on two platforms with distinct affordances — Instagram and X — the authors examine how far-right actors incorporated AI-generated multimedia content (imagery and other media) into their electoral messaging. The central argument is that the convergence of populist communication styles and generative AI marks a notable evolution in political campaigning, one that is shaped by the platform environments in which it circulates.
+This paper examines how five of Europe's most-voted far-right populist parties — Alternative für Deutschland (AfD), Vox, Rassemblement National (RN), Prawo i Sprawiedliwość (PiS), and Fratelli d'Italia (FdI) — used AI-generated multimedia content on Instagram and X during the 2024 European Parliament election campaign. Drawing on a corpus of 1439 posts and a mixed quantitative–qualitative content analysis, the authors identify 41 AI-generated items and dissect their thematic, emotional, strategic, and engagement dimensions (PDF p. 1). Their central argument, grounded in the literatures on far-right cyberpopulism and technopolitics (Mudde, Wodak, Sini), is that generative AI functions not as a disruptive rupture but as a *technological amplifier* of pre-existing populist narratives centered on migration, identity, and leadership, embedding established antagonisms within highly shareable multimodal formats (PDF p. 18).
 
 ## Key Contributions
 
-- Advances understanding of how generative AI tools are being deployed within populist and far-right political campaigning.
-- Offers a cross-platform (Instagram and X) perspective on AI-driven electoral communication.
-- Situates AI-generated imagery within the broader repertoire of far-right online mobilization, using the 2024 European elections as a concrete case study.
+- Provides one of the first large-scale comparative empirical analyses of AI-generated multimedia content in European far-right electoral campaigning.
+- Broadens empirical knowledge of far-right digital communication across both X and visually driven Instagram environments.
+- Advances the conceptualization of generative AI as a *structural amplifier* that embeds populist antagonisms within multimodal, highly shareable formats (PDF p. 18).
+- Offers a replicable multi-tool AI-detection and cross-validation methodology for identifying synthetic political content.
 
 ## Methods
 
-The study analyses digital campaign content posted to Instagram and X during the 2024 European Parliament elections, with particular attention to AI-generated multimedia content situated within far-right political communication. The comparative platform framing allows the authors to consider how differing affordances shape the deployment of synthetic media.
+The study combines quantitative–qualitative content analysis with discourse analysis of political communication (PDF p. 9). The corpus comprises 1439 posts published on X and Instagram by AfD, RN, FdI, Vox, and PiS between 23 May and 9 June 2024 (PDF p. 9). X posts were tracked daily via the Advanced Search function, while Instagram posts were collected manually due to lower posting frequency (PDF p. 11). AI-generated content was identified using five detection tools — Winston AI, AI or Not, Isgen AI, Bitmind, and Deepware — at a 95% confidence threshold, with disagreements resolved through triangulation (explicit party disclosure plus contextual multimodal analysis) (PDF p. 11). Data were processed in IBM SPSS v29 using descriptive statistics, frequency distributions, and contingency tables, with an intercoder reliability of 0.98 (Scott's Pi); engagement was estimated by segmenting reposts, likes, and saved posts into ordered intervals and applying midpoint estimation (PDF p. 13).
 
 ## Findings
 
-- Far-right actors integrated AI-generated multimedia content into their 2024 European election campaigns.
-- Platform affordances of Instagram and X shape how AI-generated content is used for far-right messaging.
-- The pairing of populist communication styles with generative AI constitutes a distinctive development in campaigning.
-- Detailed empirical results are not recoverable from the abstract alone.
+- Of 1439 posts, X concentrated 64% of publications and Instagram 36% (PDF p. 14).
+- Only 41 posts (2.8% of the corpus) contained AI-generated elements; AfD produced 23 of them (56.1%) while FdI used none (PDF p. 14).
+- Roughly 85% of AI-generated materials were videos, with no textual output reaching the AI-classification threshold (PDF p. 14).
+- Migration dominated AI-generated content (19.5%), followed by youth, EU governance, gender/sexual education, and party propaganda; AfD alone produced seven of eight migration posts (PDF p. 16).
+- Negative emotional frames prevailed — fear (31.7%), rage (22.0%), and anger (14.6%) together made up more than two-thirds of emotional cues (PDF p. 16).
+- AI-generated posts averaged roughly 5174 interactions per publication versus 3287.73 for non-AI content, with the largest differential in reposts (PDF p. 16).
+- AI-generated content served five communicative functions: threat framing, leadership promotion, delegitimization, patriotism/identity, and mixed strategies (PDF p. 16).
+
+## Limitations
+
+- The focus on five parties, two platforms, and a single campaign period limits generalizability to other contexts, platforms, and time frames (PDF p. 20).
+- AI-detection tools are not infallible and remain subject to false positives and negatives, especially for highly edited or hybrid materials (PDF p. 20).
+- The analysis addresses content production and engagement but does not assess causal effects on political attitudes or voting behavior (PDF p. 20).
+- The study is exploratory and uses only descriptive statistics with no inferential tests, so observed differences are descriptive patterns rather than validated associations (PDF p. 13).
 
 ## Connections
 
-This paper sits at the meeting point of generative-AI media research and studies of far-right online mobilization, and connects closely to work on AI-generated political imagery and far-right visual communication such as [[Askanius2026-de]] and [[Rothut2026-or]]. Its concern with how platform affordances condition the spread of synthetic and populist content resonates with [[Hameleers2026-mc]] on deceptive AI media and with cross-platform studies of far-right networks like [[Rothut2026-wt]].
+This paper sits at the intersection of generative-AI disinformation research and electoral social-media analysis, offering a European, far-right-focused complement to platform- and election-level studies such as [[Gonzalez-Bailon2024-rq]] and [[Larsson2026-ro]]. Its emphasis on AI-generated synthetic media as an amplifier of populist affect connects it to experimental and content-analytic work on AI persuasion and messaging like [[Hackenburg2025-dj]] and [[Hameleers2026-mc]], while its treatment of migration and threat framing in far-right discourse resonates with analyses of populist and emotional political communication such as [[Knupfer2025-vt]].

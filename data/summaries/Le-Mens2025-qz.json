@@ -1,25 +1,157 @@
 {
-  "abstract": "This paper proposes a simple method for placing political texts on policy and ideological dimensions using instruction-tuned large language models such as GPT-4, Llama 3, MiXtral, and Aya. The approach asks the LLM to locate a tweet or sentence on a focal dimension and averages many such responses to produce position estimates for political actors or longer texts. The authors report high correlations between these LLM-based estimates and established benchmarks across multiple cases and languages.",
+  "abstract": "The authors propose a method for positioning political texts in ideological and policy spaces using instruction-tuned large language models (LLMs) such as GPT-4, Llama 3, MiXtral, and Aya. The approach asks an LLM where a tweet or a sentence stands on a focal dimension and averages the responses to position political actors or longer texts. Across four scaling tasks, estimates from the best LLMs correlate above .90 with benchmarks based on expert coding, crowdsourcing, or roll-call votes, often outperforming supervised classifiers. The method is fast, cheap, and reproducible with open models, though the authors stress the ongoing need for empirical validation.",
   "key_claims": [
-    "Instruction-tuned LLMs can be used directly, via prompting and averaging, to place political texts in policy and ideological spaces.",
-    "Averaging LLM responses across many short texts (tweets, sentences) yields reliable position estimates for political actors and longer documents.",
-    "The method generalizes across languages and types of political text, including US Senators' tweets, UK party manifestos, and multilingual EU policy speeches."
+    "Instruction-tuned LLMs can position political texts within ideological and policy spaces by asking for scores and averaging the responses.",
+    "The best LLMs produce position estimates correlating above .90 with expert, crowdworker, or roll-call benchmarks.",
+    "The approach is generally more accurate than supervised classifiers trained on large amounts of research data.",
+    "Unlike prior work that positions politicians by name, this approach positions the texts produced by actors, making it applicable even to actors the LLM knows little about.",
+    "The method differs from earlier LLM-based scaling that used GPT-3 as a probabilistic classifier, and the authors find their direct-asking approach performs better."
   ],
   "methods": [
-    "Prompting instruction-tuned LLMs (GPT-4, Llama 3, MiXtral, Aya) to rate where a given tweet or sentence falls on a specified policy or ideological dimension.",
-    "Aggregating (averaging) the LLM-generated position scores across texts to estimate the position of a political actor or document.",
-    "Applying the procedure to multiple corpora: US Senators' tweets, UK party manifestos, and EU policy speeches in 10 languages.",
-    "Validating estimates by correlating them with established benchmark measures of political positions."
+    "The authors submitted a user-message prompt instructing the LLM to return a numeric position score (e.g., 0-100 on a left-to-right scale) for each tweet or sentence.",
+    "They set the temperature parameter to 0 to make responses as deterministic as possible for replicability.",
+    "For longer documents, they scored each sentence and averaged the numeric scores, mimicking the Benoit et al. human-coder approach.",
+    "They compared a set of recent and large LLMs, both open and closed, available at the end of May 2024.",
+    "They used 900 tweets by US Congress members rated by 597 Prolific crowdworkers as a test set certain to be outside GPT-4's training data.",
+    "Senators of the 117th Congress were positioned using random samples of 100 of their tweets, benchmarked against Nokken-Poole DW-NOMINATE scores.",
+    "They positioned 18 British party manifestos on economic and social policy dimensions using Benoit et al.'s expert and crowd coding as benchmarks.",
+    "They positioned 36 EU Parliament speeches delivered in 10 languages on an anti- to pro-subsidy dimension, benchmarked against crowdsourced estimates.",
+    "As a comparison baseline, they used probabilistic text classifiers including fine-tuned BERT, GloVe embeddings, and a naive Bayes/TF-IDF classifier."
   ],
   "findings": [
-    "LLM-derived position estimates correlate strongly with benchmark measures of political positioning.",
-    "The approach works across different LLMs, text types, and languages, including in multilingual settings such as EU speeches."
+    "The correlations between the best LLMs' tweet position estimates and crowdsourcing are very high and reflect both between-party and within-party differences.",
+    "No supervised classifier approach matched the best LLMs, especially for within-party differences.",
+    "Senator position estimates from averaged tweet scores are highly correlated with roll-call-based DW-NOMINATE scores, overall and within party.",
+    "Manifesto estimates from the best LLMs are very highly correlated with expert coding, comparable to crowdworker estimates, even without describing the policy dimension.",
+    "For EU multilingual speeches, GPT-4o and some other top LLMs show high correlation with the benchmark, overall and split by vote.",
+    "LLM querying is dramatically cheaper than human coding: about $1.5 versus £1,626 for the 900 tweets.",
+    "LLM tweet estimates are about as accurate as the average of four or more independent human coders."
   ],
   "contributions": [
-    "Introduces a straightforward 'ask and average' methodology for scaling political texts using off-the-shelf instruction-tuned LLMs.",
-    "Demonstrates cross-lingual and cross-context applicability for political text analysis without bespoke model training.",
-    "Provides empirical validation against established political positioning benchmarks across several case studies."
+    "Introduces an 'ask and average' method for scaling political texts in ideological and policy spaces with instruction-tuned LLMs.",
+    "Validates the approach across four tasks: tweets, senators, party manifestos, and multilingual EU speeches.",
+    "Demonstrates that open LLMs (MiXtral, Llama 3) can match closed models for English scaling, supporting reproducibility and data protection.",
+    "Provides cost, speed, and accuracy comparisons versus supervised classifiers and human coding.",
+    "Supplies a public replication package on Code Ocean and Dataverse."
   ],
-  "framing": "The paper sits within the political text scaling and text-as-data literature in political science, proposing LLM-based prompting as an alternative to traditional supervised or unsupervised scaling methods like Wordscores or Wordfish. It contributes to a growing conversation about using generative LLMs as measurement tools in the social sciences.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The validity of position estimates is limited by the information contained in the submitted texts.",
+    "Some LLMs perform better in certain languages than others, which can bias downstream econometric analyses.",
+    "Single-prompt positioning of long documents (manifestos) yields lower performance than the sentence-by-sentence averaging approach.",
+    "LLMs are known to generate biased and unreliable results in some settings, so case-by-case empirical validation remains essential.",
+    "Results may differ from expert-survey-based estimates because the inputs used differ."
+  ],
+  "framing": "The paper positions itself within the political science literature on text scaling and measuring actor positions in latent ideological and policy spaces, extending prior approaches based on manifestos, legislative speeches, expert coding, crowdsourcing, and roll-call votes. It distinguishes scaling (producing continuous position estimates) from annotation (discrete classification) and builds on a direct-query method for LLMs.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": false
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": false
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": false
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 2
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": false
+      },
+      {
+        "page": 4
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4
+      }
+    ],
+    "findings": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5
+      },
+      {
+        "page": 6
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 7
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 11,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "key_claims",
+        "index": 0
+      },
+      {
+        "field": "key_claims",
+        "index": 2
+      },
+      {
+        "field": "methods",
+        "index": 1
+      },
+      {
+        "field": "methods",
+        "index": 5
+      }
+    ],
+    "ratio": 0.733
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }
