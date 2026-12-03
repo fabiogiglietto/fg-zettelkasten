@@ -10,7 +10,7 @@ citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1145/3796545
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Inacio-da-Silva2026-zf.mp3
-pdf_available: false
+pdf_available: true
 discovery_date: 2026-02-16T20:52:21.543650Z
 ---
 
@@ -22,30 +22,42 @@ discovery_date: 2026-02-16T20:52:21.543650Z
 
 ## Summary
 
-This paper presents an independent auditing system built to monitor political advertising on Facebook/Meta during the 2018 Brazilian elections. Motivated by concerns about targeted-ad abuse of the kind observed in the 2016 U.S. presidential election, the authors adapted a browser plugin — installed by over 2,000 volunteers — to collect the ads appearing on real users' timelines and analyze them for signs of irregular electoral advertising. The central argument is that crowdsourced, volunteer-based auditing is a feasible and valuable method for bringing transparency to opaque ad-targeting systems, especially in contexts where platforms fail to provide adequate disclosure. The work extends post-2016 debates on platform accountability from the U.S. into the Brazilian electoral environment.
+This paper reports the design and real-world deployment of an independent auditing system, *Facebook Ad Monitor*, built to monitor political advertising on Facebook during Brazil's 2018 national elections and the 2020 local pre-election period. Motivated by the abuse of Meta's targeted advertising during the 2016 US election and by the insufficiency of Meta's voluntary self-declaration system, the authors argue that dishonest advertisers can evade scrutiny simply by not declaring ads as political (PDF p. 3). They operationalise a data-driven definition of "political" — ads similar to those self-declared in Meta's Ad Library — and demonstrate that machine learning classifiers can surface political ads missing from the Ad Library, as well as potentially illegal early electoral advertising in 2020, which Brazilian law forbids (PDF p. 22). The paper positions independent, volunteer-driven auditing as a feasible complement to weak platform self-regulation and under-enforced electoral law (PDF p. 5).
 
 ## Key Contributions
 
-- Design and deployment of an independent ad-auditing infrastructure tailored to the Brazilian electoral context.
-- Empirical evidence on political advertising practices on Meta during the 2018 Brazilian elections.
-- A methodological template for crowdsourced platform auditing that can be applied to other electoral settings.
+- Design and real-world deployment of an independent auditing system (Facebook Ad Monitor), a Chrome/Firefox browser extension forked from AdAnalyst's AdCollector and adapted for Portuguese (PDF p. 8).
+- A publicly released gold-standard labeled dataset of political and non-political Facebook ads, plus open-source code.
+- An in-depth comparative evaluation of nine machine learning approaches for political ad detection, with the CNN performing strongly (PDF p. 13).
+- Empirical evidence that many political ads escape Meta's Ad Library (PDF p. 15) and that potential early electoral advertising occurred in the 2020 pre-election period (PDF p. 22).
+- A demonstration that models trained on self-declared sponsored ads can detect undeclared political content in unsponsored page and group posts (PDF p. 19).
 
 ## Methods
 
-- Adaptation of a browser plugin to scrape advertisements appearing on volunteers' Facebook timelines.
-- Recruitment and deployment of the tool to more than 2,000 volunteer users across Brazil.
-- Collection of political ads served during the 2018 Brazilian election period.
-- Identification and classification of ads as potentially irregular under Brazilian electoral rules.
+The authors forked AdAnalyst's AdCollector into a Chrome/Firefox extension that scrapes ads tagged "Sponsored"/"Patrocinado" from volunteers' Facebook feeds, adding Portuguese support (PDF p. 8). Over 2,000 volunteers installed it, of whom 715 were active, yielding 239k unique ads from 40k advertisers between 14 March and 28 October 2018 (PDF p. 10). To train and test classifiers they built a gold-standard set of 20,000 ads — 10,000 self-declared political ads from Meta's Ad Library and 10,000 from AdCollector labeled by three independent annotators who reached near-perfect agreement (Cohen's κ 0.88–0.93) (PDF p. 13). Nine supervised classifiers (Naive Bayes, Random Forest, SVM, Gradient Boosting, Logistic Regression, RNN, LSTM, HAN, and a CNN) were evaluated with 10-fold cross-validation; the CNN used pre-trained 300-dimension Word2Vec C-BoW embeddings, dropout, convolutional filters of sizes 3/4/5 with ReLU, global max-pooling, and a sigmoid output (PDF p. 13). For the 2020 analysis, public posts from pages and groups were collected via the CrowdTangle API and filtered for election-related terms with regular expressions (PDF p. 11).
 
 ## Findings
 
-- The system successfully gathered a corpus of political ads from real Facebook users during the election.
-- A subset of the collected ads were flagged as potentially irregular under Brazilian electoral law.
-- Volunteer-based crowdsourcing proved viable as a transparency mechanism where platform-provided disclosure was inadequate.
+- The CNN achieved 97% accuracy and 97% AUC on the near-balanced dataset and an 89% true positive rate at a 1% false positive rate (PDF p. 4).
+- Applying the CNN at a 0.97 threshold to 38,110 electoral-period ads classified 1,133 (about 2.9%) as political, posted by 739 advertisers (PDF p. 15).
+- Only 34 of the 1,133 detected political ads had a matching version in the FbAdLibrary2018 dataset, showing most were absent from the Ad Library (PDF p. 17).
+- Some advertisers included the required Brazilian disclaimer and tax ID (CPF/CNPJ) in their ad text yet still did not declare the ad as political to Meta, thereby evading Ad Library scrutiny (PDF p. 15).
+- In 2020 the model classified 414,874 group posts and 924,589 page posts as political content (PDF p. 19).
+- The 2020 analysis surfaced substantial coordinated sharing, with far-right groups more numerous and highly engaged than far-left ones in Brazil (PDF p. 22).
+
+## Limitations
+
+- The volunteer dataset is biased toward young, male, and highly educated users relative to the general Facebook population (PDF p. 11).
+- Detailed geographic information (states/cities) about users could not be collected, limiting regional analysis (PDF p. 11).
+- Results refer exclusively to the Brazilian scenario, and models were tested only on Portuguese-language ads (PDF p. 25).
+- Only a small sample of ads actually running on the platform could be collected, so coverage is incomplete (PDF p. 25).
+- Meta's Ad Library is unstable, making it impossible to know exactly how many political ads were missed (PDF p. 10).
+- Widespread deployment could prompt campaigns to adopt adversarial strategies exploiting the false-negative rate (PDF p. 25).
+- Only regulatory bodies can officially classify content as early electoral propaganda; the authors identify only potentially irregular content (PDF p. 19).
 
 ## Connections
 
-This work sits within a growing body of research using independent, crowdsourced, or infrastructural approaches to audit opaque platform advertising and data-access limitations — see [[Bouchaud2026-lr]] and [[Bouchaud2026-np]] on independent measurement of platform ad systems, and [[Rieder2025-ju]] and [[Rieder2026-pp]] on the politics of platform data access. Its focus on Brazilian elections and coordinated/irregular political messaging connects it to Latin American election studies such as [[Ventura2025-sw]] and [[Ventura2026-yc]], as well as broader work on coordinated and problematic electoral behavior on Meta like [[Giglietto2020-6278a4aa]] and [[Kansaon2025-id]].
+This work sits within the strand of electoral-advertising and ad-transparency research that treats platform self-regulation as insufficient and builds independent auditing infrastructure; it resonates with volunteer- and tool-based ad-collection and platform-transparency efforts such as [[Votta2025-xz]] and with broader concerns over researcher data access in [[Rieder2025-ju]] and [[Freelon2018-ao]]. Its focus on coordinated inauthentic sharing across Brazilian groups and pages connects to coordinated-behavior detection work like [[Giglietto2020-9d8acdd7]] and to the Brazilian electoral-misinformation context studied in [[Kansaon2025-id]].
 
 ## Podcast
 

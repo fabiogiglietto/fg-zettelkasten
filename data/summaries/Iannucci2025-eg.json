@@ -1,37 +1,137 @@
 {
-  "abstract": "This paper proposes a framework for detecting coordinated inauthentic behavior on social media by combining a time-aware collaboration model with a multiplex network representation of user activities. The time-aware model extends Newman's node-normalized collaboration model by weighting co-actions with an exponential decay temporal kernel, while the multiplex layers separately capture different coordination modalities (hashtags, retweets, mentions, URLs). The authors validate the approach on synthetic simulations and benchmark it against state-of-the-art methods on 26 labeled datasets from Seckin et al. (2025), showing that the multiplex time-aware model achieves the best average rank on weighted precision and second-best across all metrics.",
+  "abstract": "The paper proposes a framework for detecting coordinated inauthentic behavior on social media that integrates temporal dynamics and multiple interaction modalities. It combines a multiplex network representation, in which each layer models latent collaboration for a distinct action type (hashtags, mentions, retweets, URLs), with a time-aware extension of Newman's node-normalized collaboration model that uses an exponential decay temporal kernel. The authors validate the approach on synthetic simulations and benchmark it against several state-of-the-art methods on 26 labeled information-operation datasets, finding that the time-aware multiplex model best isolates coordinating groups.",
   "key_claims": [
-    "Integrating temporal patterns and multiple modalities of coordination yields better detection and characterization of collaborative inauthentic behavior than single-modality or time-agnostic methods.",
-    "Both temporal proximity and frequency of co-actions are necessary indicators to distinguish deliberate coordination from coincidental synchronicity.",
-    "Preserving modalities in a multiplex representation, rather than aggregating them, makes detection more robust against dilution tactics where malicious actors mask coordination with irrelevant cross-modality activity.",
-    "Selecting the temporal decay parameter β_a per layer by maximizing modularity allows the model to adapt to different time scales of coordination without prior knowledge of the campaign's strategy.",
-    "The proposed framework is generalizable across platforms because it only requires time-stamped interactions across one or more modalities."
+    "Integrating temporal patterns with multiple coordination modalities improves detection and characterization of collaborative efforts over single-modality approaches.",
+    "Both the number of repetitions of common actions and their temporal differences are fundamental indicators distinguishing coordination from independent activity.",
+    "A multiplex time-aware model outperforms previously proposed methods in identifying coordinating groups.",
+    "Separating modalities into layers makes the model more resilient to dilution tactics where actors perform irrelevant actions to obscure real coordination.",
+    "The framework does not require prior knowledge of which modality or time scale coordination occurs at, making it suitable for early detection."
   ],
   "methods": [
-    "Extension of Newman's (2001) node-normalized collaboration model with an exponential decay temporal kernel weighting time differences between users' co-actions.",
-    "Construction of multiplex latent collaboration networks with separate layers per action type (hashtag, retweet, mention, URL).",
-    "Per-layer selection of the decay parameter β_a by scanning values (0–10, step 0.01) and choosing the value maximizing modularity of the Leiden partition.",
-    "Multiplex community detection using the Leiden algorithm optimizing multislice weighted modularity (Mucha et al. 2010).",
-    "Computational optimization via a tolerance cutoff Δt_max = -ln(ε)/β_a to keep complexity below quadratic in number of co-actions.",
-    "Synthetic simulations of three coordination patterns: synchronous bursts, alternating bursts with inactivity, and alternating subsets of active accounts.",
-    "Benchmarking against 12+ baselines including co-hashtag sequences (Pacheco et al. 2021), rapid retweets at 10/30/60s, co-retweet cardinality (Linhares et al. 2022), Ratcliff-Obershelp text similarity, synchronized action frameworks (Magelinski et al. 2022; Ng & Carley 2022), AMDN-HAGE and AMDN-HAGE+KMEANS (Sharma et al. 2021), and BLOC (Nwala et al. 2023).",
-    "Evaluation on 26 labeled information operations datasets from Seckin et al. (2025) using F1*, precision*, recall*, homogeneity, NMI, and a custom weighted precision metric WP = Σn_k p_k² / Σn_k p_k."
+    "The authors extend Newman's node-normalized collaboration model with an exponential decay temporal kernel weighting co-actions by their time differences.",
+    "Coordination is represented as a multiplex network where each action type (hashtag, mention, retweet, URL) forms a separate layer, each with its own decay parameter.",
+    "The temporal decay parameter beta_a for each layer is selected by maximizing the modularity of the resulting layer-specific graph.",
+    "Clusters of coordinating accounts are extracted using the Leiden algorithm optimizing multislice weighted modularity.",
+    "Evaluation uses synthetic simulations of distinct temporal coordination patterns and benchmarking against competing methods on 26 labeled datasets.",
+    "Performance is measured with F1*, precision, recall, homogeneity, NMI, and a custom weighted precision metric that discounts singleton clusters."
   ],
   "findings": [
-    "On synthetic simulations the time-aware multiplex model achieved perfect scores (F1*, homogeneity, weighted precision = 1.00) across all three coordination patterns, outperforming a random labeler baseline.",
-    "The time-aware multiplex model with 4 layers achieved the best average rank (3.12) on weighted precision across 26 datasets and the second-best average rank (5.10) across all six metrics.",
-    "Individual time-aware monoplex layers (retweet, mention, hashtag) outperformed most single-modality baselines, including methods using fixed time windows for rapid retweets.",
-    "Methods relying on a single modality showed high variance: e.g., co-retweet methods failed on Iran campaigns dominated by text/hashtag coordination, while the multiplex approach remained robust.",
-    "Although methods like Magelinski et al. (2022) and Ng & Carley (2022) sometimes achieved high precision and homogeneity, they often did so by producing trivial (singleton) clusters; the proposed weighted precision metric penalizes this and confirms the multiplex model's practical superiority.",
-    "Multiplex clustering sometimes fragments communities visible in a single layer, producing high precision but reduced recall on the best cluster, indicating a trade-off between integration and within-layer cohesion."
+    "On synthetic data the time-aware model achieved perfect scores across F1*, homogeneity, and weighted precision, except for monoplex Simulation 3 where alternating users split into two clusters.",
+    "Single-modality methods show high variability and fail when the relevant coordination modality is inactive, such as co-retweet methods failing on Iran campaigns.",
+    "The multiplex model achieves high precision and homogeneity while also excelling on weighted precision, which discards trivial clusters.",
+    "The time-aware multiplex model with four layers ranks best under weighted precision and second-best overall across all metrics on the 26 datasets.",
+    "The method achieves NMI scores comparable to the best monoplex approaches without requiring prior knowledge of which modality carries the coordination signal."
   ],
   "contributions": [
-    "A time-aware extension of Newman's node-normalized collaboration model that incorporates exponential temporal decay over the time differences between co-actions.",
-    "A multiplex framework that separates and integrates evidence of coordination across modalities without requiring prior knowledge of which modality is exploited or what time scale of coordination is used.",
-    "A modularity-based, data-driven procedure for choosing the temporal decay parameter β_a per layer.",
-    "A new evaluation metric (weighted precision WP) that penalizes singleton/trivial clusters and rewards correct identification of coordinated groups as cohesive entities.",
-    "A reproducible benchmark of 12+ coordination detection methods across 26 labeled datasets, with open-source implementations released at github.com/letiziaia/time-aware-collaboration."
+    "A time-aware collaboration model that extends Newman's node-normalized model with an exponential decay temporal kernel to weight the significance of co-action timing.",
+    "A multiplex network representation that preserves distinct coordination modalities as separate layers, each with its own temporal decay parameter.",
+    "A custom weighted precision metric and evaluation framework designed to reward identifying coordinated groups as cohesive clusters rather than fragments.",
+    "Extensive benchmarking of the proposed approach against numerous state-of-the-art coordination detection methods on 26 labeled information operation datasets, with public code."
   ],
-  "framing": "The paper situates itself within the literature on coordinated inauthentic behavior detection and latent coordination networks (LCNs), building on Starbird et al.'s view of information operations as collaborative work. It explicitly contrasts with single-modality methods, fixed time-window approaches, and aggregated multimodal methods, advocating instead for multiplex temporal representations grounded in network science (multilayer networks, modularity-based community detection) and Newman's collaboration network tradition.",
-  "pdf_source": "drive"
+  "limitations": [
+    "The extracted clusters carry no characterization of content, so human analysts are still needed to distinguish malicious coordination from benign or grassroots coordination.",
+    "Reliance on modularity-based community detection brings known shortcomings, including resolution parameter choices and risk of spurious communities in sparse networks.",
+    "Modularity-based methods always partition all nodes, so even genuine accounts with low or chance coordination are assigned to some community.",
+    "The model depends on an optimal choice of the beta_a temporal decay parameter, which currently relies on modularity maximization rather than being learned from data.",
+    "Dataset availability is a constraint, as datasets often focus on one modality or over-represent one platform, biasing evaluation toward observable signals."
+  ],
+  "framing": "The paper situates itself within the computational social science literature on coordinated inauthentic behavior and information operations, building on latent coordination networks and multimodal/multiplex detection approaches. It draws conceptually on Newman's scientific collaboration networks and multilayer network theory, framing information operations as collaborative work best detected through group-level temporal and multimodal consistency.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": false
+      },
+      {
+        "page": 2,
+        "verified": false
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 4,
+        "verified": false
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": false
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 12,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "key_claims",
+        "index": 0
+      },
+      {
+        "field": "key_claims",
+        "index": 1
+      },
+      {
+        "field": "methods",
+        "index": 0
+      },
+      {
+        "field": "findings",
+        "index": 3
+      }
+    ],
+    "ratio": 0.75
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

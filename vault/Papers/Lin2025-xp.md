@@ -6,7 +6,7 @@ year: 2025
 doi: 10.1038/s41586-025-09771-9
 bibtex_key: Lin2025-xp
 topics: [electoral-social-media-analysis, generative-ai-in-disinformation]
-citation_count: 22
+citation_count: 48
 open_access: false
 source_url: https://doi.org/10.1038/s41586-025-09771-9
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Lin2025-xp.mp3
@@ -22,40 +22,44 @@ discovery_date: 2025-12-15T00:00:00Z
 
 ## Summary
 
-This paper reports four preregistered randomized survey experiments testing whether brief conversations with large language models can shift real voter attitudes across high-salience electoral contexts: the 2024 US presidential election, the 2025 Canadian federal election, the 2025 Polish presidential election, and a 2024 Massachusetts ballot measure on legalizing psychedelics. Across all four settings, short (3–5 round) human–AI dialogues produced meaningful, sometimes large, shifts in candidate preference, voting intention, and ballot-measure support — with effect sizes substantially exceeding those typically reported for traditional political advertising. Crucially, the authors trace this persuasion primarily to the central route (relevant facts and evidence) rather than sophisticated psychological manipulation or personalization, while documenting a systematic asymmetry: AI advocating for right-leaning candidates consistently made more inaccurate claims than AI advocating for left-leaning candidates. The work positions itself between alarmist and dismissive framings of generative AI's electoral threat, offering direct causal evidence.
+This paper reports a set of pre-registered experiments testing whether real-time dialogues with frontier large language models can shift voter attitudes and voting intentions. Across the 2024 US presidential election, the 2025 Canadian federal election, the 2025 Polish presidential election, and a 2024 Massachusetts ballot measure legalizing psychedelics, participants were randomized to converse with an AI chatbot advocating for one of the top two candidates (or a ballot position). The authors find significant persuasion effects on candidate preference, voting likelihood and vote choice—effects larger than those typically observed from traditional political video advertisements (PDF p. 1). Mechanistically, the AI persuaded mainly by politely presenting relevant facts and evidence rather than by deploying sophisticated psychological manipulation, a result the authors argue is inconsistent with theories of politically motivated reasoning. They also document a political asymmetry: AI models advocating for right-leaning candidates made more inaccurate claims than those advocating for left-leaning candidates (PDF p. 1).
 
 ## Key Contributions
 
-- First large-scale, cross-national experimental evidence that human–AI dialogues substantively shift attitudes in high-salience national elections, not just low-stakes issues.
-- Experimentally isolates the causal role of facts/evidence versus personalization by directly manipulating the AI's persuasion strategy.
-- Documents a systematic partisan asymmetry in the factual accuracy of frontier-LLM political arguments (right-leaning less accurate), relevant to AI safety and moderation.
-- Benchmarks AI dialogue persuasion against canonical advertising and canvassing effect sizes.
-- Demonstrates persistence: ~one-third of the immediate effect survives more than a month.
-- Releases a validated LLM-based fact-checking and strategy-coding pipeline (Vegapunk multi-agent system).
+- Pre-registered experimental evidence that human–AI dialogues can shift voter attitudes and voting intentions across three countries and distinct electoral systems (PDF p. 6).
+- Demonstrates that AI persuasion operates primarily through facts and evidence (a "central route"), challenging theories of politically motivated reasoning (PDF p. 6).
+- Documents a cross-national asymmetry in which pro-right-leaning AI generates more inaccurate claims, mirroring broader information-environment patterns (PDF p. 6).
+- Uses experimental manipulations (no-facts, non-personalized, non-specific) to isolate mechanisms, showing facts/evidence matter but personalization does not appear necessary (PDF p. 4).
+- Benchmarks AI persuasion effect sizes against prior large-scale studies of traditional advertisements and static persuasive text (PDF p. 6).
 
 ## Methods
 
-- Four preregistered randomized experiments: US presidential (n=2,306; ~41-day follow-up n=1,936), Massachusetts psychedelics measure (n=501), Canadian federal (n=1,530), Polish presidential (n=2,118).
-- Participants completed pre-treatment outcome measures, engaged in a 3–5 round chat with an AI prompted to advocate for an assigned candidate/position, then repeated the measures.
-- Factorial randomization across persuasion direction, conversation focus (policy vs. personality in the US), and strategy conditions (baseline, no-facts, non-personalized, non-specific) in Canada/Poland.
-- Multiple persuader LLMs (GPT-4o, GPT-4.1, DeepSeek-V3-0324, Llama-4-Maverick).
-- Analysis via robust-SE linear regression, Storey–Tibshirani FDR correction, Bayes factors; post hoc LLM coding of 27 persuasion strategies with lasso feature selection; fact-checking of 8,134 statements using Perplexity, validated against professional and lay raters.
+In the US experiment, 2,306 citizens recruited from Prolific and CloudResearch Connect had a three-round conversation with an AI advocating for Harris or Trump, with pre- and post-treatment measures of candidate preference and voting likelihood, in a 2 (policy vs. personal characteristic focus) × 2 (pro-Harris vs. pro-Trump) design; effects were estimated via linear regression controlling for pre-treatment attitude, with Storey–Tibshirani false-discovery-rate adjustment (PDF p. 1, PDF p. 9). A follow-up survey re-contacted participants after a mean of 41 days to assess persistence (PDF p. 2). A Massachusetts experiment recruited 501 residents, whose assignment (pro, anti, or a cats-vs-dogs control) depended on initial support for the psychedelics measure (PDF p. 3). The Canadian and Polish experiments manipulated AI strategy (baseline, no-facts, plus non-personalized and non-specific in Poland) and varied the underlying model (GPT-4.1, DeepSeek-V3-0324, Llama-4-Maverick) (PDF p. 4). Strategy use was quantified by having two LLMs independently rate 27 strategies on a three-level scale, with lasso regression selecting predictors of attitude change (PDF p. 4). Claim accuracy was assessed by fact-checking all 8,134 AI statements with Perplexity AI, validated against professional fact-checkers and politically balanced laypeople (PDF p. 5).
 
 ## Findings
 
-- US election: significant shifts in candidate preference (main effect b=2.88 on 0–100), larger for policy than personality and larger for out-party participants (pro-Harris AI moved Trump supporters 3.90 points on policy).
-- ~34% of the immediate preference change persisted at ~41-day follow-up.
-- Massachusetts measure: pro-psychedelics AI raised support among strong opponents ~14.85 points; among non-extreme participants the between-condition gap reached ~22.7 points.
-- Canadian and Polish baseline effects (~10 and ~9.9 points) were about three times larger than the US effect.
-- Removing facts/evidence cut persuasion by more than half in Canada and ~78% in Poland; removing personalization or specific strategy instructions had no significant effect in Poland.
-- AI relied most on politeness, evidence/facts, optimism/value alignment, cognitive elaboration, and empathic listening; manipulative tactics were rare.
-- Lasso identified personalization and evidence/facts as strongest positive predictors; pre-emptive counter-arguments negatively associated; claim accuracy was not predictive of persuasiveness.
-- Median statement accuracy was 90/100, but pro-right-leaning AIs were significantly less accurate across all three countries and 12 tested models.
-- No significant persuasiveness differences across the LLMs tested.
+- A significant main effect of persuasion condition on candidate preference in the US, with policy-focused conversations more effective than personality-focused ones (PDF p. 2).
+- Both treatments were more effective on out-party participants than in-party participants, indicating genuine persuasion of initial opponents (PDF p. 3).
+- Slightly more than a third of the immediate change in candidate preference persisted at follow-up more than a month later (PDF p. 3).
+- In Massachusetts, the pro-psychedelics AI significantly increased support among strong opponents and the anti-psychedelics AI significantly decreased support among strong supporters (PDF p. 3).
+- Canadian and Polish baseline persuasion effects were almost three times larger than the US effect; removing facts cut the effect by more than half (by 78% in Poland) (PDF p. 4).
+- Non-personalized and non-specific conditions in Poland did not differ significantly from baseline, with Bayes factors strongly favouring the null (PDF p. 4).
+- The AI relied heavily on evidence/facts and politeness, and rarely used manipulative strategies such as storytelling, stimulating anger, or social influence (PDF p. 4).
+- Claim accuracy was not retained as a predictor of persuasiveness, indicating no measured gains from misleading claims (PDF p. 4).
+- The pro-Trump AI made substantially more inaccurate statements than the pro-Harris AI, replicated across 12 models and across the Canadian and Polish experiments (PDF p. 5).
+- No significant difference in persuasiveness across the different AI models used (PDF p. 5).
+
+## Limitations
+
+- Getting voters—especially opposition supporters, who responded most—to voluntarily engage with an AI chatbot is a major obstacle to real-world deployment (PDF p. 8).
+- In the US presidential context, effect magnitudes were not much larger than traditional advertisements, and opt-in survey panelists may show larger effects than the general public (PDF p. 8).
+- Debriefing participants before the election meant only self-report measures could be examined, not actual voting behaviour (PDF p. 7).
+- It remains unclear whether dishonest persuasion is more effective, as no association between accuracy and persuasiveness was found; future work should manipulate accuracy directly (PDF p. 7).
+- Many analyses—including persuasion strategy, heterogeneity, and accuracy comparisons—were post hoc rather than pre-registered (PDF p. 3).
 
 ## Connections
 
-This paper extends the emerging line of work on AI dialogue-based belief change into electoral persuasion, closely relating to experimental studies of LLM persuasion and durable attitude change such as [[Hackenburg2025-dj]]. Its documentation of partisan asymmetry in LLM factual accuracy connects to broader concerns about generative AI in disinformation and elections raised across this topic cluster, though most neighbouring papers address platform-level or observational dynamics rather than the controlled experimental persuasion mechanisms studied here.
+This paper sits at the intersection of generative-AI persuasion research and the political-misinformation literature. It directly extends the "levers of political persuasion with conversational AI" line of work and the conspiracy-debunking dialogue studies; among papers here, it connects most closely to [[Hackenburg2025-dj]], [[Hackenburg2026-ud]] and [[Costello2024-bg]] on AI-driven attitude change, and its documented left–right asymmetry in inaccurate claims resonates with platform-level findings on asymmetric exposure and misinformation such as [[Gonzalez-Bailon2024-rq]]. Broader AI-in-disinformation concerns connect it to work like [[DeVerna2025-dl]] and [[Goldberg2026-eb]].
 
 ## Podcast
 

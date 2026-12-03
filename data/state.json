@@ -295,7 +295,7 @@
       "pdf_source": "drive",
       "content_hash": "50bd19c80dd0571963223be4175f1c3407120cc94dc5f3bfcbd0e93d8e5152f6",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:45:44.684687+00:00",
+      "last_processed": "2026-12-03T12:00:01.484112+00:00",
       "assign_fp": "b4f864bbd84974ab5a296322de68dbebc1a492cae40f16985b0930feb946eedb"
     },
     "bibtex:Bravo2026-ue": {
@@ -451,7 +451,7 @@
       "pdf_source": "drive",
       "content_hash": "d49f41cadd7d17fb1ec7e418ff705d454d086502006f302ccf069019eb5ec91f",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:45:44.684754+00:00",
+      "last_processed": "2026-12-03T11:54:16.530666+00:00",
       "assign_fp": "8f850a249d60fe7f2db26131c9501b4e57faf1b6c828b66c0ea696329a6e9e11"
     },
     "bibtex:Kulichkina2026-zk": {
@@ -716,10 +716,10 @@
         "electoral-social-media-analysis",
         "platform-governance-and-data-access"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "7992753add0a143c67f6600394e850cbec1bfb3ccd83da2cf941e36c76afc5aa",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:59:27.173499+00:00",
+      "last_processed": "2026-12-03T11:50:24.018866+00:00",
       "assign_fp": "0b4e3b7a12fba589729317ff870fc4cc366cd24940d7bf38ad1b4769964bebd4"
     },
     "bibtex:Heiss2026-qv": {
@@ -995,7 +995,7 @@
       "pdf_source": "drive",
       "content_hash": "85d1db9d6883324b0ee29d445c0fb4e7841e54dfff4b4b1d823c987a73b6fa43",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:59:27.173643+00:00",
+      "last_processed": "2026-12-03T11:51:20.777214+00:00",
       "assign_fp": "a10f95d47029a8a7b00f8a32289bcc65334c7729f78c5b85e04f4d8f4bb775ce"
     },
     "bibtex:Dubey2026-bl": {
@@ -1150,7 +1150,7 @@
       "pdf_source": "drive",
       "content_hash": "3c20b0f9be870245eda46adf66930f373fd6338af42785cd9fd6e774ad986ac5",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:59:27.173712+00:00",
+      "last_processed": "2026-12-03T11:49:29.124909+00:00",
       "assign_fp": "bb2b9b58a0182578725b23299e9a672f16bc526b3f77f8231e967b1857d130ce"
     },
     "bibtex:Gardam2025-er": {
@@ -1174,7 +1174,7 @@
       "pdf_source": "drive",
       "content_hash": "b626893270f5500b719f80ac1a2b21e7adfe23dc27448afe69b5ff5fc3b31011",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:59:27.173701+00:00",
+      "last_processed": "2026-12-03T11:55:19.574197+00:00",
       "assign_fp": "0a30b7c5ecb8d05c0223367e32a104bd63c8211b2928edf776890e036766fcc8"
     },
     "bibtex:Matias2025-px": {
@@ -1186,7 +1186,7 @@
       "pdf_source": "drive",
       "content_hash": "584626daa98674fa95d3c9ae65dc80640a36a3f15505e18195e003dddead144a",
       "podcast_linked": false,
-      "last_processed": "2026-07-08T14:59:27.173691+00:00",
+      "last_processed": "2026-12-03T12:00:56.434356+00:00",
       "assign_fp": "3324d4ed3b647bd8c84cbe057ace3207b21c607b4fc438c7d76edc0fea53be76"
     },
     "bibtex:Knupfer2025-vt": {
@@ -1198,7 +1198,7 @@
       "pdf_source": "drive",
       "content_hash": "4c9a270a65cff7fe5d5f52305de44dcaf914b573a3cd4fda0bece90be354a9c2",
       "podcast_linked": true,
-      "last_processed": "2026-07-10T14:17:32.323985+00:00",
+      "last_processed": "2026-12-03T11:53:07.402153+00:00",
       "assign_fp": "1e367bb5cb589da7fa0115b5b4854983198cf38d9c3f054b773706c0522484cc"
     },
     "bibtex:Kalsnes2025-zb": {
@@ -1450,7 +1450,7 @@
       "pdf_source": "drive",
       "content_hash": "4d339c4a581735397c0a3ae01e5a69fe711d849f0db30670a102a42dba424eb8",
       "podcast_linked": false,
-      "last_processed": "2026-07-10T14:17:32.324066+00:00",
+      "last_processed": "2026-12-03T11:59:03.648080+00:00",
       "assign_fp": "b86e2ea771bfd69302057428e35bce5e6efc7605c5d800c16fe02386af649d44"
     },
     "bibtex:Zhao2025-ny": {
@@ -2051,7 +2051,7 @@
       "pdf_source": "drive",
       "content_hash": "ecfae0842af0d96b2630f917297a94e1578c85ed0f8edc5ddac91eaa01e0b2d7",
       "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.268820+00:00",
+      "last_processed": "2026-12-03T11:56:19.493792+00:00",
       "assign_fp": "4559203519717e876f9423ba21f6dcd6d99e4f462b3962bd38b37d5681d2182b"
     },
     "bibtex:Unknown2025-qj": {
@@ -3012,11 +3012,11 @@
       ],
       "doi": "10.1177/02673231261458935",
       "title": "Fake news as a rhetorical weapon: Strategic delegitimization and selective amplification in Italian newspapers",
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "baca247fbf7265d60a60216456f28ff632a1eddbac013688f4963a7951e72f9e",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-07-08T19:21:47.125903+00:00",
+      "last_processed": "2026-12-03T12:01:52.935316+00:00",
       "assign_fp": "cfb008c98689cab5e03b7a6eadf6c94990d9f4250a05738a74c19a84d003895f"
     },
     "bibtex:Makeev2026-ma": {
@@ -3027,11 +3027,11 @@
       ],
       "doi": "",
       "title": "Selling war at home and abroad: The dual objective of state media propaganda in the Russo-Ukrainian war",
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "ecbef8250e1cf9fd9b207382ee093640a31aedaa06a5941fba11a50c62edba3f",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-07-08T07:42:45.087761+00:00",
+      "last_processed": "2026-12-03T11:58:08.525113+00:00",
       "assign_fp": "7c87bd22e5eda890af6ec7f1d5e9c06ba324c43843a7b64b9ced5138ea725e4f"
     },
     "bibtex:Beacken2026-zb": {
@@ -3641,11 +3641,11 @@
       "assign_fp": "3e66baeb8b0b8bc21f271350010f1fb1a5841c7daeaa00176e2249f99a3ee9f2",
       "doi": "10.1177/14614448261470889",
       "title": "Cross-platformization: How U.S. right-leaning media curate their posts on Twitter and Truth Social",
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "4a32567c03516e1c4ae3b239dd688422e433d0e727d33866ce2141e48b762b6a",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-10-12T16:48:17.319572+00:00"
+      "last_processed": "2026-12-03T11:57:15.119386+00:00"
     },
     "bibtex:Gaber2022-bk": {
       "note_path": "Papers/Gaber2022-bk.md",
@@ -4779,11 +4779,11 @@
       "assign_fp": "b1771f89dd58aea80a3e965f4221a18e275b54d18c533f00968963c2b1e3c28e",
       "doi": "",
       "title": "AI article reviews dominate human peer reviews at their best: Evidence and policy choices",
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "656f4987597c2b614f5492f588307c274b4e1fd04cf3d44c9ac5ef3f8a6e8383",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-11-24T16:57:32.122058+00:00",
+      "last_processed": "2026-12-03T11:52:07.268600+00:00",
       "social": {
         "mastodon": {
           "url": "https://aoir.social/@fabiogiglietto/117491461431338415",

@@ -6,7 +6,7 @@ year: 2026
 doi: 10.1080/10584609.2025.2604708
 bibtex_key: Knupfer2025-vt
 topics: [political-polarization-and-partisanship, electoral-social-media-analysis]
-citation_count: 4
+citation_count: 8
 open_access: false
 source_url: https://doi.org/10.1080/10584609.2025.2604708
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Knupfer2025-vt.mp3
@@ -22,33 +22,43 @@ discovery_date: 2025-12-15T00:00:00Z
 
 ## Summary
 
-This article develops the concept of a **"logic of connective faction"** to explain how ideologically extreme subgroups within a political party build connective ties to hyper-partisan media ecosystems, strengthening their factional position and driving intra-party radicalization. Extending Bennett and Segerberg's connective action theory from social movements to formal party organizations, the authors use the sudden emergence of "Critical Race Theory" (CRT) as a right-wing talking point in 2020–2021 as a case study. Drawing on nearly 2 million news articles, congressional newsletters, and tweets, they compare Republicans who adopted the CRT issue with those who did not, finding that "CRT Republicans" are more ideologically extreme, more deeply embedded in right-wing digital networks, and rewarded with greater engagement and partisan media attention. The paper argues that these networks function as quasi-organizational "digital surrogates" that co-produce factional agendas alongside party elites.
+This paper introduces the **"logic of connective faction"** as a theoretical framework to explain how digital connectivity intersects with intra-party factionalism to radicalize politics. Building on Bennett and Segerberg's connective action theory and the concept of "digital surrogates," the authors argue that digitally networked ideological subgroups within political parties forge connective ties to external hyperpartisan media networks by promoting distinct issues, amplifying their influence both within and beyond their parties (PDF p. 8). They demonstrate the framework empirically through a US case study of how "Critical Race Theory" ("CRT") abruptly became a far-right talking point, treating it less as a coherent policy position than as a "network ping" — a discursive trigger that renders latent factional structures and digital alignments visible (PDF p. 9). The study bridges two literatures usually examined separately: media fragmentation and the reemergence of Republican intra-party factions.
 
 ## Key Contributions
 
-- Introduces the **"logic of connective faction"** framework, extending connective action theory to intra-party factional dynamics.
-- Develops the concept of **"network pings"** — discursive triggers (like CRT) that activate latent factional ties between elites and digital surrogates.
-- Provides an original large-scale, multi-platform dataset (n ≈ 1.94M) combining mainstream and right-wing news, congressional newsletters, and tweets.
-- Demonstrates empirically how digital connectivity, ideological extremity, and issue adoption co-occur and reinforce one another within a single party.
-- Bridges literatures on factionalism, hybrid media systems, radicalization, and democratic backsliding, offering a tool transferable beyond the US case.
+- Introduces the **"logic of connective faction"** framework, theorizing how digital connectivity interacts with intra-party factionalism and ideological radicalization (PDF p. 8).
+- Integrates the literatures on media fragmentation/hybrid media systems and intra-party factionalism, which are typically studied separately (PDF p. 4).
+- Extends Bennett and Segerberg's connective action theory and Bennett and Livingston's "digital surrogates" concept from citizens and social movements to formal political organizations and factions (PDF p. 8).
+- Provides an original large-scale, multi-platform, multi-source dataset (n = 1,941,742) tracing the diffusion of "CRT" across news sources and Republican elites (PDF p. 2).
+- Offers a conceptual tool and comparative research agenda intended to travel beyond the US to other media and party systems (PDF p. 25).
 
 ## Methods
 
-The study combines theoretical framework development with a mixed empirical dataset spanning January 2019 to January 2022. News articles from mainstream (NYT, CBS, CNN) and right-wing outlets (Fox News, Breitbart, Daily Caller) were collected via NewsWhip; congressional newsletters came from the DC Inbox dataset; and tweets from members of the 116th and 117th Congress were drawn via Twitter's Academic API. CRT mentions were identified with a dictionary approach and manual validation. The authors compared "CRT Republicans" against "Non-CRT Republicans" using ideological proxies (DW-NOMINATE, CFscores, the anti-McCarthy speaker vote, House Freedom/Liberty Caucus membership) and connectivity measures (references to right-wing outlets, hyperlink-based ideological scaling, Media Bias Fact Check left-right ratios, links to questionable sources, and alt-tech platform links). Statistical analysis used negative binomial regression with member fixed effects and two-tailed t-tests.
+The authors assembled an original dataset of 1,941,742 items spanning right-wing and mainstream news articles, congressional newsletters, and social media posts (PDF p. 2). Media content was gathered via a NewsWhip subscription covering mainstream outlets (New York Times, CBS, CNN) and right-wing news sites (Fox News, Daily Caller, Breitbart) from January 2019 to January 2022 (PDF p. 12). Elite communication came from the DC Inbox dataset of congressional newsletters and all tweets from members of the 116th and 117th Congress, collected via Twitter's Academic API (PDF p. 12). Members' ideology was measured with four proxies: NOMINATE scores, Campaign Finance Scores (CFscore), an Anti-McCarthy vote indicator, and membership of the House Freedom Caucus or Liberty Caucus (PDF p. 15). Platform-engagement effects were estimated with negative binomial regression using member fixed effects to compare CRT versus non-CRT content (PDF p. 20).
 
 ## Findings
 
-- CRT entered right-wing news sites (notably Breitbart) **before** mainstream and elite sources, spiking in spring/summer 2021 and around the November 2021 Youngkin campaign.
-- Over 100 Republican members of Congress adopted CRT in newsletters; only three Democrats ever used the term.
-- CRT Republicans scored significantly higher on all four ideological extremity measures.
-- CRT Republicans showed significantly higher engagement with right-wing media across all four connectivity indicators and disproportionately linked from official websites to alt-tech platforms (Rumble, Truth Social, Gettr).
-- Tweets mentioning CRT received significantly more retweets, replies, likes, and quotes than the same member's other tweets.
-- Articles about CRT gained more Facebook engagement when published by right-wing sites but **less** when published by mainstream outlets.
-- Right-wing sites mentioned CRT Republicans more often, while mainstream outlets showed the opposite — an attention asymmetry that rewards factional behavior.
+- "CRT" diffused sequentially: right-wing news sites and Republican elites engaged with the term before mainstream media, whose coverage lagged and appeared partly reactive (PDF p. 14).
+- More than 100 Republicans in Congress referenced "CRT" in newsletters, with a sudden 2021 uptick that happened quickly and "almost in unison," while only three Democrats ever used the term (PDF p. 15).
+- Across all four ideology measures, CRT Republicans were substantively and statistically significantly more ideologically extreme than non-CRT Republicans (PDF p. 16).
+- CRT Republicans were significantly more connected to right-wing and alternative media across four connectivity measures, including more Twitter followers and more links to far-right and "questionable" sites (PDF p. 17).
+- Links to "alt-tech" platforms (Rumble, Truth Social, Gettr) disproportionately came from CRT Republicans, while mainstream-platform usage was similar across groups (PDF p. 19).
+- Tweets featuring CRT received significantly more engagement across retweets, replies, likes, and quotes; right-wing articles featuring CRT got more Facebook engagement while mainstream articles got less (PDF p. 20).
+- Right-wing news sites were more likely to mention CRT Republicans than non-CRT copartisans, whereas mainstream articles mentioned non-CRT Republicans far more often (PDF p. 21).
+
+## Limitations
+
+- The study cannot establish causality: whether connectivity produces radical positions or radical positions drive connectivity remains an open "chicken-and-egg" question (PDF p. 25).
+- It is unclear what adopting "CRT" ultimately provides faction members in terms of political gain (PDF p. 25).
+- The work rests on a single case study, which may be distinct or non-generalizable (PDF p. 25).
+- The analysis focuses solely on elected officials and hyperpartisan media, omitting activists, grassroots networks, and "outrage entrepreneurs" (PDF p. 25).
+- The authors deliberately exclude the "Trump factor" in setting faction agendas (PDF p. 26).
+- The US focus may limit applicability to other media and political systems (PDF p. 26).
+- Analyzing members' official homepages likely undercounts alt-platform usage (PDF p. 19).
 
 ## Connections
 
-This paper's account of hyper-partisan right-wing media ecosystems and elite radicalization connects closely to work on partisan news audiences and echo chambers such as [[Bakshy2015-rn]] and [[Gonzalez-Bailon2024-rq]], and to studies of the broader right-wing information ecology and questionable-source diffusion like [[Marwick2025-ov]] and [[Marwick2025-vx]]. Its focus on issue diffusion and diverging engagement dynamics across platforms resonates with computational studies of political discourse and virality such as [[Tornberg2025-ir]] and [[Brady2026-ln]]. The emphasis on democratic backsliding and alt-tech platform migration also links to work on fringe and alternative platform ecosystems.
+This paper's extension of connective action to elite radicalization and hyperpartisan media ecosystems connects most directly to work on far-right and illiberal networked communication such as [[Starbird2025-jj]] on elite-driven disinformation campaigns, and to cross-national studies of right-wing and populist digital mobilization like [[Tornberg2025-ir]]. Its concern with how issues diffuse between partisan media and political elites also resonates with research on amplification and affective polarization in these registers, including [[Arceneaux2026-xk]] and [[Brady2026-ln]].
 
 ## Podcast
 

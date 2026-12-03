@@ -1,25 +1,151 @@
 {
-  "abstract": "This study investigates how seven right-leaning media organizations use cross-platformization strategies to reach audiences on both Twitter and Truth Social during the 2022 U.S. midterm election. Analyzing content volume and story packaging, the authors combine computational and qualitative methods to examine how outlets curate their posts differently across the two platforms. The findings indicate that outlets shared only a small share of their total stories across both platforms, suggesting platform-specific curation practices.",
+  "abstract": "This study examines how seven U.S. right-leaning media outlets distributed and framed their news content across two microblogging platforms with comparable affordances but contrasting audiences: mainstream Twitter and alt-tech Truth Social, during the 2022 U.S. midterm election. Using computational methods (URL matching and Sentence-BERT semantic similarity) and qualitative framing analysis, the authors introduce and apply the concept of 'cross-platformization' to analyze content volume and story packaging. They find that outlets promoted only a minority of their stories on social media, tended to share content on only one platform, and tailored their framing to the ideological orientation of each platform's users.",
   "key_claims": [
-    "Right-leaning media organizations employ distinct cross-platformization strategies when distributing content across Twitter and Truth Social.",
-    "Only a small portion of an outlet's total stories are posted across both platforms, indicating selective and platform-tailored curation.",
-    "Story packaging and content volume differ by platform, reflecting strategic adaptation to each platform's audience or environment."
+    "Right-leaning media outlets employ cross-platformization strategies, adapting content to a multi-platform world in which platforms are distinguished by affordances, audiences, and ideological skews.",
+    "Content volume and story packaging are two key, distinct forms of cross-platformization worth measuring separately.",
+    "Outlets shared only a small fraction of their stories on social media and were selective about which platform they used, rarely posting the same content on both.",
+    "When shared on both platforms, outlets tailored framing to align with the ideological positioning of each platform's users.",
+    "Because the two platforms had comparable affordances during the study window, observed editorial differences reflect audience ideology and outlet positioning rather than affordance differences."
   ],
   "methods": [
-    "Collection of social media posts and content from seven right-leaning media organizations on Twitter and Truth Social.",
-    "Focus on the 2022 U.S. midterm election period as the case study.",
-    "A mixed-methods design combining computational analysis with qualitative analysis.",
-    "Analysis focused on two dimensions: content volume and story packaging."
+    "The study was conducted in computational parts (data collection, filtering, pairing, comparison) plus a qualitative analysis.",
+    "News story URLs were collected from Media Cloud, and social media posts were collected from Twitter and Truth Social APIs for Aug 1 to Nov 30, 2022.",
+    "From an initial 35 right-leaning outlets, the sample was narrowed to seven representing legacy, digital-first, and alt-right segments after exclusions.",
+    "Collection yielded 94,941 Truth Social posts and 165,617 Twitter posts, with roughly 97% of each containing URLs.",
+    "Semantic similarity between paired posts sharing the same URL was computed using Sentence-BERT embeddings and cosine similarity, with TF-IDF as a robustness check.",
+    "Paired posts were classified into identical, near-identical, similar, and dissimilar categories based on cosine similarity thresholds.",
+    "A qualitative framing analysis was performed by two coders on the top 20 most-engaged paired posts per outlet, using axial coding to group frames."
   ],
   "findings": [
-    "Outlets posted only a small share of their total stories across both Twitter and Truth Social.",
-    "Content curation and packaging varied between the two platforms (further findings not fully available from the abstract)."
+    "For all seven outlets, fewer than half of their Media Cloud URLs were shared on Twitter or Truth Social.",
+    "Outlets fell into groups by platform emphasis: most shared more on Twitter, Washington Examiner and Fox News shared more on Truth Social, and The Federalist shared similarly on both.",
+    "The Federalist and Breitbart most often posted semantically similar messages across platforms, while Fox News was least likely to share the same message.",
+    "Twitter posts generally used more incendiary and sensational framing, while Truth Social posts included more contextual cues and humanization of conservatives.",
+    "Fox News mirrored its website headlines in only about 10% of tweets but 95% of Truth Social posts, with Twitter using all-caps attention-grabbing framing.",
+    "The authors identify a 'repeat approach' (e.g. The Federalist, same framing on both platforms) versus a 'curated approach' (e.g. Fox News, focusing on one platform and tailoring messages)."
   ],
   "contributions": [
-    "Introduces and applies the concept of cross-platformization to right-leaning media's social media practices.",
-    "Provides empirical insight into how partisan media curate content differently across mainstream (Twitter) and alternative (Truth Social) platforms.",
-    "Offers a mixed-methods framework for studying multi-platform media distribution during a major U.S. election."
+    "Introduces and operationalizes the concept of 'cross-platformization' to describe how media organizations adapt content across multiple distinct platforms.",
+    "Provides the first examination of how right-leaning media navigate both mainstream (Twitter) and right-wing alt-tech (Truth Social) platforms.",
+    "Demonstrates a combined computational (SBERT semantic similarity) and qualitative framing method for comparing short messages across platforms with similar affordances.",
+    "Distinguishes content volume and story packaging as two separable dimensions of platformization and shows audience ideology, not affordances, drives editorial variation here.",
+    "Argues for incorporating audience ideology into platformization theory, especially where platforms treat ideology as a selling point."
   ],
-  "framing": "The paper situates itself within research on platformization, partisan media, and the alternative media ecosystem, examining how right-leaning outlets navigate both mainstream and alt-tech platforms. It contributes to political communication scholarship on cross-platform content strategies and media curation.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    {
+      "text": "The study only examines shared URLs in depth and does not analyze stories shared exclusively on one platform.",
+      "page": 17,
+      "quote": "it is worth exploring what stories were only shared on Twitter or Truth Social"
+    },
+    {
+      "text": "The analysis covers only a handful of outlets over a narrow time window.",
+      "page": 17,
+      "quote": "our analysis covers a handful of outlets over a narrow window of time"
+    },
+    {
+      "text": "The election case may be a conservative test because outlets are expected to produce similar content during such periods.",
+      "page": 17,
+      "quote": "we argue that the case of an election is a conservative test (as outlets are expected to produce similar content)"
+    },
+    {
+      "text": "The study window straddled Elon Musk's acquisition of Twitter, which may limit generalizability as platform distinctions have since shifted.",
+      "page": 17,
+      "quote": "Our data collection straddled Elon Musk’s Oct 2022 acquisition of Twitter, and the platform has changed substantially"
+    }
+  ],
+  "framing": "The paper positions itself within platformization and news media scholarship (van Dijck, Helmond, Hase et al.), extending it to a multi-platform and ideologically differentiated context. It also engages literature on right-leaning media ecosystems, network propaganda, and alt-tech platforms, arguing that platformization research must account for audience ideology as platforms increasingly use ideological alignment as a branding strategy.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": false
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 16,
+    "relocated": 1,
+    "unverified": [
+      {
+        "field": "findings",
+        "index": 5
+      }
+    ],
+    "ratio": 0.944
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

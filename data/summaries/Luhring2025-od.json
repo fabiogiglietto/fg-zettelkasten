@@ -1,43 +1,131 @@
 {
-  "abstract": "This paper provides a comprehensive empirical audit of the NewsGuard database, one of the most widely used source-level trustworthiness rating systems in misinformation research. The authors analyze the temporal stability, cross-country completeness, and contextual labels (political orientation, topics) of NewsGuard ratings from 2019 to 2024, and reproduce a published study (Lasser et al., 2022) using different database snapshots to assess how database changes affect downstream results. They find ratings are largely stable since 2022 for major countries when continuous scores are used, but binary trustworthy/untrustworthy classifications can substantially distort findings. The paper concludes with concrete best-practice recommendations for source-based misinformation research.",
+  "abstract": "This paper provides an in-depth methodological analysis of NewsGuard, one of the most widely used databases of source-level news trustworthiness ratings used in misinformation research. The authors examine the temporal stability and cross-country completeness of NewsGuard's trustworthiness ratings and assess the usefulness of its contextual labels for political orientation and topics. They find the database to be relatively stable since 2022 for several established countries but warn strongly against using binary trustworthy/untrustworthy labels, offering concrete recommendations for best practices.",
   "key_claims": [
-    "NewsGuard trustworthiness ratings and source coverage have stabilized since 2022 for the US, France, Italy, Germany, and Canada, making source-based approaches reasonably reliable.",
-    "Using binary 'trustworthy'/'untrustworthy' labels (cutoff at 60) can substantially distort research outcomes because single major sources crossing the threshold can dramatically change results.",
-    "Continuous NewsGuard scores should be preferred over dichotomous labels whenever available.",
-    "US-based sources consistently receive lower trustworthiness scores than sources from other countries, even controlling for time and coverage.",
-    "Country-level differences in ratings partly reflect differences in journalistic traditions and media systems (e.g., Southern vs. Central/Western clusters per Hallin & Mancini).",
-    "Political orientation labels are sparse outside the US (only ~10% of sources labeled) but appear valid where present; topic labels are comprehensive and useful for contextualizing sources.",
-    "Researchers using older or newer database snapshots should be aware that coverage—not rating changes—drives most cross-version differences, especially for non-US countries."
+    "Trustworthiness ratings and source coverage in NewsGuard have remained relatively stable since 2022, especially for the US, France, Italy, Germany, and Canada.",
+    "Using binary trustworthy/untrustworthy labels based on the 60-point cutoff can substantially distort research findings, so continuous ratings should be used when available.",
+    "US-based sources consistently score lower on trustworthiness than sources from other countries even when accounting for time and number of sources rated.",
+    "The additional political orientation and topic labels offer valuable contextual information for characterizing sources beyond trustworthiness.",
+    "The decrease in average trustworthiness over time is driven by the addition of untrustworthy sources rather than the degradation of existing sources' ratings."
   ],
   "methods": [
-    "Longitudinal analysis of monthly NewsGuard database snapshots from March 2019 to September 2024, sampled from the Amazon S3 bucket.",
-    "Descriptive statistics on rating distributions, update frequencies, criterion fulfillment, and source coverage across nine countries.",
-    "Factor analysis and correlation analysis of the nine journalistic criteria comprising the composite trustworthiness score.",
-    "Reproduction study of Lasser et al. (2022) on news-sharing by US, German, and UK politicians on Twitter, using six different NewsGuard snapshots (2019-2024) plus dynamic month-by-month matching.",
-    "Operational stability criteria for country coverage: 6-month windows requiring month-to-month trustworthiness changes below 0.5 SD and source growth below 5%.",
-    "Cross-validation of NewsGuard with external lists including the German Online News Domains (GOND) list and MediaBiasFactCheck labels.",
-    "Manual annotation of political orientation for all German-speaking NewsGuard sources (n=406) based on website content."
+    "The authors analyzed snapshots of the NewsGuard database sampled from the first hour of the 15th day of each month over roughly five years (2019-2024).",
+    "They reproduced analyses from Lasser et al. (2022) on news-sharing by politicians in the US, UK and Germany using different versions of the database to assess how results vary with the instrument.",
+    "They developed two quantitative stability criteria based on month-to-month changes in average trustworthiness and in source count within 6-month intervals to determine when countries reached stable coverage.",
+    "They cross-checked NewsGuard coverage against domains shared on social media and against other expert lists such as GOND for Germany and the comparison by Lin et al. (2023) for the US.",
+    "They manually annotated the political orientation of all German-speaking sources ever covered by NewsGuard and compared these with NewsGuard and MediaBiasFactCheck labels."
   ],
   "findings": [
-    "Database grew from 2,375 to 12,288 entries (2019-2024), adding ~137 new domains/month while rarely removing sources.",
-    "Average trustworthiness declined from 71.8 (2019) to 63.6 (2024), driven mainly by addition of low-trust sources rather than degradation of existing ones.",
-    "Ratings are updated on average every 249 days, but actual score changes occur only in ~20% of updates (every ~570 days on average).",
-    "Two criteria—'avoids deceptive headlines' and 'does not repeatedly publish false content'—load on a single factor explaining 58.1% of variance and are highly correlated (r=0.9).",
-    "In the US reproduction, continuous-score results are stable across snapshots, but binary classifications produce very different untrustworthy-link fractions (e.g., 2-3% vs. 8% for Republicans) due to sites like Breitbart, Washington Times, Newsmax, and Bild crossing the 60-point threshold.",
-    "For Germany, using the 2024 snapshot doubles the share of untrustworthy AFD-shared links (~10% to ~20%), driven almost entirely by bild.de.",
-    "76.1% of rated sources are US-based; coverage of countries like Austria, Australia, and New Zealand remains less stable.",
-    "Only 33.4% of sources have a political orientation label; right-leaning sources have substantially lower average trustworthiness (26.4) than left-leaning ones (60.6).",
-    "Manual validation of German political orientation labels showed 83% agreement with NewsGuard and with MediaBiasFactCheck.",
-    "Topic labels are comprehensive (97% coverage); untrustworthy sources most often cover political news (79%), not conspiracy theories (32.5%)."
+    "NewsGuard grew from 2,375 to 12,288 entries over five years, adding about 137 new domains per month while rarely removing sources.",
+    "NewsGuard is not a blacklist: close to 60% of rated sources have an overall score above 60.",
+    "Trustworthiness ratings are updated roughly annually and, when updated, change in only about 20% of cases, so individual ratings are quite stable.",
+    "For continuous scores in the US, different database versions from 2020 to 2024 barely change research conclusions, whereas binary labels produce large differences driven by a few major sites crossing the 60-point threshold.",
+    "US sources fail journalistic criteria at the highest rate, with 56.4% failing to gather and present information responsibly and 30% failing the heavily-weighted false content criterion.",
+    "Political orientation labels are available for only a minority of sources (33.4%), mostly in the US, and right-leaning sources have substantially lower average trustworthiness than left-leaning ones.",
+    "Manual validation showed 83% agreement between NewsGuard and manual annotations of German sources, with disagreements mostly for sources annotated as neutral.",
+    "Topic labels are comprehensive (only 2.9% of sources lack them) and most untrustworthy sources publish mainstream political, local, and health news rather than fringe conspiracy content."
   ],
   "contributions": [
-    "Provides the first systematic, longitudinal audit of the NewsGuard database across countries and time.",
-    "Demonstrates empirically how methodological choices (binary vs. continuous ratings, snapshot selection) can alter substantive research conclusions.",
-    "Offers operational stability criteria researchers can use to determine when NewsGuard coverage is reliable for a given country.",
-    "Delivers concrete best-practice recommendations for source-based misinformation research, including validation procedures and use cases.",
-    "Highlights the underutilized value of NewsGuard's contextual labels (political orientation, topics) beyond trustworthiness scores.",
-    "Supplies a reusable reproduction framework via the Lasser et al. (2022) case study for assessing measurement-instrument sensitivity."
+    "Provides a comprehensive empirical characterization of the NewsGuard database's content, temporal stability, and cross-country completeness.",
+    "Offers concrete best-practice recommendations for using NewsGuard and source-based approaches, including strong caution against binary trustworthiness labels.",
+    "Demonstrates through reproduction how choice of database version affects downstream research results.",
+    "Helps researchers weigh the costs and benefits of licensing NewsGuard against the advantages and limitations of source-based methods.",
+    "Documents the usefulness of NewsGuard's political orientation and topic labels as contextual assets for misinformation research."
   ],
-  "framing": "The paper situates itself within ongoing methodological debates in misinformation and digital media research about how to define, measure, and operationalize 'misinformation' at scale. It engages with the source-based versus content-based measurement tradition, the critique that misinformation effects may be overstated due to inconsistent measurement (Altay et al., 2023; Tay et al., 2024), and comparative media systems theory (Hallin & Mancini, 2004; Brüggemann et al., 2014) to contextualize cross-country differences in journalistic standards.",
-  "pdf_source": "drive"
+  "limitations": [
+    "Scarcity of comparable datasets limits analysis, especially for countries other than the US, UK, and Germany.",
+    "Absence of data on non-Western countries, including the Global South, represents a substantial gap.",
+    "The authors can only evaluate internal and temporal stability of existing ratings, not potential selection biases or global reliability and validity.",
+    "The analysis is specifically relevant to online misinformation, since NewsGuard selects sources using web traffic data and may not reflect offline or cross-platform news consumption.",
+    "The skewed distribution of political orientation labels prevents inferring whether country and political differences reflect actual media landscapes or sampling strategies."
+  ],
+  "framing": "The paper situates itself within computational misinformation research, particularly the methodological debate over how to define and measure untrustworthy information using source-based versus content-based approaches. It engages with media systems theory (Hallin and Mancini; Bruggemann et al.) to interpret cross-country differences and with ongoing disputes about whether misinformation effects are overstated.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 21,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 23,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      },
+      {
+        "page": 28,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      },
+      {
+        "page": 25,
+        "verified": true
+      },
+      {
+        "page": 28,
+        "verified": true
+      },
+      {
+        "page": 30,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 16,
+    "relocated": 2,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

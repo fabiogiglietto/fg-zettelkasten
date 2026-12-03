@@ -1,22 +1,136 @@
 {
-  "abstract": "This study investigates how authoritarian regimes construct divergent propaganda agendas for domestic and foreign audiences during wartime, using the Russo-Ukrainian war as its case. The authors argue that regimes dependent on public support for legitimacy tailor domestic messaging to sustain unity while simultaneously crafting foreign-facing narratives designed to shape international perceptions and costs. The paper theorizes a dual-objective propaganda model in which domestic messaging emphasizes high stakes and low costs of war, while foreign messaging pursues a distinct strategic aim.",
+  "abstract": "This study examines how authoritarian regimes craft divergent domestic and international propaganda during wartime, using Russia's coverage of the 2022 invasion of Ukraine as a test case. By comparing the domestic-facing outlet RIA Novosti with the foreign-facing RT (both owned by MIA Rossiya Segodnya), the authors argue that autocracies sell war differently at home and abroad. Domestic media emphasizes threats from the adversary and high stakes while downplaying escalation risks to maintain unity and regime legitimacy; foreign media stresses the responsibility of international actors like NATO, lower local stakes, and nuclear escalation risks to deter intervention.",
   "key_claims": [
-    "Authoritarian regimes engaged in war pursue dual and potentially conflicting propaganda objectives across domestic and foreign audiences.",
-    "Domestic propaganda emphasizes high stakes and low costs of the conflict to preserve regime legitimacy and forestall dissent.",
-    "Foreign-directed propaganda targets international audiences with a distinct framing intended to influence their perception of the war's costs and benefits.",
-    "Regimes reliant on public support for legitimacy face particular pressure to manage these dual agendas simultaneously."
+    "Authoritarian regimes pursue a dual propaganda objective: building domestic unity by emphasizing high stakes and low costs of war, while discouraging foreign audiences through responsibility-shifting and escalation risks.",
+    "Domestic Russian media foregrounds direct threats from the immediate adversary, while foreign-facing media foregrounds the role and responsibilities of international actors.",
+    "Domestic media downplays escalation and nuclear risks that foreign media amplifies to deter intervention.",
+    "When domestic and international imperatives conflict, autocracies systematically prioritize domestic stability and regime legitimacy over maintaining international credibility.",
+    "Apparent contradictions in Russian war messaging are explained by recognizing which messages target which audience, filtered through corresponding outlets."
   ],
   "methods": [
-    "Case-based analysis of state media propaganda in the context of the Russo-Ukrainian war (specific empirical methods not detailed in the available abstract)."
+    "The authors analyze Russian state media coverage of the Ukraine invasion from January 2022 to August 2023, comparing domestic RIA Novosti with foreign-facing RT.",
+    "They scraped all news articles from both outlets from February 1, 2022 to July 31, 2023, recording content, tags, and publication dates for longitudinal analysis.",
+    "Articles were filtered by tags (e.g., 'Special military operation in Ukraine' for RIA; Russia/Ukraine-related tags for RT) and lemmatized using pymystem3 for Russian and WordNet Lemmatizer for English.",
+    "The final corpus contained 56,772 RT articles and 403,339 RIA Novosti articles, with robustness checks comparing tag incidence against mention-groups of terms.",
+    "The analysis is framed around mention-groups for Putin, NATO, Ukrainian shelling, Crimea, and nuclear issues, plus examination of recurring 'backgrounder' text blocks and Nazi symbolism."
   ],
   "findings": [
-    "Findings are not specified in the available abstract excerpt."
+    "RIA Novosti mentioned Putin in 73% of early-war articles but coverage collapsed after June 2022 as military setbacks mounted, while RT featured him less initially but more during the contentious mobilization.",
+    "RT discussed NATO in over 30% of early-war articles while RIA mentioned it only about 5%, reflecting foreign-facing emphasis on international actors' responsibility.",
+    "Domestic media emphasized 'Shelling from Ukraine' extensively (at least a fifth of articles) to portray an aggressive threat, while RT barely covered these incidents.",
+    "RIA Novosti applies 'Nazi' rhetoric directly to the Ukrainian military, while RT uses Nazi references selectively through historical parallels, symbolism, and analogy rather than direct accusation.",
+    "Domestic media emphasized Crimea far more as the war stagnated, while RT was largely unconcerned except for the Kerch Strait Bridge attacks.",
+    "RIA Novosti largely ignored nuclear weapons, with no nuclear articles during May-July 2022, while nearly 10% of RT articles in October 2022 mentioned nuclear weapons.",
+    "The use of identical repeated 'backgrounder' text blocks on sensitive topics like Crimea indicates state-approved messaging and state control over information."
   ],
   "contributions": [
-    "Proposes a dual-objective theoretical framework for understanding wartime propaganda by authoritarian regimes.",
-    "Extends analyses of state media by explicitly distinguishing domestic legitimation from foreign audience engagement as separate strategic goals.",
-    "Applies the framework to the Russo-Ukrainian war as an empirical case."
+    "Provides the first systematic empirical test comparing domestic and foreign-facing autocratic propaganda during wartime by directly contrasting RT and RIA Novosti.",
+    "Offers an integrated approach to autocratic propaganda that compares inward and outward messaging rather than studying them in isolation.",
+    "Advances understanding of how authoritarian regimes manage international conflict and crisis bargaining by balancing domestic and international opinion.",
+    "Applies Putnam's two-level games framework and win-set concept to explain how state media manipulate domestic and adversary audiences.",
+    "Explains apparent contradictions in Russian war messaging (e.g., NATO blame, Nazi framing, nuclear threats) by identifying their intended audiences."
   ],
-  "framing": "The paper positions itself within scholarship on authoritarian regime legitimacy, wartime propaganda, and strategic communication, engaging debates about how autocracies balance domestic control with international influence. It contributes to political communication and international relations literatures on state media by foregrounding the tension between inward-facing and outward-facing propaganda agendas.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    {
+      "text": "The specific contours of autocratic propaganda may vary across different conflicts, limiting generalizability beyond the Russian case.",
+      "page": 30,
+      "quote": "the specific contours of autocratic propaganda may vary across conflicts"
+    },
+    {
+      "text": "The study examines aggregate distribution of articles across outlets rather than specific events or day-to-day content.",
+      "page": 30,
+      "quote": "we look at the aggregate distribution of news articles across outlets but spend less time on specific events and the day-to-day content"
+    },
+    {
+      "text": "Other autocratic regimes may be unable or unwilling to make nuclear threats or center conflicts on escalation risks.",
+      "page": 30,
+      "quote": "Other autocratic regimes may be unwilling or unable to make nuclear threats, or to center the conflict on escalation risks."
+    }
+  ],
+  "framing": "The paper positions itself within scholarship on authoritarian propaganda and political communication, bridging research on domestic and international propaganda that is typically studied separately. It draws on theories of rewired and participatory propaganda, autocratic legitimacy derived from public opinion, and Putnam's two-level games framework of international negotiation and win-sets.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 31,
+        "verified": true
+      },
+      {
+        "page": 28,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 20,
+        "verified": true
+      },
+      {
+        "page": 21,
+        "verified": true
+      },
+      {
+        "page": 25,
+        "verified": true
+      },
+      {
+        "page": 23,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 10,
+    "relocated": 7,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

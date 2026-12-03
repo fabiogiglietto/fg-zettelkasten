@@ -1,25 +1,123 @@
 {
-  "abstract": "This paper describes an independent auditing system deployed during the 2018 Brazilian elections to monitor political advertising on Facebook/Meta. Using a browser plugin installed by over 2,000 volunteers, the authors collected ads from users' timelines and analyzed them to detect potentially irregular electoral advertising. The system was motivated by concerns about targeted ad abuse similar to that observed in the 2016 U.S. presidential election.",
+  "abstract": "This paper describes the design and deployment of an independent auditing system to monitor political advertising on Facebook during the 2018 Brazilian national elections and the 2020 local pre-election period. The authors built a browser extension collecting ads from over 2,000 volunteers, created a labeled gold-standard dataset, and trained machine learning classifiers — notably a CNN — to detect political ads similar to those self-declared in Meta's Ad Library. They found many political ads that were not declared as such in the Ad Library and identified potential early electoral advertising in 2020, which is forbidden under Brazilian law, emphasizing the need for enforcement mechanisms and independent auditing platforms.",
   "key_claims": [
-    "Independent, volunteer-based auditing of social media advertising is feasible and can surface potentially irregular electoral ads.",
-    "Facebook's political advertising during the 2018 Brazilian elections exhibited patterns warranting regulatory and academic scrutiny.",
-    "Browser-plugin crowdsourcing is a viable methodology for transparency auditing of targeted ads in contexts where platforms do not provide adequate disclosure."
+    "Meta's self-declaration system for political ads is insufficient because dishonest advertisers can avoid scrutiny by not declaring their ads as political.",
+    "Independent auditing platforms that collect ads from volunteers and search for undeclared political ads are a feasible and valuable solution for monitoring political advertising.",
+    "Many political ads detected by the authors' system were not present in Meta's Ad Library, indicating gaps in compliance and enforcement.",
+    "The authors found evidence of potentially illegal early electoral advertising on Facebook pages and groups during the 2020 pre-election period."
   ],
   "methods": [
-    "Adaptation of a browser plugin to scrape advertisements appearing on volunteers' Facebook timelines.",
-    "Recruitment and deployment of the tool to more than 2,000 volunteer users in Brazil.",
-    "Collection and analysis of political ads served during the 2018 Brazilian election period.",
-    "Identification and classification of ads as potentially irregular electoral advertising."
+    "The authors adapted a browser extension (forked from AdAnalyst's AdCollector) for Chrome and Firefox to scrape sponsored ads from volunteers' Facebook feeds, adding Portuguese language support.",
+    "They recruited over 2,000 volunteers, of whom 715 actively used the tool, collecting 239k unique ads from 40k advertisers between March 14 and October 28, 2018.",
+    "They built a gold-standard dataset of 20,000 ads: 10,000 political ads from the Meta Ad Library and 10,000 from AdCollector labeled by three independent annotators.",
+    "They evaluated nine supervised classifiers (including Naive Bayes, Random Forest, SVM, Gradient Boosting, Logistic Regression, RNN, LSTM, HAN, and a CNN) using word embeddings and 10-fold cross-validation.",
+    "The CNN used pre-trained 300-dimension Word2Vec C-BoW embeddings, dropout regularization, convolutional filters of sizes 3,4,5 with ReLU, global max-pooling, and a sigmoid output.",
+    "For the 2020 analysis they collected public posts from pages and groups via the CrowdTangle API, filtering election-related posts with regular expressions."
   ],
   "findings": [
-    "The auditing system successfully gathered a corpus of political ads from real Facebook users during the Brazilian election.",
-    "A subset of collected ads were flagged as potentially irregular under Brazilian electoral rules."
+    "The CNN model achieved 97% accuracy and 97% AUC on the near-balanced dataset and an 89% true positive rate at a 1% false positive rate.",
+    "Applying the CNN to 38,110 electoral-period ads at a 0.97 threshold classified 1,133 ads (about 2.9%) as political, posted by 739 advertisers.",
+    "Only 34 of the 1,133 detected political ads had a matching version in the FbAdLibrary2018 dataset, showing most were not represented in the Ad Library.",
+    "Some advertisers included the required Brazilian disclaimer and tax ID in their ad text but still did not declare the ad as political to Meta, evading Ad Library scrutiny.",
+    "In 2020, the model classified 414,874 posts from groups and 924,589 posts from pages as political content.",
+    "The analysis found substantial coordinated sharing behavior, with far-right groups being more numerous and highly engaged than far-left ones in Brazil."
   ],
   "contributions": [
-    "Design and deployment of an independent ad-auditing infrastructure tailored to the Brazilian electoral context.",
-    "Empirical evidence on political advertising practices on Meta during the 2018 Brazilian elections.",
-    "A methodological template for crowdsourced platform auditing applicable to other electoral contexts."
+    "Design and real-world deployment of an independent auditing system (Facebook Ad Monitor) for political ads in Portuguese during Brazilian elections.",
+    "A publicly released gold-standard labeled dataset of political and non-political Facebook ads and open-source code.",
+    "An in-depth comparative evaluation of nine machine learning approaches for political ad detection, showing CNN performs strongly.",
+    "Empirical evidence that many political ads escape Meta's Ad Library and that potential early electoral advertising occurred in the 2020 pre-election period.",
+    "A demonstration that models trained on self-declared political ads can detect undeclared political content in both sponsored and unsponsored (page/group) posts."
   ],
-  "framing": "The work situates itself within the post-2016 literature on platform accountability, targeted political advertising, and algorithmic transparency, extending these concerns from the U.S. context to the Brazilian electoral environment. It contributes to ongoing debates about how independent researchers can audit opaque advertising systems on major social media platforms.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The volunteer-based dataset is biased toward young, male, and highly educated users compared to the general Facebook population.",
+    "The authors could not collect detailed geographic information (states/cities) about users, limiting regional analysis.",
+    "Results refer exclusively to the Brazilian scenario and models were only tested on Portuguese-language ads.",
+    "Only a small sample of the ads actually running on the platform could be collected, so coverage is incomplete.",
+    "Meta's Ad Library is unstable, making it impossible to know exactly how many political ads were missed.",
+    "Widespread deployment of such a system could prompt political campaigns to adopt adversarial strategies exploiting false-negative rates.",
+    "Only regulatory bodies can officially classify content as early electoral propaganda; the authors identify only potentially irregular content."
+  ],
+  "framing": "The paper situates itself within research on political advertising transparency, misinformation, and auditing of social media ad platforms, responding to concerns raised after the 2016 US election abuse of Facebook targeted advertising. It positions independent auditing as a complement to insufficient platform self-declaration mechanisms and Brazilian electoral law enforcement, engaging with computational methods for detecting political content.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 14,
+    "relocated": 2,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

@@ -1,36 +1,151 @@
 {
-  "abstract": "This perspective argues that public involvement—particularly engagement with lived-experience experts—can improve the scientific rigor of AI evaluation, not merely its social acceptance. The authors situate AI systems as sociotechnical artifacts whose reliability, performance, and security depend on multiple social and organizational layers that purely technical evaluations often miss. Drawing on participatory science literature, case studies from healthcare, policing, child welfare, social media, and the authors' own work, they identify five stages of quantitative AI evaluation where public participation strengthens the science: equipoise, measurement, explanation, inference, and interpretation.",
+  "abstract": "This perspective argues that involving affected members of the public—'lived-experience experts' such as nurses, patients, and communities—can improve the scientific rigor of quantitative evaluations of AI systems, not merely their social acceptability. The authors frame AI evaluation as a sociotechnical challenge with multiple social layers, review models of public participation and common concerns about participatory methods, and identify five parts of a quantitative evaluation where public involvement can strengthen the science: equipoise, measurement, explanation, inference, and interpretation. They draw on the participatory science literature, healthcare case studies, and their own work across policing, child welfare, human rights, and social media algorithms.",
   "key_claims": [
-    "AI systems are fundamentally sociotechnical, so reliable evaluation requires accounting for social, organizational, and political layers beyond technical performance.",
-    "Public involvement is not merely a political concession but can materially improve the scientific quality, validity, and reliability of AI evaluations.",
-    "Common scientific concerns about participatory research (lack of generality, subjectivity, reduced reliability, cost/pace/scale) can be addressed through established methods from participatory science.",
-    "Lived-experience expertise contributes uniquely to AI evaluation through situated knowledge that professional scientists typically cannot supply.",
-    "Equipoise, measurement, explanation, inference, and interpretation are five distinct evaluation activities each improved by public participation.",
-    "Trustworthy AI depends on trustworthy science, which in turn depends on inclusive, participatory processes."
+    "Public involvement can improve the scientific rigor and reliability of AI evaluations rather than simply trading quality for wider acceptance.",
+    "AI systems in high-stakes settings are fundamentally sociotechnical problems, with technical inference deeply embedded in interpersonal, organizational, and political layers.",
+    "There are five specific elements of a quantitative AI evaluation that lived-experience experts can improve: equipoise, measurement, explanation, inference, and interpretation.",
+    "Public participation is not an automatic guarantor of better science and must be undertaken with the care and expertise required of all reliable science.",
+    "The reliability of a model's total outcome depends on multiple social layers—mathematical definitions, training data, interpretation, organization, and temporal validity."
   ],
   "methods": [
-    "Conceptual and review-based perspective synthesizing literature on participatory science, AI evaluation, fairness, and sociotechnical systems.",
-    "Case study analysis drawing on the authors' fifteen+ years of work in generative AI evaluation, human rights investigations, algorithm audits, predictive policing analyses, and field experiments on human-algorithm behavior.",
-    "Illustrative examples from healthcare (Kaiser Permanente nursing protests, organ allocation), criminal justice (Chicago police complaints via Invisible Institute, Allegheny Family Screening Tool), truth commissions (Guatemala, Colombia with HRDAG), and social media (Reddit field experiments).",
-    "Review of models of public engagement: contributory science, cocreated science, participatory governance."
+    "The paper is a perspective that synthesizes the participatory science literature, reviews models of public engagement, and draws on case studies from AI in healthcare and the authors' own evaluation work.",
+    "The authors draw on over fifteen years of their own work across generative AI product evaluation, human rights investigations, algorithm audits, predictive policing analyses, and field experiments.",
+    "They present an independent reanalysis of the Allegheny Family Screening Tool, using cross-AUC to evaluate bipartite ranking rather than the original AUC metric.",
+    "They describe a field experiment on how human fact-checking affects recommender-system promotion of articles in a 14-million-subscriber news community."
   ],
   "findings": [
-    "Mission-critical AI faces interlocking challenges of reliability, contextual performance, security, and transparency that purely technical evaluation cannot resolve.",
-    "Contributory citizen-science models in AI raise issues of consent and worker treatment but can produce robust data when participants find meaning in contribution.",
-    "Cocreated evaluation has surfaced flaws missed by developers, e.g., HRDAG/ACLU's reanalysis of the Allegheny Family Screening Tool revealed bipartite-ranking bias against Black families that the original AUC-based evaluation missed.",
-    "Community labeling of Chicago police complaints uncovered allegations of sexual violation hidden by official single-category coding.",
-    "Participatory hypothesis testing in a Reddit field experiment yielded a sociotechnical theory of how human fact-checking can affect recommender algorithms.",
-    "Equipoise enables adversarial parties (e.g., truth commissions, organ allocation stakeholders) to commit to evidence-based processes despite competing interests.",
-    "Community debriefing can preserve study validity by identifying mid-study platform changes and unobserved confounders."
+    "Community review of Chicago police complaint records revealed that the police's practice of assigning a single primary category obscured additional allegations, including sexual violation within records labeled as illegal search.",
+    "In the Allegheny Family Screening Tool reanalysis, the developers' use of AUC did not match the system's use as a priority ranking, and an analysis matched to actual use found systematic bias against Black families that the original evaluation missed.",
+    "In the fact-checking field experiment, community members hypothesized and helped investigate a second-order effect whereby influencing humans could affect the black-box recommender algorithm.",
+    "A Kaiser Permanente case study evaluating a generative AI clinical-notes system found failures detectable only through front-line staff observation that quantitative methods missed.",
+    "Equipoise enabled credible shared findings in contested settings, such as HRDAG's integration of conflict datasets for the Colombian Truth Commission and estimates cited in the Guatemala case."
   ],
   "contributions": [
-    "Articulates a five-part framework (equipoise, measurement, explanation, inference, interpretation) for integrating public involvement into quantitative AI evaluation.",
-    "Bridges qualitative/critical sociotechnical scholarship with quantitative AI evaluation practice.",
-    "Systematically addresses and rebuts common scientific objections to participatory AI research.",
-    "Provides a typology of public-involvement models (contributory, cocreated, participatory governance) as applied to AI.",
-    "Offers concrete case studies demonstrating how lived-experience expertise has improved measurement, inference, and interpretation in real AI evaluations.",
-    "Frames trustworthy AI as dependent on trustworthy, participatory science."
+    {
+      "text": "Articulates a framework of five evaluation elements where public involvement can improve the science of AI.",
+      "page": 5,
+      "quote": "we summarize five specific areas where involving lived-experience experts can improve quantitative evaluations of AI"
+    },
+    {
+      "text": "Reframes public participation as a contributor to scientific rigor rather than a concession to social or political acceptability.",
+      "page": 5,
+      "quote": "public involvement and oversight of highly technical systems can also improve the quality and rigor of the underlying science"
+    },
+    {
+      "text": "Reviews and responds to four common scientific concerns about participatory methods: theory/application divides, subjectivity, reliability, and cost/pace/scale.",
+      "page": 4,
+      "quote": "we summarize four common concerns and the state of research on those concerns"
+    },
+    {
+      "text": "Catalogs models of public involvement in AI research—contributory science, cocreated science, governance, and lived-experience expertise.",
+      "page": 3,
+      "quote": "we describe leading models of public involvement in science and governance, alongside how they are being used in the science of AI"
+    }
   ],
-  "framing": "The paper positions itself at the intersection of participatory/civic science, sociotechnical systems scholarship, and AI evaluation methodology, responding both to public demands (e.g., the California Nursing Association protests) for inclusion in AI governance and to scientists' own struggles to produce reliable evaluations. It engages with debates in fairness/ML, algorithm auditing, science and technology studies, and the philosophy of science (notably Popperian falsification and equipoise from medical ethics) to argue that participatory methods are central rather than peripheral to rigorous AI science.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "Public participation does not automatically produce better science and has historically been plagued by bias problems in AI training and evaluation.",
+      "page": 8,
+      "quote": "many of those projects have been plagued with problems of bias that have resulted in serious flaws in the training and evaluation of AI systems"
+    },
+    {
+      "text": "Participatory projects can have longer timelines and higher costs, and require training and resources for community engagement.",
+      "page": 5,
+      "quote": "participatory projects can have longer timelines than projects that do not include the public"
+    },
+    {
+      "text": "Participatory security methods such as bias bounties and red teaming cannot yet reliably establish overall system security or compare systems.",
+      "page": 3,
+      "quote": "are not yet able to provide reliable evidence about the overall security of a system or compare the security of different AI systems"
+    },
+    {
+      "text": "Evaluations cannot resolve disputes entirely; a single evaluation in one setting cannot reliably predict performance elsewhere without replication.",
+      "page": 7,
+      "quote": "a single evaluation in one setting cannot reliably predict a system’s performance elsewhere without replications"
+    },
+    {
+      "text": "The paper focuses on largely quantitative research in computing, statistics, and social science rather than qualitative or critical scholarship.",
+      "page": 2,
+      "quote": "we focus on the implications of this work for forms of research in computing, statistics, and the social science that are largely quantitative"
+    }
+  ],
+  "framing": "The paper positions itself at the intersection of the science of AI evaluation and participatory/citizen science, drawing on sociotechnical systems scholarship and traditions of participatory research in public health, social work, and participatory design. It responds both to external demands from affected parties (e.g., nurses' unions) for a seat at the table and to internal scientific calls to address the reliability shortcomings of AI evaluation, arguing that trustworthy AI depends on trustworthy science.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": false
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 14,
+    "verified": 13,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "findings",
+        "index": 1
+      }
+    ],
+    "ratio": 0.929
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

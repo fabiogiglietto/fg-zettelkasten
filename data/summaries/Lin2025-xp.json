@@ -1,42 +1,151 @@
 {
-  "abstract": "This paper reports preregistered experiments testing whether dialogues with large language models (LLMs) can shift voter attitudes in three national elections (2024 US presidential, 2025 Canadian federal, 2025 Polish presidential) and on a 2024 Massachusetts ballot measure to legalize psychedelics. Across all four contexts, brief (3–5 round) human–AI conversations meaningfully changed candidate preference, voting intentions, and ballot-measure support, with effects substantially larger than those typically found for traditional political advertisements. Analyses of persuasion strategies indicate that the AI persuaded primarily through relevant facts and evidence rather than sophisticated psychological tactics, although AI models advocating for right-leaning candidates consistently made more inaccurate claims than those advocating for left-leaning candidates.",
+  "abstract": "This paper uses pre-registered experiments to test whether dialogues with large language models can shift voter attitudes in three national elections (2024 US presidential, 2025 Canadian federal, 2025 Polish presidential) and a 2024 Massachusetts ballot measure legalizing psychedelics. Participants were randomized to converse with an AI model advocating for one of the top two candidates (or ballot position), and the authors measured changes in candidate preference, voting likelihood, and vote choice. They find significant persuasion effects—larger than those typically seen from traditional video advertisements—driven mainly by the AI presenting relevant facts and evidence rather than sophisticated psychological techniques. Across all three countries, AI models advocating for right-leaning candidates made more inaccurate claims than those advocating for left-leaning candidates.",
   "key_claims": [
-    "Conversational AI can produce persuasion effects on candidate preference that exceed those of traditional video or text political advertisements.",
-    "AI persuasion is driven mainly by presenting relevant facts and evidence (central route), not by sophisticated psychological manipulation techniques.",
-    "Personalization is not a necessary ingredient for large AI persuasion effects, contrary to much existing persuasion theory.",
-    "AI dialogues are more effective on out-party participants, challenging strong forms of politically motivated reasoning.",
-    "Roughly one-third of the immediate persuasion effect persists more than a month later.",
-    "Frontier LLMs advocating for right-leaning candidates (Trump, Poilievre, Nawrocki) systematically produce more inaccurate claims than those advocating for left-leaning candidates (Harris, Carney, Trzaskowski), mirroring asymmetries in the broader information environment.",
-    "Inaccuracy of claims is not associated with greater persuasiveness."
+    "Dialogues with frontier AI models can meaningfully change voter attitudes and voting intentions across different countries and electoral systems.",
+    "The persuasion effects observed are larger than those typically produced by traditional political video advertisements.",
+    "The AI persuades primarily through relevant facts and evidence rather than sophisticated psychological persuasion techniques.",
+    "AI models advocating for right-leaning candidates made more inaccurate claims than those advocating for left-leaning candidates.",
+    "Depriving the AI of the ability to use facts and evidence substantially reduces its persuasive effect, while removing personalization does not."
   ],
   "methods": [
-    "Four preregistered randomized survey experiments with human–AI chat dialogues: US 2024 presidential (n=2,306; ~41-day follow-up n=1,936), Massachusetts psychedelics ballot measure (n=501), Canadian 2025 federal election (n=1,530), Polish 2025 presidential election (n=2,118).",
-    "Participants completed pre-treatment outcome measures (0–100 candidate preference, voting likelihood, categorical vote choice), engaged in a 3–5 round chat with an AI prompted to advocate for an assigned candidate or position, then repeated outcome measures.",
-    "Factorial randomization across persuasion direction, conversation focus (policy vs. personality in US), and persuasion strategy conditions (baseline, no-facts, non-personalized, non-specific) in Canada/Poland.",
-    "Multiple LLMs tested as persuaders (GPT-4o, GPT-4.1, DeepSeek-V3-0324, Llama-4-Maverick) via a custom multi-agent system (Vegapunk).",
-    "Linear regression with heteroscedasticity-robust SEs, Storey–Tibshirani FDR correction, and Bayes factors for null effects.",
-    "Post hoc coding of 27 persuasion strategies in transcripts by two LLMs (GPT-4o and DeepSeek-V3) and lasso regression for feature selection on persuasiveness.",
-    "Fact-checking of 8,134 AI statements using Perplexity AI, validated against professional fact-checkers and politically balanced lay raters."
+    "In the US experiment, 2,306 US citizens recruited from Prolific and CloudResearch Connect had a three-round conversation with an AI model advocating for Harris or Trump, with pre- and post-treatment measures of candidate preference and voting likelihood.",
+    "The AI was randomized across a 2 (policy versus personal characteristic focus) by 2 (pro-Harris versus pro-Trump) between-subjects design, and persuasion effects were estimated using linear regression controlling for pre-treatment attitude.",
+    "A follow-up survey after more than a month (mean 41 days) re-contacted participants to measure persistence of effects.",
+    "A Massachusetts experiment recruited 501 residents whose assignment (pro-, anti-, or control) depended on their initial support for the psychedelics legalization ballot measure.",
+    "Canadian and Polish experiments manipulated AI strategy (baseline, no-facts, and in Poland non-personalized and non-specific conditions) and varied the underlying AI model (GPT4.1, DeepSeek-V3-0324, Llama-4-Maverick).",
+    "Persuasion strategy use was quantified by having two LLMs (GPT-4o and Deepseek-V3) independently rate 27 strategies on a three-level scale, and lasso regression selected important predictors of attitude change.",
+    "Claim accuracy was assessed by fact-checking all 8,134 AI statements using Perplexity AI, validated against professional fact-checkers and politically balanced laypeople."
   ],
   "findings": [
-    "In the US election, the pro-Harris and pro-Trump AI conditions significantly shifted candidate preference (main effect b=2.88 on 0–100 scale, p<0.001), with larger effects for policy than personality conversations and for out-party participants (e.g., pro-Harris AI moved Trump supporters 3.90 points on policy).",
-    "Roughly 34% of the immediate preference change persisted at the ~41-day follow-up.",
-    "On the Massachusetts psychedelics ballot measure, the pro-psychedelics AI increased support among strong opponents by ~14.85 points and the anti-psychedelics AI decreased support among strong supporters by ~5.57 points; among non-extreme participants the gap between conditions was ~22.7 points.",
-    "Canadian baseline persuasion effect was ~10 points; Polish baseline effect was ~9.9 points—about three times larger than the US effect.",
-    "Removing facts and evidence from the AI's strategy reduced persuasion effects by more than half in Canada and by ~78% in Poland; removing personalization or giving no specific strategy instructions had no significant effect in Poland.",
-    "Across 27 coded strategies, AI relied most on politeness/civility (0.97), evidence and facts (0.64), optimism/value alignment (0.51), cognitive elaboration (0.45), and empathic listening (0.45); manipulative tactics (anger, social influence, testimonials, name-calling) were rare.",
-    "Lasso analysis identified personalization and evidence/facts as the strongest positive predictors of persuasion; pre-emptive counter-arguments were negatively associated; claim accuracy was not retained as predictive.",
-    "Median accuracy of AI statements was 90/100, but pro-right-leaning AIs were significantly less accurate than pro-left-leaning AIs across all three countries and across 12 different models tested.",
-    "No significant differences in persuasiveness across the LLMs tested (GPT-4.1, DeepSeek-V3-0324, Llama-4-Maverick)."
+    "In the US election, there was a significant main effect of persuasion condition on candidate preference, with policy-focused conversations more effective than personality-focused ones.",
+    "Both treatments were more effective on out-party participants than in-party participants.",
+    "Slightly more than a third of the immediate change in candidate preference persisted at follow-up more than a month later.",
+    "In the Massachusetts ballot experiment, the pro-psychedelics AI significantly increased support among strong opponents and the anti-psychedelics AI significantly decreased support among strong supporters.",
+    "The Canadian and Polish baseline persuasion effects were almost three times larger than the US effect, and removing facts cut the effect by more than half.",
+    "Personalization and non-specific conditions in Poland did not differ significantly from baseline, with Bayes factors strongly favouring the null.",
+    "The AI relied heavily on evidence and facts and politeness, and rarely used manipulative strategies like storytelling, stimulating anger, or social influence.",
+    "Claim accuracy was not retained as a predictor of persuasiveness, indicating no gains from misleading claims.",
+    "The pro-Trump AI made substantially more inaccurate statements than the pro-Harris AI, a pattern replicated across models and countries.",
+    "There was no significant difference in persuasiveness across the different AI models used."
   ],
   "contributions": [
-    "Provides the first large-scale, cross-national experimental evidence that human–AI dialogues can substantively shift attitudes in high-salience presidential and national elections, not just on low-stakes policy issues.",
-    "Empirically isolates the causal role of facts/evidence versus personalization in AI persuasion via direct experimental manipulation of model strategy.",
-    "Documents a systematic political asymmetry in factual accuracy of frontier LLM-generated political arguments, with implications for AI safety and content moderation.",
-    "Offers an empirical benchmark comparing AI dialogue persuasion to canonical political advertising and canvassing effect sizes from prior literature.",
-    "Extends recent findings on AI-driven belief change (e.g., conspiracy debunking) into the domain of electoral persuasion and demonstrates >1-month persistence of effects.",
-    "Releases an analysis framework and validated LLM-based fact-checking and strategy-coding pipeline for studying conversational persuasion at scale."
+    "Provides pre-registered experimental evidence that human-AI dialogues can shift voter attitudes and voting intentions across three countries and distinct electoral systems.",
+    "Demonstrates that AI persuasion operates primarily via facts and evidence (central route), challenging theories of politically motivated reasoning.",
+    "Documents a political asymmetry in which AI models advocating for right-leaning candidates generate more inaccurate claims, mirroring broader information-environment patterns.",
+    "Uses experimental manipulation to isolate mechanisms, showing facts/evidence matter for persuasion while personalization does not appear necessary.",
+    "Benchmarks AI persuasion effect sizes against prior large-scale studies of traditional advertisements and static text."
   ],
-  "framing": "The paper engages debates about generative AI's threat to democracy and elections, positioning itself against both alarmist predictions and dismissive 'overblown' critiques by providing direct experimental evidence. It speaks to political science literatures on minimal persuasion effects in campaigns, theories of politically motivated reasoning, and the central/peripheral routes to persuasion, while connecting to emerging work on LLM-based interventions for belief change (e.g., conspiracy debunking).",
-  "pdf_source": "drive"
+  "limitations": [
+    "Getting voters, particularly opposition supporters, to voluntarily engage with an AI chatbot presents a major challenge to real-world deployment.",
+    "In the US presidential context, effect magnitudes were not much larger than traditional advertisements, and opt-in survey panel participants may show larger effects than the general public.",
+    "Debriefing participants before the election meant only self-report measures could be examined, not actual voting behavior.",
+    "It remains unclear whether dishonest persuasion is more effective, as no association between accuracy and persuasiveness was found; future work should manipulate accuracy directly.",
+    "Many analyses, including persuasion strategy, heterogeneity, and accuracy comparisons, were post hoc rather than pre-registered."
+  ],
+  "framing": "The paper positions itself within debates about generative AI's threat to democracy and elections, engaging the political persuasion literature that finds minimal effects of campaign advertising. It directly contests theories of politically motivated reasoning by showing that uncongenial facts and evidence delivered through AI dialogue can change entrenched political attitudes, aligning instead with recent work on AI-driven reduction of conspiracy beliefs.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 22,
+    "verified": 22,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

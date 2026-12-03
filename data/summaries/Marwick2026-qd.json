@@ -1,38 +1,141 @@
 {
-  "abstract": "Marwick, Schnabel, McGregor, and Schmitt argue that disinformation is best understood not as discrete false facts but as cultural narratives that circulate across platforms and genres, providing identity affirmation and emotional catharsis. Drawing on three U.S. case studies from 2017–2019 (the nonpartisan 'Lottery Manure' satire, the right-wing 'Parkland Crisis Actor' conspiracy, and the left-wing 'Pee Tape' rumor), the authors qualitatively analyze a corpus of URLs widely shared on Facebook and Twitter. They find that successful disinformation operates as stories with characters, settings, and plots, signaled through discursive and visual catchphrases, and is spread because it satisfies desires, fits partisan moral frames, and produces cathartic humor or outrage. This reframing has implications for why fact-checking, media literacy, and domain-level detection approaches struggle to counter disinformation.",
+  "abstract": "The paper argues that disinformation should be understood not as discrete false facts to be countered with true facts, but as cultural narratives that circulate across platforms and genres, affirm identities, carry moral judgments, and provide catharsis for those who share them. Through qualitative case studies of three successful U.S. disinformation cases from 2017-2019 (one left-wing, one right-wing, one nonpartisan), the authors trace how these narratives spread across Facebook and Twitter in diverse media forms. They conclude that because disinformation narratives are emotionally and identity-driven, fact-checking and media literacy interventions are poorly suited to counter them.",
   "key_claims": [
-    "Disinformation is most usefully conceptualized as cross-platform, identity-affirming, cathartic narrative rather than as discrete factually incorrect claims.",
-    "Successful disinformation meets formal criteria of narrative: it has characters, settings, and plots, and is signaled by discursive or visual catchphrases (e.g., 'pee tape,' 'crisis actor') that invoke a broader story.",
-    "Disinformation narratives reaffirm partisan, populist, or moral identities and cohere with audiences' 'deep stories' in Hochschild's sense.",
-    "Emotion—especially desire, anger, moral outrage, and humor—drives the spreadability of disinformation narratives across platforms and genres.",
-    "Left-wing disinformation, exemplified by the Pee Tape, can be amplified by mainstream and centrist media when it aligns with elite liberal moral frames, and is rarely subjected to fact-checking.",
-    "Because narratives travel through diverse media forms (memes, satire, late-night comedy, news aggregation, Kickstarter campaigns, video games), domain-level classification and platform-bound moderation are inadequate countermeasures."
+    "Successful disinformation circulates not as discrete units of information but as affective narratives constituted by multiple sources and genres across multiple platforms and the political spectrum.",
+    "Disinformation narratives are intrinsically emotional and moral and provide catharsis for those who share them, which matters more than literal factual accuracy.",
+    "All three case studies meet the formal criteria of narrative: characters, settings, and plot, plus emotional resonance and identity reaffirmation.",
+    "A single discursive or visual catchphrase can evoke an entire disinformation narrative, functioning as a synecdoche for the larger story.",
+    "Disinformation can originate in or be amplified by mainstream political journalism when it satisfies emotional or partisan desires aligned with media values.",
+    "Framing disinformation as cultural narrative reveals that fact-checking and media literacy cannot overcome its identity-based and emotional appeals."
   ],
   "methods": [
-    "Qualitative, theory-generating case study approach guided by a 'logic of discovery' (Luker, 2009).",
-    "Selection of three illustrative U.S. disinformation cases from 2017–2019 spanning right-wing (Parkland Crisis Actor), left-wing (Pee Tape), and nonpartisan (Lottery Manure) examples.",
-    "Construction of a cross-platform URL corpus using Twitter's Academic Research API, Facebook's CrowdTangle (Pages/Groups), and the Social Science One 'Condor' Facebook URL dataset.",
-    "Sampling top-shared URLs per case, deduplicating, and capping high-frequency domains, yielding 27 URLs (Lottery Manure), 99 (Parkland Crisis Actor), and 233 (Pee Tape), totaling 359 URLs.",
-    "Qualitative coding by a five-member team, with each URL analyzed by two coders, using descriptive memos capturing content type, genre, author, headline, domain, and partisan slant; disagreements resolved through team discussion.",
-    "Use of the Internet Archive's Wayback Machine to retrieve deplatformed content and screenshots for preservation."
+    "The authors used a qualitative case study approach to three successful U.S. disinformation topics selected for logical generalizability across the ideological spectrum.",
+    "They identified 30 U.S. disinformation cases from 2017-2019 meeting their definition and selected the most prominent left-wing, right-wing, and nonpartisan examples, named Pee Tape, Parkland Crisis Actor, and Lottery Manure.",
+    "They assembled a cross-platform URL corpus using Twitter's Academic Research API, Facebook's CrowdTangle, and the Social Science One Condor dataset, then sampled top-shared URLs for each case.",
+    "Each URL was analyzed by two of five qualitative researchers who wrote detailed memos recording content type, genre, author, headline, domain, and partisan bias, using the Wayback Machine to recover deleted content.",
+    "The analysis was guided by a logic of discovery, treating the study as theory-generating rather than comprehensive."
   ],
   "findings": [
-    "All three cases functioned as narratives recognizable through synecdochic catchphrases and visual cues (e.g., the laughing mugshot, David Hogg images, the yellow VHS tape).",
-    "Narratives were retold in many genres—satirical articles, blogs, tweets, memes, Claymation videos, SNL sketches, Kickstarter products, news aggregation, late-night comedy—maintaining consistent characters, settings, and plots.",
-    "Each narrative carried moral evaluations: Lottery Manure as righteous revenge against a bad boss; Parkland Crisis Actor as either media/government deception or as moral condemnation of conspiracy theorists; Pee Tape as just shaming of a corrupt president.",
-    "Desire for the story to be true—rather than evidence of its truth—energized engagement; commenters explicitly noted they wished the story were real.",
-    "Humor and catharsis (e.g., Colbert's Ritz Carlton bit, Kickstarter prayer candles, toilet-humor puns) enabled mainstream outlets to cover disinformative narratives by reporting on comedians' coverage, bypassing objectivity norms.",
-    "Aggregation amplified moral outrage by repeatedly reporting on the same event across outlets using violent or condemnatory language.",
-    "The Pee Tape was not debunked by major fact-checkers and was treated by mainstream outlets as 'shorthand' rather than a factual claim, illustrating how alignment with elite media frames can shield speculative claims from scrutiny.",
-    "Visual catchphrases functioned equivalently to discursive ones, evoking entire narratives without textual elaboration."
+    "Each narrative was retold throughout the corpus in snippets using discursive and visual catchphrases such as 'pee tape' and 'crisis actor' that pointed to a broader, often unarticulated story.",
+    "The nonpartisan Lottery Manure story drew on a David and Goliath moral frame; even people who debunked it enjoyed it, and the dominant Facebook reaction was laughter.",
+    "The Parkland Crisis Actor and Pee Tape narratives reaffirmed partisan identities and cast moral judgment on out-group members, told differently by liberal and conservative sources.",
+    "All three cases were energized by a desire for the story to be true rather than any basis in fact, with sharing functioning cathartically.",
+    "Humor and news aggregation enabled narratives to move across platforms, as mainstream outlets reported on late-night comedy to convey moral content while sidestepping journalistic norms.",
+    "No major fact-checking organization debunked the broader Pee Tape allegations, unlike the other cases, which existed in a liminal space immune to straightforward fact-checking."
   ],
   "contributions": [
-    "Offers a narrative-based theoretical framework for studying disinformation that integrates work on deep stories, identity propaganda, emotion, and spreadability.",
-    "Provides one of the first sustained empirical analyses of a left-wing disinformation case (the Pee Tape) and theorizes how mainstream media can amplify disinformation that aligns with elite frames.",
-    "Demonstrates the necessity of cross-platform and cross-genre analysis for understanding disinformation, challenging single-platform and domain-level approaches.",
-    "Articulates why fact-checking and individual-level media literacy interventions are insufficient against identity-affirming, cathartic narratives embedded in cultural frames.",
-    "Supplies a publicly available qualitative dataset (via OSF) and a replicable case-comparison methodology for analyzing disinformation as narrative."
+    "Proposes a model of disinformation as cross-platform, identity-affirming, cathartic cultural narrative rather than as discrete false facts.",
+    "Offers a systematic description of disinformation as narrative meeting formal criteria of characters, setting, plot, emotion, morality, and identity reaffirmation.",
+    "Is one of the first studies to directly engage with and classify left-wing disinformation, using the Pee Tape as a case originating in mainstream journalism.",
+    "Demonstrates the necessity of cross-platform and cross-genre analysis for understanding disinformation's scope and resonance.",
+    "Highlights the limits of domain-level detection, content moderation, fact-checking, and media literacy for countering narrative-based disinformation."
   ],
-  "framing": "The paper positions itself at the intersection of political communication, sociology of narrative (Hochschild's 'deep stories,' Polletta), folklore, and affect-oriented media studies (Young, Brady, McLoughlin), responding to Bastos and Tuters's call to treat disinformation through a ritual model of communication. It pushes back against information-centric, fact-checking-oriented paradigms dominant in disinformation studies, arguing instead for a cultural and narrative approach that foregrounds emotion, identity, and cross-platform circulation.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "The study focused only on U.S.-based disinformation; comparative study in other countries is needed.",
+      "page": 19,
+      "quote": "This study focused on cases of US-based disinformation."
+    },
+    {
+      "text": "The authors did not examine unsuccessful cases of disinformation that could serve as a point of comparison.",
+      "page": 19,
+      "quote": "we did not examine “unsuccessful” cases of disinformation to see whether they existed as narratives or harnessed strong emotional affect"
+    },
+    {
+      "text": "Analysis was hampered by inadequate Facebook data tools: CrowdTangle omitted deplatformed links and Condor excluded group shares.",
+      "page": 20,
+      "quote": "CrowdTangle did not include deplatformed links, while Condor, which did, only included links shared on Facebook profiles and not groups"
+    },
+    {
+      "text": "The classification of the Pee Tape as disinformation is interpretive and may generate disagreement, and the dataset does not attempt to quantify ideological asymmetries.",
+      "page": 26,
+      "quote": "We acknowledge that the classification of the “pee tape” as disinformation is interpretive and may generate disagreement."
+    }
+  ],
+  "framing": "The paper positions itself within interdisciplinary conversations across communication, sociology, and folklore on disinformative political narratives, drawing on Hochschild's concept of 'deep stories,' Fisher's narrative paradigm, and work on emotion and spreadability. It answers calls to understand disinformation through a ritual model of communication as collective narrative rather than information transfer, challenging the dominant framing of disinformation as false facts counterable by true facts.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 17,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }
