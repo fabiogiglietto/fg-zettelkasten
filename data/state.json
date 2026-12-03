@@ -9,7 +9,7 @@
       "pdf_source": "drive",
       "content_hash": "7039ed94a7c767e61157db0a9a72b7297b2a4ea199720401f640970937bff28a",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:45:44.684498+00:00",
+      "last_processed": "2026-12-03T12:10:29.043159+00:00",
       "assign_fp": "945244d8b6cf9d53dac5ee277cd43c5a757d3d17b919673418985f788de2c45a"
     },
     "bibtex:Bailard2024-pj": {
@@ -188,7 +188,7 @@
       "pdf_source": "drive",
       "content_hash": "18be0ca13b5389c7c68289da806dd6f33d6c1f1c583555da30a525e2a75ded10",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:45:44.684641+00:00",
+      "last_processed": "2026-12-03T12:11:28.068950+00:00",
       "assign_fp": "b0126a63a9df33d9a5bd28cff13a8f30d4c6ec5e310b278f981cc9052152d2d9"
     },
     "bibtex:Swartz2026-zb": {
@@ -415,7 +415,7 @@
       "pdf_source": "drive",
       "content_hash": "d10c2c37b4fb4a677d7d21be016831bdcc796f863551d554720ff76991feae88",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:45:44.684739+00:00",
+      "last_processed": "2026-12-03T12:16:14.809599+00:00",
       "assign_fp": "1606a7a228a237f60fd951b95cb66c65795b206e24842e0b43662ca8f6b97344"
     },
     "bibtex:Bouchaud2026-lr": {
@@ -475,7 +475,7 @@
       "pdf_source": "drive",
       "content_hash": "879449da3f1b2d3b5122e0b143f9405b90b9b5b62e3ceb47a07eec124fd1c94f",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:45:44.684766+00:00",
+      "last_processed": "2026-12-03T12:13:11.827995+00:00",
       "assign_fp": "3db9f238e8df0437bf732d48abeccc401c427ac13c9c1362df8d9b14ef26b80b"
     },
     "bibtex:Rossini2026-jn": {
@@ -571,7 +571,7 @@
       "pdf_source": "drive",
       "content_hash": "d92446fb8b9e5e463188c958dde77ba9580bd4b5f5fe9d5af22fb252517c94df",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:45:44.684806+00:00",
+      "last_processed": "2026-12-03T12:06:42.083762+00:00",
       "assign_fp": "01c9f9c2505cb1162e0f1f036e73b2d5f915e5395803eba82706de6caef0aea3"
     },
     "bibtex:DeVerna2025-dl": {
@@ -615,7 +615,7 @@
       "pdf_source": "drive",
       "content_hash": "94dc1af265b7ae00cbe4dcd976deab96e032fafcd00cb9d2fe8702ff0d61a797",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:59:27.173409+00:00",
+      "last_processed": "2026-12-03T12:12:15.131516+00:00",
       "assign_fp": "eb036470fb49aa0a101e8a7d216f2275fc71adb09fa933b9c8b546e2bb8f2e03"
     },
     "bibtex:Balluff2026-if": {
@@ -815,7 +815,7 @@
       "pdf_source": "drive",
       "content_hash": "3d78af6711538e05c9a9fc1a4ed80872f05234374e10450ded00514b5de6fb21",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:59:27.173543+00:00",
+      "last_processed": "2026-12-03T12:19:01.673088+00:00",
       "assign_fp": "c9a95f2375d472808bb831f20f0f6e9fc561536d00890bbfc58f2fa9666be20a"
     },
     "bibtex:Bollenbacher2026-vz": {
@@ -1258,7 +1258,7 @@
       "pdf_source": "drive",
       "content_hash": "8182f4999eef60f2eae190e48243a8a6fb51b661b3835f34a9b41813978a12be",
       "podcast_linked": false,
-      "last_processed": "2026-07-10T14:17:32.324017+00:00",
+      "last_processed": "2026-12-03T12:15:18.125179+00:00",
       "assign_fp": "cd1cc0383f3e9c16a74cd6a177485863923a23631875dc8240b22a240769f8b2"
     },
     "bibtex:Allen2025-ot": {
@@ -1342,7 +1342,7 @@
       "pdf_source": "drive",
       "content_hash": "bb429cbcdc74ce572398d2c9f04cf775cf8b45b1e13b9eb75f358dd24100592c",
       "podcast_linked": false,
-      "last_processed": "2026-07-10T14:17:32.324038+00:00",
+      "last_processed": "2026-12-03T12:17:14.212039+00:00",
       "assign_fp": "66343f8eddb78d5ba2fc1a457b044db269082f32ab3ad3f994634d383fc3d554"
     },
     "bibtex:Prochaska2025-ef": {
@@ -1354,7 +1354,7 @@
       "pdf_source": "drive",
       "content_hash": "3eb1b55c367a7e645879ae092d43fe786dc0f46129b9bb2be4f6ed1ca8a514ad",
       "podcast_linked": false,
-      "last_processed": "2026-07-10T14:17:32.324041+00:00",
+      "last_processed": "2026-12-03T12:09:36.182617+00:00",
       "assign_fp": "963a862eee3bb23f91563a86b1bf4429f482ddfef8432f83745df808587ebe67"
     },
     "bibtex:Oswald2025-km": {
@@ -1402,7 +1402,7 @@
       "pdf_source": "drive",
       "content_hash": "80f77df476e9b438364f7da1e254ce7ae4a9a05c7e67e44b25e6dc3ed934beaf",
       "podcast_linked": false,
-      "last_processed": "2026-07-10T14:17:32.324054+00:00",
+      "last_processed": "2026-12-03T12:07:34.695769+00:00",
       "assign_fp": "0427219d4c38cdfd0282f351a9af962a6a05dfd0c6b04c62493fb960d6a15f8e"
     },
     "bibtex:Rodriguez_Farres2025-sg": {
@@ -1546,7 +1546,7 @@
       "pdf_source": "drive",
       "content_hash": "10d3324f84d20bb8eca4aa02a127e3b07ec2799edcac72dcb4b6e9e2c34171d0",
       "podcast_linked": false,
-      "last_processed": "2026-07-10T14:17:32.324091+00:00",
+      "last_processed": "2026-12-03T12:08:29.256145+00:00",
       "assign_fp": "1e7a7d5b408f5c89d537b6bb5b08ab2c099776419c2aaf71596e39e0bc06c515"
     },
     "bibtex:Entrena-Serrano2025-gw": {
@@ -2933,11 +2933,11 @@
         "digital-media-and-political-communication-theory",
         "generative-ai-imaginaries"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "947d3e3a1df9f9790746e49e66295c5b9f24d685820f764d14c79d3f8232f77d",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-07-03T06:08:36.618360+00:00",
+      "last_processed": "2026-12-03T12:18:05.995908+00:00",
       "assign_fp": "f88e85554659db360bb60b5aa85fd2690e510defa62687bb491e12949f6e31c5"
     },
     "bibtex:Gilardi2026-hw": {
@@ -3522,11 +3522,11 @@
       "assign_fp": "025d2c0fe13861e6c3480aef442ccc22541d719b792747e26f67dad970e256f5",
       "doi": "10.31234/osf.io/7z69m_v1",
       "title": "Online Discourse is Falsely Polarized by Self-Selection",
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "da7518ae65daacc7226f9636277c3aa9309de10e6dfc09936b3ee2e7d8168084",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-10-12T16:48:29.797667+00:00"
+      "last_processed": "2026-12-03T12:14:19.097766+00:00"
     },
     "bibtex:De_Leon2025-qn": {
       "note_path": "Papers/De_Leon2025-qn.md",

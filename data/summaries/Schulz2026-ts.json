@@ -1,25 +1,184 @@
 {
-  "abstract": "This paper investigates 'false polarization' on social media—the mistaken impression that public opinion is more polarized than it actually is—and attributes it to users' self-selection into posting. Drawing on over a decade of linked social media behavior, controlled experiments, and a 40-country survey, the authors argue that people with more extreme ideological views are disproportionately likely to post about political issues, skewing the visible discourse. The result is a systematic distortion that makes online political conversation appear more divided than the underlying population.",
+  "abstract": "The paper quantifies 'false polarization' on social media — the impression that political opinions are more polarized than they truly are — attributing it to users' selective posting behavior rather than platform effects. Drawing on linked survey and Twitter data (1.7 million tweets), three randomized experiments, and a 40-country survey (total N ≈ 49,000), the authors show that ideological extremists post far more often than moderates and that extreme attitudes are posted disproportionately. They estimate that extreme opinions are overrepresented online by roughly 6% to 22% relative to their true prevalence, a distortion comparable in magnitude to documented partisan misperceptions.",
   "key_claims": [
-    "Online political discourse appears more polarized than the actual distribution of opinions in the population.",
-    "This false polarization is driven substantially by selective posting behavior, in which users with stronger or more extreme ideological attitudes are more likely to post about political issues.",
-    "The phenomenon is broad in scope, observable across a large sample of posts, experimental settings, and many countries."
+    "Strong ideologues post their political opinions more often than moderates, and extreme attitudes are posted more often than moderate ones, inflating apparent polarization.",
+    "Selective posting over-represents extreme opinions on social media by between 6% and 22% compared to their true prevalence in the samples.",
+    "Much observed online polarization may stem from over-representation of pre-existing extreme views rather than causal effects of platforms themselves.",
+    "The opinions users choose to post are more hostile and toxic than the beliefs they keep private.",
+    "The association between ideological extremity and political posting replicates across all 40 countries studied and is not explained by political interest."
   ],
   "methods": [
-    "Analysis of more than a decade of social media behavior linked to individual ideological attitudes, spanning over 1.7 million posts.",
-    "A series of controlled experiments.",
-    "A large global survey covering 40 countries, with a combined total sample of N = 49,222."
+    "Study 1 linked a panel survey of Twitter users to their digital trace data, classifying 1.66 million tweets for relevance to 19 issues using the CoPE small language model and estimating ideology–posting relationships with Design-based Supervised Learning (DSL).",
+    "Study 2 ran three randomized experiments with Prolific workers, eliciting issue positions and posting intentions, having participants write opinions they would and would not post, and showing these to fresh raters who judged hostility and willingness to converse.",
+    "Study 3 was a large cross-cultural survey across 40 countries measuring self-placed left-right ideology and self-reported political posting frequency, re-running the same quadratic specification per country.",
+    "Across studies the core model regressed posting on linear and quadratic ideology terms, focusing on the quadratic coefficient to capture extremity-driven posting.",
+    "Tweet toxicity was measured by submitting tweets to Google Jigsaw's Perspective API toxicity classifier."
   ],
   "findings": [
-    "Individuals with stronger ideological attitudes are more inclined to post political content, producing a skewed visible discourse.",
-    "The observed polarization in online discourse exceeds the actual polarization of opinions in the underlying population.",
-    "Evidence for these patterns is consistent across observational data, experiments, and the cross-national survey (based on the abstract as provided)."
+    "A user's predicted issue-tweeting share was about 3.1 times higher at full ideological extremity than at the ideological center.",
+    "Ideologically extreme users authored more toxic tweets, and this remained after adjusting for political interest.",
+    "In Study 2, moving from the center to full extremity added about 26 percentage points to posting intention, a 2.5-fold relative increase, across all six issues.",
+    "Opinions users were most willing to post were perceived by independent readers as more hostile and less inviting of conversation.",
+    "In Study 3 a significant extremity–posting association appeared in all 40 countries, with a roughly 2.0-fold relative increase from center to extreme.",
+    "The pooled DSL cross-issue model confirmed a positive, significant quadratic extremity effect even within users (Issue + User FE: +0.0047, p = 0.001).",
+    "The supply-side 'visibility gap' from selective posting is generally consistent in direction and magnitude with More in Common's documented partisan perception gap."
   ],
   "contributions": [
-    "Provides comprehensive, multi-method evidence quantifying the magnitude and scope of false polarization on social media.",
-    "Links large-scale behavioral data on 1.7 million posts to individual-level ideological attitudes.",
-    "Offers cross-national generalizability through a 40-country survey."
+    {
+      "text": "Provides the first quantitative estimates of the magnitude of false polarization produced by issue-level self-selection in online posting.",
+      "page": 4,
+      "quote": "This study provides the first known estimates of the degree of distortion produced by self-selection in issue-level posting behavior"
+    },
+    {
+      "text": "Combines behavioral trace data, controlled experiments, and a global survey to triangulate the phenomenon across validity types and populations.",
+      "page": 4,
+      "quote": "combining data from real-world behavior, controlled experiments, and cross-cultural insights"
+    },
+    {
+      "text": "Demonstrates global generalizability by replicating the extremity–posting link in 40 of 40 countries.",
+      "page": 14,
+      "quote": "documenting a global pattern of false polarization that extends far beyond American politics and society"
+    },
+    {
+      "text": "Benchmarks the observed 'visibility gap' against an independently documented partisan 'Perception Gap' to establish substantive significance.",
+      "page": 16,
+      "quote": "we compared them to a well-known, independently documented instance of the very same “Perception Gap”"
+    },
+    {
+      "text": "Positions selective posting (rather than platform algorithms) as a major driver of apparent online polarization and calls for interventions toward more representative discourse.",
+      "page": 2,
+      "quote": "These findings position selective posting as a major source of observed polarization in online discourse worldwide"
+    }
   ],
-  "framing": "The paper is positioned within research on political polarization, misperceptions of public opinion, and the effects of social media on democratic discourse, emphasizing self-selection as a mechanism generating apparent rather than actual polarization.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    {
+      "text": "The Study 1 Twitter sample is high quality but not nationally representative, skewing older, White, left-leaning and politically interested, so it cannot assess aggregate representativeness of online discourse.",
+      "page": 27,
+      "quote": "this sample, though high quality, is not nationally representative"
+    },
+    {
+      "text": "Study 1 DSL estimates are provisional, pending additional labeling rounds to improve statistical power.",
+      "page": 31,
+      "quote": "Study 1 DSL estimates are provisional, pending more precise estimates from a better-powered rerun of the same analyses"
+    },
+    {
+      "text": "Study 2 found weaker evidence of a visibility gap among Republicans, likely due to few strongly conservative Republicans in the sample.",
+      "page": 18,
+      "quote": "Study 2 finds weaker evidence for a visibility gap among Republicans than Democrats, which is likely a consequence of the relative paucity of strongly conservative Republicans"
+    },
+    {
+      "text": "The left-right ideology scale takes different practical meanings across the countries studied, and highly educated participants were oversampled with African countries underrepresented.",
+      "page": 16,
+      "quote": "we caution that the left-right scale itself takes different practical meanings across the settings studied"
+    },
+    {
+      "text": "The authors cannot say exactly how much of the public's perceived online polarization is attributable solely to self-selection.",
+      "page": 20,
+      "quote": "we cannot say exactly how much of the public’s perception of online polarization is attributable solely to users’ own patterns of self-selection"
+    },
+    {
+      "text": "The per-issue DSL one-sided test is anti-conservative (type-I inflation) especially for low-prevalence issues, so non-significance should be read as inconclusive.",
+      "page": 100,
+      "quote": "The one-sided test is anti-conservative across most issues (mean α = 0.14; range [0.026, 0.361])"
+    }
+  ],
+  "framing": "The paper engages the literature on false polarization, misperception of partisan norms, and the 'distorting prism' / 'funhouse mirror' critiques of social media, positioning itself against early optimistic claims that online platforms would democratize and civilize public discourse. It reframes observed online polarization as largely a product of users' own selective expression rather than platform algorithmic amplification, connecting supply-side 'visibility gaps' to documented partisan 'perception gaps' and their links to affective polarization.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": false
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 9,
+        "verified": false
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": false
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 98,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 14,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "methods",
+        "index": 2
+      },
+      {
+        "field": "findings",
+        "index": 0
+      },
+      {
+        "field": "findings",
+        "index": 2
+      }
+    ],
+    "ratio": 0.824
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

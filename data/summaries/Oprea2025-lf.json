@@ -1,36 +1,131 @@
 {
-  "abstract": "This study investigates the use of Facebook accounts exhibiting inauthentic behavior during the 2024 European Parliament election campaign in Romania. Using Oprea's Authenticity Matrix tool, the authors manually analyzed the three most-shared posts from the official pages of the four leading political parties/alliances (PSD, PNL, AUR, USR) between May 10 and June 8, 2024. They found that hyperactive users (HAUs) accounted for substantial proportions of shares—up to 45% on some posts—and identified characteristic profile features of inauthentic accounts. The paper argues that while Meta's Community Standards prohibit such manipulation, platforms fail to take sufficient measures to prevent it during elections.",
+  "abstract": "This exploratory study examines whether Facebook accounts exhibiting inauthentic behavior were used during the 2024 campaign for the election of Romanian members of the European Parliament. Using Oprea's 'Authenticity Matrix' tool and manual data collection, the authors analyzed the most shared posts on the official pages of the top four parties/electoral alliances by vote share. They find substantial amplification through repeated sharing by hyperactive and super-active users, behavior that Meta itself classifies as manipulation of public opinion and political debate, and argue that platforms condemn such practices in theory but fail to curb them effectively.",
   "key_claims": [
-    "Facebook accounts with inauthentic behavior were used to amplify political messages during the 2024 Romanian European Parliament election campaign on the pages of all four leading political parties/alliances.",
-    "Hyperactive sharing behavior on political pages constitutes manipulation of public opinion and political discussion as defined by Meta's own Community Standards.",
-    "Although OSN platforms condemn inauthentic behavior in policy, they do not take sufficient measures to effectively reduce it during elections.",
-    "Identifiable dominant characteristics of HAU accounts (e.g., lack of human profile features, posting only political content, no disclosed affiliation despite political sharing) can help researchers, fact-checkers, and users recognize them.",
-    "Restrictive API policies on platforms like Facebook prevent automated detection by independent researchers, creating space for inauthentic actors to operate undetected."
+    "Accounts displaying inauthentic behavior were used to amplify political messages during the 2024 Romanian European Parliament election campaign, a practice Meta classifies as manipulation.",
+    "Hyperactive users accounted for a large share of distribution, with up to 45% of some posts' shares coming from such users.",
+    "Online platforms condemn manipulative inauthentic practices in principle but do not take sufficient measures to reduce them.",
+    "Identifying dominant characteristics of hyperactive accounts helps researchers, fact-checkers, and the public recognize them.",
+    "Not all inauthentic behavior originates from fake accounts; genuine hyperactive supporters can also produce such patterns."
   ],
   "methods": [
-    "Manual data collection from Facebook between December 2024 and May 2025 using four personal accounts, due to API restrictions.",
-    "Analysis of the three most-shared posts on each of the four official party/alliance Facebook pages (PSD, PNL, AUR, USR) during the campaign period (May 10–June 8, 2024).",
-    "Corpus of 4,476 viewable shares out of 70,293 total shares (6.7% of all campaign-period shares).",
-    "Application of Oprea's Authenticity Matrix tool, a feature-based detection instrument using a 0–100 Likert-style scale across three dimensions (personal info, account activity, likes/interactions).",
-    "Classification of users into Normal (NU), Moderately Active (MAU), Hyperactive (HAU, ≥4 shares), and Super-active (SAU, ≥10 shares) categories.",
-    "Qualitative-comparative approach supported by descriptive statistics, with cross-checking to mitigate human coding error."
+    "The study analyzed the three most shared campaign-period posts on the official Facebook pages of the top four parties/alliances (PSD, PNL, AUR, USR) by vote count.",
+    "Data was collected manually between December 2024 and May 2025 using four personal Facebook accounts, because Facebook's API restrictions prevented automated collection.",
+    "Collected shares were recorded in Word and Excel, using search functions to identify accounts making multiple shares and count shares per account.",
+    "Accounts were classified into normal, moderately active, hyperactive (4+ shares), and super-active (10+ shares) categories based on sharing behavior.",
+    "Oprea's Authenticity Matrix, a feature-based Likert-scale tool scoring accounts 0-100 across three dimensions, was applied to classify account authenticity.",
+    "A qualitative-comparative approach supported by descriptive statistics was adopted given the heterogeneous, non-randomized sample."
   ],
   "findings": [
-    "Overall, 23.2% of shares analyzed were made by hyperactive users (HAUs) sharing the same post 4+ times.",
-    "For specific posts, HAU shares reached up to 45% (USR2), with SAU shares (10+ times) reaching 33.9% on that same post.",
-    "Per-page HAU share ranges: PSD 0–17.1%, PNL 0–26.2%, AUR 20.6–28.1%, USR 14.2–45%.",
-    "Some accounts shared the same post 31 or 22 times; some posted up to 187 posts per day or 75 posts in 10 minutes.",
-    "Profile traits of HAUs: 95.5% did not disclose political affiliation; 61.6% posted more than 4 times/day or were inactive 30+ days; 45.5% posted 10+ times/day; 40.2% posted only political/civic content; 27.7% displayed political support via images; 18.8% lacked human profile/cover photos; 17% had fewer than 10 friends; 7.1% used non-human names.",
-    "Applying the Authenticity Matrix to HAUs: 38.4% appeared authentic, 42.9% showed average probability of inauthenticity, and 18.8% were classified as inauthentic.",
-    "Findings align with prior research (Papakyriakopoulos et al., 2020; Oprea, 2023) showing comparable HAU proportions in political engagement."
+    "Across the corpus, 23.2% of all shares were made by hyperactive users sharing the same post four or more times.",
+    "For some posts, hyperactive shares reached up to 45% of total shares, and super-active shares reached 33.9%.",
+    "The analysis found highly prolific accounts, including ones that shared the same post 31 and 22 times.",
+    "95.5% of hyperactive users did not disclose political affiliation in their profile 'About' section despite repeatedly sharing political content.",
+    "Many hyperactive accounts showed atypical posting patterns, including some posting over 180 posts per day and 75 posts in 10 minutes.",
+    "Applying the Authenticity Matrix, 38.4% of hyperactive accounts were authentic, 42.9% had average probability of inauthentic behavior, and 18.8% were inauthentic.",
+    "The results align with prior research such as Papakyriakopoulos finding HAUs made about 25.8% of comments on German party pages."
   ],
   "contributions": [
-    "Provides empirical evidence of inauthentic sharing behavior on official political party pages during a European-level election in Romania.",
-    "Develops a profile of dominant characteristics of HAU accounts that can aid identification by researchers, fact-checkers, and the public.",
-    "Demonstrates the practical value of the Authenticity Matrix as a manual tool that can operate despite Facebook's API restrictions.",
-    "Highlights the gap between Meta's stated commitments and actual enforcement of policies on inauthentic behavior.",
-    "Argues for policy interventions such as share-count limits, enhanced researcher data access, and stronger co-regulatory measures."
+    "Provides empirical evidence that inauthentic sharing behavior is used to amplify messages on official political party pages during elections.",
+    "Develops a profile of dominant characteristics of hyperactive/inauthentic accounts to aid identification by scholars, fact-checkers, and the public.",
+    "Demonstrates the value of a manual, multi-indicator feature-based detection approach (the Authenticity Matrix) that can operate despite restrictive platform APIs.",
+    "Highlights that platform self-regulation condemns manipulation in theory but fails in enforcement, supporting calls for better data access and policy intervention such as limiting repeated shares."
   ],
-  "framing": "The paper situates itself within scholarship on political communication, social media manipulation, and disinformation during electoral periods, drawing on concepts of 'hyperactive users' (Papakyriakopoulos et al.), 'cyber troops' (Bradshaw & Howard), and Meta's own categories of 'inauthentic behavior' and 'coordinated inauthentic behavior.' It engages with debates over algorithmic governance and platform accountability in democratic processes, particularly in the context of EU regulatory efforts (Digital Services Act, Code of Practice on Disinformation) and Romania's vulnerable information ecosystem.",
-  "pdf_source": "drive"
+  "limitations": [
+    "Only a subset of posts was analyzed, covering 6.7% of all shares during the period.",
+    "Potential inaccuracy from human error in manual data collection, mitigated by cross-checking.",
+    "Data access constraints from using personal accounts, the dynamic/deletable nature of social media content, and temporal validity since data was collected months after the campaign.",
+    "The tool may overlook genuine supporters whose patterns look inauthentic, and may miss strategically curated accounts designed to appear authentic.",
+    "Manual interpretation carries a degree of subjectivity, mitigated by cross-checking.",
+    "The study does not determine whether sharing was intentional or whether accounts were specifically created for this purpose, nor does it assess account authenticity, only behavior."
+  ],
+  "framing": "The paper positions itself within research on digital political communication, disinformation, and coordinated/inauthentic behavior on social networks, drawing on Meta's own Community Standards terminology and taxonomies of fake accounts, bots, trolls, and hyperactive users. It situates its findings in debates about the 'social power of algorithms,' algorithmic governance, and threats to democratic processes, particularly in the context of European elections and Romania's vulnerable information ecosystem.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 18,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

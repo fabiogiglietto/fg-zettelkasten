@@ -6,7 +6,7 @@ year: 2026
 doi: 10.69985/enbp3007
 bibtex_key: Schiffrin_undated-gi
 topics: [generative-ai-in-disinformation, platform-governance-and-data-access]
-citation_count: 0
+citation_count: 1
 open_access: false
 source_url: https://doi.org/10.69985/enbp3007
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Schiffrin_undated-gi.mp3
@@ -22,32 +22,43 @@ discovery_date: 2026-03-13T08:42:50.241940Z
 
 ## Summary
 
-This policy brief examines the global rise of deepfake-enabled financial fraud and surveys the fragmented regulatory responses across jurisdictions. It maps the "scam ecosystem" — social media platforms, messaging apps, telecoms, banks, crypto exchanges, and money laundering networks — that collectively serve as enabling infrastructure for AI-driven fraud. Its central argument is that effective regulation must shift responsibility away from individual victims and toward the gatekeepers and intermediaries best positioned to prevent harm. Reviewing interventions in the UK, EU, Singapore, China, Taiwan, the US, and elsewhere, the authors identify cross-border coordination gaps and argue that liability-based regimes (including mandatory reimbursement) create stronger prevention incentives than voluntary or victim-focused approaches.
+This policy brief, produced jointly by Columbia University's Technology Policy and Innovation concentration and Data & Society, examines how generative AI deepfakes are being used to commit financial fraud worldwide and surveys the fragmented regulatory responses across jurisdictions. It defines "deepfake financial fraud" as any financial crime in which perpetrators use AI-generated or manipulated media to deceive victims, spanning impersonation scams, fake investment promotions, fraudulent cryptocurrency schemes, romance scams, and voice-cloning extortion (PDF p. 4). The authors map a global scam ecosystem of enabling actors—social media platforms, telecom providers, financial institutions, and money-laundering channels—and argue, drawing on Guido Calabresi's "cheapest cost avoider" principle, that liability should shift away from individual victims toward the gatekeepers best positioned to prevent harm (PDF p. 29).
 
 ## Key Contributions
 
-- One of the first comparative, cross-jurisdictional surveys focused specifically on deepfake-enabled financial fraud regulation.
-- Develops a "scam ecosystem" framework mapping enabling actors (platforms, telecoms, banks, launderers) to concrete regulatory intervention points.
-- Distinguishes prevention-oriented regulation from liability regimes, arguing the latter is a stronger lever for changing platform behavior.
-- Synthesizes scattered evidence on scam losses, victim reporting, and platform ad revenues into a policy-actionable picture.
-- Offers concrete recommendations centered on gatekeeper accountability, real-identity ad verification, data-sharing frameworks, and cross-border coordination.
+- Provides a comparative global mapping of regulatory responses to deepfake financial fraud spanning online safety, financial regulation, telecom law, consumer protection, and criminal enforcement.
+- Frames the scam ecosystem in terms of enabling gatekeepers (platforms, telcos, banks, money launderers) and identifies intervention points across the scam supply chain (PDF p. 8).
+- Applies Calabresi's "cheapest cost avoider" liability theory to argue for shifting responsibility from victims to institutions (PDF p. 29).
+- Offers concrete policy recommendations for platforms, governments, financial institutions, and cross-border coordination bodies (PDF p. 31).
+- Compiles an extensive appendix cataloging national and US state-level laws addressing deepfakes and AI-enabled fraud (PDF p. 38).
 
 ## Methods
 
-The brief is a comparative policy review spanning frameworks in the UK, EU, US, Singapore, China, Taiwan, Australia, Indonesia, and many other jurisdictions. It synthesizes investigative journalism (OCCRP, ICIJ, ProPublica, Reuters), industry and government reports (Deloitte, Resemble AI, F-Secure, UNODC, FBI, US State Department), and academic literature on platform governance, fraud detection, SIM-registration regimes, and AI regulation. Illustrative case studies — the Arup deepfake CEO scam, the Brad Pitt romance scam, the Indonesian Prabowo deepfake, and the Chen Zhi/Prince Holding Group indictment — anchor the analysis.
+The report is a synthesizing policy brief rather than an empirical study. It compiles documented cases of deepfake financial fraud across multiple countries including Poland, Australia, Hong Kong, Taiwan, the United States, the EU, and Southeast Asia (PDF p. 4). The authors draw on investigative journalism (notably from the OCCRP, ICIJ, and Craig Silverman), government and UN reports, industry data, academic literature, and expert interviews to map the ecosystem and the regulatory landscape (PDF p. 12). The brief applies the legal-theoretical framework of Calabresi's "cheapest cost avoider" to assign liability (PDF p. 29), and compiles a comparative appendix of global regulations categorized by mandatory reforms, adaptations of existing frameworks, copyright legislation, labeling/transparency, and state-level consumer protection (PDF p. 38).
 
 ## Findings
 
-- Losses are large but underreported: Deloitte projects US generative-AI fraud losses rising from $12.3B (2023) to $40B (2025); only ~37% of scam victims across 12 countries report the crime, and just 27% of those go to police.
-- Meta serves over 15 billion "high risk" ads per day (~$7B annually) and removes scam ads only when ~95% certain of fraud, while ad personalization steers vulnerable users toward more scam content.
-- End-to-end encrypted messaging apps act as downstream infrastructure that evades moderation after initial contact on public platforms; transparency labels (EU AI Act, China's deep synthesis rules) can be stripped and scams migrate to private channels.
-- Mandatory SIM registration has not been shown to reliably reduce scam prevalence and may create new vulnerabilities.
-- Emerging liability models — Singapore's Shared Responsibility Framework and COSMIC, Taiwan's federated-learning Eagle Eye alliance, and the UK's mandatory APP fraud reimbursement — distribute responsibility and enable data sharing.
-- Southeast Asian "scam compounds" integrate coerced labor with AI translation and voice cloning at industrial scale, while US Section 230 protections effectively export US liability rules globally and limit foreign enforcement reach.
+- A 2024 survey of 575 businesses found 92 percent had experienced some financial loss due to a deepfake (PDF p. 7).
+- Resemble AI estimated deepfake financial fraud caused nearly $350 million in losses in Q2 2025, likely understating the true scale due to underreporting (PDF p. 7).
+- Only 37 percent of scam victims across a twelve-country study reported the crime, and only 27 percent of those went to police (PDF p. 7).
+- Meta serves more than 15 billion "high risk" advertisements per day—about $7 billion in annual revenue—and only removes scam ads when its internal systems are 95 percent certain they are fraudulent (PDF p. 9).
+- The British engineering firm Arup lost around $25 million USD after fraudsters used deepfake video and audio of executives in a conference call (PDF p. 6).
+- Singapore's Shared Responsibility Framework distributes liability across telcos, financial institutions, and consumers, allowing banks to refuse reimbursement to victims who authorized payments (PDF p. 27).
+- A year after the voluntary UK Online Fraud Charter, Which? estimated 75 percent of UK fraud victims lost money on platforms that had signed it (PDF p. 26).
+- An Ontario Securities Commission study found AI-enhanced scams led participants to invest 22 percent more, while a browser plug-in warning tool lowered fraudulent investment by 31 percent (PDF p. 31).
+- Existing evaluations of SIM-registration regimes lack solid empirical evidence that they reduce crime or scam prevalence (PDF p. 11).
+
+## Limitations
+
+- A lack of data on non-US countries and inconsistent definitions of deepfake financial fraud make it difficult to accurately estimate global losses (PDF p. 7).
+- Because many voluntary and regulatory efforts are new, evaluating their efficacy is difficult, and it is hard to measure what would have happened absent interventions like the Online Fraud Charter or SIM-registration laws (PDF p. 25).
+- Disclosure and labeling requirements are limited because labels can be stripped and most scams occur in private messaging channels (PDF p. 21).
+- Enforcing national laws against globally centralized platforms remains difficult, uneven, and slow across jurisdictions (PDF p. 24).
+- Regulation targeting AI-generated media raises freedom-of-speech and human-rights concerns (PDF p. 26).
 
 ## Connections
 
-This brief extends platform-governance scholarship on intermediary accountability and systemic-risk approaches (DSA/AI Act) into the domain of AI-enabled financial harm, complementing work on generative-AI abuse and platform responsibility such as [[Triedman2025-uy]] and [[Vincent_undated-re]]. Its concern with how platforms enable and profit from harmful synthetic content connects to broader debates on platform data access and governance represented across this register, though most listed papers address political disinformation rather than fraud specifically.
+This brief sits at the intersection of platform governance and the harms of generative AI, complementing work on AI-automated deception and platform accountability. Its findings on AI-generated content labeling connect to experimental work on how audiences perceive synthetic media, such as [[Altay2024]]-style skepticism research cited within the paper (noted in the text but not among the linked keys here). None of the papers in the provided topic lists are clear intellectual relatives of this specific policy brief on financial fraud regulation, so the connection to the broader register is thematic—shared concern with platform responsibility and synthetic media—rather than a direct extension of any single listed study.
 
 ## Podcast
 

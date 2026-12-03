@@ -22,35 +22,42 @@ discovery_date: 2025-06-15T00:00:00Z
 
 ## Summary
 
-This paper asks whether current large language models can interpret *manipulative implicit content*—specifically implicatures and presuppositions—embedded in naturalistic Italian political discourse. Drawing on Gricean and post-Gricean pragmatic theory, the authors argue that political speech is a uniquely rigorous testbed for pragmatic reasoning because its implicit meanings are deployed strategically and depend heavily on context and world knowledge. Using the expert-annotated IMPAQTS corpus of Italian political speeches, they build a new dataset (IMPAQTS-PID) of ~31.8K implicit passages with expert explanations and evaluate four multilingual LLMs across a multiple-choice task and an open-ended generation task. The central conclusion is negative but instructive: even the best model (GPT-4o-mini) falls well short of expert-level interpretation on ecological data, despite performing better on artificially constructed pragmatic benchmarks.
+This paper asks whether current LLMs can interpret and explain *manipulative implicit content*—specifically implicatures and presuppositions—in naturalistic Italian political discourse. Drawing on Gricean pragmatics and presupposition theory, the authors use the IMPAQTS corpus of annotated Italian political speeches for the first time in NLP to build IMPAQTS-PID, a dataset of ~32K implicit passages paired with expert explanations and empirically validated linguistic context. Testing four multilingual LLMs through a multiple-choice task and an open-ended generation task, they find that all models struggle substantially, concluding that current LLMs lack the pragmatic capabilities needed to interpret highly implicit, context-dependent political language (PDF p. 1). The study positions itself against prior pragmatics work that relied on artificially constructed stimuli, arguing for evaluation on ecological, semi-spontaneous discourse (PDF p. 2).
 
 ## Key Contributions
 
-- First use of the IMPAQTS corpus in NLP, and release of **IMPAQTS-PID** (~31.8K annotated implicit passages with expert explanations and validated context windows).
-- A dual-task evaluation framework (multiple-choice generation + open-ended generation) paired with an expert linguist human-evaluation protocol.
-- Empirical evidence that state-of-the-art LLMs for Italian fall well below expert performance on *naturalistic* pragmatic interpretation, contrasting with stronger results on synthetic benchmarks.
-- Demonstration that Chain-of-Thought prompting partially mitigates pragmatic limitations, and identification of contextual/world-knowledge integration as a promising path forward.
-- Public release of data and code.
+- First use of the large IMPAQTS corpus of annotated Italian political speeches in NLP research (PDF p. 2).
+- Release of IMPAQTS-PID, a dataset of 31,822 implicit passages (14,932 implicatures and 16,890 presuppositions) with expert explanations and validated left-hand context (PDF p. 4).
+- A new challenging task formulation: explaining the meaning of manipulative implicit content in naturalistic political discourse (PDF p. 2).
+- Empirical demonstration via both multiple-choice and open-ended tasks that current LLMs struggle with pragmatic interpretation of political discourse (PDF p. 2).
+- Identification of promising directions, including Chain-of-Thought prompting and embedding external speaker/affiliation and historical knowledge (PDF p. 9).
 
 ## Methods
 
-- Leveraged the IMPAQTS corpus (1,500 Italian political speeches, 1946–2023) with expert annotations of manipulative "non-bona-fide true" implicit content, yielding 14,932 implicatures and 16,890 presuppositions, each paired with expert explanations and four sentences of left-hand context.
-- A human validation study with 9 expert linguists confirmed that four preceding context sentences suffice for interpretation.
-- **Multiple-Choice Generation (MCG):** models pick among four candidate explanations; distractors chosen via topic modeling to build hard- and easy-negative subsets, scored against chance (25%), an estimated ceiling (91%), and a BLEU-4 baseline (64%). Models tested: GPT-4o-mini, Aya Expanse 8B, LLAMA3.1 8B, LLAMA3.2 3B.
-- **Open-Ended Generation (OEG):** GPT-4o-mini in zero-shot, few-shot, and CoT settings; 150 samples per setting judged by 10 expert linguists on a 5-point scale, with an LLM-as-judge (GPT-4o) comparison.
-- Supplementary evaluation on IronITA (irony) and the INVALSI pragmatics benchmark.
+- The authors built IMPAQTS-PID from the IMPAQTS corpus of Italian parliamentary and rally speeches, keeping implicatures and presuppositions (excluding topicalization, which depends on prosody, and vagueness, due to its looser definition) and attaching the four preceding sentences as context (PDF p. 4).
+- A human validation study with 9 expert linguist annotators across three LimeSurvey surveys determined how much left-hand context is needed; four preceding sentences sufficed for the vast majority of samples (PDF p. 4, PDF p. 12).
+- They tested four multilingual models suited to Italian: GPT4o-mini (proprietary), Aya Expanse 8B, LLAMA3.1 8B, and LLAMA3.2 3B (PDF p. 4).
+- The **multiple-choice generation (MCG)** task presents four candidate explanations with distractors drawn from the same topic class (via topic modeling), evaluated by accuracy against a 25% chance level, a BLEU-4 n-gram baseline (64%), and an estimated ceiling (91%) (PDF p. 4, PDF p. 5).
+- The **open-ended generation (OEG)** task queries models under zero-shot, few-shot, and Chain-of-Thought prompting, evaluated by expert linguists on a 5-point scale (totally correct, correct among options, partially correct, totally wrong, answer not given) (PDF p. 5).
 
 ## Findings
 
-- On MCG, GPT-4o-mini reached 70% (vs. Aya 62%, LLAMA3.1 56%, LLAMA3.2 43%); only GPT-4o-mini consistently beat the 64% n-gram baseline, yet stayed ~20 points under the 91% ceiling.
-- All models did better on easy- than hard-negative distractors (GPT-4o-mini: 73% vs. 65%), showing distractor design strongly affects measured performance.
-- LLAMA models showed positional bias toward the last option and refused politically sensitive prompts (up to 91 refusals).
-- In OEG, GPT-4o-mini produced fully correct explanations in only 21% (zero-shot), 21% (few-shot), and 27% (CoT) of cases, with "totally wrong" answers around a third to 39%.
-- CoT reduced wrong answers and modestly raised correct ones; few-shot gave no meaningful gain.
-- Implicatures and presuppositions were comparably difficult (~64% vs. 65% acceptable under CoT).
-- The LLM-as-judge rated outputs even more harshly than humans (~60% totally wrong).
-- GPT-4o-mini scored 66% on IronITA and 83% on INVALSI pragmatics, indicating pragmatic competence is uneven between artificial and naturalistic settings.
+- In the MCG task all models performed above chance; GPT4o-mini reached 70% accuracy versus 43% for LLAMA3.2 3B (PDF p. 6).
+- Only GPT4o-mini consistently surpassed the n-gram similarity baseline (64%); the other models fell below it (PDF p. 6).
+- Even the best model fell more than 20 points short of the estimated ceiling of 91%, so overall performance was deemed largely unsatisfactory (PDF p. 7).
+- Distractor difficulty mattered: all models scored higher on easy-negatives than hard-negatives, with GPT4o-mini dropping from 73% to 65% (PDF p. 7).
+- In OEG, GPT4o-mini produced totally correct answers in only 21% (zero-shot) to 27% (CoT) of cases, and was totally wrong or refused in about a third of cases (PDF p. 8).
+- There was no systematic difference in performance between implicatures and presuppositions (PDF p. 8).
+- CoT prompting reduced totally wrong answers from 39% to 33% and raised totally correct answers, while few-shot gave no significant improvement (PDF p. 8).
+- Both LLAMA models showed a positional bias toward the last option and refused to answer on politically sensitive topics due to refusal tuning (PDF p. 17–18).
+
+## Limitations
+
+- Evaluation relies on manual annotation of a relatively small subset by a small group of experts, which may not fully capture the complexity of model outputs (PDF p. 9).
+- LLM interpretations remain influenced by pre-training biases and post-training fine-tuning, as shown by the positional bias and refusal patterns in the LLAMA models (PDF p. 10).
+- The study does not assess model robustness across different political contexts or adaptation to real-time discourse shifts (PDF p. 10).
+- Topicalization and vagueness were excluded—the former for its reliance on prosody, the latter for its broader definition (PDF p. 4).
 
 ## Connections
 
-This work sits at the intersection of computational pragmatics and political-language analysis; its concern with what LLMs can and cannot reliably extract from political text speaks to broader efforts to use LLMs for content analysis and classification of political and partisan language, such as [[Le-Mens2025-qz]] and [[Balluff2026-if]]. Its emphasis on rigorous, expert-validated benchmarking and the fragility introduced by evaluation design (distractor selection, LLM-as-judge harshness) also resonates with methodological cautions raised in [[Ober2026-vd]]. Otherwise its narrow focus on Italian pragmatic interpretation makes it fairly distinct from the misinformation- and platform-oriented papers in these topic sets.
+This paper sits at the intersection of computational pragmatics and political-discourse NLP, and is methodologically distinct from most work in these topic areas, which applies LLMs as *annotators or classifiers* of political content rather than probing their pragmatic competence. Its use of LLMs to interpret and label Italian political discourse connects it most directly to [[Marino2024-2fbc690f]] and [[Marino2026-he]], which develop LLM-in-the-loop pipelines for annotating Italian election-related political content; the present work complements that line by exposing where such models' pragmatic understanding breaks down.

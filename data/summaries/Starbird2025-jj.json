@@ -1,36 +1,168 @@
 {
-  "abstract": "This paper develops an evidence-frame framework for analyzing online rumors about election integrity, adapting Klein's data-frame theory of sensemaking to social media discourse. Using a grounded, mixed-method analysis of 479 sampled tweets from a 1.8M-tweet corpus collected during the 2022 U.S. midterm election in Arizona, the authors show that misleading election rumors are produced through interactions between (often factually accurate) evidence and politically-charged frames, rather than simply through false facts. They argue that the conversational structure of quote tweets and comments makes these evidence-frame dynamics visible and analyzable.",
+  "abstract": "This paper studies how online rumors about election integrity formed during the 2022 U.S. midterm election, focusing on Twitter conversations around voting-machine problems in Arizona's Maricopa County. Adapting Klein's data-frame theory of collective sensemaking, the authors operationalize rumoring as interactions between evidence sharing and framing, developing a coding scheme that analyzes quoted tweets and their comments. They find that most misleading election rumors were built from real evidence that was reinterpreted through distorted political frames rather than from explicitly false facts. The work argues that misinformation about elections is as much about faulty framing as it is about bad facts.",
   "key_claims": [
-    "Misleading rumors about election integrity are as much about political framing as they are about faulty facts; the locus of the misinformation problem lies in interactions between evidence and distorted frames.",
-    "Online rumoring can be productively analyzed as collective sensemaking decomposable into two interacting components: evidence sharing and framing.",
-    "Twitter's quote-tweet/comment structure functions as a site where framing actions (adding, echoing, escalating, countering frames) operate on shared evidence, often transforming true evidence into misleading rumors.",
-    "Highly influential accounts often share evidence without explicit framing, relying on partisan audiences to supply the intended frame in comments — a 'call and response' rumoring strategy.",
-    "Five salient election-integrity frames cluster under two countervailing meta-frames: 'robust election integrity' (trustworthy elections, GOP misinformation) and 'poor election integrity' (election mess, untrustworthy elections, election fraud)."
+    "Online rumors take shape through two-way interactions between (often factual) evidence and political frames, rather than simply from false facts.",
+    "The core of the misinformation problem lies in the interactions between evidence and distorted political frames, not merely in faulty facts.",
+    "Very few tweets contributing to misleading election rumors contained explicitly false claims; real evidence was misinterpreted through distorted frames.",
+    "Some influencers strategically share evidence that invokes extreme frames without explicitly stating those frames or making false claims themselves.",
+    "Prevailing frames led people on both political sides to misinterpret real election-day events, with some Democrats dismissing real issues as GOP misinformation and some Republicans alleging fraud."
   ],
   "methods": [
-    "Grounded, interpretive, mixed-method analysis combining qualitative content coding with quantitative descriptive analysis, drawing on constructivist grounded theory.",
-    "Data collected in real time via the Twitter Streaming API using a broad set of election- and location-related search terms, yielding a focused subset of 1.8M tweets ('AZ Midterm Voting/Election Tweets') covering Nov 8–9, 2022.",
-    "Five-stage research process: exploratory analysis, iterative coding scheme development, stratified sampling, closed coding with three trained coders, and integrated qualitative/quantitative analysis.",
-    "Novel coding scheme operationalizing rumors via four dimensions — relevance, evidence (asserted vs. referenced), interpretations (mapped to frames), and framing (support/counter, explicit/implicit) — applied separately to quoted tweets and their comments.",
-    "Sampling design of ten strata: top-20, random-top-100, and random-top-500 quoted tweets, each with top and random comments, plus a 60-tweet random sample (n=479 total).",
-    "Inter-rater reliability assessed via Krippendorff's Alpha; disagreements resolved through majority-rule and consensus arbitration; quantitative comparisons via chi-square tests and one-way ANOVA."
+    "The authors applied a grounded, interpretative, mixed-method approach to Twitter data collected in real time via the then-public Streaming API during the 2022 midterms.",
+    "They scoped a focused subset of 1.8M tweets posted on November 8-9, 2022 related to Arizona voting issues, locations, and remedies.",
+    "The study proceeded across five stages: exploratory analysis, coding scheme development, sampling, closed coding, and analysis of coded data.",
+    "They developed a coding scheme with four components—relevance, evidence, interpretations, and framing—applied separately to quoted tweets and their comments.",
+    "Three researchers independently coded 479 tweets across ten samples, using majority-rule and consensus arbitration, with inter-rater reliability measured by Krippendorff's Alpha.",
+    "Samples were drawn at three engagement levels (top 20, random top 100, random top 500 quoted tweets) plus top and random comments, and a fully random sample of 60 tweets."
   ],
   "findings": [
-    "About 70% of sampled voting-related tweets concerned election administration, indicating election integrity dominated discourse over candidates or outcomes.",
-    "Highly quoted tweets disproportionately contained asserted evidence (82% vs. 45% in the random sample), suggesting evidence-bearing posts attract amplification and reframing.",
-    "94% of election-administration tweets contained a frame, but only ~39% framed explicitly; framing was less explicit in highly quoted tweets, consistent with influencers leaving frames implicit.",
-    "The 'poor election integrity' meta-frame dominated (78% of coded tweets), with election fraud the most common specific frame; 'robust election integrity' framing was rare (12%).",
-    "Comments most often added, echoed, escalated, or countered frames; 17% of comments escalated frames (e.g., from election mess to fraud), and 27% countered the quoted frame.",
-    "Quoted tweets with no explicit frame frequently attracted comments that uniformly supplied a poor-election-integrity frame, revealing implicit frames through audience response.",
-    "Aggregate framing actions correlated with engagement: quoted tweets whose comments added or escalated frames showed significantly different retweet-to-comment ratios than those countered or aligned with.",
-    "A specific embedded 'poll worker' video, shared by conservative influencers (Bowyer, Kirk, Johnson), became central evidence that was repeatedly reframed into untrustworthy elections and election fraud narratives despite the tweets themselves containing largely accurate information."
+    "About 70% of the coded tweets were related to election administration, underscoring the prominence of election integrity in the conversation.",
+    "Asserted evidence was far more common in highly quoted tweets (82%) than in the random sample (45%).",
+    "The prevailing meta-frame was poor election integrity, present in 78% of coded tweets, with election fraud the most common specific frame.",
+    "The three widely shared 'poll worker' video tweets contained real evidence and mostly no false claims, yet their comments repeatedly added poor-election-integrity framing.",
+    "Of 359 comment tweets, 233 took a framing action toward the tweet they quoted, including adding, echoing, escalating, or countering frames.",
+    "Implied frames in evidence-only quoted tweets became visible through comments, which often added or escalated the poor election integrity frame.",
+    "Aggregate framing actions correlated with engagement ratios: tweets whose comments added or countered frames had significantly lower retweet-to-comment ratios than those that supported or escalated frames."
   ],
   "contributions": [
-    "Theoretical: adapts Klein et al.'s data-frame theory of sensemaking to online rumoring, integrating it with Entman's and Benford & Snow's framing theory to bridge individual sensemaking and collective rumor dynamics.",
-    "Methodological: introduces a replicable coding scheme and sampling design for analyzing evidence-frame interactions in quote-tweet/comment structures on social media.",
-    "Empirical: provides a detailed case study of how true evidence about Arizona's 2022 voting machine problems was transformed into false 'rigged election' rumors through framing.",
-    "Conceptual reframing of the misinformation problem: shifts focus from veracity of isolated claims to the interplay between evidence and political frames, with implications for fact-checking, platform design, and research operationalization."
+    "A theoretical contribution: reconceptualizing online rumoring and misinformation as taking shape through interactions between evidence and frames, rather than as simply 'bad facts'.",
+    "A methodological contribution: adapting Klein's data-frame theory of collective sensemaking to online rumoring and developing a coding scheme for analyzing evidence and framing in quoted tweets and comments.",
+    "Demonstrating how researchers and users can infer a tweet's latent or implied frame by examining the framing actions in its in-group comments.",
+    "An empirical contribution illuminating the collaborative dynamics that generate 'rigged election' rumors during a real election event.",
+    "Offering an alternative way to operationalize misinformation that captures cases missed by approaches focused on false claims or links to low-quality websites."
   ],
-  "framing": "The paper positions itself against dominant operationalizations of misinformation as merely 'false facts' or links to low-quality sites, engaging instead with CSCW and sociological traditions on rumoring, collective sensemaking (Shibutani, Weick, Klein), and framing theory (Goffman, Entman, Benford & Snow). It contributes to ongoing CSCW conversations about how social media affordances shape collaborative meaning-making during crises and contested political events.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "The study relies on a single case study, so its findings may not generalize to other rumors or rumor types.",
+      "page": 27,
+      "quote": "it relies on a single case study and its findings ... may not be representative of other rumors or other types of rumors"
+    },
+    {
+      "text": "The coded data are not representative of all tweets in the broader dataset and focus on quoted tweets and comments rather than retweets and replies.",
+      "page": 27,
+      "quote": "the data we coded are likely not representative of all tweets in our AZ Midterm Voting/Election Tweets dataset"
+    },
+    {
+      "text": "Unstable Twitter APIs at the time of collection meant the tweet data were incomplete.",
+      "page": 27,
+      "quote": "due to unstable APIs at the time of collection, the tweet data we collected for this research were incomplete"
+    },
+    {
+      "text": "The era of open Twitter data collection no longer exists, making follow-up research along this line challenging.",
+      "page": 27,
+      "quote": "this work reflects an era of data collection on Twitter that no longer exists"
+    },
+    {
+      "text": "Inter-rater reliability was below the reliable range for whether a tweet had a frame and for the specific frame, requiring layered arbitration.",
+      "page": 10,
+      "quote": "IRR was below the good or reliable range for two key coding dimensions"
+    }
+  ],
+  "framing": "The paper positions itself within CSCW and misinformation studies, pushing back against conceptualizations of misinformation as simply 'getting the facts wrong' or as links to low-quality sources. It builds on literatures of rumoring and collective sensemaking (Shibutani, Weick, Klein's data-frame theory) and framing theory (Goffman, Entman, Snow and Benford), bridging micro-level social media posts with meso-level rumoring processes around democratic election integrity.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 27,
+        "verified": false
+      },
+      {
+        "page": 26,
+        "verified": false
+      },
+      {
+        "page": 25,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 18,
+        "verified": false
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 20,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 21,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      },
+      {
+        "page": 23,
+        "verified": false
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 14,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "key_claims",
+        "index": 2
+      },
+      {
+        "field": "key_claims",
+        "index": 3
+      },
+      {
+        "field": "findings",
+        "index": 0
+      },
+      {
+        "field": "findings",
+        "index": 6
+      }
+    ],
+    "ratio": 0.778
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

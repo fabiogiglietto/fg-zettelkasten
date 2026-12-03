@@ -6,7 +6,7 @@ year: 2025
 doi: 10.31234/osf.io/h9j2d_v2
 bibtex_key: Stagnaro2025-pz
 topics: [survey-methodology-validity, computational-methods-for-social-media-research]
-citation_count: 4
+citation_count: 5
 open_access: false
 source_url: https://doi.org/10.31234/osf.io/h9j2d_v2
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Stagnaro2025-pz.mp3
@@ -22,36 +22,41 @@ discovery_date: 2026-03-19T18:07:58.545277Z
 
 ## Summary
 
-This paper delivers a comprehensive empirical comparison of nine widely used opt-in, non-probability online survey samples (total N=13,053), collected between 2022 and 2023 using identical instruments on each platform's default settings. The authors evaluate samples along three axes — response validity (attentiveness, effort, honesty, non-speeding, non-attrition), representativeness (against the 2020 ANES benchmark, including attitudes and experimental treatment effects), and professionalism (survey frequency, device type). Their central argument is that opt-in samples must not be treated as an interchangeable category: they vary dramatically, and there is a systematic trade-off in which the most representative samples (those employing demographic quotas) tend to show the lowest response validity, plausibly driven by heavy mobile-phone usage. They advance a practical fix — two trivial front-end attention checks — and offer decision-oriented guidance keyed to research purpose.
+This paper empirically compares nine opt-in, non-probability online data sources (total N = 13,053), collected between June 2022 and November 2023, to inform researchers conducting experiments and correlational studies. Rather than treating opt-in samples as a homogeneous category, the authors show that they vary substantially on three dimensions — response validity (attentiveness, effort, honesty, speeding, attrition), representativeness (demographics, attitudes, and experimental treatment effects), and professionalism (survey experience and device modality). A central finding is a trade-off: samples using demographic quotas tend to be more representative across multiple indicators but exhibit lower response validity, a pattern partly explained by higher mobile phone usage. The paper frames itself as serving Baker et al.'s "modelers" — researchers studying relationships between variables, often experimentally — rather than "describers" who estimate population parameters (PDF p. 2). The authors conclude with concrete, purpose-dependent guidance for choosing samples and recommend routinely adding two easy front-end attention checks.
 
 ## Key Contributions
 
-- Most comprehensive side-by-side comparison to date of nine opt-in online samples using identical instruments across validity, representativeness, and professionalism.
-- Documents a systematic representativeness–validity trade-off and identifies mobile-phone usage as a likely mechanism.
-- Shows that two low-cost front-end attention checks improve validity without harming representativeness.
-- Demonstrates that post-stratification weights recover main treatment effects but *not* heterogeneous treatment effects in non-representative samples.
-- Provides concrete guidelines for platform selection based on study goals (attention, social/political content, heterogeneous effects, cost).
-- Provides evidence that Open Mechanical Turk is dominated on every dimension and should be avoided.
+- Provides a nine-sample empirical comparison extending beyond attention and demographics to include attitude representativeness and reproduction of experimental treatment effects (PDF p. 2).
+- Documents a negative relationship between response validity and representativeness across opt-in samples and attributes part of it to mobile phone usage (PDF p. 22).
+- Shows that two trivial front-end attention checks substantially improve response validity without harming representativeness, and offers practical, budget-aware selection guidelines (PDF p. 23).
+- Demonstrates that post-stratification weights can recover experimental main effects but not heterogeneous treatment effects in less-representative samples (PDF p. 18).
 
 ## Methods
 
-The authors recruited 13,053 participants across nine platforms (CR Toolkit, CloudResearch Connect, Connect NR, Forthright, Lucid, Open M-Turk, Prolific, Prolific NR, Stanford CRSTAL), each administered an identical survey containing demographics, attitudes, seven attention checks, an effort task, an honesty self-report, speeding/attrition measures, platform-experience questions, and two canonical experiments (welfare/poor framing; Asian-disease risky-choice framing). An aggregate response-validity index averaged the five validity dimensions. Representativeness was measured as summed absolute deviations from the 2020 ANES probability sample, disaggregated by partisanship. Heterogeneous treatment effects were tested by party, race, age, and gender. The team further examined progressive attention-check filtering, post-stratification weighting, and within-platform contrasts (Prolific vs. Prolific NR; Connect vs. Connect NR) to separate platform from sampling effects.
+All participants across the nine samples completed an identical survey containing demographics, attitude/belief/cognitive measures, two canonical experiments, and platform-experience items, with seven attention checks and an effort task embedded; no one was excluded a priori, enabling post hoc filtering analyses (PDF p. 4). Response validity was operationalized as the average of seven attention checks, an effort task, an honesty item, a speeding indicator (under 10 minutes), and an attrition indicator (PDF p. 4). Representativeness was benchmarked against the 2020 ANES online probability (weighted) sample by summing absolute percentage-point deviations across response categories and averaging across items, for both demographics and attitudes (PDF p. 5). The two experiments were a "helping the poor" versus "welfare" spending-frame study and a risky-choice (gains/losses) framing study, used to test treatment-effect replication and heterogeneity (PDF p. 5). Samples were chosen for familiarity to the author group and to span variation in quotas, panel maintenance, and platform oversight, using standard platform settings and compensation (PDF p. 3).
 
 ## Findings
 
-- Samples cluster into three validity tiers: high (Connect, Connect NR, Prolific, Prolific NR, CRSTAL), middle (Forthright, CR Toolkit), and low (Lucid, Open M-Turk).
-- Two trivial front-end attention checks raised mean validity from .771 to .822, most improving the lowest-validity samples.
-- Quota-heavy samples (Lucid, Forthright) best matched ANES demographics and attitudes, though all samples deviated more for Republicans and notably on gun control.
-- Filtering on up to two attention checks did not meaningfully harm representativeness (Lucid most sensitive at higher filter levels).
-- The welfare/poor framing main effect replicated everywhere, but heterogeneous effects (by party, race, age) surfaced only in the more representative samples.
-- The risky-choice framing effect replicated with no clear demographic moderation, suggesting cognitive experiments are less sample-dependent.
-- Weights restored main effects (even in Open M-Turk) but never recovered heterogeneous treatment effects.
-- Professional respondents concentrated in less representative samples and correlated with higher validity; representative samples relied heavily on mobile respondents (~70% on Lucid/Forthright vs. <10% elsewhere).
-- Expected identity correlations (Black respondent ideology/party; male bias in Trump support) appeared only in representative samples, raising concerns about identity misreporting elsewhere.
+- Response validity clustered into three tiers: high (both Connect, both Prolific, CRSTAL), middle (Forthright, CR Toolkit), and low (Lucid and Open M-turk) (PDF p. 6).
+- Filtering on two trivial front-end captcha-style attention checks significantly raised overall response validity (mean ~.77 to ~.82) without changing the rank ordering (PDF p. 6).
+- The two samples with the most quotas (Forthright, Lucid) were the most demographically representative, followed by fewer-quota samples; Open M-turk was notably poor (PDF p. 9).
+- Attention filtering produced little change in average representativeness except at extreme levels, suggesting deviations reflect atypical respondents rather than inattentiveness; Lucid was the most sensitive (PDF p. 11).
+- Heterogeneous treatment effects (by partisanship, age, race) in the welfare-framing experiment appeared mainly in the more representative samples, while the risky-choice experiment showed no clear moderation pattern, hinting that social/political content depends more on representativeness than cognitive content (PDF p. 16).
+- More representative samples had much higher mobile phone usage (~70% for Lucid and Forthright) and lower response validity, with mobile use negatively associated with validity overall (PDF p. 20).
+- Weighting improved consistency on main effects (even recovering Open M-turk's) but did not recover heterogeneous effects in less-representative samples (PDF p. 18).
+- Open Mechanical Turk performed worst on all dimensions, and the authors advise against its use entirely (PDF p. 24).
+
+## Limitations
+
+- Representativeness could only be assessed on observable, measured variables, leaving unmeasured confounders unaddressed (PDF p. 5).
+- The study was exploratory and not pre-registered (PDF p. 24).
+- Platform pricing and sample characteristics are time-dependent, so cost and representativeness comparisons should be generalized only cautiously (PDF p. 21).
+- Null compensation effects may be specific to the authors' survey design, which was not highly cognitively taxing (PDF p. 22).
+- Whether lower validity stems definitively from mobile phone use remains uncertain, with existing evidence mixed (PDF p. 20).
 
 ## Connections
 
-This paper is a foundational methodological benchmark for the broader survey-methodology-validity literature. It connects most directly to work probing data quality and inattention in online panels, such as [[DiGiuseppe2025-es]] and [[Luhring2025-od]], and to studies concerned with the validity of survey-based measurement and inference more generally, such as [[Ulloa2024-jm]].
+This paper sits in the survey-methodology-validity strand concerned with data quality and the fitness-for-purpose of online samples. Among the papers listed under its topics, none address opt-in survey panel validity or representativeness directly — the computational-methods-for-social-media-research cluster largely concerns platform data, bot detection, and coordinated behavior rather than survey panel quality — so there are no strong intellectual connections to the provided keys to link here.
 
 ## Podcast
 

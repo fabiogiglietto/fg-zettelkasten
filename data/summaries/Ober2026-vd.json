@@ -1,38 +1,130 @@
 {
-  "abstract": "This paper introduces a hybrid, human-in-the-loop methodological framework for analyzing qualitative interview data by integrating topic modeling, LLM prompt engineering, and human-derived codes. The authors apply the framework to focus group transcripts from 13 U.S. middle and high school teachers discussing the conceptualization and assessment of communication and digital literacy skills within competency-based education (CBE). They argue that combining semantic clustering, LLM-assisted topic labeling, and iterative codebook refinement preserves interpretive depth while enabling scalable analysis, and they demonstrate how the approach refined a human-derived codebook into a more structured version.",
+  "abstract": "This paper presents a hybrid, human-in-the-loop methodological framework that integrates unsupervised topic modeling, large language model (LLM) prompt engineering, and human-derived codes to analyze qualitative interview data at scale while preserving interpretability. The authors apply the framework to six focus-group interviews with 13 U.S. middle and high school teachers discussing how they conceptualize and assess communication and digital literacy skills within competency-based education (CBE). The multi-stage process combines grounded human coding, semantic clustering with SentenceBERT and Affinity Propagation, LLM-assisted topic labeling using two GPT-4-based models, and iterative codebook refinement. The study demonstrates that the approach supports construct alignment, thematic stability, and methodological transparency while retaining the contextual richness of qualitative inquiry.",
   "key_claims": [
-    "Hybrid human-AI workflows can support qualitative analysis at scale without sacrificing interpretive depth or epistemological integrity.",
-    "Topic modeling provides mathematically grounded, reproducible theme identification that offers greater transparency than opaque neural approaches, making it a useful foundation for LLM-augmented coding.",
-    "LLMs (specifically GPT-4-based ChatGPT-4o and Copilot) can generate stable and semantically aligned topic labels when guided by clear prompts and representative cluster inputs.",
-    "Human oversight remains essential to ensure construct alignment, mitigate hallucination, and maintain theoretical coherence in AI-assisted qualitative work.",
-    "Applied to CBE contexts, the framework surfaces nuanced teacher perspectives on communication and digital literacy as multimodal, context-dependent competencies that pose distinct assessment challenges."
+    "A hybrid framework combining topic modeling, LLM prompting, and human coding can enable scalable, interpretable qualitative analysis while keeping human judgment as the theoretical anchor.",
+    "Human oversight remains essential throughout AI-assisted qualitative analysis to maintain interpretability, construct alignment, and epistemological integrity.",
+    "Topic modeling offers transparent, reproducible theme identification that contrasts with the opacity of neural network approaches and supports iterative human refinement.",
+    "Computational tools should augment rather than replace human interpretive expertise in qualitative inquiry."
   ],
   "methods": [
-    "Six semi-structured Zoom focus group interviews conducted during 2023–2024 with 13 U.S. middle and high school teachers across varied subjects, regions, and experience levels.",
-    "Manual transcript cleaning, segmentation by skill (communication, digital literacy) and topic (framework, assessment), and sentence-level units of analysis.",
-    "Preliminary grounded human coding to produce an initial codebook (Version 1) based on study aims and interview protocol.",
-    "Topic modeling pipeline using SentenceBERT embeddings, Affinity Propagation clustering (yielding ~78–79 first-level clusters and 32 higher-level superclusters per skill), cosine similarity filtering (threshold 0.5), and identification of representative 'bestwords' per cluster.",
-    "LLM prompting (adapted from Barany et al., 2024) with ChatGPT-4o and Copilot to generate topic labels and descriptions from representative sentences and bestwords, using default model parameters.",
-    "Quality assurance via cross-model comparison: exact-match rates for labels and cosine similarity between LLM-generated labels and descriptions.",
-    "Iterative mapping of human-derived themes onto data-derived clusters to refine the codebook (Version 2)."
+    "Data came from six semi-structured focus-group interviews conducted via Zoom during 2023-2024 with 13 middle and high school teachers across the U.S., focusing on communication and digital literacy skills.",
+    "Transcripts were cleaned, segmented into individual sentences as the unit of analysis, and tagged by skill and discussion topic.",
+    "Preliminary human coding used grounded theory to generate high-level thematic codes forming an initial codebook.",
+    "Sentences were embedded with SentenceBERT and clustered with Affinity Propagation, which does not require pre-specifying the number of clusters, producing specific clusters and higher-level superclusters.",
+    "Clusters were labeled using structured prompts fed to two GPT-4-based models, ChatGPT-4o and Copilot, selected for accessibility and to test consistency within the model family.",
+    "Human-derived themes were mapped onto data-derived clusters via additional LLM prompts to refine the codebook from Version 1 to Version 2."
   ],
   "findings": [
-    "Topic modeling produced 14 meaningful H-clusters for communication and 16 for digital literacy after removing thematic outliers reflecting conversational filler.",
-    "LLM label agreement across ChatGPT-4o and Copilot: 33.3% identical labels for communication H-clusters and 43.8% for digital literacy; average cosine similarities were 0.835 (communication labels), 0.827 (descriptions), 0.848 (digital literacy labels), and 0.880 (descriptions).",
-    "No clear hallucinations were observed in LLM outputs upon human review; divergent labels mostly involved minor phrasing differences.",
-    "Teachers framed communication as inherently multimodal (speaking, listening, writing, presenting) with audience awareness and social-emotional dimensions, and called for clearer, less 'squishy' frameworks.",
-    "Digital literacy was characterized as fluid and rapidly evolving, with strong emphasis on information evaluation, digital citizenship, and ethical engagement amid AI and misinformation.",
-    "Teachers reported assessment challenges around validity, subjectivity, equity, and the difficulty of capturing nuanced interpersonal and ethical dimensions in standardized formats.",
-    "Disciplinary variation emerged (e.g., STEM emphasis on technical precision vs. humanities emphasis on audience adaptation), and student skill development was reported as highly variable.",
-    "The codebook transition from Version 1 to Version 2 introduced finer subcategories (e.g., separating whole-skill from subskill prioritization), added new categories like 'teaching', consolidated redundant codes, and made contextual dimensions more explicit."
+    "The clustering produced 78 first-level clusters and 32 superclusters for communication and 79 and 32 respectively for digital literacy, with semantically weak outliers excluded.",
+    "After review, non-meaningful H-clusters (e.g., filler acknowledgements) were dropped, leaving 14 meaningful H-clusters for communication and 16 for digital literacy.",
+    "The two GPT-4-based models showed strong semantic alignment in labels and descriptions, with average cosine similarities above 0.82, though identical labels occurred only 33-44% of the time.",
+    "No clear instances of LLM hallucination were observed; labels were grounded in the underlying data.",
+    "Teachers framed communication as inherently multimodal and digital literacy as a fluid, evolving skill, consistently prioritizing both as essential competencies.",
+    "Teachers expressed concerns about the feasibility and validity of assessing these competencies, including capturing interpersonal nuance and digital ethics.",
+    "The analysis surfaced disciplinary variation, with STEM teachers emphasizing technical precision while humanities teachers prioritized audience adaptation."
   ],
   "contributions": [
-    "A replicable, multi-stage hybrid framework integrating grounded human coding, SentenceBERT-based topic modeling with Affinity Propagation, and LLM prompt engineering for qualitative analysis.",
-    "Demonstration of cross-model LLM consistency checks (ChatGPT-4o vs. Copilot) as a quality-assurance strategy for AI-assisted topic labeling.",
-    "Documentation of LLM configurations, prompts (in supplemental materials), and a worked example of codebook refinement to support transparency and reproducibility.",
-    "Substantive insights into how teachers conceptualize and assess communication and digital literacy within CBE, informing assessment design and professional development.",
-    "Contribution to emerging best practices for integrating AI tools into qualitative educational research while preserving human interpretive authority."
+    "Demonstrates a replicable, human-in-the-loop framework integrating grounded human coding, probabilistic topic modeling, and LLM-assisted labeling while maintaining thematic stability and construct alignment.",
+    "Illustrates how computational tools can support systematic codebook refinement from a preliminary to a more structured version.",
+    "Provides substantive insights into how educators conceptualize and assess communication and digital literacy within competency-based education, with implications for assessment design, professional development, and policy.",
+    "Contributes to emerging best practices for integrating AI tools into qualitative educational research in a transparent and reproducible manner."
   ],
-  "framing": "The paper positions itself within ongoing methodological debates about AI-augmented qualitative research, drawing on thematic analysis (Braun & Clarke), grounded theory (Glaser & Strauss), and recent work on hybrid human-LLM coding (e.g., Barany et al., 2024; Xiao et al., 2023). It engages with concerns about LLM opacity, reproducibility, and epistemological integrity, advocating a human-in-the-loop paradigm in which topic modeling provides interpretive transparency and LLMs augment, rather than replace, human analysts. The substantive application is framed within competency-based education and 21st-century skills assessment scholarship.",
-  "pdf_source": "drive"
+  "limitations": [
+    "Topic modeling outputs are sensitive to parameter tuning and struggle with short or ambiguous text segments, and LLM labels may reflect anchoring biases or model-specific artifacts.",
+    "Using two closely related LLMs (ChatGPT-4o and Copilot) may limit the diversity of interpretive perspectives.",
+    "The human-in-the-loop design does not eliminate hallucination or subjectivity risks, as it relies on researcher judgment.",
+    "The sample was limited to 13 teachers, predominantly from the Northeast U.S. (54%) and female (69%), limiting generalizability.",
+    "The study lacks comparative conditions (human-only or AI-only coding), so claims of improvement over alternatives remain conceptual rather than empirically validated."
+  ],
+  "framing": "The paper positions itself within the emerging literature on AI-augmented qualitative research and human-AI collaboration, arguing that hybrid frameworks can balance computational scalability with the interpretive depth, transparency, and epistemological integrity central to qualitative inquiry. It engages specifically with debates about the opacity of LLMs and the methodological demands of analyzing contextually rich educational data within competency-based education.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": false
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 15,
+    "relocated": 1,
+    "unverified": [
+      {
+        "field": "methods",
+        "index": 4
+      }
+    ],
+    "ratio": 0.941
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

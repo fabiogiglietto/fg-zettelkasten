@@ -1,23 +1,128 @@
 {
-  "abstract": "This article proposes a multilevel conceptual framework for understanding public trust in generative AI, drawing lessons from prior scholarship on trust in mass media and social media. The authors argue that trust in generative AI should be examined across individual, institutional, and societal levels, integrating insights from communication research on media trust. The paper is positioned as a theoretical contribution meant to guide future empirical work in this emerging area.",
+  "abstract": "This theoretical paper proposes a multilevel framework for understanding trust in generative AI (GAI), situating GAI within a continuum of media and communication technologies alongside mass and social media. The authors argue that existing trust-in-AI research overemphasizes the dimensionality of trust while neglecting the distinct targets (referents) that constitute GAI. The framework specifies five levels of trust — output, agent, system, provider, and phenomenon — and advances three propositions about how trust forms at each level, spills over across levels, and is moderated by individual and contextual factors. The goal is to promote calibrated and healthy trust rather than simply increasing or decreasing trust in GAI.",
   "key_claims": [
-    "Trust in generative AI is a distinct but related phenomenon to trust in mass media and social media, and can be theorized by building on those traditions.",
-    "A multilevel framework spanning individual, institutional, and societal factors is needed to adequately capture the dynamics of trust in generative AI.",
-    "Lessons from decades of media trust research can inform how communication scholars approach generative AI as a new information intermediary."
+    "Trust is compartmentalized, with each of the five levels (output, agent, system, provider, phenomenon) anchored by distinct primary antecedents.",
+    "Trust can spill over between levels, and such transfer is more diffuse in GAI than in mass or social media.",
+    "Whether trust stays compartmentalized or spreads across levels depends on users' capacity, motivation, and contextual conditions.",
+    "Existing conceptualizations of trust in GAI overlook the various possible targets that constitute GAI, blurring what the specific object of trust is.",
+    "In GAI the output, agent, and underlying system are structurally coupled because they are products of the same machine-learning process, making trust transfer more likely.",
+    "The normative goal of the framework is calibrated and healthy trust rather than simply more or less trust."
   ],
   "methods": [
-    "Conceptual and theoretical synthesis of prior literature on trust in mass media and social media.",
-    "Development of a multilevel analytical framework applied to generative AI."
+    "The paper is a conceptual/theoretical contribution that synthesizes and integrates scholarship on technology, AI, and mass/social media to build a multilevel framework.",
+    "The authors review existing literature on trust in mass media, social media, and AI, identifying gaps in the referent clarity of trust research.",
+    "The framework draws on Couldry's four meanings of media and Van Dijck's account of social media to identify interpretive dimensions of technology.",
+    "The paper outlines three future research programs to validate the level structure, test cross-level dynamics, and compare predictive power against traditional trust models."
   ],
   "findings": [
-    "Existing frameworks of media trust are informative but insufficient on their own for generative AI, which introduces new features such as generative outputs and human-AI interaction.",
-    "Trust dynamics operate across interdependent levels, with individual perceptions, institutional practices, and broader societal contexts jointly shaping trust in generative AI."
+    "Output-level trust is primarily shaped by perceived realism and processing fluency, with cues like realism heuristics functioning as shortcuts signaling veracity.",
+    "Agent-level trust is anchored in anthropomorphic and social cues, drawing on the Computers Are Social Actors paradigm.",
+    "System-level trust in GAI emerges primarily from the 'machine heuristic' — generalized beliefs about machine competence and rationality — because the system's opacity prevents systematic evaluation.",
+    "Provider-level trust is anchored in brand reputation and governance signals, and trust in AI can reflect trust in its maker.",
+    "Phenomenon-level trust is driven by public discourse, elite rhetoric, and generalized cultural attitudes toward GAI as a whole.",
+    "Reduced separability and reduced system-level diagnosability in GAI explain why cross-level trust transfer is more diffuse than in mass and social media.",
+    "GAI literacy promotes compartmentalization when it helps users distinguish GAI's components, whereas limited knowledge encourages spillover.",
+    "Generalized trust climates differ across societies and may shape whether cross-level transfer takes positive or negative form."
   ],
   "contributions": [
-    "Introduces a multilevel conceptual framework for studying trust in generative AI within communication research.",
-    "Bridges scholarship on media trust and emerging work on AI, offering a roadmap for future empirical investigation.",
-    "Clarifies conceptual distinctions and continuities across trust in mass media, social media, and generative AI."
+    "Advances a novel five-level (output, agent, system, provider, phenomenon) framework for understanding trust in GAI that foregrounds trust targets rather than only trust dimensions.",
+    "Situates GAI on a continuum with mass and social media, generalizing the framework to media and communication technologies broadly.",
+    "Integrates previously separate strands of scholarship on trust in news media, social media, and AI/automation.",
+    "Provides a theoretical foundation for designing GAI literacy interventions, AI systems, and governance/policy aimed at calibrated trust.",
+    "Outlines three concrete research programs with testable hypotheses to empirically validate and extend the framework."
   ],
-  "framing": "The paper is situated within communication and media studies scholarship on public trust in information intermediaries, extending that lineage to generative AI. It engages debates about how audiences evaluate credibility and trustworthiness as media technologies evolve from mass media through social media to AI-driven systems.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The paper is a conceptual framework and does not itself provide empirical validation of the five-level structure; it calls for future scale development and testing.",
+    "The framework's empirical separability, cross-level dynamics, and incremental predictive power over existing trust models remain open questions to be tested."
+  ],
+  "framing": "The paper positions itself within communication and media scholarship on trust, bridging research on trust in mass media and social media (which emphasizes the 'referent' or target problem) with the predominantly multidimensional trust-in-AI and trust-in-automation literatures. It argues that GAI should be understood as a layered techno-social assemblage, adopting a normative stance oriented toward calibrated and healthy trust.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 17,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

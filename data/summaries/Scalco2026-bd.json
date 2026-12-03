@@ -1,35 +1,114 @@
 {
-  "abstract": "This paper proposes a quantitative method for detecting and measuring 'information voids' — periods when reliable content fails to meet public demand for information on a topic — by leveraging longitudinal data from social media and web searches. The authors operationalize voids as anomalous imbalances between information supply (Facebook, Twitter, GDELT news) and demand (Wikipedia page-views, Google Trends), constructing an 'information delta' time series and applying STL decomposition with IQR-based anomaly detection. Applied to COVID-19 vaccine discourse across six European countries (January 2020–April 2021), the method identifies persistent voids around key vaccine-related events and shows that these voids correlate with reduced circulation of high-credibility content and increased prevalence of misinformation.",
+  "abstract": "This paper proposes a quantitative, reproducible data-science pipeline for detecting and measuring 'information voids'—periods when reliable content on a topic is scarce relative to public demand—using longitudinal social media and web-search data. Treating the online information ecosystem as a market governed by information supply and demand, the authors compute an 'information delta' and apply anomaly detection to classify the ecosystem into five regimes ranging from void to overabundance. Applying the method to COVID-19 vaccine discourse across six European countries (Jan 2020–Apr 2021), they find that information voids coincide with sensitive events, persist longer than periods of overabundance, and are associated with reduced circulation of high-quality content and increased prevalence of misinformation.",
   "key_claims": [
-    "Information voids can be operationalized and quantitatively detected as statistically anomalous negative imbalances between information demand and supply in the online ecosystem.",
-    "The online information ecosystem can be classified into five regimes — Void, Lack, Balance, Abundance, Overabundance — based on the magnitude of demand–supply imbalance.",
-    "Information voids tend to persist longer than periods of overabundance, indicating asymmetric recovery dynamics in the information ecosystem.",
-    "Information voids are empirically associated with a lower share of highly credible content and a higher prevalence of misinformation, supporting their inclusion in mechanistic explanations of misinformation emergence.",
-    "Major external events (vaccine roll-outs, EMA authorizations, AstraZeneca suspension) trigger immediate and measurable disruptions in the demand–supply balance."
+    "Information voids can be operationally detected and quantified as statistically anomalous imbalances where information demand significantly exceeds supply.",
+    "Information voids are associated with a higher prevalence of misinformation and reduced access to high-quality content.",
+    "The findings provide empirical support for including information voids in mechanistic explanations of how misinformation emerges.",
+    "Information voids tend to persist longer than periods of information overabundance, suggesting the ecosystem rebalances more slowly after demand spikes than after excess production."
   ],
   "methods": [
-    "Data science pipeline combining time-series rescaling by expected value, computation of an 'information delta' (rescaled supply minus rescaled demand), STL (Seasonal–Trend decomposition using Loess), and IQR-based anomaly detection on the remainder component.",
-    "Supply proxies: Facebook posts (via CrowdTangle), Twitter posts (v2 full-archive academic API), and online news articles (GDELT Summary database); demand proxies: Wikipedia page-views and Google Trends.",
-    "Keyword-based data collection across five COVID-19 vaccine brands (AstraZeneca, Moderna, Pfizer, Johnson & Johnson, Sputnik V) for six countries (Denmark, France, Germany, Italy, Spain, UK), January 2020–April 2021.",
-    "Validation of the pipeline on synthetic Gaussian time series with injected anomalies (1σ to 15σ), measuring precision and F1 score.",
-    "Integration with NewsGuard credibility scores (0–100) to assess content quality across non-anomaly, void, and overabundance periods on Facebook and Twitter.",
-    "Case study analyses around EMA Moderna authorization and AstraZeneca suspension/reinstatement events."
+    "Information demand is proxied by Wikipedia page-views and Google Trends, while supply is proxied by Facebook and Twitter posts and online news articles from GDELT.",
+    "Each time series is rescaled by its expected value (arithmetic mean) to enable comparison across heterogeneous sources, then the information delta is computed as rescaled supply minus rescaled demand.",
+    "Anomalies in the delta series are detected using STL (Seasonal–Trend decomposition using Loess) applied to the remainder component, with outliers flagged by the interquartile range criterion.",
+    "The pipeline was first validated on synthetic Gaussian time series with randomly injected anomalies ranging from +1 to +15 standard deviations, repeated ten times per level.",
+    "The case study covers six countries (Denmark, France, Germany, Italy, Spain, UK) and five vaccine brands over January 2020 to April 2021, using keyword-based searches.",
+    "Source credibility was assessed by matching posted URL domains to NewsGuard credibility scores (0–100 scale based on nine criteria)."
   ],
   "findings": [
-    "On synthetic data, the method achieves mean precision >90% for anomaly magnitudes above 6σ and mean F1 score >0.68 above 9σ.",
-    "Empirically, the percentage of anomalous days ranged from ~7.9% to ~9.9% across countries and platforms, with notable differences in the balance of positive vs. negative anomalies by country.",
-    "Information voids reached durations of up to 29 consecutive days (e.g., Twitter for Sputnik V in Germany; Facebook for Moderna in Italy), generally outlasting overabundance episodes.",
-    "Cumulative anomalies rose sharply around the Moderna EMA authorization (e.g., Facebook anomalies in Italy rising from 30% to 81% within a month) and around the AstraZeneca suspension (e.g., 35% to 88% in Italy).",
-    "During voids, highly credible content (NewsGuard score = 100) dropped to 20.84% on Facebook and 23.87% on Twitter (versus 33.68% and 31.62% in non-anomalous periods), while content from highly unreliable sources rose to 6.1% on Facebook and 27.28% on Twitter.",
-    "Cross-correlations between demand and supply series peaked at lag 0, indicating largely synchronous responsiveness of the ecosystem."
+    "On synthetic data, the model reliably detects larger anomalies, achieving mean precision above 90% for anomaly levels above 6 sigma and F1 above 0.68 above 9 sigma.",
+    "Sensitive events such as the vaccine rollout, EMA Moderna authorization, and AstraZeneca suspension produced immediate imbalances between demand and supply.",
+    "Negative anomalies (information voids) generally showed higher concentration and frequency than positive ones around vaccine campaign onset.",
+    "The longest information voids reached 29 consecutive days, while the longest overabundance periods were shorter (e.g., 26 days on Twitter).",
+    "During information voids, highly credible content (NewsGuard score 100) dropped substantially while misinformation content (score below 39) rose on both platforms."
   ],
   "contributions": [
-    "Introduces the first systematic, replicable quantitative pipeline for operationalizing and detecting information voids using longitudinal multi-platform data.",
-    "Proposes a five-regime taxonomy (Void, Lack, Balance, Abundance, Overabundance) of information ecosystem states grounded in supply–demand dynamics.",
-    "Provides empirical evidence linking information voids to degraded information quality and elevated misinformation prevalence, motivating their inclusion in mechanistic models of misinformation.",
-    "Offers a domain-agnostic, reproducible methodology applicable to public health, politics, environmental issues, and emerging crises, with implications for infodemic management and risk communication preparedness.",
-    "Validates the approach on both synthetic data and a real-world case study of COVID-19 vaccine discourse across six European countries."
+    "A replicable quantitative data-science pipeline for detecting and quantifying information voids and overabundance from longitudinal social media and web-search data.",
+    "A five-regime classification of the information ecosystem (Void, Lack, Balance, Abundance, Overabundance) grounded in supply–demand imbalance.",
+    "Empirical evidence linking information voids to reduced high-quality content and increased misinformation prevalence, supporting a macroscopic mechanistic view of misinformation emergence.",
+    "A quantitative layer that can be integrated into existing infodemic management and risk communication frameworks to prioritize institutional communication timing."
   ],
-  "framing": "The paper positions itself within the literature on the attention economy, misinformation diffusion on social media, and infodemic management, building on prior work conceptualizing the online information environment as a market shaped by supply and demand. It explicitly addresses the gap identified in recent discussions (Golebiewski & boyd; Purnat et al.; Nature editorials) about the absence of operational definitions and measurement tools for 'data voids' or 'information voids', moving the concept from qualitative assessment toward quantitative, mechanistic analysis.",
-  "pdf_source": "drive"
+  "limitations": [
+    "The dataset is not fully representative of the general public in terms of demographics, interests, and behaviours.",
+    "Information was also disseminated through traditional media and alternative online platforms not captured by the chosen proxies.",
+    "The study establishes an association but not a causal link between information voids and increases in misinformation.",
+    "The online information ecosystem is only one avenue through which individuals access news and form opinions."
+  ],
+  "framing": "The paper situates itself within research on the attention economy and the supply–demand dynamics of online information, engaging with the emerging literature on 'data voids' and 'information voids' and the broader study of misinformation and infodemics. It positions its quantitative, macroscopic approach as complementary to prior user-centered and qualitative, expert-driven social-listening methods.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 15,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

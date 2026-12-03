@@ -22,29 +22,38 @@ discovery_date: 2025-09-15T00:00:00Z
 
 ## Summary
 
-This study examines the presence of Facebook accounts exhibiting inauthentic behavior on the official pages of Romania's four leading political parties/alliances (PSD, PNL, AUR, USR) during the 2024 European Parliament election campaign. Because Facebook's API restrictions block automated detection by independent researchers, the authors relied on manual data collection and applied Oprea's Authenticity Matrix — a feature-based scoring instrument — to the three most-shared posts of each page. They find that "hyperactive users" (HAUs) accounted for a substantial share of amplification, reaching up to 45% on some posts. The paper argues that although Meta's Community Standards explicitly prohibit such manipulation, platforms fail to enforce these commitments during elections, leaving democratic processes exposed to opinion manipulation.
+This exploratory study investigates whether Facebook accounts exhibiting inauthentic behavior were used to amplify political messages during the 2024 campaign for electing Romanian members of the European Parliament (10 May–8 June 2024). The authors analyzed the three most-shared campaign posts on the official pages of the four leading parties/alliances by vote share — PSD, PNL, AUR, and USR — using manual data collection and Oprea's "Authenticity Matrix" tool. They find substantial amplification through repeated sharing by "hyperactive" (four or more shares of the same post) and "super-active" (ten or more) users, behavior Meta itself classifies as manipulation of public opinion and political debate (PDF p. 14). The central argument is that platforms condemn such practices in their Community Standards yet fail to curb them effectively, leaving democratic discourse — in a vulnerable information ecosystem like Romania's — exposed (PDF p. 1).
 
 ## Key Contributions
 
-- Empirical evidence of inauthentic sharing on official party pages during a European-level election in Romania.
-- A profile of dominant characteristics of HAU accounts to aid identification by researchers, fact-checkers, and the public.
-- Demonstration of the Authenticity Matrix as a manual detection tool viable despite Facebook's API restrictions.
-- Documentation of the gap between Meta's stated policies and actual enforcement.
-- Policy recommendations, including share-count limits, enhanced researcher data access, and stronger co-regulatory measures.
+- Empirical evidence that inauthentic sharing behavior amplifies messages on *official* political party pages during an election, violating Meta's Community Standards (PDF p. 14).
+- A profile of dominant characteristics of hyperactive/inauthentic accounts to aid identification by scholars, fact-checkers, and the public (PDF p. 14).
+- Demonstration of a manual, multi-indicator feature-based detection approach (the Authenticity Matrix) usable despite restrictive platform APIs (PDF p. 7).
+- A critique of platform self-regulation, arguing for better researcher data access and interventions such as limiting repeated shares (PDF p. 17).
 
 ## Methods
 
-The authors manually collected Facebook data (December 2024–May 2025) using four personal accounts, analyzing the three most-shared posts on each of the four official party/alliance pages during the campaign window (May 10–June 8, 2024). Their corpus comprised 4,476 viewable shares out of 70,293 total (6.7%). Users were classified as Normal, Moderately Active, Hyperactive (≥4 shares), or Super-active (≥10 shares), and the Authenticity Matrix scored accounts on a 0–100 scale across three dimensions (personal info, account activity, likes/interactions). A qualitative-comparative approach with cross-checking mitigated coding error.
+The study analyzed the three most-shared campaign-period posts on each of the four parties'/alliances' official Facebook pages (PDF p. 10). Because Facebook's API restrictions prevent automated collection, data was gathered manually between December 2024 and May 2025 using four personal Facebook accounts, with shares recorded in Word and Excel and search functions used to count repeat sharers (PDF p. 10). The corpus covered 6.7% of all shares in the period (4,476 viewable shares) (PDF p. 10). Accounts were classified by sharing behavior into normal, moderately active, hyperactive (4+ shares), and super-active (10+ shares) categories (PDF p. 5), and Oprea's Authenticity Matrix — a Likert-scale, feature-based tool scoring accounts 0–100 across general/personal information, activity, and likes/interactions — was applied to classify authenticity (PDF p. 7). Given the heterogeneous, non-randomized sample, the authors adopted a qualitative-comparative approach supported by descriptive statistics (PDF p. 11).
 
 ## Findings
 
-- 23.2% of analyzed shares came from hyperactive users sharing the same post 4+ times.
-- HAU shares peaked at 45% (USR2), with super-active users reaching 33.9% on that same post.
-- Per-page HAU ranges: PSD 0–17.1%, PNL 0–26.2%, AUR 20.6–28.1%, USR 14.2–45%.
-- Extreme cases: single posts shared 31 or 22 times; accounts posting up to 187 posts/day or 75 posts in 10 minutes.
-- HAU profile traits: 95.5% undisclosed political affiliation; 61.6% posting 4+/day or inactive 30+ days; 40.2% posting only political/civic content; 18.8% lacking human profile/cover photos; 7.1% using non-human names.
-- Authenticity Matrix results among HAUs: 38.4% appeared authentic, 42.9% average probability of inauthenticity, 18.8% classified inauthentic.
+- Across the corpus, 23.2% of all shares came from hyperactive users sharing the same post four or more times (PDF p. 11).
+- For some posts, hyperactive shares reached up to 45% and super-active shares up to 33.9% of total shares (notably USR's second post) (PDF p. 12).
+- Highly prolific accounts were found, including ones that shared the same post 31 and 22 times (PDF p. 12).
+- 95.5% of hyperactive users did not disclose political affiliation in their profile "About" section despite repeatedly sharing political content (PDF p. 13).
+- Many accounts showed atypical posting patterns — some posting over 180 posts per day, and one account posting 75 times in 10 minutes (once every eight seconds) (PDF p. 12).
+- By the Authenticity Matrix, 38.4% of hyperactive accounts were authentic, 42.9% had an average probability of inauthentic behavior, and 18.8% were inauthentic (PDF p. 13).
+- Results align with prior work, e.g., Papakyriakopoulos et al. finding HAUs made about 25.8% of comments on German party pages (PDF p. 15).
+
+## Limitations
+
+- Only a subset of posts was analyzed, covering 6.7% of all shares during the period (PDF p. 16).
+- Potential inaccuracy from human error in manual collection, mitigated by cross-checking (PDF p. 16).
+- Data-access constraints from personal accounts, the deletable/dynamic nature of content, and temporal validity (data collected months after the campaign) (PDF p. 16).
+- The tool may misclassify genuine hyperactive supporters as inauthentic, and may miss strategically curated accounts designed to appear authentic (PDF p. 16).
+- Manual interpretation carries subjectivity, mitigated by cross-checking (PDF p. 16).
+- The study does not determine whether sharing was intentional or whether accounts were created for the purpose, and assesses behavior rather than account authenticity itself (PDF p. 14).
 
 ## Connections
 
-This paper sits within the coordinated-inauthentic-behavior literature, sharing conceptual roots — Meta's platform categories and coordinated-sharing detection — with the Giglietto line of work on coordinated link sharing ([[Giglietto2020-9d8acdd7]], [[Giglietto2022-0e951ac5]], [[Giglietto2023-fa71a001]], [[Giglietto2026-9b6a992d]]). Its focus on a specific national European election and platform accountability during electoral periods connects it to broader studies of digital media and elections such as [[Kulichkina2026-zk]] and [[Kalsnes2025-zb]], while its emphasis on the constraints of restricted platform API access resonates with methodological concerns raised in [[Gonzalez-Bailon2024-rq]].
+This paper sits within the coordinated inauthentic behavior literature it explicitly cites, complementing graph- and coordination-based detection methods — relevant work by the same research streams includes [[Giglietto2020-9d8acdd7]], [[Giglietto2022-0e951ac5]] and [[Graham2025-gp]], which the authors suggest could identify strategically curated accounts their feature-based tool might miss. Its focus on amplification and hyperactive sharing during European elections also connects to broader electoral social-media analysis such as [[Perez-Curiel2026-ld]] and [[Nizzoli2020-cf]].

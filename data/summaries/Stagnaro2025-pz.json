@@ -1,43 +1,161 @@
 {
-  "abstract": "This paper evaluates nine opt-in non-probability online survey samples (total N=13,053) along three dimensions: response validity (attentiveness, effort, honesty, speeding, attrition), representativeness (demographics, attitudes, experimental treatment effects), and professionalism (survey-taking frequency, device type). The authors document substantial variation across platforms, finding a trade-off in which samples with demographic quotas (e.g., Lucid, Forthright) tend to be more representative but show lower response validity, partly due to higher mobile phone usage. They show that adding two simple front-end attention checks substantially improves response validity without meaningfully reducing representativeness, and offer practical guidance for choosing among opt-in samples based on research purpose.",
+  "abstract": "The paper empirically compares nine opt-in, non-probability online data sources (total N = 13,053) collected between June 2022 and November 2023, evaluating them on response validity, representativeness, and professionalism. The authors document substantial variation across samples: those employing demographic quotas tend to be more representative (including on non-demographic measures) but exhibit lower response validity, partly due to greater mobile phone use. They show that adding two easy attention checks early in a study improves response validity without harming representativeness, and they offer practical guidance for choosing opt-in samples based on research goals and budget.",
   "key_claims": [
-    "Opt-in online samples should not be treated as a single category, as they vary substantially in response validity, representativeness, and professionalism.",
-    "Samples employing demographic quotas tend to be more representative even on non-demographic indicators but typically exhibit lower response validity.",
-    "Adding two simple attention checks at the start of a survey meaningfully improves response validity without compromising representativeness.",
-    "Post-stratification weights can recover main treatment effects in less representative samples but fail to recover heterogeneous treatment effects.",
-    "Heterogeneous treatment effects are more likely to be detected in representative samples, particularly for social/political (vs. cognitive) content.",
-    "Mobile phone usage is associated with both broader representativeness and lower response validity.",
-    "Open Mechanical Turk performs worst on essentially every dimension and should be avoided."
+    "Opt-in online samples vary so substantially across validity and representativeness dimensions that they should not be treated as a single homogeneous category.",
+    "Samples using demographic quotas are more representative across multiple indicators but tend to have lower response validity.",
+    "Including two early attention checks improves response validity without substantially reducing representativeness.",
+    "Lower response validity in more representative samples is linked, at least in part, to higher mobile phone usage among those samples.",
+    "Post-stratification weights can recover experimental main effects in less-representative samples but do not consistently recover heterogeneous treatment effects."
   ],
   "methods": [
-    "Recruited 13,053 participants across nine opt-in online samples (CR Toolkit, CloudResearch Connect, Connect NR, Forthright, Lucid, Open M-turk, Prolific, Prolific NR, Stanford CRSTAL) between June 2022 and November 2023, using each platform's standard quota and payment defaults.",
-    "Administered an identical survey containing demographics, attitudes, two canonical experiments (welfare/poor framing; risky choice framing), seven attention checks, an effort task, an honesty self-report, speeding and attrition measures, and platform-experience questions.",
-    "Constructed an aggregate response validity index averaging attention, effort, honesty, non-speeding, and non-attrition indicators.",
-    "Measured representativeness by computing summed absolute deviations between sample percentages and the 2020 ANES probability sample benchmark across demographic categories and attitude items, disaggregated by partisanship.",
-    "Replicated two classic experiments (helping the poor vs. welfare framing; Asian disease risky-choice framing) and tested heterogeneous treatment effects by party, race, age, and gender using ordinal logistic and logistic regressions.",
-    "Tested the effects of progressive attention-check filtering and post-stratification weighting on validity, representativeness, and treatment effect recovery.",
-    "Within-platform comparisons (Prolific vs. Prolific NR; Connect vs. Connect NR) to disentangle platform versus sampling effects."
+    "All participants across nine samples completed an identical survey containing demographics, attitudes, cognitive measures, several experiments, and platform-experience items, with attention and effort checks embedded.",
+    "Response validity was measured as an aggregate of seven attention checks, an effort task, an honesty item, a speeding indicator (under 10 minutes), and an attrition indicator.",
+    "Representativeness was benchmarked against the 2020 American National Election Studies online probability (weighted) sample by summing absolute percentage-point deviations across response categories and averaging across items.",
+    "The authors fielded two canonical experiments — a 'helping the poor' versus 'welfare' spending frame and a risky-choice (gains/losses) framing experiment — to test treatment-effect replication and heterogeneity.",
+    "Samples were selected for familiarity to the author group and to span variation in quotas, panel maintenance, and platform oversight; standard platform settings and compensation were used."
   ],
   "findings": [
-    "Samples cluster into three response-validity tiers: high (Connect, Connect NR, Prolific, Prolific NR, CRSTAL), middle (Forthright, CR Toolkit), and low (Lucid, Open M-turk).",
-    "Two trivial front-end attention checks raised mean response validity from .771 to .822, particularly improving the lowest-validity samples (e.g., R²≈.24-.38 for predicting overall validity).",
-    "Quota-heavy samples (Lucid, Forthright) most closely matched ANES demographics and attitudes, though all samples deviated more for Republicans than Democrats and notably on gun control.",
-    "Filtering on up to two (and sometimes five) attention checks did not meaningfully harm representativeness, with Lucid being the most sensitive at higher filter levels.",
-    "The welfare/poor framing main effect replicated in all samples, but heterogeneous effects by partisanship, race, and age were detected only in the more representative samples (Lucid, Forthright).",
-    "The risky-choice framing effect replicated in all samples with no clear demographic moderation, suggesting cognitive experiments are less sample-dependent.",
-    "Sample weights restored main effects (even in Open M-turk) but did not recover heterogeneous treatment effects.",
-    "Professional respondents (more past surveys, completing studies in succession) were concentrated in less representative samples and were associated with higher response validity; representative samples relied heavily on mobile phone respondents (e.g., ~70% on Lucid and Forthright vs. <10% on most others).",
-    "Mobile phone use was associated with lower response validity overall, an effect only partly mitigated by attention filters.",
-    "Black-respondent ideology/party correlations and the male bias in Trump support appeared only in the more representative samples, raising concerns about identity misreporting elsewhere."
+    "Response validity clustered into three tiers: high (both Connect, both Prolific, CRSTAL), middle (Forthright, CR Toolkit), and low (Lucid and Open M-turk).",
+    "Filtering on two trivial front-end attention checks significantly raised overall response validity from a mean of about .77 to about .82 without changing the rank ordering.",
+    "The two samples with the most quotas (Forthright, Lucid) were the most demographically representative, followed by fewer-quota samples, with Open M-turk being notably poor.",
+    "Attention filtering produced little change in average representativeness except at extreme levels, suggesting deviations reflect atypical respondents rather than inattentiveness.",
+    "Heterogeneous treatment effects (by partisanship, age, race) in the welfare-framing experiment appeared mainly in the more representative samples, while the risky-choice experiment showed no clear moderation pattern.",
+    "More representative samples had much higher mobile phone usage (e.g., ~70% for Lucid and Forthright) and lower response validity, with mobile use negatively associated with validity overall.",
+    "Open Mechanical Turk performed worst on all dimensions, and the authors advise against its use."
   ],
   "contributions": [
-    "Provides the most comprehensive side-by-side comparison to date of nine widely used opt-in online samples on validity, representativeness, and professionalism using identical instruments.",
-    "Demonstrates a systematic trade-off between representativeness and response validity across platforms and identifies mobile phone usage as a likely mechanism.",
-    "Shows empirically that two front-end attention checks are a low-cost intervention that improves validity without harming representativeness.",
-    "Documents that weights do not rescue heterogeneous treatment effect estimation in non-representative samples.",
-    "Offers concrete, decision-oriented guidelines for researchers selecting opt-in samples depending on whether their study emphasizes attention, social/political content, heterogeneous effects, or cost.",
-    "Provides evidence that Open Mechanical Turk is dominated on every dimension by alternative platforms."
+    {
+      "text": "Provides a nine-sample empirical comparison extending beyond attention and demographics to include attitude representativeness and experimental treatment-effect reproduction.",
+      "page": 2,
+      "quote": "We include various representation metrics including measures of attitudes and experimental treatment effects"
+    },
+    {
+      "text": "Documents a trade-off between response validity and representativeness across opt-in samples and attributes part of it to mobile phone usage.",
+      "page": 22,
+      "quote": "we find a negative relationship between overall response validity and participant representativeness"
+    },
+    {
+      "text": "Offers concrete, purpose-dependent guidance for selecting opt-in samples and recommends routine use of two front-end attention checks.",
+      "page": 23,
+      "quote": "We suggest the following guidelines."
+    },
+    {
+      "text": "Demonstrates that post-stratification weights are an imperfect remedy for recovering heterogeneous treatment effects in less-representative samples.",
+      "page": 18,
+      "quote": "we find no evidence that weighting closes the gap between the more and less representative samples in terms of heterogeneous effects."
+    }
   ],
-  "framing": "The paper sits within methodological debates in political science, psychology, and behavioral economics about the validity of non-probability online samples for causal and correlational inference, building on prior work by Berinsky, Coppock, Mullinix, Douglas et al., and Peer et al. It distinguishes between 'describer' and 'modeler' research goals (Baker et al. 2013), focusing on the latter and arguing that opt-in samples must be evaluated by multiple criteria rather than treated as interchangeable.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "Representativeness could only be assessed on observable, measured variables, leaving potential unmeasured confounders unaddressed.",
+      "page": 5,
+      "quote": "In assessing representativeness, we can only study observable (measured) variables, and our use of the term \"representative\" should be understood as such."
+    },
+    {
+      "text": "The study was exploratory and not pre-registered.",
+      "page": 24,
+      "quote": "Given the exploratory nature of this research, this study was not pre-registered."
+    },
+    {
+      "text": "Platform pricing and sample characteristics are time-dependent, so cost and representativeness comparisons should be generalized only cautiously.",
+      "page": 21,
+      "quote": "We emphasize that pricing is inherently time dependent; thus, one should only cautiously generalize about differences"
+    },
+    {
+      "text": "Null compensation effects may be specific to the authors' survey design, which was not highly cognitively taxing.",
+      "page": 22,
+      "quote": "they also may be specific to our survey design that generally is not highly cognitively taxing."
+    },
+    {
+      "text": "Whether lower validity stems definitively from mobile phone use remains uncertain, with existing evidence mixed.",
+      "page": 20,
+      "quote": "whether this result regarding response validity stems definitively from mobile phone usage is an important question; existing work offers mixed evidence"
+    }
+  ],
+  "framing": "The paper situates itself in survey methodology and experimental social science, distinguishing Baker et al.'s 'describers' (estimating population characteristics) from 'modelers' (studying relationships between variables, often via experiments), and focusing on the latter. It engages debates over whether non-probability opt-in samples are fit for purpose and over the generalizability and heterogeneity of treatment effects.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 20,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 16,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

@@ -1,37 +1,141 @@
 {
-  "abstract": "This paper introduces Conversational Inoculation, a method for building resistance to misinformation through structured dialogue with an LLM-powered chatbot. The authors developed MindFort, a web-based system implementing three conditions—Reading (supportive defense), Writing (traditional refutation), and Chatbot (conversational inoculation via an agent named 'Forty')—and evaluated it in a within-subjects experiment with 65 participants across four topics (exercise/mental health, binge drinking, dental hygiene, and protecting nature). Results show that the Chatbot condition produced significantly greater resistance to misinformation than a no-treatment Control, and outperformed Reading and Writing when controlling for individual baseline susceptibility. Qualitative and linguistic analyses identified adaptability, independent thinking, trust-building, and interactional friction as key factors shaping the inoculation process.",
+  "abstract": "The paper introduces Conversational Inoculation, a method of building resistance to misinformation through structured, real-time dialogue with an LLM-powered chatbot. The authors built MindFort, a web-based system implementing a chatbot condition (Forty) alongside two traditional inoculation methods (reading and writing), and evaluated it in a within-subjects online experiment with 65 participants on health, wellbeing, and nature topics. Results validate Conversational Inoculation as a viable method that outperformed reading and writing when controlling for baseline susceptibility, and qualitative analysis identified adaptability, independence, trust, and friction as key factors shaping its effectiveness.",
   "key_claims": [
-    "Conversational Inoculation, delivered via an LLM-powered chatbot, is a viable novel method for building resistance to misinformation.",
-    "When controlling for individual baseline susceptibility, conversational inoculation outperforms traditional Reading and Writing inoculation approaches.",
-    "The conversational format sustains user motivation and engagement at levels comparable to traditional methods without sacrificing effectiveness.",
-    "Effectiveness depends not only on argument content but on interaction design factors: scaffolding independent thinking, building trust through partnership, and minimizing interactional friction.",
-    "Inoculation effectiveness varies by topic, suggesting prompt and tone design should be tailored to subject matter."
+    "Conversational Inoculation via an LLM chatbot is a viable new method that enhances resistance to misinformation.",
+    "The chatbot condition yielded greater resistance to misinformation than reading or writing after controlling for baseline susceptibility.",
+    "The key benefit of Conversational Inoculation is not just the conversational format but its ability to facilitate inoculation in ways traditional methods cannot.",
+    "Four factors—adaptability, independence, trust, and friction—were central to how Conversational Inoculation operated."
   ],
   "methods": [
-    "Developed MindFort, a Flask-based web application using GPT-4o (gpt-4o-2024-11-20, temperature 1) to implement a chatbot persona ('Forty') engineered via a structured system prompt grounded in inoculation theory and prompt-engineering literature.",
-    "Within-subjects online experiment with 65 participants (61 after exclusions) recruited via Prolific from English-speaking countries, compensated £12, with sample size justified by G*Power for Wilcoxon signed-rank test (d=.5, α=.05).",
-    "Each participant completed four lessons (one per topic: exercise/mental health, binge drinking, dental hygiene, protecting nature) in counterbalanced Latin Square order across four conditions: Control, Reading, Writing, Chatbot.",
-    "Each lesson followed a 5-stage inoculation protocol: pre-treatment certainty rating (15-point McGuire scale), treatment, mid-lesson certainty rating, strong counterattitudinal attack, post-attack certainty rating plus Intrinsic Motivation Inventory (IMI).",
-    "Quantitative analysis using Friedman tests, Bonferroni-corrected Wilcoxon signed-rank tests, and a linear mixed-effects model (lme4) with participants and topics as random effects.",
-    "Qualitative deductive content analysis of chatbot conversations and open feedback, plus LIWC-22 linguistic analysis benchmarked against the LMSYS-Chat-1M dataset (N=10,000 reference conversations)."
+    "The authors built MindFort, a Flask-based web system whose chatbot (Forty) ran on the gpt-4o-2024-11-20 model with temperature set to 1.",
+    "A within-subjects online experiment compared Chatbot, Reading, Writing, and a Control condition using a five-stage inoculation lesson structure.",
+    "Each lesson measured certainty about a truthful claim three times on a 15-point scale identical to McGuire's, before treatment, mid-lesson, and after a strong counterattitudinal attack.",
+    "65 participants were recruited from Prolific, each compensated £12, with conditions assigned in a counterbalanced Latin Square order.",
+    "Intrinsic motivation was measured with the Intrinsic Motivation Inventory across four subscales, and chatbot conversations were analysed with LIWC-22 and conventional content analysis.",
+    "Four topics were used: Exercise and Mental Health, Binge Drinking, Dental Hygiene, and Protecting Nature."
   ],
   "findings": [
-    "Chatbot condition produced significantly less post-attack certainty loss than Control (p=.001, r=-.33); pairwise differences with Reading (p=.07) and Writing (p=.08) were not significant.",
-    "When controlling for individual susceptibility (Inoculation Effectiveness measure), Chatbot significantly outperformed both Reading (p=.004) and Writing (p=.033).",
-    "The Chatbot treatment slightly increased mid-lesson certainty while the Writing treatment decreased it (difference significant, r=-.30, p=.006).",
-    "Inoculation effects varied by topic: exercise/mental health and binge drinking showed larger certainty drops than dental hygiene and protecting nature.",
-    "IMI scores did not differ significantly between conditions on most subscales; post-debriefing scores showed significant increases in Interest/Enjoyment, Perceived Competence, and Value/Usefulness.",
-    "LIWC analysis showed chatbot conversations were less Analytic, more Authentic, higher in Cognition, Conflict, Emotion, and Health words compared to reference chatbot dialogues, and significantly longer in word count.",
-    "For the binge drinking topic, LIWC 'Achieve' language strongly correlated with inoculation effectiveness (Spearman ρ=0.92, p=.008); no significant linguistic correlates emerged overall after Bonferroni correction.",
-    "Qualitative themes identified four mechanisms: adaptability of the chatbot to user attitudes, fostering of independent research and thinking, trust-building through partnership rather than authority, and interactional friction (technical glitches, disengagement) as a key barrier."
+    "The Chatbot condition showed significantly less post-attack certainty change than Control, indicating greater resistance, but no significant difference from Reading or Writing.",
+    "When controlling for individual baseline susceptibility, the Chatbot condition had higher inoculation effectiveness than both Reading and Writing.",
+    "Conversational Inoculation increased participants' certainty during treatment while the Writing condition decreased it.",
+    "Inoculation effectiveness varied across topics, with Exercise/Mental Health and Binge Drinking showing greater certainty decline than Dental Hygiene and Protecting Nature.",
+    "No significant IMI differences were found between conditions, indicating all treatments were perceived as roughly equally engaging and valuable.",
+    "The chatbot fostered independent thinking by withholding authoritative answers and prompting self-directed inquiry, and built trust through partnership rather than authority.",
+    "Interactional friction from technical glitches or user disengagement was the primary inhibitor of the inoculation process.",
+    "LIWC analysis found achievement-oriented language correlated strongly with inoculation effectiveness only for the Binge Drinking topic.",
+    "Compared to a reference chatbot corpus, the study conversations were less analytic, more authentic, more cognitively complex, and more health-related."
   ],
   "contributions": [
-    "Introduces and operationalizes the concept of Conversational Inoculation as a paradigm distinct from traditional passive or written inoculation approaches.",
-    "Provides MindFort, an open-source web-based prototype and accompanying participant dataset for reproducibility and future research.",
-    "Offers empirical validation that LLM-powered conversational agents can deliver effective cognitive inoculation against health-related misinformation.",
-    "Identifies design factors (adaptability, trust, independence-fostering, friction reduction) that shape conversational inoculation outcomes, informing future HCI design.",
-    "Proposes future directions including multi-bot inoculation architectures separating threat and facilitation roles, personalized adaptive strategies, and inoculation targeting cognitive biases or self-efficacy rather than specific topics."
+    "Introduces and defines Conversational Inoculation as a paradigm in which resistance to persuasion is built through structured interactive dialogue with chatbots.",
+    "Provides MindFort, an openly available web-based system implementing conversational, reading, and writing inoculation conditions.",
+    "Delivers empirical evidence that conversational inoculation is a valid alternative that outperforms reading and writing when controlling for baseline susceptibility.",
+    "Identifies process-oriented factors (adaptability, independence, trust, friction) through combined qualitative and linguistic analysis.",
+    "Positions Conversational Inoculation as a scalable, promising HCI research direction for combating misinformation."
   ],
-  "framing": "The paper situates itself at the intersection of Cognitive Inoculation Theory (McGuire, Banas & Rains, Compton) and HCI research on conversational agents and misinformation interventions. It positions Conversational Inoculation as a response to limitations of traditional inoculation methods—particularly their inability to adapt to individual attitudes—and as an extension of recent gamified and LLM-assisted inoculation work (e.g., Bad News, Tang & Sergeeva, Malek et al.). The contribution is framed as advancing scalable, human-centered defenses against misinformation in an era of generative AI.",
-  "pdf_source": "drive"
+  "limitations": [
+    "No long interval was introduced between inoculation treatment and the persuasive attack, though longer intervals typically improve outcomes.",
+    "The study covered only health, wellbeing, and nature topics, limiting generalizability to other domains.",
+    "The small sample size prevented robust topic-specific analysis.",
+    "A passive Control condition was used, so refutation content effects cannot be strictly isolated from general chatbot engagement effects.",
+    "The strict Bonferroni correction over many LIWC variables increased the risk of missing real linguistic effects (Type II errors)."
+  ],
+  "framing": "The paper situates itself within Cognitive Inoculation Theory from social psychology and its application to misinformation, extending it into HCI through LLM-powered conversational agents. It positions Conversational Inoculation as a response to the limitation that traditional inoculation methods do not adapt to individuals' pre-existing attitudes or in-process reactions.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": false
+      }
+    ],
+    "findings": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 18,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "methods",
+        "index": 5
+      }
+    ],
+    "ratio": 0.947
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

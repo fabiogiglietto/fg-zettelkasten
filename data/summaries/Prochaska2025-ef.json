@@ -1,34 +1,141 @@
 {
-  "abstract": "This paper investigates how false and misleading information about U.S. elections in 2020 and 2022 was sustained through collective sensemaking on Twitter, focusing on the contextual storytelling dynamics that surround individual rumors. The authors qualitatively coded thousands of tweets across ten major election-related incidents using two complementary codebooks—one at the tweet level and one at the incident level—combined with thematic analysis and temporal visualizations. They argue that influencers, political elites, and audiences collaboratively performed evolving 'deep stories' in which the how of telling (style, allusion, cueing) is as constitutive of meaning as the what. The paper offers a theoretical, empirical, and methodological framework for studying participatory disinformation that single-post analyses miss.",
+  "abstract": "This paper examines false and misleading information surrounding the 2020 and 2022 U.S. national elections, focusing on the contextual features of online conversations that fueled rumors. Using qualitative coding of thousands of Twitter posts combined with thematic analysis and quantitative visualizations, the authors develop the concept of 'deep storytelling' to show how influencers, political elites, and audiences collaboratively constructed deep stories across election cycles. They find that storytelling style shifted between 2020 and 2022 as audiences reinterpreted new events through the lens of the established 2020 story, and they propose a framework integrating deep stories, collective sensemaking, and rumoring to better assess the context surrounding misinformation.",
   "key_claims": [
-    "Deep stories are defined not only by their content but by how they are told; storytelling style is itself a critical component of what a story means to its audience.",
-    "Online storytelling around elections is a collaborative performance among influencers, political elites, and audiences, shaped by platform affordances and the attention economy.",
-    "Between 2020 and 2022, the style of election rumoring shifted: in 2020 tweets more often explained 'story specifics' (how alleged fraud occurred), whereas in 2022 tweets more often presented artifacts/events with little explanation, relying on audiences to fill in meaning via the established deep story.",
-    "Audiences in 2022 interpreted novel, ambiguous events through the lens of the 2020 deep story of voter fraud, with influencer cues activating that interpretive frame.",
-    "Misinformation dynamics cannot be adequately assessed from individual posts alone because much of what makes content misleading lives in the surrounding narrative context.",
-    "Combining theories of participatory disinformation, collective sensemaking, and deep stories yields a more contextual framework for evaluating false and misleading information."
+    "Deep stories are defined not only by what story is told but by how it is told, with the manner of storytelling being a critical component of the story's meaning for audiences.",
+    "Election storytelling across 2020 and 2022 was an ongoing, collaborative performance among influencers, political elites, and audiences, shaped by social media incentive structures and affordances.",
+    "The style of storytelling shifted between 2020 and 2022, with audiences using prior knowledge of the 2020 story to assign meaning to novel 2022 events.",
+    "Much of what makes information misleading lies in the context surrounding a claim rather than in the claim's literal facticity, which complicates measurement of misinformation.",
+    "Deep stories act as connective tissue linking collective sensemaking events over time, encapsulating prior sensemaking outcomes that influencers reference via cues.",
+    "Fact-checking individual claims often fails because propagandists operate at the level of deep stories that feel true regardless of facticity."
   ],
   "methods": [
-    "Interpretive, grounded analysis of election-related Twitter discourse from the 2020 and 2022 U.S. national elections, drawing on Election Integrity Partnership datasets (over a billion tweets total, with millions sorted into 'incidents').",
-    "Purposive sampling of the top five largest incidents per election year (10 incidents total), refining 2020 incidents to event-specific subsets comparable to 2022 incidents.",
-    "Two sampling strategies per incident: a per-tweet sample (~100 tweets: top 25 retweeted, 25 random, 50 quote tweets) and a larger per-incident sample (~350 tweets: top 50 retweeted, 100 random, 250 quote tweets).",
-    "Development of two iterative qualitative codebooks—one applied to individual tweets (e.g., 'Explains story specifics,' 'Presents artifact/event without describing meaning,' framing codes) and one applied at the incident level (story specifics and meta-frames).",
-    "Multi-coder process with arbitration by an outside expert coder, consensus coding, and inter-rater reliability testing (Cohen's kappa .78 and .73 on key codes).",
-    "Thematic analysis combined with quantitative temporal visualizations of tweet volume and code distributions, plus in-depth case study interpretation."
+    "The authors adopt an interpretive, grounded-theory approach combining qualitative coding with computational tools, quantitative visualizations, and purposive sampling, analyzing Twitter rumors from the 2020 and 2022 U.S. elections.",
+    "They developed two distinct codebooks—one coding individual tweets and one coding entire incidents—after finding sensemaking dynamics were not visible at the single-tweet level.",
+    "Data were drawn from Election Integrity Partnership collections that used Twitter's streaming API; the 2020 collection yielded over a billion tweets with 32.4 million sorted into 456 incidents.",
+    "The authors selected the top five largest incidents by tweet count for each year and drew purposive samples including top retweeted tweets, random tweets, and quote tweets for each coding scheme.",
+    "Coding used six coders led by the first author with each tweet coded twice, followed by arbitration including an expert coder unaware of the research question and consensus coding of remaining disagreements.",
+    "Inter-rater reliability was tested on the Maricopa Broken Machines incident, yielding Cohen's kappa scores of .78 and .73 for the two key codes."
   ],
   "findings": [
-    "Across all 2020 incidents, 'Explains story specifics' was more prevalent than 'Presents artifact/event without describing meaning,' indicating substantial work spent constructing the mechanics of alleged fraud.",
-    "Across conservative-leaning 2022 incidents, 'Presents artifact/event without describing meaning' was more prevalent than 'Explains story specifics,' suggesting reliance on audiences' prior knowledge of the deep story to interpret ambiguous content.",
-    "In Maricopa County 2022 (tabulator issues, treasurer-vs-governor vote totals, Kari Lake amplifying voter testimonials), influencers shared events and footage with minimal explicit interpretation, while audiences supplied fraud framings consistent with the 2020 narrative.",
-    "In the USPS/DeJoy case, 2020 discourse built an intersubjective narrative of intentional sabotage, while 2022 discourse mostly invoked that narrative as common knowledge to mobilize calls to 'Fire DeJoy.'",
-    "Deep-story dynamics were often invisible at the level of single tweets but became legible when analyzed at the incident level, motivating the dual codebook approach.",
-    "Storytelling cues (e.g., naming 'Box 3,' 'Sharpie,' 'Dominion,' 'DeJoy') functioned as allusive triggers that activated the deep story without requiring explicit claims."
+    "In 2020 the 'Explains story specifics' code dominated across every incident, indicating rumoring focused on explaining how fraud allegedly occurred.",
+    "In 2022, all four conservative-oriented incidents showed 'Presents artifact/event without describing meaning' as more prominent, indicating evidence was shared with less explanation and discourse relied on assumptions filled in by the deep story.",
+    "Interpretations of corruption of government leaders and election officials appeared in every rumor examined, regardless of partisan orientation, as did distrust of electronic voting machines.",
+    "In Arizona 2022, influencers like Tyler Bowyer and Charlie Kirk presented ambiguous on-the-ground events that audiences already 'in the know' interpreted as evidence of fraud, mirroring the 2020 process.",
+    "Kari Lake drove rumoring largely by amplifying and selectively highlighting voter video testimonials, making few explicit claims herself while cueing audiences to deep-story meanings like Sharpies and Box 3.",
+    "2022 discourse showed more nuanced interpretation than 2020, with four of five incidents including discourse framing problems as an unintentional 'election mess' rather than fraud, though fraud interpretations remained prevalent across all ten incidents.",
+    "Conservative rumoring was primarily driven by influencers and political elites, while liberal rumoring was more often sparked by news updates, indicating different perceptions of credibility.",
+    "Deep stories were visible at the incident level but difficult to interpret at the single-tweet level, where ambiguous insinuations required audiences already 'in the know.'"
   ],
   "contributions": [
-    "Theoretical: extends the concept of 'deep stories' (Hochschild; Polletta and Callahan) by arguing that how stories are told—their style, allusiveness, and platform-mediated performance—is constitutive of their meaning, and integrates deep stories with collective sensemaking and participatory disinformation.",
-    "Empirical: longitudinal, cross-cycle examination of election rumoring on Twitter showing how the storytelling style shifted from explanation-heavy in 2020 to allusion- and cue-heavy in 2022 as the deep story matured.",
-    "Methodological: a dual-codebook design pairing tweet-level and incident-level qualitative coding with quantitative visualizations, offering a template for studying ambiguous, context-dependent misinformation that resists single-post measurement."
+    "A theoretical framework arguing that deep stories are defined by how they are told as much as what is told, inextricably intertwined with platform affordances and the attention economy.",
+    "Empirical evidence of how collective sensemaking and storytelling evolve across U.S. election cycles while maintaining narrative continuity.",
+    "A methodological approach using two coding schemes at different units of analysis (per-tweet and per-incident) that reveals dynamics invisible at any single level of analysis.",
+    "An integration of participatory disinformation, collective sensemaking, and deep-story theory to better assess contextual features surrounding misleading information.",
+    "Extension of prior work by Prochaska et al. and Nadler and Taussig, showing storytellers shift from explicit explanation to implicit reference as deep stories reverberate across cycles."
   ],
-  "framing": "The paper situates itself within CSCW and HCI scholarship on collective sensemaking, online rumoring, and participatory disinformation, building directly on Starbird et al. and Prochaska et al.'s work on elite-influencer-audience collaboration in election denial discourse. It engages debates about whether misinformation's impact is overstated by reframing the question around contextual, narrative dynamics rather than discrete claims, drawing on Weick's sensemaking, Klein's data-frame theory, Shibutani's rumor theory, and Hochschild's 'deep story' to bridge sociology of narrative with social computing.",
-  "pdf_source": "drive"
+  "limitations": [
+    "Affect and emotional experience central to deep stories are difficult to capture through observational and digital methods, so the role of emotion is only partially understood.",
+    "The authors' outsider perspective limited their ability to understand deep stories outside their analytic focus and their significance to ingroup members.",
+    "The study is limited to Twitter data, whereas deep stories emerge across multiple platforms, news media, and in-person contexts, limiting transferability.",
+    "Twitter's distinctive affordances (text-based, short posts, networked conversational structure, ephemeral feed) may limit generalizability to platforms like Facebook, Reddit, and TikTok.",
+    "The data predate Elon Musk's purchase of Twitter, though the authors argue ownership changes mainly altered invisible affordances rather than core features."
+  ],
+  "framing": "The paper positions itself within CSCW scholarship on collective sensemaking, online rumoring, and participatory disinformation, integrating these with Hochschild's concept of 'deep stories' and theories of narrative and performance. It responds to debates about whether misinformation's threat is overstated by reframing the problem around contextual, narrative, and temporal dimensions of collaborative meaning-making rather than the facticity of discrete claims.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 30,
+        "verified": true
+      },
+      {
+        "page": 33,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 25,
+        "verified": true
+      },
+      {
+        "page": 25,
+        "verified": true
+      },
+      {
+        "page": 26,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 28,
+        "verified": true
+      },
+      {
+        "page": 31,
+        "verified": true
+      },
+      {
+        "page": 26,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 20,
+    "verified": 20,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

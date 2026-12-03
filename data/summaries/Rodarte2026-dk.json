@@ -1,36 +1,126 @@
 {
-  "abstract": "This article examines how Brazilian federal parliamentarians waged narrative contests on Twitter during the January 2021 Manaus healthcare-system collapse amid the COVID-19 pandemic. Using network analysis combined with quantitative and qualitative content analysis of 47,728 tweets from 450 deputies, the authors identify three distinct modes by which politicians pursued epistemic authority: derivative reporting by government critics, direct claims to authority by Bolsonaro's allies, and proximity-based brokerage narratives by local Amazonas parliamentarians. The paper argues that these strategies reveal how political elites contest journalistic gatekeeping and legitimate themselves as credible narrators of crises.",
+  "abstract": "This paper analyzes how Brazilian federal parliamentarians waged narrative contests on Twitter (now X) during the Covid-19 healthcare crisis in Manaus, Amazonas, in late 2020 and early 2021. Using network analysis and content/textual analysis of 47,728 tweets from 450 deputies, the authors identify three distinct modes of narrative construction tied to different claims to epistemic authority: objectivity (government critics), authority (government allies), and proximity (local parliamentarians). The study shows how political elites compete to control which media sources are deemed trustworthy during a crisis.",
   "key_claims": [
-    "Politicians actively participate in narrative contests during crises, no longer simply functioning as news sources but as media producers competing for gatekeeping positions.",
-    "Brazilian parliamentarians pursued epistemic authority through three distinguishable orientations—objectivity (via derivative reporting), authority (via direct state-aligned claims), and proximity (via firsthand brokerage)—each justifying truth claims differently.",
-    "Opposition parliamentarians engaged in 'derivative reporting,' repackaging and ideologically inflecting journalistic content while mimicking news formats to borrow journalistic credibility.",
-    "Pro-government parliamentarians severed ties with mainstream news media, attacked the press, and positioned themselves and state institutions as unmediated authoritative sources of truth.",
-    "Local Amazonas parliamentarians sidestepped polarization by constructing brokerage narratives that emphasized situated experience and problem-solving rather than blame.",
-    "Hybrid digital media environments enable political elites to challenge which media sources ought to be trusted, with implications for epistemic crises in democratic communication."
+    "Government critics substantiated their narratives by curating and repackaging news media content, a practice the authors call derivative reporting.",
+    "The President's allies severed ties with news media and presented themselves as alternative, authoritative sources of information that treated state messages as truth.",
+    "Local parliamentarians avoided polarization and instead produced narratives about securing resources to solve the crisis, grounded in firsthand proximity.",
+    "The three modes of narrative construction correspond to objectivity, authority, and proximity claims to epistemic authority.",
+    "An epidemiological crisis in Manaus became an epistemic crisis as political elites contested what media sources ought to be trusted."
   ],
   "methods": [
-    "Computational grounded theory approach combining network analysis with quantitative and qualitative textual analysis.",
-    "Collection of 47,728 tweets from 450 Brazilian federal deputies (88% of the Chamber) over a ten-week period beginning December 2020, retrieved via the 4CAT toolkit.",
-    "Word embedding and pointwise mutual information analysis to identify semantic associations with 'Manaus' and select crisis-relevant tweets via regular expressions.",
-    "Construction of a @mentions network in Gephi using eigenvector centrality, ForceAtlas2 layout, and Louvain community detection (resolution 1.5), identifying two main clusters plus a third group of six Amazonas deputies.",
-    "Inductive development of a codebook covering entities praised/blamed and thematic features; dual coding of 4,427 tweets with intercoder reliability tested using percent agreement and Brennan-Prediger's kappa (98% agreement, κ = 96%).",
-    "Qualitative textual analysis of communicative strategies and visual/formal features in tweets from the top ten most central accounts per group."
+    "The authors combined network analysis with quantitative and qualitative textual analysis, forming a computational grounded theory approach.",
+    "They analyzed 47,728 tweets from 450 federal deputies (88% of the chamber), selected using word embedding and regular expressions around the term Manaus.",
+    "They built a @mentions network in Gephi, using eigenvector centrality for node size, ForceAtlas2 for layout, and the Louvain method for community detection.",
+    "They content-coded 4,427 posts from the ten most central politicians in each of three groups using an inductively developed codebook, achieving high intercoder reliability.",
+    "Data were retrieved using the 4CAT Capture and Analysis Toolkit on 31 March 2023."
   ],
   "findings": [
-    "The mentions network split into two polarized clusters—a pro-Bolsonaro 'blue' cluster (126 deputies, ~9,000 tweets) and an opposition 'red' cluster (77 deputies, ~17,719 tweets)—with very low network density (0.001), indicating fragmented conversation.",
-    "Opposition tweets predominantly blamed the Bolsonaro administration (41.3%) and called for impeachment (10%), while pro-government tweets praised the administration (24.4%) and deflected responsibility, often onto the Supreme Court or state governors.",
-    "Six of the top ten URL domains shared by the opposition cluster were news outlets, whereas the pro-government cluster rarely linked to news media and instead favored video streaming and alternative platforms.",
-    "Opposition parliamentarians reproduced journalistic visual conventions—headlines, logos, breaking-news aesthetics, screenshots—while stripping ambiguity from news content (e.g., reframing approval-rating polls as direct evidence for impeachment).",
-    "Pro-government parliamentarians attacked mainstream media credibility, relayed state-produced infographics and ministerial statements as authoritative, and contested Twitter's content moderation as an affront to state authority.",
-    "Amazonas deputies rarely assigned blame (9%) or praise (5%), instead publicizing their own brokerage actions (13.2% of their tweets) and using citizen testimonies and state-level officials as primary references."
+    "Network analysis revealed two major clusters that reproduced Brazil's left-right polarization: a red (anti-government/PT) cluster and a blue (pro-government/PL) cluster.",
+    "The opposition posted far more about the crisis than government allies, but the blue cluster achieved higher engagement metrics.",
+    "The red cluster blamed the Bolsonaro administration in 41% of coded tweets and called for impeachment, emphasizing scientific guidance.",
+    "The blue cluster praised the administration while deflecting blame, citing Supreme Court obstruction of Bolsonaro's authority.",
+    "The red cluster mentioned news outlets heavily, with six of the top ten referenced URL domains being news outlets.",
+    "The blue cluster attacked mainstream media, rarely used news headlines, and relayed statements from the Bolsonaro administration as unbiased information.",
+    "Amazonas parliamentarians positioned themselves as brokers between the state and constituents, with only 9% of posts assigning blame and 5% offering praise."
   ],
   "contributions": [
-    "Introduces the concept of 'derivative reporting' to describe how politicians repackage journalistic content to claim objectivity-based epistemic authority.",
-    "Proposes a tripartite typology—authority, objectivity, and proximity claims—for analyzing how political actors legitimate their narratives in hybrid media.",
-    "Provides empirical evidence on how Brazilian parliamentarians (dis)connect with social media users, addressing a gap in Latin American political communication research.",
-    "Extends gatekeeping and hybrid media theory by showing how non-journalistic actors appropriate journalistic credibility rather than merely bypassing the press.",
-    "Demonstrates a methodological pathway combining word embeddings, network analysis, and qualitative coding to study political narrative contests during crises."
+    "Introduces the concept of 'derivative reporting' to describe how politicians appropriate journalistic credibility and formats to advance their own narratives.",
+    "Proposes a typology of three claims to epistemic authority in political communication: authority, objectivity, and proximity.",
+    "Demonstrates empirically how Brazilian parliamentarians establish and sever connections with news media and other social media users during a crisis.",
+    "Shows that network analysis can effectively identify political alliances within Brazil's highly fragmented party system.",
+    "Advances understanding of how crises become politicized and how contests over gatekeeping positions unfold on hybrid media."
   ],
-  "framing": "The paper situates itself within hybrid media systems theory (Chadwick), network gatekeeping (Meraz & Papacharissi), and debates over epistemic crises in democratic communication (Waisbord, Benkler et al., Carlson). It treats the Manaus collapse as a 'critical moment' (Quandt & Wahl-Jorgensen) for observing how political elites contest journalistic authority, contributing to scholarship on political information cycles, populist communication, and the legitimation strategies of non-journalistic media producers.",
-  "pdf_source": "drive"
+  "limitations": [
+    "The sampling approach privileges highly connected parliamentarians over others in the network.",
+    "A single case study cannot capture whether epistemic orientations shift when parties move between government and opposition.",
+    "Data may be incomplete because politicians under scrutiny for misinformation may have deleted posts before collection.",
+    "Some thematic codes had strongly marginal distributions, requiring alternative reliability statistics to avoid Kappa's paradox.",
+    "The label 'derivative reporting' risks overstating politicians' adherence to actual journalistic practices."
+  ],
+  "framing": "The paper positions itself within digital journalism and political communication scholarship on hybrid media, gatekeeping, and epistemic crises, drawing on Chadwick's hybrid media systems and Carlson's concept of epistemic authority. It treats the Manaus crisis as a 'critical moment' exposing disputes over information-gathering positions traditionally held by the press, with particular attention to Latin American and Brazilian contexts.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 21,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 17,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }
