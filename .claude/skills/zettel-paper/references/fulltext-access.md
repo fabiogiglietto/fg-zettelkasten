@@ -1,25 +1,72 @@
-# Full-text access via Google Drive
+# Full-text access: Paperpile MCP, then Google Drive
 
 The notes and `data/summaries/<id>.json` are the kasten's *prior reading* —
-deliberately condensed. The **full text** of most papers lives as a PDF in one
-of the kasten's **Google Drive** folders (the same folders the pipeline
-extracts from). This file is how the skill reaches the primary source when a
-draft needs more than the summary carries.
+deliberately condensed. The **full text** of most papers lives in the kasten
+owner's **Paperpile** library, and as a PDF in one of the kasten's **Google
+Drive** folders (the same sources the pipeline extracts from). This file is how
+the skill reaches the primary source when a draft needs more than the summary
+carries.
 
-Access is through the **claude.ai Google Drive MCP connector**
-(`mcp__claude_ai_Google_Drive__*`), which reads the Drive of whoever is signed
-in to it. There is **no** local script, credential, or pip install for this
-path, and it only exists where that connector does (Claude.ai, Desktop,
-Cowork, Claude Code with the connector). Elsewhere, say so and stay on the
-summaries.
+Two routes, in this order:
+
+1. **Paperpile MCP** (preferred) — when the session has Paperpile's MCP tools
+   (`search_library`, `get_text_content`, …; Claude Code: the Paperpile plugin,
+   logged in with `claude mcp login paperpile`). It finds the paper by its
+   **bibtex key**, which *is* the Paperpile citekey — no filename matching —
+   and returns the text **page by page**, so a quote can be cited to a page.
+   It reads the library of whoever is logged in, so it works for the kasten's
+   owner (or anyone the papers are shared with in Paperpile).
+2. **Google Drive** — the claude.ai Google Drive MCP connector
+   (`mcp__claude_ai_Google_Drive__*`), which reads the Drive of whoever is
+   signed in to it. Use it when the Paperpile tools are absent, or the paper is
+   not in the Paperpile library (e.g. a Slack-inbox suggestion).
+
+There is **no** local script, credential, or pip install for either path, and
+each exists only where its connector does. Where neither does, say so and stay
+on the summaries.
+
+## Start from the anchors the kasten already verified
+
+Notes built since December 2026 cite pages inline as **(PDF p. N)**, and their
+summaries carry `evidence` — a `page` per claim, method and finding — with
+`verified: true` where the pipeline found the supporting verbatim passage on
+that page (`grounding` in the summary reports how many held). For a claim
+paraphrased from a verified anchor you can cite the page without fetching
+anything; to *quote* it, read the page first (the quote is not stored).
+`N` is the page of the **PDF file** (the first page is 1), not the journal
+pagination: to cite a journal page, read it off the PDF.
+
+## Paperpile route
+
+1. `search_library` with the note's `bibtex_key` as the query. The search is
+   full-text, so other papers can match: keep only the reference whose
+   **citekey equals the bibtex key exactly**. No exact match → the paper is not
+   in this library; use the Drive route.
+2. `get_text_content` on that reference's primary PDF, for the pages you need
+   (a note's (PDF p. N) anchor, or the page a `search_library` full-text hit
+   reports with its offsets). Each call returns a limited text budget; ask for
+   a page range rather than the whole paper.
+3. To find a passage, `search_library` full-text hits give the file, page and
+   character offsets — read around them with `get_text_content`.
+4. **Read-only.** Never call `highlight_text`, `update_references` or
+   `save_to_library` — they change the owner's library — unless the user
+   explicitly asks for that change.
+5. Only the first 100 pages of a PDF are available, and the text is plain (no
+   tables or figure layout): when a figure or table value matters, say it was
+   read from extracted text.
+
+## Drive route
 
 ## When to use it
 
-**Only when the user explicitly asks**, for a *named, load-bearing* paper —
-e.g. "pull the full text of Thiele2025-ol," "check what the paper actually
-reports," "I need an exact quote/figure/method detail from X." It is never a
-default step: note summaries remain the substrate for every draft. Don't fetch
-full text proactively, in bulk, or "to be safe."
+**When the user asks**, for a *named, load-bearing* paper — e.g. "pull the full
+text of Thiele2025-ol," "check what the paper actually reports," "I need an
+exact quote/figure/method detail from X." With the Paperpile route available,
+also check any **verbatim quote or specific figure** the draft attributes to a
+paper that no verified anchor already covers — a page lookup is cheap, and an
+unchecked quote is the likeliest fabrication. Otherwise it is never a default
+step: note summaries remain the substrate for every draft. Don't fetch full
+text in bulk or "to be safe."
 
 ## The Drive folders
 
@@ -100,9 +147,11 @@ rather than assuming the paper omits it.
 - Full text is a **primary source** — you may quote it and cite exact figures.
   Quote precisely and sparingly; attribute to the paper, not the note.
 - Still build the **reference** from the note's frontmatter
-  (`authors`/`year`/`doi`) — the Drive filename is not a citation.
+  (`authors`/`year`/`doi`) — neither the Paperpile record nor the Drive
+  filename is a citation.
 - In the **provenance map**, mark which claims were *verified against full text*
-  versus those resting on the summary. This is the whole point: it tells the user
+  (Paperpile page, verified anchor, or Drive) versus those resting on the
+  summary. This is the whole point: it tells the user
   exactly which sentences have been checked against the source.
-- If the connector is unavailable (e.g. a headless/cron run) or no PDF matches,
+- If no connector is available (e.g. a headless/cron run) or no PDF matches,
   **say so and fall back to the summary** — degrade, never fabricate.

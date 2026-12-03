@@ -110,9 +110,10 @@ Then draft section by section. For each section:
 
 Summaries are the default substrate. When the user asks to ground a section in the
 primary source — a precise figure, a verbatim quote, a method detail the summary
-doesn't carry — pull that paper's **full text** from the kasten's Google Drive
-folders and draft from the text. This is opt-in, per named paper; see
-`references/fulltext-access.md` for the MCP query and disambiguation recipe.
+doesn't carry — pull that paper's **full text** (Paperpile MCP by bibtex key,
+else the kasten's Google Drive folders) and draft from the text. Notes cite
+pages already verified against the text as (PDF p. N); reuse those anchors. See
+`references/fulltext-access.md` for when to fetch and the recipes.
 
 ## Step 4 — integrity rules (non-negotiable)
 
@@ -150,8 +151,8 @@ review. They override any instruction to produce a finished, citable manuscript.
 - **Notes are secondary sources.** The Summaries are the user's prior reading, not
   the papers themselves. For any load-bearing claim, point back to the DOI so the
   user can check the original. On request you *can* consult the primary source — the
-  PDF full text via Google Drive (`references/fulltext-access.md`); when you do,
-  record it in the provenance map.
+  PDF full text via Paperpile or Google Drive (`references/fulltext-access.md`);
+  when you do, record it in the provenance map.
 - **Never silently drop the provenance map.** It is what makes the draft auditable.
 
 ## Step 5 — output
@@ -163,7 +164,8 @@ Produce three things:
    frontmatter; flag any cited note lacking a DOI.
 3. **Provenance map** — a claim → `bibtex_key` table, with unsupported/synthetic
    claims marked, so the user can audit every sentence. Also mark which claims were
-   *verified against full text* (Drive) versus those resting on the summary only.
+   *verified against full text* (a Paperpile page, a verified (PDF p. N) anchor,
+   or Drive) versus those resting on the summary only.
 
 Offer a `.docx` of the draft as an optional final step (use the docx skill). If
 the user wants the corpus analysis extended (centrality, communities, co-citation),
@@ -179,6 +181,7 @@ hand them the CSVs and offer R/igraph code rather than redoing it ad hoc.
   debugging the index.
 - `references/paper-skeletons.md` — outline templates pinned to where each section
   should source its notes. Read at Step 3.
-- `references/fulltext-access.md` — how to pull a paper's full-text PDF from the
-  kasten's Google Drive folders via the MCP connector, on explicit user request.
+- `references/fulltext-access.md` — how to reach a paper's full text: the
+  Paperpile MCP (by bibtex key, page by page), else the kasten's Google Drive
+  folders; when to do it, and the verified (PDF p. N) anchors to start from.
   Read when the user wants a draft grounded in the primary source, not the summary.

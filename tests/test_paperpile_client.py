@@ -2,7 +2,8 @@
 
 Focus: the lookup must hit the exact citekey (the search is full-text, so
 other papers can match), text_content must be resumed when it truncates, and
-every failure must return None so the Drive fallback still runs.
+every failure must return None so the Drive fallback still runs. The text
+comes back page-marked (`[p. N]`), a resumed page joined back into one page.
 """
 
 from src.feed_client import Paper
@@ -70,7 +71,7 @@ def test_text_found_by_exact_citekey():
         }),
     })
 
-    assert client.get_pdf_text(PAPER) == "First page. Second page."
+    assert client.get_pdf_text(PAPER) == "[p. 1]\nFirst page.\n\n[p. 2]\nSecond page."
     assert session.calls[1] == ("/files", {"reference": "ref-1"})
     assert session.headers["Authorization"] == "Bearer test-key"
 
@@ -108,7 +109,8 @@ def test_truncated_page_is_resumed_from_its_end_offset():
     client, _ = _client({"/references": SEARCH, "/files": FILES,
                          "/files/pdf-1/text_content": text_content})
 
-    assert client.get_pdf_text(PAPER) == "AAAA BB CC"
+    # The resumed piece continues page 2 at a byte offset: no separator.
+    assert client.get_pdf_text(PAPER) == "[p. 1]\nAAAA\n\n[p. 2]\nBBCC"
 
 
 def test_resume_starts_at_first_truncated_page_not_last_entry():
@@ -127,19 +129,23 @@ def test_resume_starts_at_first_truncated_page_not_last_entry():
     client, _ = _client({"/references": SEARCH, "/files": FILES,
                          "/files/pdf-1/text_content": text_content})
 
-    assert client.get_pdf_text(PAPER) == "AA aa BB CC"
+    assert client.get_pdf_text(PAPER) == "[p. 1]\nAAaa\n\n[p. 2]\nBB\n\n[p. 3]\nCC"
 
 
-def test_text_is_capped_at_max_chars():
+def test_long_text_keeps_head_and_tail():
+    pages = [_page(n, f"page {n} " + "x" * 300) for n in range(1, 21)]
     client, _ = _client({
         "/references": SEARCH, "/files": FILES,
         "/files/pdf-1/text_content": _Resp(200, {
-            "file_id": "pdf-1", "total_pages": 1, "content": [_page(1, "x" * 50)],
+            "file_id": "pdf-1", "total_pages": 20, "content": pages,
         }),
     })
 
-    text = client.get_pdf_text(PAPER, max_chars=10)
-    assert text == "x" * 10 + "\n\n[Text truncated...]"
+    text = client.get_pdf_text(PAPER, max_chars=2000)
+    assert len(text) < 2200
+    assert text.startswith("[p. 1]\npage 1")
+    assert "[p. 20]\npage 20" in text          # the conclusion survives
+    assert "middle of the paper omitted" in text
 
 
 def test_rate_limit_is_waited_out(monkeypatch):
@@ -153,7 +159,7 @@ def test_rate_limit_is_waited_out(monkeypatch):
         }),
     })
 
-    assert client.get_pdf_text(PAPER) == "ok"
+    assert client.get_pdf_text(PAPER) == "[p. 1]\nok"
 
 
 def test_http_error_returns_none():
@@ -178,6 +184,14 @@ def test_chain_falls_back_to_drive_when_paperpile_has_nothing():
 
     assert chain.get_pdf_text(PAPER) == "from drive"
     assert paperpile.called and drive.called
+
+
+def test_chain_reports_which_source_served():
+    chain = ChainedPdfSource([("paperpile", _Fixed(None)), ("drive", _Fixed("d"))])
+
+    assert chain.get_pdf_text_with_source(PAPER) == ("d", "drive")
+    assert ChainedPdfSource([("drive", _Fixed(None))]).get_pdf_text_with_source(
+        PAPER) == (None, None)
 
 
 def test_chain_stops_at_first_text():

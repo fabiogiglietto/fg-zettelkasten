@@ -15,6 +15,7 @@ from googleapiclient.discovery import build
 from googleapiclient.http import MediaIoBaseDownload
 from pypdf import PdfReader
 
+from . import fulltext
 from .feed_client import Paper
 
 
@@ -260,10 +261,11 @@ class DriveClient:
 
         Args:
             paper: Paper object with metadata for matching
-            max_chars: Maximum characters to return (default 80000)
+            max_chars: Maximum characters to return (default 80000); a
+                longer text keeps its head and tail (`fulltext.cap`)
 
         Returns:
-            Extracted text or None if PDF not found/unreadable
+            `[p. N]`-marked text, or None if PDF not found/unreadable
         """
         file_info = self.find_pdf(paper)
         if not file_info:
@@ -278,24 +280,12 @@ class DriveClient:
 
         try:
             reader = PdfReader(io.BytesIO(pdf_bytes))
-            text_parts = []
-
-            for page in reader.pages:
-                page_text = page.extract_text()
-                if page_text:
-                    text_parts.append(page_text)
-
-            full_text = '\n\n'.join(text_parts)
-
-            # Clean up whitespace
-            full_text = re.sub(r'\s+', ' ', full_text)
-            full_text = re.sub(r'\n{3,}', '\n\n', full_text)
-
-            # Truncate if needed
-            if len(full_text) > max_chars:
-                full_text = full_text[:max_chars] + "\n\n[Text truncated...]"
-
-            return full_text.strip()
+            pages = [
+                (number, page.extract_text() or "")
+                for number, page in enumerate(reader.pages, 1)
+            ]
+            # Page-marked, references stripped, capped head + tail.
+            return fulltext.prepare(pages, max_chars)
 
         except Exception as e:
             print(f"Error extracting text from PDF: {e}")

@@ -181,35 +181,51 @@ def _pdf_source(cfg: dict):
 
 
 def _pdf_text(cfg: dict, drive, paper):
-    """Extracted full PDF text for `paper`, cached transiently in data/.cache/.
+    """Extracted full PDF text for `paper` (see `_pdf_text_and_source`)."""
+    return _pdf_text_and_source(cfg, drive, paper)[0]
+
+
+def _pdf_text_and_source(cfg: dict, drive, paper) -> tuple:
+    """(page-marked full text, source name) for `paper`; (None, None) if none.
 
     Own publications carry an `open_access_pdf_url` (the green-OA PDF resolved
-    from ORA) and are fetched directly; toread papers use `drive`, the source
-    built by `_pdf_source` (Paperpile API, then the Paperpile Drive folder).
-    Returns None when no PDF is available.
+    from ORA) and are fetched directly (source `oa_pdf`); toread papers use
+    `drive`, the source built by `_pdf_source` (Paperpile API, then the
+    Paperpile Drive folder). The text is cached transiently in data/.cache/
+    under a v2 header line naming the source (`fulltext.to_cache`); a cache file
+    without it predates page markers and is fetched again.
     """
+    from . import fulltext
+
     cache_dir = Path(_abs(cfg["paths"]["cache_dir"]))
     cache_file = cache_dir / f"{paper.bibtex_key}.txt"
     if cache_file.exists():
-        return cache_file.read_text(encoding="utf-8")
-    max_chars = cfg["claude"].get("max_pdf_chars", 80000)
+        cached = fulltext.from_cache(cache_file.read_text(encoding="utf-8"))
+        if cached is not None:
+            return cached
+    max_chars = cfg["claude"].get("max_pdf_chars", 250000)
 
-    text = None
+    text, source = None, None
     oa_pdf_url = (paper.academic or {}).get("open_access_pdf_url")
     if oa_pdf_url:
         from .pdf_fetcher import pdf_text_from_url
 
         text = pdf_text_from_url(oa_pdf_url, max_chars=max_chars)
+        source = "oa_pdf" if text else None
     if text is None and drive is not None:
-        text = drive.get_pdf_text(paper, max_chars=max_chars)
+        if hasattr(drive, "get_pdf_text_with_source"):
+            text, source = drive.get_pdf_text_with_source(paper, max_chars=max_chars)
+        else:
+            text = drive.get_pdf_text(paper, max_chars=max_chars)
+            source = "drive" if text else None
 
     if text:
         # Some malformed PDFs yield lone surrogate code points that cannot be
         # UTF-8 encoded — neither for the cache file nor the Claude API request.
         text = text.encode("utf-8", "ignore").decode("utf-8")
         cache_dir.mkdir(parents=True, exist_ok=True)
-        cache_file.write_text(text, encoding="utf-8")
-    return text
+        cache_file.write_text(fulltext.to_cache(text, source), encoding="utf-8")
+    return text, source
 
 
 def _hold_pdfless_suggestions(cfg: dict, drive, papers: list, summaries_dir):
@@ -261,6 +277,61 @@ def _alert_held_suggestions(held: list) -> None:
         link = f" (<{p.slack_permalink}|Slack>)" if p.slack_permalink else ""
         lines.append(f"• `{p.bibtex_key}` {p.title or '(untitled)'}{link}")
     slack_client.post_ops(token, channel, "\n".join(lines))
+
+
+def _summarize(cfg: dict, drive, paper, claude) -> dict:
+    """Summarize `paper` from its page-marked full text, or its abstract.
+
+    The one entry point for a new summary, so every path (bootstrap,
+    summarize, update, own papers, resummarize) anchors and grounds it the
+    same way. A summary whose quotes are mostly not in the text is flagged by
+    the summarizer; the flags are reported to ops once per run
+    (`_report_grounding_flags`).
+    """
+    from . import summarizer
+
+    text, source = _pdf_text_and_source(cfg, drive, paper)
+    min_ratio = (cfg.get("grounding") or {}).get(
+        "min_ratio", summarizer.DEFAULT_MIN_GROUNDING
+    )
+    summary = summarizer.summarize_paper(
+        paper, text, claude, claude.summary_model,
+        text_source=source, min_grounding=min_ratio,
+    )
+    if (summary.get("grounding") or {}).get("flagged"):
+        _GROUNDING_FLAGS.append((paper.bibtex_key, summary["grounding"]))
+    return summary
+
+
+# (bibtex key, grounding report) of each summary flagged during this run.
+_GROUNDING_FLAGS: list = []
+
+
+def _report_grounding_flags() -> None:
+    """One ops message naming every summary flagged in this run. Never raises."""
+    if not _GROUNDING_FLAGS:
+        return
+    keys = ", ".join(k for k, _ in _GROUNDING_FLAGS)
+    print(f"::warning::grounding below threshold for: {keys}")
+    token = os.environ.get("SLACK_BOT_TOKEN")
+    channel = os.environ.get("OPS_SLACK_CHANNEL")
+    if not (token and channel):
+        print("  (no SLACK_BOT_TOKEN / OPS_SLACK_CHANNEL — alert not posted)")
+        return
+    from . import slack_client
+
+    lines = [
+        f":mag: {len(_GROUNDING_FLAGS)} summary(ies) quote passages that are "
+        "not in the paper's text, even after one retry. The notes were built; "
+        "check them, then `resummarize` if needed."
+    ]
+    for key, report in _GROUNDING_FLAGS:
+        lines.append(
+            f"• `{key}` {report['verified'] + report['relocated']}"
+            f"/{report['anchored']} quotes found"
+        )
+    slack_client.post_ops(token, channel, "\n".join(lines))
+    _GROUNDING_FLAGS.clear()
 
 
 def _related_keys(state: dict, paper_id: str, topics: list[str]) -> list[str]:
@@ -768,10 +839,7 @@ def cmd_bootstrap(cfg: dict, args) -> int:
             summary = cached
         else:
             print(f"  [{i}/{len(papers)}] summarize {paper.bibtex_key}")
-            text = _pdf_text(cfg, drive, paper)
-            summary = summarizer.summarize_paper(
-                paper, text, claude, claude.summary_model
-            )
+            summary = _summarize(cfg, drive, paper, claude)
             summarizer.save_summary(summary, summaries_dir, paper.bibtex_key)
         summaries[paper.bibtex_key] = summary
         podcast = paper.id in episodes
@@ -829,6 +897,7 @@ def cmd_bootstrap(cfg: dict, args) -> int:
         note = note_builder.build_paper_note(
             paper, summaries[paper.bibtex_key], entry["topics"], related,
             episodes.get(paper.id), claude, claude.note_model,
+            source_text=_pdf_text(cfg, drive, paper),
         )
         note_builder.write_note(vault, papers_dir, paper.bibtex_key, note)
 
@@ -843,6 +912,7 @@ def cmd_bootstrap(cfg: dict, args) -> int:
     )
 
     state_mod.save_state(state, _abs(cfg["paths"]["state_file"]))
+    _report_grounding_flags()
     print("bootstrap: done")
     return 0
 
@@ -878,11 +948,9 @@ def cmd_summarize(cfg: dict, args) -> int:
     print(f"summarize: {len(pending)} of {len(papers)} paper(s) need a summary")
     for i, paper in enumerate(pending, 1):
         print(f"  [{i}/{len(pending)}] summarize {paper.bibtex_key}")
-        text = _pdf_text(cfg, drive, paper)
-        summary = summarizer.summarize_paper(
-            paper, text, claude, claude.summary_model
-        )
+        summary = _summarize(cfg, drive, paper, claude)
         summarizer.save_summary(summary, summaries_dir, paper.bibtex_key)
+    _report_grounding_flags()
     print("summarize: done")
     return 0
 
@@ -932,7 +1000,7 @@ def cmd_resummarize(cfg: dict, args) -> int:
             print(f"  resummarize: {key} — no PDF text found, summary left as is")
             failed.append(key)
             continue
-        summary = summarizer.summarize_paper(paper, text, claude, claude.summary_model)
+        summary = _summarize(cfg, drive, paper, claude)
         summarizer.save_summary(summary, summaries_dir, key)
         entry["pdf_source"] = summary["pdf_source"]
         related = _related_keys(state, paper.id, entry.get("topics", []))
@@ -941,6 +1009,7 @@ def cmd_resummarize(cfg: dict, args) -> int:
             episodes.get(paper.id), claude, claude.note_model,
             kind=entry.get("kind"),
             supersedes=entry.get("supersedes"),
+            source_text=text,
         )
         if entry.get("notices"):
             note = note_builder.apply_notices(note, entry["notices"])
@@ -950,6 +1019,7 @@ def cmd_resummarize(cfg: dict, args) -> int:
         state_mod.save_state(state, state_file)
         print(f"  resummarize: {key} rebuilt from full text ({len(text)} chars)")
 
+    _report_grounding_flags()
     print(f"resummarize: {len(keys) - len(failed)} rebuilt, {len(failed)} failed"
           + (f": {', '.join(failed)}" if failed else ""))
     if failed:
@@ -1096,10 +1166,7 @@ def cmd_update(cfg: dict, args) -> int:
     for paper in new_papers:
         summary = summarizer.load_summary(summaries_dir, paper.bibtex_key)
         if summary is None:
-            text = _pdf_text(cfg, drive, paper)
-            summary = summarizer.summarize_paper(
-                paper, text, claude, claude.summary_model
-            )
+            summary = _summarize(cfg, drive, paper, claude)
             summarizer.save_summary(summary, summaries_dir, paper.bibtex_key)
         summaries[paper.bibtex_key] = summary
         slugs = themes.assign_paper(
@@ -1156,6 +1223,7 @@ def cmd_update(cfg: dict, args) -> int:
     # marked processed only once its note is actually written — see
     # `mark_processed`.
     touched = new_papers + changed_papers
+    new_set = {id(p) for p in new_papers}
     for paper in touched:
         entry = state["papers"][paper.id]
         summary = summaries.get(paper.bibtex_key) or summarizer.load_summary(
@@ -1176,6 +1244,9 @@ def cmd_update(cfg: dict, args) -> int:
             podcast_ep, claude, claude.note_model,
             kind=entry.get("kind"),
             supersedes=entry.get("supersedes"),
+            # A new note is written from the full text (cached by `summarize`
+            # in the same job); a changed note is re-rendered from its summary.
+            source_text=_pdf_text(cfg, drive, paper) if id(paper) in new_set else None,
         )
         if entry.get("notices"):
             # A re-render must not drop the editorial-notice flag: state says
@@ -1326,10 +1397,7 @@ def cmd_update(cfg: dict, args) -> int:
     for paper in own_new:
         summary = summarizer.load_summary(summaries_dir, paper.bibtex_key)
         if summary is None:
-            text = _pdf_text(cfg, drive, paper)
-            summary = summarizer.summarize_paper(
-                paper, text, claude, claude.summary_model
-            )
+            summary = _summarize(cfg, drive, paper, claude)
             summarizer.save_summary(summary, summaries_dir, paper.bibtex_key)
         summaries[paper.bibtex_key] = summary
         slugs = themes.assign_paper(
@@ -1357,6 +1425,7 @@ def cmd_update(cfg: dict, args) -> int:
     # kind: own). As on the feed path, a changed own paper is marked processed
     # only once its note is written — see `mark_processed`.
     own_touched = own_new + own_changed
+    own_new_set = {id(p) for p in own_new}
     for paper in own_touched:
         entry = state["papers"][paper.id]
         summary = summaries.get(paper.bibtex_key) or summarizer.load_summary(
@@ -1373,6 +1442,9 @@ def cmd_update(cfg: dict, args) -> int:
             paper, summary, entry["topics"], related,
             podcast_ep, claude, claude.note_model, kind="own",
             supersedes=entry.get("supersedes"),
+            source_text=(
+                _pdf_text(cfg, drive, paper) if id(paper) in own_new_set else None
+            ),
         )
         if entry.get("notices"):
             note = note_builder.apply_notices(note, entry["notices"])
@@ -1394,6 +1466,7 @@ def cmd_update(cfg: dict, args) -> int:
     threshold = cfg["processing"]["recluster_threshold"]
     do_recluster = args.recluster or state["papers_since_cluster"] >= threshold
     state_mod.save_state(state, _abs(cfg["paths"]["state_file"]))
+    _report_grounding_flags()
 
     if not touched and not own_touched and not do_recluster:
         print("update: nothing to do")

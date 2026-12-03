@@ -7,25 +7,31 @@ that `drive_client` relies on. The text is Paperpile's own stored extraction.
 Three calls per paper:
   1. GET /references?q=<citekey>   -> the reference whose citekey is an exact match
   2. GET /files?reference=<id>     -> its primary PDF
-  3. GET /files/<id>/text_content  -> page texts, resumed until `max_chars`
+  3. GET /files/<id>/text_content  -> page texts, resumed until the paper ends
+
+The pages become one `[p. N]`-marked string (`fulltext.prepare`).
 
 Never raises: any failure returns None, and the caller falls back to Drive.
 Papers not in Paperpile (e.g. Slack suggestions) simply return None.
 """
 from __future__ import annotations
 
-import re
 import time
 from typing import Optional
 
 import requests
 
+from . import fulltext
 from .feed_client import Paper
 
 API_BASE = "https://api.paperpile.com/v1"
 # Largest text budget a single text_content call accepts.
 _MAX_BYTES_PER_CALL = 100_000
 _MAX_RATE_LIMIT_WAITS = 3
+# Text fetched per paper before stripping references and capping: the whole
+# paper in practice (Paperpile serves only the first 100 pages anyway), so the
+# cap can keep the conclusions instead of whatever came first.
+_FETCH_CHARS = 1_500_000
 _TIMEOUT = 60
 
 
@@ -88,13 +94,14 @@ class PaperpileClient:
                 return f.get("id")
         return None
 
-    def text_content(self, file_id: str, max_chars: int) -> Optional[str]:
-        """The PDF's stored text, page by page, up to about `max_chars`.
+    def text_content(self, file_id: str, max_chars: int) -> list[tuple[int, str]]:
+        """The PDF's stored text as (page, text) pairs, up to about `max_chars`.
 
         text_content caps each call at 100 kB; when a page is cut short, the
-        next call resumes from that page's returned `end` offset.
+        next call resumes from that page's returned `end` offset and the two
+        pieces are joined back into one page.
         """
-        pages: list[str] = []
+        pages: dict[int, str] = {}
         total = 0
         params = {"max_bytes": _MAX_BYTES_PER_CALL}
         while total < max_chars:
@@ -109,8 +116,9 @@ class PaperpileClient:
             last = content[-1]
             for entry in content:
                 text = entry.get("text") or ""
+                page = int(entry.get("page", 0))
                 if text:
-                    pages.append(text)
+                    pages[page] = pages.get(page, "") + text
                     total += len(text)
                 if entry.get("truncated"):
                     last = entry
@@ -133,14 +141,16 @@ class PaperpileClient:
                 }
             else:
                 break
-        if not pages:
-            return None
-        return " ".join(pages)
+        return sorted(pages.items())
 
     # -- the DriveClient-compatible entry point ---------------------------
 
     def get_pdf_text(self, paper: Paper, max_chars: int = 80000) -> Optional[str]:
-        """Full text of `paper`'s primary PDF in Paperpile, or None."""
+        """Page-marked full text of `paper`'s primary PDF in Paperpile, or None.
+
+        The whole paper is fetched (up to `_FETCH_CHARS`), then the reference
+        list is stripped and the length capped head-and-tail by `fulltext`.
+        """
         try:
             citekey = paper.bibtex_key
             if not citekey:
@@ -151,16 +161,13 @@ class PaperpileClient:
             file_id = self.find_primary_pdf_id(ref_id)
             if not file_id:
                 return None
-            text = self.text_content(file_id, max_chars)
+            pages = self.text_content(file_id, max(max_chars, _FETCH_CHARS))
         except Exception as exc:  # noqa: BLE001 - optional source, never fatal
             print(f"  paperpile: unexpected error for {paper.id} ({exc})")
             return None
-        if not text:
+        if not pages:
             return None
-        text = re.sub(r"\s+", " ", text).strip()
-        if len(text) > max_chars:
-            text = text[:max_chars] + "\n\n[Text truncated...]"
-        return text or None
+        return fulltext.prepare(pages, max_chars)
 
 
 class ChainedPdfSource:
@@ -174,12 +181,18 @@ class ChainedPdfSource:
         self.sources = sources
 
     def get_pdf_text(self, paper: Paper, max_chars: int = 80000) -> Optional[str]:
+        return self.get_pdf_text_with_source(paper, max_chars)[0]
+
+    def get_pdf_text_with_source(
+        self, paper: Paper, max_chars: int = 80000
+    ) -> tuple[Optional[str], Optional[str]]:
+        """(text, name of the source that served it), or (None, None)."""
         for name, source in self.sources:
             text = source.get_pdf_text(paper, max_chars=max_chars)
             if text:
                 print(f"  pdf text from {name}: {paper.bibtex_key}")
-                return text
-        return None
+                return text, name
+        return None, None
 
 
 def _retry_after(resp) -> int:

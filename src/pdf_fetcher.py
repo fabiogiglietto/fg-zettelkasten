@@ -13,6 +13,8 @@ from typing import Optional
 import requests
 from pypdf import PdfReader
 
+from . import fulltext
+
 _USER_AGENT = "Mozilla/5.0 (compatible; fg-zettelkasten/1.0)"
 _MAX_PDF_BYTES = 50 * 1024 * 1024  # 50 MB safety bound
 _RETRIES = 3  # repository hosts (e.g. ORA) intermittently reset connections
@@ -36,7 +38,7 @@ def _download(url: str) -> Optional[bytes]:
 
 
 def pdf_text_from_url(url: str, max_chars: int = 80000) -> Optional[str]:
-    """Download the PDF at `url` and return its extracted text, or None.
+    """Download the PDF at `url` and return its `[p. N]`-marked text, or None.
 
     Never raises: a failed download or unreadable PDF returns None so the
     caller can skip the paper rather than fail the run.
@@ -50,12 +52,13 @@ def pdf_text_from_url(url: str, max_chars: int = 80000) -> Optional[str]:
 
     try:
         reader = PdfReader(io.BytesIO(content))
-        parts = [page.extract_text() for page in reader.pages]
+        pages = [
+            (number, page.extract_text() or "")
+            for number, page in enumerate(reader.pages, 1)
+        ]
     except Exception as exc:  # noqa: BLE001 - malformed PDF, never fatal
         print(f"  pdf: could not extract text from {url} ({exc})")
         return None
 
-    text = " ".join(" ".join(p.split()) for p in parts if p)
-    if not text:
-        return None
-    return text[:max_chars]
+    # Page-marked, references stripped, capped head + tail.
+    return fulltext.prepare(pages, max_chars)

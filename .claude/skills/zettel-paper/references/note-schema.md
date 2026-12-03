@@ -41,7 +41,10 @@ discovery_date: 2025-07-15T00:00:00Z
 ```
 
 Body sections (markdown `##`): **Summary**, **Key Contributions**, **Methods**,
-**Findings**, **Connections**, **Podcast**. The `## Connections` paragraph is
+**Findings**, **Limitations** (newer notes, when the paper states any),
+**Connections**, **Podcast**. Newer notes cite pages inline as **(PDF p. N)** —
+the page of the PDF file, verified against the text (see the summary's
+`evidence`). The `## Connections` paragraph is
 prose containing `[[bibtex_key]]` wikilinks to sibling papers — this is the edge
 list. Build citations from `authors` + `year` + `doi`; there is **no .bib file**.
 
@@ -92,17 +95,36 @@ Cleaner than parsing the markdown body; prefer it when present.
   "findings":      ["…"]  or  "…",
   "contributions": ["…"],
   "framing":       "…",
-  "pdf_source":    "…"
+  "limitations":   ["…"],
+  "pdf_source":    "drive" | "abstract_only",
+  "text_source":   "paperpile" | "drive" | "oa_pdf",
+  "evidence": {
+    "key_claims": [{"page": 7, "verified": true} | null, …],
+    "methods":    [ … one entry per item, same order … ],
+    "findings":   [ … ]
+  },
+  "grounding": {"anchored": 12, "verified": 10, "relocated": 1,
+                "unverified": [{"field": "…", "index": 3}],
+                "ratio": 0.917}
 }
 ```
+
+`limitations`, `text_source`, `evidence` and `grounding` exist only on summaries
+written from full text since December 2026. `evidence[field][i]` anchors item
+`i` of that field: `page` is the PDF page, and `verified` says whether the
+verbatim quote the summarizer gave for it was found in the text (one found on
+another page has its page corrected). The quotes themselves are not stored —
+publisher text is not redistributed. `verified` means the supporting passage
+exists on that page, not that the paraphrase is right: read the page before
+quoting it. Only cite a page from an entry with `verified: true`.
 
 The indexer loads this by `bibtex_key` then by filename stem, and folds the first
 five `key_claims` into `index.json`. The fuller `abstract`/`methods`/`findings`
 are read on demand at drafting time, not bundled.
 
 The summary is the user's condensed reading, not the paper itself. When a draft
-needs the primary source, the full-text PDF is reachable via Google Drive on
-explicit request — see `fulltext-access.md`.
+needs the primary source, the full text is reachable via the Paperpile MCP or
+Google Drive — see `fulltext-access.md`.
 
 ## Topic register (`vault/Topics/<slug>.md`)
 

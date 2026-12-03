@@ -39,6 +39,10 @@ python -m src.main social-post [--dry-run] [--key KEY]  # announce new notes on 
                              (ported verbatim from research-radio)
 - `src/claude_client.py`   — Anthropic SDK wrapper; Claude does all LLM work
 - `src/summarizer.py`      — full PDF -> structured summary (shared artifact)
+- `src/fulltext.py`        — page-marked (`[p. N]`) full text: references stripped,
+                             capped head + tail; the v2 `data/.cache` format
+- `src/grounding.py`       — deterministic check that a summary's quotes are on
+                             the pages it cites (no LLM)
 - `src/themes.py`          — topic-anchored assignment + emergent sub-themes
 - `src/supersede.py`       — decide when two records are the same work; tombstone merge
 - `src/openalex_client.py` — look up whether a preprint has since been published;
@@ -123,6 +127,25 @@ python -m src.main social-post [--dry-run] [--key KEY]  # announce new notes on 
   kept in `data/citations.json` (committed; fetched once, empty results re-asked
   after `classics.recheck_after_days`); the report itself is transient
   (`data/classics_candidates.{md,json}`, gitignored).
+- Grounded full text: every PDF source (Paperpile API, Drive, OA URL) returns
+  page-marked text via `fulltext.prepare` — references stripped *before* the
+  `max_pdf_chars` cap, and a capped paper keeps its head and last quarter so the
+  conclusions survive. `data/.cache` files open with a `<!-- fulltext v2
+  source=… -->` header; one without it is re-fetched. A full-text summary's
+  `key_claims`/`methods`/`findings` stay arrays of strings (research-radio and
+  the Slack digest read them so); each item's page lives in the parallel
+  `evidence` map. The summarizer also gives a verbatim quote per item, which
+  `grounding.verify` looks up on that page (`grounding` report; a quote found
+  on another page has its page fixed) and which is then dropped — publisher
+  text is never committed. "Verified" means the quoted passage is in the text,
+  not that the paraphrase is right. Below
+  `grounding.min_ratio` the summary is re-asked once, then flagged to the ops
+  channel — the note is still built. Every new summary goes through
+  `main._summarize`. A *new* note is written from the full text as well as the
+  summary; a re-render of an existing note uses the summary only. Notes cite
+  verified pages as `(PDF p. N)` — the PDF page, not the journal pagination.
+  Existing summaries are never upgraded in place: `resummarize KEY…` rebuilds
+  them.
 - Derived notes (Topics/, Structures/) are regenerated, never appended to.
 - Inputs are fetched live from published URLs, never local sibling working copies.
 - Run as a module: `python -m src.main`. `src/` modules use relative imports.
