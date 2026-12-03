@@ -12,6 +12,7 @@ from pathlib import Path
 from typing import Optional
 
 from .claude_client import json_obj
+from .grounding import ANCHORED_FIELDS
 
 
 _SUMMARY_SYSTEM = """\
@@ -27,23 +28,120 @@ fences, with these fields:
   "methods"       : array describing the methods, data, or approach used.
   "findings"      : array of the main empirical or analytical findings.
   "contributions" : array of what the paper contributes to its field.
+  "limitations"   : array of limitations, caveats or scope conditions the
+                    paper itself states (empty if it states none).
   "framing"       : 1-3 sentences on the paper's theoretical or disciplinary
                     framing — the conversation it positions itself within.
 
 Be specific and concrete: name methods, datasets, and figures where the source \
-gives them. When working from an abstract only, summarise what is stated and \
-do not invent detail."""
+gives them. Every statement must be supported by the source: when a detail is \
+not in the text, leave it out rather than infer it. When working from an \
+abstract only, summarise what is stated and do not invent detail."""
+
+# Appended when the source is page-marked full text: each item of the three
+# anchored fields becomes an object carrying the page and a verbatim quote,
+# which `grounding` then looks up in the text.
+_ANCHOR_INSTRUCTIONS = """
+
+The full text is split into pages, each opening with a marker such as [p. 7]. \
+Each item of "key_claims", "methods" and "findings" must be an object, not a \
+string:
+  {"text": "<the item, in your own words>",
+   "page": <number of the page that supports it>,
+   "quote": "<6-25 consecutive words copied exactly from that page>"}
+The quote is the evidence for the item: copy it character for character from \
+the text, without ellipses or edits. If no single passage supports an item, \
+use "page": null and "quote": "". The other fields stay plain strings or \
+arrays of strings. The middle of a very long paper may be omitted; do not \
+summarise what you were not given."""
+
+_RETRY_NOTE = """
+
+Your previous answer quoted passages that are not in the text:
+{failures}
+Answer again with the complete JSON object. Copy every quote exactly from the \
+page you cite, or drop the claim if the text does not support it."""
+
+# Below this share of verified quotes the summary is re-asked once and, if it
+# is still below, flagged (summary["grounding"]["flagged"]).
+DEFAULT_MIN_GROUNDING = 0.7
 
 
-def summarize_paper(paper, pdf_text: Optional[str], claude, model: str) -> dict:
+def _split_anchors(summary: dict) -> dict:
+    """Turn anchored items into plain strings plus a parallel `evidence` map.
+
+    The anchored fields stay arrays of strings — research-radio and the Slack
+    digest read them that way — and `summary["evidence"][field][i]` holds the
+    page and quote of item i (None when the item had no anchor).
+    """
+    evidence: dict[str, list] = {}
+    for field in ANCHORED_FIELDS:
+        items, anchors = [], []
+        for item in summary.get(field) or []:
+            if isinstance(item, dict):
+                text = str(item.get("text") or "").strip()
+                if not text:
+                    continue
+                try:
+                    page = int(item.get("page"))
+                except (TypeError, ValueError):
+                    page = None
+                quote = str(item.get("quote") or "").strip()
+                items.append(text)
+                anchors.append(
+                    {"page": page, "quote": quote} if page and quote else None
+                )
+            else:
+                items.append(str(item))
+                anchors.append(None)
+        summary[field] = items
+        evidence[field] = anchors
+    summary["evidence"] = evidence
+    return summary
+
+
+def _drop_quotes(summary: dict) -> None:
+    """Remove the verbatim quotes once they have been checked.
+
+    Summaries are committed to a public repo and read by research-radio, and
+    publisher PDFs are not redistributable: only the page and the `verified`
+    flag are kept. The quotes live in memory just long enough for
+    `grounding.verify` and the retry prompt.
+    """
+    for anchors in (summary.get("evidence") or {}).values():
+        for anchor in anchors:
+            if anchor:
+                anchor.pop("quote", None)
+    for failure in (summary.get("grounding") or {}).get("unverified", []):
+        failure.pop("quote", None)
+
+
+def summarize_paper(
+    paper,
+    pdf_text: Optional[str],
+    claude,
+    model: str,
+    text_source: Optional[str] = None,
+    min_grounding: float = DEFAULT_MIN_GROUNDING,
+) -> dict:
     """Produce a structured summary dict for one paper.
 
     `pdf_text` is None when no PDF was found -> abstract-only summary.
     Returns a dict with at least: key_claims, methods, findings,
     contributions, framing, pdf_source ("drive" | "abstract_only").
-    See the implementation plan, section "Note generation".
+
+    From page-marked full text (`fulltext`), the summary also carries
+    `evidence` (page + verbatim quote per claim, method and finding),
+    `limitations`, `text_source` (which source served the text) and a
+    `grounding` report from `grounding.verify`. The quotes themselves are
+    dropped after the check (`_drop_quotes`): only pages are stored. A summary whose quotes are
+    mostly not in the text is re-asked once; if it is still below
+    `min_grounding` it is kept but flagged.
     """
+    from . import fulltext, grounding
+
     pdf_source = "drive" if pdf_text else "abstract_only"
+    anchored = fulltext.is_marked(pdf_text)
 
     header = [
         f"Title: {paper.title}",
@@ -58,23 +156,48 @@ def summarize_paper(paper, pdf_text: Optional[str], claude, model: str) -> dict:
             f"{paper.abstract or '(no abstract provided)'}"
         )
     prompt = "\n".join(header) + "\n\n" + body
+    system = _SUMMARY_SYSTEM + (_ANCHOR_INSTRUCTIONS if anchored else "")
 
-    summary = json_obj(
-        claude.complete_json(
-            model=model,
-            system=_SUMMARY_SYSTEM,
-            prompt=prompt,
-            max_tokens=4096,
+    def ask(extra: str = "") -> dict:
+        summary = json_obj(
+            claude.complete_json(
+                model=model,
+                system=system,
+                prompt=prompt + extra,
+                max_tokens=8192,
+            )
         )
-    )
-    # The caller persists this to data/summaries/ and reads it from cache ever
-    # after, so an off-shape reply must fail loudly rather than be coerced to an
-    # empty summary that would be cached — and never regenerated — for good.
-    if not summary:
-        raise ValueError(
-            f"summary for {paper.bibtex_key} came back malformed; not caching it"
-        )
+        # The caller persists this to data/summaries/ and reads it from cache
+        # ever after, so an off-shape reply must fail loudly rather than be
+        # coerced to an empty summary that is cached — and never regenerated —
+        # for good.
+        if not summary:
+            raise ValueError(
+                f"summary for {paper.bibtex_key} came back malformed; not caching it"
+            )
+        return summary
+
+    summary = ask()
+    if anchored:
+        summary = _split_anchors(summary)
+        report = grounding.verify(summary, pdf_text)
+        if report["ratio"] is not None and report["ratio"] < min_grounding:
+            failures = "\n".join(f'- "{u["quote"]}"' for u in report["unverified"])
+            print(f"  grounding: {paper.bibtex_key} {report['ratio']:.0%} "
+                  f"verified — asking again")
+            retry = _split_anchors(ask(_RETRY_NOTE.format(failures=failures)))
+            retry_report = grounding.verify(retry, pdf_text)
+            if (retry_report["ratio"] or 0) > report["ratio"]:
+                summary, report = retry, retry_report
+        if report["ratio"] is not None and report["ratio"] < min_grounding:
+            report["flagged"] = True
+        print(f"  grounding: {paper.bibtex_key} "
+              f"{report['verified'] + report['relocated']}/{report['anchored']} "
+              f"quotes found in the text")
+        _drop_quotes(summary)
     summary["pdf_source"] = pdf_source
+    if text_source:
+        summary["text_source"] = text_source
     return summary
 
 

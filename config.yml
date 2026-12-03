@@ -36,8 +36,17 @@ claude:
   # Mechanical per-paper topic classification (themes.assign_paper).
   # Falls back to reasoning_model when unset.
   assign_model: "claude-haiku-4-5"
-  # PDF text is capped before being sent to Claude.
-  max_pdf_chars: 80000
+  # PDF text is capped before being sent to Claude (references stripped first;
+  # a longer paper keeps its head and its last quarter — see src/fulltext.py).
+  # ~250k chars is ~65k tokens: the whole body of nearly every paper.
+  max_pdf_chars: 250000
+
+# Faithfulness check on full-text summaries (src/grounding.py): each claim,
+# method and finding carries a page + verbatim quote that is looked up in the
+# text. Below `min_ratio` verified quotes the summary is re-asked once, then
+# flagged to OPS_SLACK_CHANNEL (the note is still built).
+grounding:
+  min_ratio: 0.7
 
 topics:
   min_topics: 6

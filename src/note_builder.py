@@ -239,8 +239,16 @@ SORT discovery_date DESC
 
 _PAPER_BODY_SYSTEM = """\
 You write the body of an Obsidian Zettelkasten note for a single academic \
-paper, working only from the structured summary you are given. The note is a \
-faithful, transformative digest — never a verbatim copy of the source.
+paper, working from the structured summary you are given and, when it is \
+provided, the paper's full text. The note is a faithful, transformative digest \
+— never a verbatim copy of the source. Use the summary as your outline and the \
+full text as the authority: check names, numbers and methods against it, and \
+never state anything that neither supports.
+
+Summary items marked (PDF p. N) are anchored to page N of the PDF. Keep that \
+anchor as an inline citation, written exactly "(PDF p. N)", after the sentence \
+or bullet that uses the item; you may also cite a page you can see in the full \
+text's [p. N] markers. Never cite a page you were not given.
 
 Write GitHub-flavoured Markdown, starting at a level-2 heading (the note title \
 is already set in frontmatter — do not repeat it). Include these sections:
@@ -249,6 +257,8 @@ is already set in frontmatter — do not repeat it). Include these sections:
 ## Key Contributions — bullet points.
 ## Methods        — a short paragraph or bullets.
 ## Findings       — bullet points.
+## Limitations    — bullet points, only when the summary lists limitations;
+                    omit the section otherwise.
 ## Connections    — 1-3 sentences placing this paper in the wider web. You are
                     given the bibtex keys of other papers under the same
                     topic(s); link the genuinely related ones inline as
@@ -264,6 +274,35 @@ Do not add frontmatter, a title heading, or a Podcast section — those are \
 added by the caller. Output only the Markdown body."""
 
 
+# Summary keys that are bookkeeping, not content for the note writer.
+_SUMMARY_META_KEYS = {"pdf_source", "text_source", "evidence", "grounding"}
+
+
+def render_summary_for_prompt(summary: dict) -> str:
+    """The summary as `field: value` lines, verified items tagged (PDF p. N).
+
+    A quote that `grounding` could not find in the text keeps its item but
+    loses its page, so the note never cites a page the check did not confirm.
+    """
+    evidence = summary.get("evidence") or {}
+    lines = []
+    for key, value in summary.items():
+        if key in _SUMMARY_META_KEYS:
+            continue
+        anchors = evidence.get(key) or []
+        if isinstance(value, list) and anchors:
+            items = []
+            for i, item in enumerate(value):
+                anchor = anchors[i] if i < len(anchors) else None
+                if anchor and anchor.get("verified") and anchor.get("page"):
+                    items.append(f"{item} (PDF p. {anchor['page']})")
+                else:
+                    items.append(str(item))
+            value = items
+        lines.append(f"{key}: {value}")
+    return "\n".join(lines)
+
+
 def build_paper_note(
     paper,
     summary: dict,
@@ -274,6 +313,7 @@ def build_paper_note(
     model: str,
     kind: Optional[str] = None,
     supersedes: Optional[str] = None,
+    source_text: Optional[str] = None,
 ) -> str:
     """Render a Papers/<bibtex-key>.md note (LLM-assisted).
 
@@ -290,6 +330,11 @@ def build_paper_note(
 
     `supersedes` names the bibtex key of a working-paper note this published
     version replaced; that note becomes a tombstone pointing back here.
+
+    `source_text` is the paper's page-marked full text (`fulltext`). Passed for
+    a new note so it is written from the source, not only from the summary; a
+    re-render of an existing note passes None and works from the summary,
+    whose verified page anchors still yield the (PDF p. N) citations.
     """
     academic = paper.academic or {}
     fields: dict[str, Any] = {
@@ -321,9 +366,7 @@ def build_paper_note(
     )
     fm = render_frontmatter(fields)
 
-    summary_json = "\n".join(
-        f"{k}: {v}" for k, v in summary.items() if k != "pdf_source"
-    )
+    summary_json = render_summary_for_prompt(summary)
     related = ", ".join(related_keys) if related_keys else "(none)"
     topic_list = ", ".join(topics) if topics else "(unassigned)"
     prompt = (
@@ -333,6 +376,8 @@ def build_paper_note(
         f"Other papers under these topics (bibtex keys): {related}\n\n"
         f"Structured summary:\n{summary_json}"
     )
+    if source_text:
+        prompt += f"\n\nFull text of the paper, page-marked:\n\n{source_text}"
 
     body = claude.complete(
         model=model,

@@ -130,7 +130,7 @@ def _setup_resummarize(tmp_path, monkeypatch, texts):
                         lambda cfg: [_paper("Slack1-sl1"), _paper("Slack2-sl2")])
     monkeypatch.setattr("src.episodes_client.fetch_episodes", lambda url: {})
     monkeypatch.setattr("src.summarizer.summarize_paper",
-                        lambda paper, text, c, m: {"pdf_source": "drive" if text else "abstract_only"})
+                        lambda paper, text, c, m, **kw: {"pdf_source": "drive" if text else "abstract_only"})
     written = []
     monkeypatch.setattr("src.note_builder.build_paper_note", lambda *a, **k: "NOTE")
     monkeypatch.setattr("src.note_builder.write_note",
