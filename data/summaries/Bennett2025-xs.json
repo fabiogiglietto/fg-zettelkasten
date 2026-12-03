@@ -1,35 +1,130 @@
 {
-  "abstract": "This reflective essay argues that explanations of democratic backsliding need to integrate two largely siloed literatures: a 'technocentric' paradigm focused on disinformation and algorithmic amplification, and an 'institutionalist' paradigm focused on parties, elites, and surrogate organizations. Bennett and Livingston propose a 'communication-as-organization' framework in which digitally networked publics function as new 'digital surrogate organizations' that pull conservative parties toward illiberalism. Using the rise of Donald Trump and the MAGA transformation of the Republican Party as their central case—and pointing to parallels in Europe—they show how memes, influencers, partisan media, political operatives, and tax-exempt nonprofits weave together once-scattered extremist factions into electorally consequential networks.",
+  "abstract": "This reflection paper argues that explanations of democratic backsliding are divided between a 'technocentric' paradigm (focused on disinformation and algorithmic amplification affecting individuals) and an 'institutionalist' paradigm (focused on parties, elites, and institutions), each with significant gaps. The authors propose a synthesis centered on 'digitally networked organizations' that act as digital surrogate organizations, bridging the two literatures. Using Donald Trump and the MAGA movement's capture of the Republican Party as a case study, they show how fluid online extremist networks become integrated into conservative parties and push them in illiberal directions, with parallels in other democracies.",
   "key_claims": [
-    "Technocentric explanations of democratic backsliding, focused on individual-level cognitive effects of mis/disinformation, are insufficient because they elide institutions, power, and how scattered individuals become organized.",
-    "Institutionalist accounts (e.g., Ziblatt's 'conservative dilemma' and surrogate organization theory) underplay the transformative role of digitally networked organizations in radicalizing parties.",
-    "Digital platforms enable a new category of 'digital surrogate organizations' (e.g., QAnon, Proud Boys, Stop the Steal networks) that compete with traditional surrogates and erode party gatekeeping.",
-    "Right-wing networks coalesce more successfully than left-wing ones because shared core values (nationalism, patriarchy, religion, racial identity) and well-resourced media/political infrastructure enable hybrid 'organizationally enabled connective action.'",
-    "The radicalization of the Republican Party reflects a failure of institutional 'distancing capacity' from violence and an irresolvable form of the conservative dilemma under conditions of networked extremism.",
-    "Similar dynamics combining transnational networks, shared illiberal narratives, and structural strains operate in other democracies, making the framework comparatively applicable."
+    "Existing explanations of democratic backsliding split into technocentric and institutionalist paradigms, and neither alone adequately explains the rise of illiberalism.",
+    "Digitally networked organizations, which are more fluid and less hierarchical than formal political organizations, provide the key link between technocentric and institutionalist accounts.",
+    "Online extremist factions now function as 'digital surrogate organizations' of the Republican Party, joining traditional surrogates and pulling the party toward extremism.",
+    "Parties on the Right are more likely than those on the Left to attract stable organized extremist networks due to fewer core values and well-resourced support.",
+    "The capture of the Republican Party by networked MAGA extremism represents a failure of institutional gatekeeping and the party's 'distancing capacity' from violence.",
+    "The framework applies comparatively, with similar networked radicalization patterns visible in Germany, Sweden, Italy, Hungary, and other democracies."
   ],
   "methods": [
-    "Conceptual synthesis and critical literature review across political communication, misinformation studies, and comparative democratization.",
-    "Critique of the 'technocentric paradigm,' including assessment of replication problems in cognitive/social psychology research on backfire effects and correction.",
-    "Critique and extension of institutionalist accounts (Ziblatt, Levitsky, Hacker & Pierson, Bermeo) regarding conservative parties and surrogate organizations.",
-    "Application of Bennett and Segerberg's 'connective action' / communication-as-organization continuum (brokered → organizationally enabled → crowd-enabled) to right-wing mobilization.",
-    "Illustrative case analysis of the MAGA movement, the 2020 'Stop the Steal' campaign, January 6, and the 2024 election, drawing on secondary sources, journalism, DFRLab data, and comparative European studies (AfD, Orbán, EU campaigns)."
+    "The paper is a conceptual reflection that reviews and critiques two research literatures and proposes a synthesizing framework.",
+    "The authors adapt Bennett and Segerberg's 'communication as organization' and 'connective action' model, arraying organizational forms along a continuum from hierarchical brokering organizations to crowd-enabled networks.",
+    "They build on Ziblatt's 'conservative dilemma' and 'party surrogate organization' concepts drawn from the institutionalist literature.",
+    "They use illustrative case evidence including the Stop the Steal movement, QAnon, the Willard Hotel 'command center,' the Michigan Whitmer plot, and the January 6 insurrection."
   ],
   "findings": [
-    "Mis/disinformation research is conceptually fragmented (fake news, computational propaganda, misinformation, etc.) and dominated by individual-level cognitive approaches that have produced mixed and often non-replicable results (e.g., the disputed backfire effect).",
-    "Large-scale funding (~$70 million, 2016–2021) has channeled academic attention toward individual-level correction strategies at the expense of institutional and organizational analysis.",
-    "The Republican Party's boundaries have become 'porous,' absorbing extremist digital surrogates (QAnon, militia groups, anti-vaccine networks) alongside traditional surrogates like Fox News and the Koch network.",
-    "The 'Stop the Steal' meme generated over 70 million online engagements between September 2020 and February 2021, illustrating how memes operate as networking mechanisms across platforms.",
-    "Belief in Biden's legitimate 2020 victory declined from 69% (2021) to 61% (2024) overall, and only 31% of Republicans accepted it by 2024, showing the durability of disinformation despite correction.",
-    "Comparative evidence (AfD in Germany, Orbán in Hungary, Swedish radical-right voting, EU parliamentary campaigns) shows parallel patterns of networked illiberal mobilization around nativism, anti-gender politics, and 'lost greatness' narratives."
+    "Efforts to correct false beliefs have shown weak, short-lived effects, and the alarming 'backfire effect' failed to replicate in subsequent research.",
+    "A large share of published social and cognitive psychology findings fail to replicate, undermining confidence in individual-level cognitive studies.",
+    "Between 2016 and 2021 over $70 million flowed to a few universities to establish misinformation research centers, attracting data scientists without social science grounding.",
+    "The 'Stop the Steal' meme generated enormous online engagement, with over 8,200 articles and more than 70 million engagements across platforms.",
+    "Belief in Biden's legitimate 2020 victory declined over time despite evidence, falling to 61% of adults and 31% of Republicans by 2024.",
+    "Trump recognized and amplified QAnon, retweeting at least 90 posts from 49 QAnon accounts during the 2020 campaign.",
+    "Networked left-wing mobilizations tend to dissolve back into constituent parts because diverse issue groups resist forming enduring hierarchical coalitions."
   ],
   "contributions": [
-    "Proposes an integrated framework bridging technocentric and institutionalist explanations of democratic backsliding via the concept of 'digital surrogate organizations.'",
-    "Extends Ziblatt's surrogate organization theory to include digitally networked, crowd-enabled actors that radicalize conservative parties.",
-    "Operationalizes 'communication as organization' for analyzing party transformation rather than individual persuasion effects.",
-    "Identifies five interlocking networking mechanisms—partisan media/influencers, tax-exempt nonprofits, political operatives, elected leaders, and spreadable memes/disinformation—through which extremist factions are integrated into party politics.",
-    "Offers a comparative agenda for studying illiberal public spheres and connective radicalization across democracies."
+    "Proposes a mid-level framework of 'digitally networked organizations' / 'digital surrogate organizations' that bridges technocentric and institutionalist explanations of democratic backsliding.",
+    "Extends Ziblatt's conservative dilemma and surrogate organization theory to include fluid online extremist networks.",
+    "Offers an explanation for why right-wing parties more readily absorb and stabilize extremist networks than left-wing parties.",
+    "Provides a comparative lens applicable to illiberal movements in multiple democracies beyond the United States.",
+    "Shifts the level of technological analysis from individual cognitive effects to organizational and institutional processes."
   ],
-  "framing": "The paper positions itself at the intersection of political communication and comparative democratization, intervening in debates on democratic backsliding (Levitsky, Ziblatt, Bermeo, Waldner & Lust) and on digital disinformation (Tucker et al., Benkler et al.). It builds explicitly on Bennett and Segerberg's 'logic of connective action' to argue that platform-enabled organization—not just platform-enabled persuasion—is the missing link between media effects and institutional erosion.",
-  "pdf_source": "drive"
+  "limitations": [
+    "The authors note they can only offer brief illustrations of each networking mechanism due to space constraints.",
+    "They acknowledge Trump's rhetoric alone is not responsible and that the dynamics are interactive, cautioning against single-cause explanations.",
+    "They acknowledge important cross-national differences in electoral systems and media systems that condition the framework's application.",
+    "They disclose that one author received a $5 million Knight Foundation grant of the kind they critique."
+  ],
+  "framing": "The paper situates itself at the intersection of political communication scholarship on disinformation and connective action and political science literature on democratic backsliding and institutionalism. It positions its 'communication as networked organization' model as a corrective synthesis addressing gaps in both the technocentric and institutionalist paradigms of democratic erosion.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": false
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 16,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "key_claims",
+        "index": 3
+      }
+    ],
+    "ratio": 0.941
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

@@ -1,25 +1,149 @@
 {
-  "abstract": "This paper investigates how often US adults were exposed to content from untrustworthy sources (those that repeatedly publish misinformation) on Facebook and Instagram during 2020, and whether such exposure affected political attitudes. Using platform-wide data covering all active US adult users, the authors measure exposure across Facebook Pages, groups, web domains, and public Instagram accounts. They find that exposure was low on average but heavily concentrated among a small subset of users, and that experimental reductions in exposure produced no detectable attitudinal effects.",
+  "abstract": "The paper examines how often US adults were exposed to content from untrustworthy sources (entities that repeatedly post misinformation) on Facebook and Instagram in 2020, and whether reducing that exposure changes beliefs and attitudes. Using platform-scale descriptive data for all active US adult users plus a three-month field experiment among 15,928 consenting users during the 2020 election, the authors find that exposure was low on average but highly concentrated among a small subset of users. The experiment reduced feed-based exposure to untrustworthy sources by roughly 70% on both platforms but produced precisely estimated null effects on numerous preregistered attitudinal outcomes, even among heavy pretreatment consumers.",
   "key_claims": [
-    "The average Facebook and Instagram user saw relatively little content from untrustworthy sources in their feeds during 2020.",
-    "Exposure to untrustworthy-source content was highly concentrated among a small fraction of users rather than evenly distributed.",
-    "Reducing exposure to content from untrustworthy sources did not produce measurable effects on users' political attitudes."
+    "Exposure to content from untrustworthy sources on Facebook and Instagram was low for typical users but heavily concentrated among a small minority.",
+    "A feasible source-level platform intervention reduced feed exposure to untrustworthy sources by about 70% yet had no measurable effect on attitudes or beliefs.",
+    "Sources that repeatedly post misinformation also tend to produce other kinds of harmful content, so identifying them captures 'bad actors' broadly.",
+    "Most exposure to untrustworthy content came from sources that users directly followed rather than from algorithmic recommendations.",
+    "A small share of users accounted for the large majority of total exposure to untrustworthy content."
   ],
   "methods": [
-    "Analysis of 2020 platform data covering all active US adults on Facebook and Instagram.",
-    "Measurement of exposure to content from Pages, groups, and web domains on Facebook and public accounts on Instagram identified as repeatedly publishing misinformation.",
-    "Assessment of attitudinal effects associated with exposure (the abstract indicates an experimental/interventional component reducing exposure)."
+    "The study measured aggregated exposure for the entire population of active US adult Facebook and Instagram users (accessed the platform at least once in the prior 30 days) during 2020.",
+    "Untrustworthy sources were defined via third-party fact-checker ratings: entities posting two or more pieces of false/altered content for the descriptive analysis, and entities with two or more misinformation 'strikes' for the experiment.",
+    "A three-month field experiment (24 September to 23 December 2020) randomized 15,928 consenting users to a treatment that sharply reduced exposure to untrustworthy-source content in their main feeds versus the status-quo platform policy control.",
+    "The sample oversampled heavy consumers of untrustworthy content and combined platform exposure/behavior data with a five-wave survey measuring beliefs and attitudes.",
+    "Treatment effects were estimated with ordinary least squares with robust standard errors, survey weights for population estimates, and p-values adjusted to control the false discovery rate, following a preregistered analysis plan.",
+    "The analysis plan was preregistered on OSF before data availability, with academics holding control rights over analysis and manuscript."
   ],
   "findings": [
-    "Average users encountered a small amount of content from untrustworthy sources in their feeds.",
-    "Exposure was concentrated among a minority of users rather than broadly shared across the population.",
-    "No attitudinal effects were detected from reducing exposure to untrustworthy-source content."
+    "The median user saw only 1.1% of Facebook content and 0.1% of Instagram content from untrustworthy sources.",
+    "Among the top 2.5% of users by exposure, untrustworthy content made up 14% or more of Facebook views and 10% or more of Instagram views, far above the median.",
+    "Exposure concentration was extreme at the source level: the top 0.5% of untrustworthy Pages (235 Pages) drove 74% of exposure to untrustworthy Page content.",
+    "Untrustworthy Facebook Pages and groups received far more misinformation strikes than other sources (4.3 and 4.5 versus about 0.005 and 0.02).",
+    "The treatment cut untrustworthy-source exposure in the Facebook Feed from 1.8% to 0.5% and in Instagram Home from 2.5% to 0.8% (relative decreases of 73% and 69%).",
+    "The intervention produced precisely estimated null effects on preregistered attitudinal outcomes, with nearly all population average treatment effect estimates under 0.07 SD.",
+    "Null effects held even among the quintile with highest pretreatment exposure, who experienced the largest reductions in exposure.",
+    "Facebook Pages were the primary vector of untrustworthy exposure, representing 52.8% of total exposure, and these Pages had unusually large audiences.",
+    "The treatment had no measurable effect on time spent on the platforms or on off-platform browsing to untrustworthy domains."
   ],
   "contributions": [
-    "Provides platform-scale empirical evidence on the frequency of exposure to untrustworthy sources across an entire national adult user base.",
-    "Distinguishes between average exposure and its concentration among specific users, refining understanding of who encounters misinformation.",
-    "Contributes causal evidence on the limited attitudinal impact of exposure reductions, informing debates on misinformation harms."
+    "Provides the first comprehensive platform-scale measurement of exposure to content from untrustworthy sources across an entire national adult user population on Facebook and Instagram.",
+    "Demonstrates that a source-level intervention (penalizing repeat misinformation sources) is a feasible and scalable way to substantially reduce exposure to false and other harmful content.",
+    "Offers the first naturalistic field-experimental test of the cumulative attitudinal effects of exposure to all content from untrustworthy sources, finding precise null effects.",
+    "Characterizes the platform affordances (e.g., Facebook Pages, reshares, direct follows) that drive concentrated exposure to untrustworthy content.",
+    "Corroborates prior findings of extreme concentration in the production of and exposure to problematic online content."
   ],
-  "framing": "The paper positions itself within debates about the prevalence and political consequences of online misinformation, challenging assumptions that widespread exposure to untrustworthy sources drives attitudinal change. It contributes to the broader social-science literature on social media, misinformation, and democratic behavior.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "Treatment effects were bounded by the scope of Meta's 2020 fact-checking program and real-world exposure levels, so more expansive interventions might differ.",
+    "For ethical reasons exposure was only reduced, not increased, so effects of increased exposure were not tested.",
+    "Social media is only part of users' information diets; participants may have encountered misinformation or corrections elsewhere online or offline.",
+    "The study occurred during the 2020 US presidential election, and effects might vary in other contexts, countries, or periods of platform history.",
+    "The intervention lasted several months and cannot capture possible cumulative or long-term effects.",
+    "Null effects do not imply future interventions would have no effect, especially over the long term.",
+    "Data logging errors affected measurement of Facebook contemporaneous exposure (limited to a 12-day window) and omitted deleted Instagram accounts, underestimating Instagram untrustworthy exposure by about 8.2%.",
+    "Findings about the 2020 fact-checking program give limited guidance about the effects of Meta's 2025 removal of third-party fact-checking."
+  ],
+  "framing": "The paper positions itself within research on misinformation, social media, and political attitudes, engaging debates about whether exposure to untrustworthy content polarizes users and erodes democratic trust. It advances the literature by shifting attention from individual false claims to untrustworthy sources and from indirect or browsing-based exposure measures to direct platform-scale logging, while responding to policy debates prompted by Meta's 2025 abandonment of third-party fact-checking.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": false
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 20,
+    "verified": 19,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "findings",
+        "index": 3
+      }
+    ],
+    "ratio": 0.95
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

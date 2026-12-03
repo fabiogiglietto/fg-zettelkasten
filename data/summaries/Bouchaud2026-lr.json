@@ -1,41 +1,156 @@
 {
-  "abstract": "This paper investigates whether X's (formerly Twitter) recommender system inadvertently learns and uses users' political orientations when generating friend recommendations. Using a data donation program that collected over 2.5 million 'Who to Follow' recommendations from 682 volunteers in France between January 2023 and May 2024, the authors reconstruct an approximation of X's 256-dimensional user embedding space based on publicly known architectural details. They find that a spatial direction in this embedding correlates extremely strongly (Pearson ρ=0.887) with users' Left-Right ideological positions, independently of demographic attributes, and propose a constrained recommendation method that removes this linearly-encoded political information while largely preserving recommendation relevance.",
+  "abstract": "The authors use a year-long data donation program on X (formerly Twitter), collecting over 2.5 million 'Who to Follow' friend recommendations shown to 682 volunteers in France, to study how the platform's recommender system internally represents political and demographic attributes of users. Using publicly available knowledge of X's embedding-based recommender architecture, they reconstruct an approximation of the 256-dimensional embedding space and use Canonical Correlation Analysis to identify directions encoding user attributes. They find that a spatial direction in the embedding orders users in a way highly correlated with their Left-Right ideological positions (Pearson rho = 0.887), a correlation not explained by socio-demographic attributes. The paper argues this inadvertent political profiling has implications for data privacy regulation and proposes a constrained recommendation method to remove ideological information while preserving relevance.",
   "key_claims": [
-    "Real-world recommender systems on social media can inadvertently learn, represent, and leverage users' political orientations even when not designed to do so.",
-    "X's recommender system encodes a linear spatial direction in its embedding space that is highly correlated with users' Left-Right political leanings (ρ=0.887), and this encoding is not explained by socio-demographic covariates.",
-    "Distinct user attributes (Left-Right leaning, anti-elite rhetoric, age, gender, popularity, news interest) are encoded in largely orthogonal directions in the embedding space.",
-    "The inadvertent learning of political profiles blurs the legal distinction between active and passive profiling, creating tensions with data privacy regulations like the GDPR, LGPD, PIPA, and nFADP.",
-    "Political information can be removed from the embedding via iterative orthogonal projection, increasing ideological diversity of recommendations while largely preserving topical relevance.",
-    "This work provides the first empirical demonstration of the linear representation hypothesis in a large-scale, real-world recommender system serving hundreds of millions of users."
+    "X's recommender system produces a spatial ordering of users highly and significantly correlated with their Left-Right ideological positions.",
+    "The direction encoding Left-Right leaning is largely independent (near-orthogonal) from directions encoding other attributes like age and gender, so it cannot be explained by socio-demographic attributes.",
+    "The system inadvertently learns and stores political orientations and uses them in computing recommendations, without users volunteering them and without it being a design objective.",
+    "The findings blur the legal distinction between active and passive profiling under data privacy regulations that forbid processing political opinions without consent.",
+    "Linearly-encoded ideological profiles can be removed from the embedding without significantly compromising recommendation relevance while increasing political diversity."
   ],
   "methods": [
-    "Data donation campaign using a browser plug-in collecting 2,549,008 'Who to Follow' recommendations from 682 volunteers in France (Jan 2023–May 2024), targeting a study population of 26,509 users.",
-    "Collection of follower networks, profile data, and last 200 posts via X's API for users in the study population.",
-    "Reconstruction of X's embedding via constrained optimization using a TransE scoring function, following X's publicly documented architecture, training a 256-dimensional embedding with gradient descent (Adagrad) and a convex combination of 'Follow' and 'WTF' loss components (optimal α=62.6%).",
-    "Negative edge sampling combining uniform, prevalence-based, and second-neighborhood strategies at a 3:1 negative-to-positive ratio.",
-    "Validation via AUC-ROC (0.700) and Precision@k on held-out recommendations, comparison against three heuristic baselines, and robustness checks across training parameters, demographic skews, temporal splits, and follower-graph changes.",
-    "Inference of user attributes: Left-Right and anti-elite positions via ideology scaling calibrated with the Chapel Hill Expert Survey; age and gender via Wang et al.'s M3 model; topic interests via Antypas et al.'s tweet topic model.",
-    "Canonical Correlation Analysis (CCA) to identify spatial directions in the embedding that maximize correlation with each attribute, with permutation tests for significance.",
-    "Iterative orthogonal projection method (adapted from Bolukbasi et al. and Ravfogel et al.) to remove linearly-encoded ideological information from the embedding, evaluated by comparing diversity and topical relevance of 50 recommendations per user before and after intervention."
+    "A data donation program using a browser plug-in collected over 2.5 million 'Who to Follow' recommendations shown to 682 compliant volunteers in France between January 2023 and May 2024.",
+    "The study population E = U union V comprises 26,509 users, retaining accounts recommended to two or more volunteers; the follower network, profiles, and posts were collected via X's API.",
+    "User positions in a 256-dimensional embedding were inferred by casting it as a constrained optimization problem matching X's published TransE-based HIN architecture, solved via gradient descent minimizing a combined WTF and Follow loss.",
+    "The combined loss used a convex weighting parameter alpha, tuned to 62.6% on a 10% holdout validation set, with negative edges sampled from non-recommended second-order friends at a 3:1 negative-to-positive ratio.",
+    "Political positions were taken from an existing dataset of X users scaled on Left-Right and anti-elite dimensions via ideology scaling of follower networks calibrated with Chapel Hill Expert Survey data.",
+    "Demographic attributes (age, gender) were inferred with the M3 model, and topical interests via the cardiffnlp tweet-topic classifier applied to users' last 200 posts.",
+    "Canonical Correlation Analysis (CCA) was used to find spatial directions in the embedding that maximize correlation with each user attribute, with significance assessed by permutation tests."
   ],
   "findings": [
-    "The reconstructed embedding predicts held-out WTF recommendations with AUC-ROC 0.700, Precision@1 0.725, and Precision@3 0.691, far exceeding heuristic baselines.",
-    "CCA-identified directions yield high Pearson correlations with user attributes: Left-Right (0.887), anti-elite rhetoric (0.863), news interest (0.848), popularity (0.730), age (0.562), gender (0.384), all p<0.0001.",
-    "Cosine similarities between attribute directions are mostly low; only age and news interest show statistically significant alignment, indicating largely orthogonal encoding of attributes.",
-    "The Left-Right direction correctly orders followers of French parties (La France Insoumise leftmost, Renaissance center, Rassemblement National rightmost; p<0.0001) and anti-elite direction places followers of FI and RN above followers of RE.",
-    "Spearman correlation between Left-Right and demographic encodings is modest (ρ=0.172 with age, ρ=-0.275 with gender), confirming Left-Right encoding is not reducible to socio-demographics.",
-    "Embedding inference is robust to changes in training parameters, negative sampling, simulated device-coverage bias (up to 39.2% missing recommendations), demographic sub-sampling, temporal splits, and friend-graph evolution.",
-    "Removing the Left-Right direction iteratively increases Left-Right diversity of recommendations (Cohen's d=0.477) while preserving topical relevance (cosine similarity of topic distributions = 0.948) and news interest matching (Cohen's d=-0.009).",
-    "Among all attributes tested, removing the Left-Right encoding produces the largest change in the recommended set."
+    "The CCA direction for Left-Right leaning achieved a Pearson correlation of 0.887, the highest among attributes, followed by anti-elite rhetoric (0.863) and interest in news (0.848).",
+    "The inferred embedding predicted held-out 'Who to Follow' recommendations with an AUC-ROC of 0.700, far above three below-chance baselines.",
+    "The model achieved a Precision@1 of 0.725 and Precision@3 of 0.691 against pools of 100 random non-recommended second-order friends.",
+    "The attribute directions are largely orthogonal, with only age and interest in news showing statistically significant cosine-similarity alignment.",
+    "Left-Right leaning in the embedding does not strongly correlate with machine representations of age or gender (rho = 0.172 and -0.275 respectively).",
+    "The direction orders followers of ideologically distinct parties correctly: Left (FI) to the left, center (RE) in the middle, and Right (RN) to the right, all with p < 0.0001.",
+    "Removing linearly-encoded ideological information increased ideological diversity of recommendations (Cohen's d = 0.477) while preserving topic distributions (cosine similarity 0.948) and interest in news."
   ],
   "contributions": [
-    "First empirical, quantitative measurement of inadvertent political profiling by a large-scale real-world social media recommender system at the level of individual regular users.",
-    "A reproducible methodology for approximating a closed AI recommender's embedding using donated exposure data and public architectural knowledge, applicable beyond X.",
-    "Empirical demonstration of the linear representation hypothesis in a deployed AI system serving hundreds of millions of users.",
-    "A constrained-recommendation procedure that removes sensitive linearly-encoded attributes while preserving relevance, offering a candidate compliance tool for data privacy regulations (GDPR, LGPD, PIPA, nFADP, DSA).",
-    "A framework for examining how recommender embeddings encode multiple socio-demographic and political attributes and how those encodings interact geometrically.",
-    "Conceptual contribution to legal and regulatory debates by demonstrating that the active/passive profiling distinction is undermined when AI explainability methods can make implicit political profiling explicit."
+    "Provides the first quantifiable empirical measurement of inadvertent political profiling by a real-world recommender system serving hundreds of millions of users, at the level of individual regular users rather than only content.",
+    "Develops and validates a method to reconstruct an approximation of X's recommender embedding space using public architecture knowledge and donated recommendation data.",
+    "Offers a concrete real-world example supporting the linear representation hypothesis in a deployed large-scale AI system.",
+    "Proposes and tests a constrained recommendation method that removes linearly-encoded ideological information as a potential privacy-compliance tool that preserves recommendation relevance.",
+    "Highlights legal implications for data privacy regulations (GDPR, LGPD, PIPA, nFADP, DSA) by blurring the distinction between active and passive algorithmic profiling."
   ],
-  "framing": "The paper positions itself at the intersection of computational social science, AI explainability, and data privacy law, extending prior work on recommender audits (which mostly examined item-level diversity or causal effects of policies) toward analyzing the internal representations these systems build of users. It connects to literatures on ideology scaling of social media users (Barberá; Ramaciotti et al.), machine learning bias and protected-attribute removal (Bolukbasi et al.; Ravfogel et al.), and ongoing regulatory debates about algorithmic profiling under the GDPR and Digital Services Act.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "Exposure data came exclusively from browser feeds, not X's mobile app, potentially missing some recommendations; robustness experiments show limited effects.",
+      "page": 8,
+      "quote": "Our exposure data comes exclusively from feeds displayed on browsers."
+    },
+    {
+      "text": "The embedding reconstruction relies largely on follower network structure and does not incorporate all input signals such as likes and shares that X's actual recommender uses.",
+      "page": 8,
+      "quote": "embedding reconstruction is largely informed by the follower network structure, whereas X’s recommendations incorporate additional signals such as user actions on posts"
+    },
+    {
+      "text": "Post-ranking heuristics in X's pipeline (diversification, moderation, content balancing) could not be included in the study.",
+      "page": 8,
+      "quote": "parts of the recommender system architecture cannot be included in our study, such as the heuristics that modify recommendations after inner product similarity ranking"
+    },
+    {
+      "text": "Volunteers were self-selected and skewed toward Left-leaning males over 35, though robustness checks assessed demographic skew.",
+      "page": 13,
+      "quote": "revealing that respondents tended to be Left-leaning males over 35 years old"
+    },
+    {
+      "text": "The analysis considers only linear encoding of attributes; more complex nonlinear geometries might be more explicative.",
+      "page": 6,
+      "quote": "While more complex geometrical models of encoded information on attributes might possibly be more explicative (e.g., nonlinear manifolds)"
+    }
+  ],
+  "framing": "The paper positions itself within research on recommender systems and politics, moving beyond prior work that analyzes recommended items' diversity/bias or causal effects of recommendation policies toward studying how real-world AI systems internally learn, represent, and process users' political attributes. It engages debates in data privacy regulation (GDPR and related laws) about algorithmic profiling of sensitive attributes and draws on machine learning concepts such as the linear representation hypothesis and embedding 'debiasing.'",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 18,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

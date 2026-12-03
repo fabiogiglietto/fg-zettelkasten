@@ -1,36 +1,131 @@
 {
-  "abstract": "This article analyses how Sky News Australia, a low-rated right-wing Australian cable channel owned by News Corporation, transformed itself into an internationally influential digital media operation between 2020 and 2021. Drawing on data from YouTube and Facebook (via CrowdTangle), the authors use temporal analysis, network analysis, and BERTopic topic modelling to trace how Sky News Australia content was disseminated and to whom. They find that the channel operates a two-pronged strategy: serving committed Australian right-wing audiences with native Facebook content while inserting itself into the US right-wing propaganda pipeline via YouTube videos, including by amplifying conspiracy theories about COVID-19, the 2020 US election, and the 'Great Reset'.",
+  "abstract": "This article examines how Sky News Australia, a low-rated Australian right-wing cable channel owned by News Corporation, transformed into an internationally influential digital media operation by distributing content on Facebook and YouTube. Drawing on a dataset of 20,000 Sky News Australia YouTube videos and their sharing on Facebook during April 2020 to January 2021, the authors use temporal, network and topic-modelling analysis to show the channel operates as 'network propaganda' spanning Australian and US right-wing audiences. They find distinct domestic (native Facebook) and international (YouTube) sharing patterns, with US-focused content around the 2020 election and COVID-19 driving viral international reach, and roughly one in fifty videos explicitly spreading disinformation or conspiracy theories.",
   "key_claims": [
-    "Sky News Australia has transitioned from a niche Australian cable channel into an international right-wing propaganda machine with global digital reach.",
-    "The channel functions as a node in a transnational 'network propaganda' system (per Benkler et al., 2018), bridging Australian and US right-wing media ecosystems.",
-    "Sky News Australia deploys a dual content strategy: parochial Australian content for domestic audiences on native Facebook, and US-centric/conspiracist content on YouTube that achieves viral overseas reach.",
-    "The channel serves as a vector for disinformation and conspiracy theories, including content on voter fraud, hydroxychloroquine, climate denial, the Hunter Biden laptop, and the 'Great Reset'.",
-    "Sky News Australia exemplifies novel forms of 'infrastructural', 'computational', and 'participatory' propaganda that adapt classical propaganda strategies (Bernays, Lippmann, Ellul, Herman & Chomsky) to algorithmic and networked digital platforms."
+    "Sky News Australia has repositioned itself from a niche, low-rated Australian cable channel into a transnational right-wing propaganda operation with massive digital reach.",
+    "The channel functions as an example of Benkler et al.'s 'network propaganda' and has embedded itself within the US right-wing media ecosystem's propaganda pipeline.",
+    "Native Facebook videos are shared mainly by Australian audiences while YouTube videos reach a more international, US-centric right-wing audience.",
+    "A small but significant portion of videos explicitly spreads disinformation and conspiratorial claims, predominantly about US politics.",
+    "YouTube's continued classification of Sky News Australia as a verified news source elevates its visibility despite its propaganda content."
   ],
   "methods": [
-    "Collection of the 20,000 most recent Sky News Australia YouTube videos as of 21 January 2021, covering 30 March 2020 to 21 January 2021, via the Digital Methods Initiative's YouTube Data Tools.",
-    "Querying CrowdTangle for Facebook posts (1 April 2020 to 31 January 2021) containing links to these YouTube videos, and for native Facebook video posts originating from the Sky News Australia page.",
-    "Text-matching method to identify equivalences between YouTube video descriptions and Facebook post 'message' fields, linking video instances across platforms.",
-    "Temporal analysis of posting patterns by hour and week, including breakdown by administrator country for public Facebook pages.",
-    "Network analysis and visualisation using Gephi with the Force Atlas 2 algorithm to map video-sharing relationships between videos and Facebook spaces.",
-    "BERTopic topic modelling (using KeyBERTInspired representation, UMAP dimensionality reduction, HDBSCAN clustering, and 1–3 n-grams) on 19,957 YouTube video descriptions, yielding 111 topics."
+    "The authors used the Digital Methods Initiative's YouTube Data Tools to collect the 20,000 most recent Sky News Australia YouTube videos as of 21 January 2021, covering 30 March 2020 to 21 January 2021 without topic filtering.",
+    "They used CrowdTangle with a two-pronged approach to gather Facebook posts sharing both YouTube links and native Facebook videos from Sky News Australia for 1 April 2020 to 31 January 2021.",
+    "They developed a text-matching method comparing YouTube video descriptions with Facebook 'message' fields to identify equivalent videos across platforms, matching all but 917 native Facebook videos and all but 1184 YouTube videos.",
+    "They applied BERTopic topic modelling in Python, using KeyBERTInspired representation, UMAP dimensionality reduction and HDBSCAN clustering, to 19,957 cleaned video descriptions, producing 111 topics.",
+    "They visualised a sharing network using the Force Atlas 2 algorithm in Gephi, placing videos and the Facebook spaces that shared them according to sharing frequency."
   ],
   "findings": [
-    "Of 20,000 Sky News Australia YouTube videos, only 3,470 were shared on Facebook (22,282 posts in 7,955 spaces); 11,660 native Facebook videos generated 37,350 posts in 5,184 spaces.",
-    "Native Facebook videos are shared mostly within Australian time zones (peak 18:00–midnight AEST), whereas YouTube video sharing is globally distributed with a slight peak corresponding to US daytime.",
-    "Top sharers of native Facebook videos are Australian right-wing pages and Sky presenters (e.g. Peta Credlin, Alan Jones, Mark Latham, Stand Up For Australia); top YouTube video sharers include US-centric right-wing pages (e.g. Tucker Carlson, Lauren Southern, Mark Levin, Kayleigh McEnany Fan Club).",
-    "YouTube sharing roughly doubled from October 2020 onward, coinciding with the US presidential election and Trump's voter-fraud claims, with a notable increase in sharing by US-administered Facebook pages.",
-    "Network visualisation shows two distinct clusters: a dense Australian-focused cluster sharing native Facebook videos, and a more dispersed, US-focused cluster sharing YouTube videos, with a transitional zone of globally themed conspiracist content shared in both forms.",
-    "The top 20 topics (60.66% of videos) fall into four themes: COVID-19/anti-lockdown, political bias and critique (pro-Trump/anti-Biden, pro-LNP/anti-Labor), global and national concerns (especially China), and economic/energy policy (pro-fossil fuel).",
-    "Five topics (1.94% of videos, ~1 in 50) explicitly disseminate misinformation or conspiracy claims: 2020 US voter fraud, climate denial and the Great Reset, hydroxychloroquine promotion, the Hunter Biden laptop, and climate denial framing of US wildfires—these often received the highest sharing counts."
+    "Of 20,000 YouTube videos, only 3470 were shared at least once as YouTube links on Facebook (22,282 posts in 7955 spaces), while 11,660 native Facebook videos appeared in 37,350 posts across 5184 spaces.",
+    "Native Facebook videos are shared predominantly during Australian evening hours while YouTube videos are shared uniformly across the day with a slight increase matching US daytime.",
+    "Video sharing increased significantly from early August 2020, dominated by YouTube sharing, coinciding with the 2020 US presidential election and Trump's vote-tampering conspiracy theories.",
+    "The sharing network splits into an Australian-focused cluster dominated by committed native Facebook sharers and a US-focused cluster of less frequent but much larger YouTube sharers.",
+    "The top 20 topics account for 60.66% of video descriptions and fall into four themes: COVID-19/anti-lockdown, political bias and critique, global and national concerns, and economic policies and energy.",
+    "Five topics encompassing 386 videos (1.94% of the dataset) explicitly spread misinformation or conspiratorial claims, including voter fraud, the Great Reset, hydroxychloroquine, the Hunter Biden laptop, and climate denial.",
+    "Videos widely shared in YouTube form predominantly address US topics and China, while those shared in native Facebook form more often address Australian topics."
   ],
   "contributions": [
-    "Provides the first systematic empirical mapping of Sky News Australia's transnational digital dissemination across Facebook and YouTube.",
-    "Extends Benkler et al.'s (2018) network propaganda framework geographically, demonstrating that asymmetric right-wing media ecosystems span national boundaries.",
-    "Introduces a methodological combination of CrowdTangle data, cross-platform video matching via text comparison, network visualisation, and BERTopic modelling that could be replicated for other partisan outlets.",
-    "Develops and applies concepts of 'infrastructural propaganda' and 'participatory disinformation' to a non-US case, showing how digital platforms recalibrate classical propaganda dynamics.",
-    "Offers a replicable case study and research agenda for examining comparable channels such as Fox News, GB News, and Rebel News."
+    "Provides a first empirical examination of the international digital reach of Sky News Australia, documenting its transition from a niche cable channel to a global right-wing propaganda operation.",
+    "Extends Benkler et al.'s network propaganda framework by showing it can span geographic boundaries, serving domestic Australian and US right-wing audiences simultaneously.",
+    "Demonstrates a novel combination of digital methods including a text-matching technique to link equivalent videos across YouTube and Facebook without downloading video files.",
+    "Connects classical propaganda theory (Bernays, Ellul, Herman and Chomsky) with contemporary concepts of computational, participatory and infrastructural propaganda in analysing a cable-to-digital media case."
   ],
-  "framing": "The paper situates itself within propaganda studies and digital media research, bridging classical theorists (Bernays, Lippmann, Ellul, Herman & Chomsky) with contemporary frameworks of computational, participatory, and network propaganda (Woolley & Howard; Wanless & Berk; Starbird et al.; Benkler et al.). It contributes to debates on transnational right-wing media ecosystems and platform-enabled disinformation, with particular attention to the Australian media landscape's connection to US partisan media flows.",
-  "pdf_source": "drive"
+  "limitations": [
+    "CrowdTangle provided data only for public groups, pages and verified profiles and had incomplete coverage of very small spaces, so semi-private and private dissemination could not be analysed.",
+    "The study did not systematically analyse the audiovisual content of the videos themselves, relying on text descriptions for topic modelling.",
+    "The analysis is limited to a single outlet, so it cannot determine whether Sky News Australia is unique or comparable to other right-wing channels like Fox News, GB News or Rebel News.",
+    "The study is limited to one platform (Facebook) and only public spaces on it, and could not cover other platforms important for far-right content.",
+    "Trace data analysis cannot reveal Sky News Australia's internal content creation and dissemination policies; interpretations of editorial decisions remain inferential.",
+    "The 6 January 2021 Capitol attack falls at the end of the dataset but there was not enough time period to analyse its impact on sharing."
+  ],
+  "framing": "The paper positions itself within propaganda studies and political communication scholarship, especially Benkler et al.'s theory of network propaganda and the asymmetric partisan media ecosystem. It bridges classical propaganda theory (Bernays, Lippmann, Ellul, Herman and Chomsky) with newer concepts of computational, participatory, networked and infrastructural propaganda to understand how digital platforms enable transnational right-wing media influence.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 21,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": false
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 16,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "findings",
+        "index": 6
+      }
+    ],
+    "ratio": 0.941
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

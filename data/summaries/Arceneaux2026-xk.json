@@ -1,39 +1,130 @@
 {
-  "abstract": "This study examines whether social bots, via algorithmic amplification, can function as agenda-builders against organizational messaging during the 2022 Ohio midterm elections. Using an automated content analysis of over 935,000 tweets from campaigns, newspapers, the public, and bot-classified accounts, the authors apply Granger causality and QAP analyses to test first-, second-, and third-level agenda-building transfers. Findings indicate that social bots significantly influenced campaign messaging—particularly attribute (sentiment) salience and especially negative tone—while exerting weaker influence on press and public discourse. The paper argues for revising agenda-building theory to account for non-human actors in human-computer information ecosystems.",
+  "abstract": "This study measures the agenda-building influence of social bots through algorithmic amplification during Ohio's 2022 midterm election. Using an automated content analysis of roughly 935,000 tweets from campaigns, newspapers, and the public—among which 2,064 accounts were classified as social bots—the authors apply Granger causality models and quadratic assignment procedures to trace the transfer of object, attribute, and network salience across actors. They find that social bots significantly shaped campaign messaging and drove negative sentiment, challenging the traditionally human-centric assumptions of agenda-building theory in public relations.",
   "key_claims": [
-    "Social bots act as algorithmically amplified agenda-builders that compete with organizations for influence over press and public discourse.",
-    "Traditional agenda-building theory assumes human-based actors and must be revised to account for machine actors operating in online information ecosystems.",
-    "Social bots are most effective at transferring attribute salience (especially negative sentiment) rather than object or network salience.",
-    "Election campaigns are more vulnerable to bot influence than the press, which appears largely insulated from algorithmic amplification.",
-    "Social bots represent a medium-specific, fourth category of political communicator alongside organizations, press, and public, constituting a novel form of information subsidy.",
-    "The presence of bot-driven information disorder undermines public relations practitioners' news management and strategic issues management efforts."
+    "Social bots function as agenda-builders that compete with organizations for press and public attention, establishing their own agendas via algorithmic amplification.",
+    "Social bots successfully transferred object, attribute, and network salience to campaigns, press, and the public, with the strongest effect on attribute salience and negative sentiment.",
+    "Agenda-building theory must be revised to treat machines as a fourth category of political actor alongside organizations, press, and the public.",
+    "No prior public relations scholarship had empirically measured how social bots interfere with organizational messaging, representing a gap the study fills.",
+    "Social bots provide an explanatory mechanism for why agenda-building is not always successful in online information ecosystems."
   ],
   "methods": [
-    "Automated content analysis of 935,021 tweets collected via X's API from May 4 to November 8, 2022.",
-    "Sampling of 32 candidate campaign accounts (Gubernatorial, Senate, House), 47 Ohio newspaper accounts, and public users identified via 24 election-related keywords/hashtags.",
-    "Bot identification using Tweetbotornot (Kearney, 2018) with a 0.5 threshold, classifying 2,064 accounts (9,141 tweets) as bots.",
-    "Manual creation of 17 keyword dictionaries (333 indicators) covering policy issues, stakeholders, campaigning rhetoric, and Ohio cities, validated by a subject-matter expert.",
-    "Sentiment coding using LIWC-22 for positive and negative tone attributes.",
-    "Granger causality models to test directional influence among time series of campaign, press, public, and bot messaging.",
-    "Quadratic Assignment Procedure (QAP) to assess third-level network salience and co-occurrence of issues across sources, disaggregated by race type and political party."
+    "The authors conducted an automated content analysis of tweets collected via X's API in late 2022, covering campaigns, Ohio newspapers, and public users.",
+    "Tweets were gathered from 32 candidate campaign handles, 47 Ohio newspapers, and public users identified through 24 election keywords and hashtags.",
+    "Tweetbotornot was used to classify accounts as bots using a 0.5 threshold, yielding 2,064 bot accounts and 9,141 bot tweets.",
+    "Keyword dictionaries were built from the 1000 most common words to code object presence, and LIWC-22 was used to code positive and negative sentiment.",
+    "Granger causality models tested directional salience transfer between sources, and a quadratic assignment procedure assessed network co-occurrence."
   ],
   "findings": [
-    "Social bots transferred object salience to campaigns on four issues but had limited first-level influence on press (one object) and public (one object).",
-    "Social bots were the strongest second-level agenda-builders, driving both positive and negative sentiment, with effects roughly doubled for negative tone.",
-    "The public exerted the strongest first-level influence on the bot agenda, leading bots across eight objects, suggesting bottom-up agenda-building.",
-    "Senate campaigns and Democratic campaigns were more influential on bot discourse than Gubernatorial, House, or Republican campaigns.",
-    "Republican campaigns were marginally more susceptible to bot agenda-building (six objects) than Democratic campaigns (three objects).",
-    "All issue networks across sources were highly correlated at every monthly time point, indicating broadly shared third-level network agendas.",
-    "The press neither influenced nor was influenced by bots on object or attribute saliency (apart from a single campaigning-related exchange)."
+    "Social bots were the strongest agenda-builders of attribute salience, influencing both positive and negative sentiment and most heavily driving negative sentiment.",
+    "Social bots led the field on five objects: civil liberties, energy, security, the environment, and the election itself, showing moderate first-level influence concentrated on campaigns.",
+    "The press was the least affected actor; social bots never influenced the press's object or attribute agenda.",
+    "Public discourse was the strongest influencer of the social bots' object agenda, supporting a bidirectional relationship.",
+    "Republican campaigns appeared slightly more vulnerable to bot influence than Democratic campaigns, though the difference was marginal.",
+    "At the third level, all issue networks were highly correlated across all actors at every monthly point."
   ],
   "contributions": [
-    "Provides the first empirical public relations assessment of how social bots interfere with organizational news and strategic issues management efforts.",
-    "Extends agenda-building theory by incorporating non-human, algorithmic actors as a fourth category alongside organizations, press, and public.",
-    "Offers an explanatory mechanism for why agenda-building efforts fail in digital ecosystems, linking failure to bot-driven information disorder.",
-    "Introduces social bots as a medium-specific information subsidy unique to online environments.",
-    "Connects structuration theory to online ecosystems by framing algorithms and platform features as governance structures for machine actors.",
-    "Provides practical implications for political campaigns regarding ROI on paid and earned media in the presence of algorithmic competitors."
+    "Provides the first public relations empirical assessment of how social bots interfere with organizational news and strategic issues management efforts.",
+    "Extends agenda-building theory to include machines as a fourth actor in a 'tetrad' of political discourse alongside organizations, press, and public.",
+    "Offers an explanatory mechanism for why organizational agenda-building sometimes fails in decentralized online ecosystems.",
+    "Conceptualizes social bots as a medium-specific, uniquely online information subsidy and agenda-builder.",
+    "Provides practical recommendations for practitioners, including social listening, press relations, and public opinion polling to counter bot influence."
   ],
-  "framing": "The paper positions itself at the intersection of political public relations (PPR), agenda-building theory, and computational social science, responding to surveys showing practitioners view social bots as a top ethical and reputational threat. It challenges the human-centric assumptions of classical agenda-building (Cobb et al., 1976) and contributes to ongoing conversations about information disorder, gatekeeping in decentralized digital ecosystems, and the role of human-computer interaction in shaping public discourse.",
-  "pdf_source": "drive"
+  "limitations": [
+    "Data were collected only from X, ignoring other paid, earned, shared, and owned media and offline communication.",
+    "Tweetbotornot has accuracy limitations and relies on costly X API access; more robust and mixed-methods bot detection is recommended.",
+    "Results are limited to a single social media platform and could not incorporate cross-platform data.",
+    "The analysis did not consider incumbency as a moderating variable in salience transfer.",
+    "Granger causality is not a true test of causality because there is no random assignment."
+  ],
+  "framing": "The paper positions itself within political public relations and agenda-building theory, arguing that public relations scholarship lags behind political communication in assessing how social bots and algorithmic amplification contribute to information disorder. It challenges the human-centric assumption that online discourse reflects authentic human users and draws on structuration theory and the Computers Are Social Actors paradigm to reframe news and strategic issues management under human–computer interaction.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": false
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 20,
+        "verified": false
+      },
+      {
+        "page": 21,
+        "verified": true
+      },
+      {
+        "page": 21,
+        "verified": true
+      },
+      {
+        "page": 21,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 10,
+    "relocated": 4,
+    "unverified": [
+      {
+        "field": "methods",
+        "index": 2
+      },
+      {
+        "field": "findings",
+        "index": 0
+      }
+    ],
+    "ratio": 0.875
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

@@ -1,35 +1,116 @@
 {
-  "abstract": "This paper investigates the Austrian 'Inseratenaffäre' scandal, in which former chancellor Sebastian Kurz allegedly arranged for the tabloid OE24 to receive government advertising revenue in exchange for favorable news coverage and the publication of manipulated polls. Using automated content analysis of 222,659 political news articles from 17 Austrian outlets (2012–2021) and a difference-in-differences design, the authors test whether OE24's coverage of Kurz diverged from comparable outlets after the alleged 2016 start of the scheme. They find a substantial increase in Kurz's visibility in OE24, no significant boost in his favorability, but more negative coverage of his political competitors, patterns consistent with 'paying positive to go negative' dynamics in media capture.",
+  "abstract": "The paper investigates the Austrian 'Inseratenaffäre,' a political advertising scandal in which former Chancellor Sebastian Kurz and associates allegedly colluded with the tabloid ÖE24 to receive favorable news coverage in exchange for government advertising placements. Using automated content analysis of 222,659 political news articles from seventeen Austrian outlets (2012–2021) and a difference-in-differences design, the authors detect patterns consistent with the allegations. They find a substantial increase in Kurz's visibility in ÖE24 and more negative coverage of his competitors, without increased favorability toward Kurz himself. The study presents a method for detecting unusual reporting patterns associated with media capture while refraining from legal claims.",
   "key_claims": [
-    "Government advertising can function as a covert bribery mechanism through which political actors capture media outlets in established Western democracies, not only in Central/Eastern European or hybrid regimes.",
-    "Following the alleged 2016 onset of arrangements between Kurz and OE24, the visibility of Kurz in OE24 increased substantially and significantly relative to other outlets and to other politicians.",
-    "The favorability of coverage of Kurz did not significantly increase, but coverage of his competitors in OE24 became more negative, consistent with a 'pay positive to go negative' advertising pressure pattern.",
-    "Quasi-experimental computational designs can detect patterns of media bias consistent with media capture even when the underlying transactions are secret.",
-    "Austria's regulatory framework on government advertising (especially the 2012 Media Transparency Law) is insufficient to prevent such influence, exposing structural vulnerabilities in democratic-corporatist media systems."
+    "Financial pressures on media outlets in digital markets make them more vulnerable to political interference and media capture, where outside actors influence media for favorable coverage through rewards or punishments.",
+    "The Austrian case offers a rare empirical opportunity to study media capture mechanisms because leaked messages revealed the alleged corrupt arrangements that normally remain secret.",
+    "Following the alleged start of bribes in 2016, Kurz is expected to receive significantly more visibility in ÖE24 relative to other outlets and politicians.",
+    "The analysis identifies irregularities in news reporting that diverge from past reporting by the same outlet or concurrent reporting on the same actor elsewhere, without claiming to prove or disprove illegal activity."
   ],
   "methods": [
-    "Automated content analysis of 222,659 political news articles from 17 Austrian print and online outlets (2012–2021), sourced via the Austrian Press Agency (APA) archive and targeted web scraping.",
-    "Article filtering with validated Lucene-style Boolean search strings (drawn from AUTNES) identifying mentions of Kurz, Mitterlehner, Strache, and the sequence of SPÖ leaders (Faymann, Kern, Rendi-Wagner).",
-    "Paragraph-level actor visibility measured via word-proximity search using the R package corpustools; visibility aggregated to monthly outlet-level counts and log-transformed.",
-    "Sentiment/favorability measured using a fine-tuned GottBERT German language model trained on AUTNES manual content analysis data (2017, 2019), with counterfactual data augmentation by swapping politician names; classification F1 = 0.77, regression RMSE = 0.65.",
-    "Difference-in-differences (DiD) estimation of Average Treatment Effect on the Treated (ATET), treating OE24 as the treated outlet and others as controls, with 2015 as baseline; placebo tests in 2012–2015 to assess the common trend assumption.",
-    "Robustness checks including: party-level (rather than actor-level) analyses on a separate sample of 250,442 articles; inclusion of Kronen Zeitung and Heute in the control group; and a synthetic difference-in-differences estimator (Arkhangelsky et al. 2018) that relaxes the common trend assumption."
+    "The authors collected political news articles from eleven print and six online Austrian news outlets covering 2012–2021, totaling 222,659 articles mentioning the relevant politicians.",
+    "Articles were accessed mainly via the Austrian Press Agency (APA) API and supplemented by web scraping for selected outlets; validated AUTNES search strings identified relevant articles.",
+    "Actor visibility was measured by splitting articles into paragraphs and using a Lucene-style Boolean search string to detect mentions of relevant actors.",
+    "Actor favorability was measured via sentiment analysis using a fine-tuned German GottBERT model trained on AUTNES manual content analysis data, with counterfactual data augmentation; the classifier reached a weighted macro F1-Score of 0.77.",
+    "The authors applied a difference-in-differences approach under a common trend assumption, treating ÖE24 as the treated outlet and estimating the average treatment effect on the treated (ATET) for visibility and favorability.",
+    "They used 2015 as the baseline year and ran placebo tests in the 2012–2015 pretreatment period to check the common trend assumption."
   ],
   "findings": [
-    "Pre-2016 visibility trends across OE24 and control outlets were largely parallel, supporting the common trend assumption.",
-    "After 2016, paragraphs mentioning Kurz in OE24 roughly doubled relative to the counterfactual, with highly statistically significant ATETs across all post-treatment years.",
-    "No comparable visibility effects were observed for Mitterlehner or the SPÖ leader; Strache showed significant positive effects only in two election years and at smaller magnitudes than Kurz.",
-    "Favorability ATETs for Kurz in OE24 were not statistically significant, but coverage of all other candidates trended more negative in OE24 after 2016.",
-    "Synthetic DiD yielded an average increase of about 50% in Kurz's visibility in OE24 over 2016–2019 relative to a weighted control, statistically significant at the 1% level.",
-    "Party-level robustness checks showed a general increase in OE24 coverage of all parties but no party-specific effect, indicating the bias was actor-focused (on Kurz) rather than partisan."
+    "The ATET estimations for Kurz's visibility are highly statistically significant and substantial after 2016, with the number of paragraphs on Kurz nearly doubling.",
+    "The visibility effects for Mitterlehner and the SPÖ-Leader were statistically insignificant and followed the common trend, while Strache showed only isolated effects in election years.",
+    "ÖE24 did not report more favorably about Kurz, but reported significantly more negatively about all other candidates starting in 2016.",
+    "A synthetic DiD robustness check found an average visibility effect for Kurz of about 0.48 (roughly 50%) relative to 2015, significant at the 1% level.",
+    "Robustness checks found no consistent party-specific effects, only an overall increase in ÖE24 coverage, indicating the focus was on Kurz specifically."
   ],
   "contributions": [
-    "Provides rare empirical evidence of media capture mechanisms within a Western European established democracy, extending a literature focused largely on CEE and developing contexts.",
-    "Introduces an innovative quasi-experimental computational pipeline (combining transformer-based sentiment analysis with DiD and synthetic DiD) for detecting irregularities in news coverage consistent with covert political-media arrangements.",
-    "Develops and validates a fine-tuned GottBERT sentiment model using counterfactual data augmentation to reduce actor-specific bias.",
-    "Documents the 'pay positive to go negative' pattern (Blasco et al. 2016) in a political rather than purely commercial advertiser context.",
-    "Offers a transferable methodological template for analyzing alleged media capture in other countries and cases, and contributes to policy debates on regulating government advertising and protecting media independence."
+    "Introduces an innovative, largely case-agnostic method combining automated content analysis and difference-in-differences to detect unusual patterns in media reporting that may align with media capture.",
+    "Provides rare empirical evidence of media capture mechanisms in an established Western democracy, drawing on leaked communications.",
+    "Advances theoretical and normative debates on media capture and media corruption as threats to journalistic integrity under increasing financial and political pressure.",
+    "Demonstrates the 'paying positive to go negative' dynamic, where advertiser pressure manifests as increased visibility for the advertiser paired with negative coverage of competitors."
   ],
-  "framing": "The study situates itself within media capture theory (Besley and Prat; Schiffrin; Bajomi-Lazar) and the literature on media bias, party-press parallelism, and advertiser pressure (Hallin and Mancini; Eberl et al.; Di Tella and Franceschelli). It frames Austria as a 'most likely case' within the democratic-corporatist model that nonetheless exhibits polarized-pluralist features, using the 'Inseratenaffäre' to empirically probe mechanisms of political-media corruption that typically evade measurement.",
-  "pdf_source": "drive"
+  "limitations": [
+    "Only the online version of ÖE24 was available, not its print counterpart.",
+    "Sentiment scores are an imperfect proxy for favorability and the method has room for improvement.",
+    "Austria was selected as a 'most likely case,' raising questions about generalizability to other contexts.",
+    "The authors do not claim to prove or disprove unethical or illegal activities and make no legal claims.",
+    "Alternative content indicators, such as the visibility of specific subtopics, could also have been examined but were not.",
+    "There were insufficient data points for Mitterlehner after 2019 to be meaningfully included."
+  ],
+  "framing": "The paper positions itself within the literature on media capture, media bias (visibility and tonality bias), and advertiser pressure on journalism, drawing on political economy of media and policy evaluation methods. It engages debates about party-press parallelism, financial vulnerability of digital-era media, and threats to media independence in Western democracies, extending findings previously documented mainly in Central/Eastern European and non-Western contexts.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 14,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

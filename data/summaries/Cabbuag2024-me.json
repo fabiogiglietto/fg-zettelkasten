@@ -1,25 +1,125 @@
 {
-  "abstract": "This paper examines how online incivility is normalized and negotiated on TikTok in the Philippines through a phenomenon known as 'dogshows,' in which Gen Z influencers and their audiences engage in legal-but-harmful humor. Drawing on platform affordances and cultural practices, the authors explore how such humor blurs lines between entertainment, cyberbullying, and hate speech. The study contributes to understandings of how humor and incivility are amplified through influencer cultures on TikTok.",
+  "abstract": "This paper examines 'dogshows' — a Filipino TikTok phenomenon in which users throw jabs at individuals through derogatory humour and provocative memes — as a form of online incivility amplified through humour and play. Focusing on TikTok's affordances and the Philippine context, it analyses how Gen Z influencers capitalise on dogshows for online fame and how Gen Z and young children become both producers and objects of these practices. The authors argue that although peer surveillance already operates on TikTok, more deliberation between TikTok's policies and at-risk groups is needed to make the platform more civil.",
   "key_claims": [
-    "Online incivility on TikTok in the Philippines is performed, accepted, and negotiated through a culturally specific phenomenon called 'dogshows'.",
-    "Humor on TikTok can function as a vehicle for legal-but-harmful content that approaches cyberbullying and hate speech.",
-    "TikTok's affordances actively shape and amplify cultures of incivility among Gen Z influencers and their audiences."
+    "Dogshows constitute a form of online incivility that is subtly amplified through humour and play, with Gen Z and young children acting as both producers and objects.",
+    "In the Filipino vernacular, a dogshow places an individual in the spotlight to be evaluated by a mass of commentators using derogatory humour and provocative memes, inviting others to join in.",
+    "Influencers leverage dogshows — however harmful — to maintain visibility and popularity on TikTok.",
+    "The authors propose two types of dogshows used by influencers for fame: egging on dogshows and self-inflicting dogshows.",
+    "Filipino humour in dogshows reflects a localised 'communitas' and relationality rather than mere attack, complicating outsider interpretation of the practice.",
+    "The authors argue TikTok's age-gating is insufficient, and that more deliberation between the platform and at-risk groups is needed."
   ],
   "methods": [
-    "Qualitative study of TikTok influencer practices and audience interactions in the Filipino context",
-    "Analysis of TikTok platform affordances in relation to incivility cultures",
-    "Case-based examination of the 'dogshow' phenomenon"
+    "The study uses purposive sampling, online observation, and case study analysis of TikTok accounts, hashtags, and audio memes.",
+    "The authors compiled a list of popular Filipino TikTokers using marketing analytics sites Meltwater and AJ Marketing, selecting humour and lifestyle creators with at least 10,000 followers, yielding a corpus of 10 TikTokers.",
+    "The researchers conducted online observation from January to June 2023, noting uses of 'dogshow' and its variants, resulting in a corpus of 220 TikTok posts in English, Filipino, and Tagalog.",
+    "Analysis followed inductive, grounded-theory-guided thematic coding of posts and comment sections.",
+    "Following Markham's notion of 'fabrication' as ethical practice, the authors avoid verbatim quotation, use pseudonyms, and exclude screenshots to minimise harm and traceability."
   ],
   "findings": [
-    "The 'dogshow' phenomenon exemplifies how incivility becomes an accepted social practice among Filipino Gen Z TikTok users",
-    "Influencers and audiences collaboratively maneuver legal-but-harmful humor in ways that normalize incivility",
-    "TikTok affordances facilitate the amplification of such humor-based incivility (further details not available from abstract)"
+    "The term 'dogshow' is traced to influencer Sassa Gurl, who in 2021 used TikTok to describe being mocked in comments under a paid endorsement post.",
+    "In 'egging on' dogshows, influencers provoke dogshows by parodying or mocking others, as when Gen Z TikToker Allison parodied a teenager and commenters piled on criticism.",
+    "In 'self-inflicting' dogshows, influencers willingly make themselves the target and invite others to pile on, as with plus-sized creator Francine calling herself a pig to boost engagement.",
+    "The researchers were surprised to find no comments in Allison's dogshow calling out the behaviour as bullying or defending the teenager.",
+    "Some evidence of in-group policing or peer surveillance exists, as commentators questioned a father dogshowing his child or redirected mockery of Walter into praise of his creativity.",
+    "Mainstream deployment of dogshows now spotlights very young children, as when the JuxiFam parents were described as having 'dogshowed' their two-year-old child."
   ],
   "contributions": [
-    "Introduces and analyzes 'dogshows' as a localized form of online incivility on TikTok in the Philippines",
-    "Extends the concept of legal-but-harmful humor (Matamoros-Fernández et al., 2023) into the Filipino Gen Z influencer context",
-    "Adds to scholarship linking platform affordances, humor, and cultures of online incivility"
+    "Provides the first scholarly conceptualisation and historicisation of the Filipino 'dogshow' phenomenon on TikTok.",
+    "Extends scholarship on humour, incivility, and 'legal-but-harmful' humour to a Global South, Philippine context.",
+    "Introduces a typology of dogshows (egging on and self-inflicting) and applies affordance concepts of audiencing and silosociality to explain their circulation.",
+    "Highlights the under-explored angle of Gen Z and young children as both provocateurs and victims of online incivility.",
+    "Offers policy insight that platform content moderation should engage localised knowledge from at-risk and marginalised community groups."
   ],
-  "framing": "The paper situates itself within scholarship on digital platforms, online incivility, and humor as a mechanism of cyberbullying and hate speech. It builds on Matamoros-Fernández et al.'s (2023) notion of legal-but-harmful humor and engages with platform studies of TikTok, foregrounding non-Western (Filipino) influencer cultures.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "Existing TikTok child-safety policies cover only specific countries and can overlook particular cultural contexts such as Filipino dogshows.",
+    "To honour age-gating and academic ethics, the study excludes TikTokers under 18 and focuses on adult influencers, limiting direct analysis of minor creators.",
+    "The study restricts its corpus to videos in English, Filipino, and Tagalog, excluding other Filipino languages and non-Filipino content.",
+    "Scholarship on the phenomenon is nearly non-existent, so the authors rely partly on vernacular sources such as Urban Dictionary and news features."
+  ],
+  "framing": "The paper positions itself within cultural and digital media studies on online incivility, memes, 'legal-but-harmful' humour, and TikTok affordances, drawing on work by Shifman, Matamoros-Fernandez, Papacharissi, and Abidin. It contributes to the growing literature on TikTok cultures from a Global South perspective, centring the Philippine context and age-based dimensions of youth online humour.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 16,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

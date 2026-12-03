@@ -6,7 +6,7 @@ year: 2025
 doi: 10.1177/1329878x251406899
 bibtex_key: Copland2025-em
 topics: [coordinated-inauthentic-behavior, information-disorder]
-citation_count: 0
+citation_count: 1
 open_access: false
 source_url: https://doi.org/10.1177/1329878x251406899
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Copland2025-em.mp3
@@ -22,38 +22,42 @@ discovery_date: 2025-12-15T00:00:00Z
 
 ## Summary
 
-This paper traces how Sky News Australia — a low-rated, News Corp–owned right-wing cable channel — reinvented itself as an internationally influential digital media operation between 2020 and 2021. Combining cross-platform data from YouTube and Facebook (via CrowdTangle) with temporal, network, and topic-modelling analysis, the authors argue that the channel operates a deliberate two-pronged strategy: serving committed domestic right-wing audiences with native Facebook content, while inserting itself into the US right-wing propaganda pipeline through YouTube videos that amplify conspiracy theories about COVID-19, the 2020 US election, and the "Great Reset." Theoretically, the paper extends Benkler et al.'s network propaganda framework across national borders, positioning Sky News Australia as a transnational node bridging Australian and American media ecosystems.
+This paper examines how Sky News Australia — a low-rated, News Corporation-owned right-wing cable channel — transformed itself into an internationally influential digital media operation by distributing content on Facebook and YouTube (PDF p. 2). The authors argue the channel operates as an instance of Benkler et al.'s "network propaganda," embedding itself within the asymmetric US right-wing media ecosystem's "propaganda pipeline" while simultaneously serving a domestic Australian audience (PDF p. 3). Drawing on a dataset of 20,000 Sky News Australia YouTube videos and their sharing on Facebook from April 2020 to January 2021, they show distinct domestic (native Facebook) and international (YouTube) sharing patterns, with US-focused content around the 2020 election and COVID-19 driving viral international reach, and roughly one in fifty videos explicitly spreading disinformation or conspiracy theories (PDF p. 21). The paper bridges classical propaganda theory (Bernays, Lippmann, Ellul, Herman and Chomsky) with contemporary concepts of computational, participatory and infrastructural propaganda.
 
 ## Key Contributions
 
-- First systematic empirical mapping of Sky News Australia's transnational digital dissemination across Facebook and YouTube.
-- Geographically extends Benkler et al.'s (2018) network propaganda framework, showing asymmetric right-wing media ecosystems span national boundaries.
-- Introduces a replicable methodological pipeline combining CrowdTangle data, cross-platform video matching via text comparison, network visualisation, and BERTopic modelling.
-- Develops and applies concepts of "infrastructural" and "participatory" propaganda to a non-US case.
-- Offers a research agenda for comparable channels such as Fox News, GB News, and Rebel News.
+- Provides a first empirical examination of the international digital reach of Sky News Australia, documenting its transition from niche cable channel to global right-wing propaganda operation.
+- Extends Benkler et al.'s network propaganda framework by showing it can span geographic boundaries, serving domestic Australian and US right-wing audiences simultaneously (PDF p. 22).
+- Demonstrates a novel text-matching technique to link equivalent videos across YouTube and Facebook without downloading video files (PDF p. 7).
+- Connects classical propaganda theory with contemporary concepts of computational, participatory, networked and infrastructural propaganda in a cable-to-digital media case (PDF p. 4).
 
 ## Methods
 
-- Collected the 20,000 most recent Sky News Australia YouTube videos (30 March 2020 – 21 January 2021) via the Digital Methods Initiative's YouTube Data Tools.
-- Queried CrowdTangle for Facebook posts (April 2020 – January 2021) linking to these videos, plus native Facebook video posts from the channel's page.
-- Used text-matching between YouTube descriptions and Facebook message fields to link video instances across platforms.
-- Performed temporal analysis of posting patterns by hour and week, broken down by administrator country.
-- Built network visualisations in Gephi (Force Atlas 2) mapping video-sharing relationships between videos and Facebook spaces.
-- Applied BERTopic modelling (KeyBERTInspired, UMAP, HDBSCAN, 1–3 n-grams) to 19,957 video descriptions, yielding 111 topics.
+The authors collected the 20,000 most recent Sky News Australia YouTube videos as of 21 January 2021 using the Digital Methods Initiative's YouTube Data Tools, covering 30 March 2020 to 21 January 2021 without topic filtering (PDF p. 5). Using CrowdTangle with a two-pronged approach, they gathered Facebook posts sharing both YouTube links and native Facebook videos for 1 April 2020 to 31 January 2021 (PDF p. 5). They developed a text-matching method comparing YouTube video descriptions with Facebook "message" fields to identify equivalent videos across platforms, matching all but 917 native Facebook videos and all but 1184 YouTube videos (PDF p. 7). They applied BERTopic topic modelling (KeyBERTInspired representation, UMAP dimensionality reduction, HDBSCAN clustering) to 19,957 cleaned video descriptions, producing 111 topics (PDF p. 7), and visualised a sharing network using Force Atlas 2 in Gephi (PDF p. 11).
 
 ## Findings
 
-- Of 20,000 YouTube videos, only 3,470 were shared on Facebook (22,282 posts); 11,660 native Facebook videos generated 37,350 posts.
-- Native Facebook videos circulate mostly within Australian time zones; YouTube video sharing is globally distributed with a slight US-daytime peak.
-- Top native-Facebook sharers are Australian right-wing pages and Sky presenters (Peta Credlin, Alan Jones, Mark Latham); top YouTube sharers are US-centric pages (Tucker Carlson, Lauren Southern, Mark Levin).
-- YouTube sharing roughly doubled from October 2020, coinciding with the US election and Trump's voter-fraud claims, with a rise in US-administered pages.
-- Network visualisation reveals two clusters — a dense Australian cluster (native Facebook) and a dispersed US-focused cluster (YouTube) — joined by a transitional zone of globally themed conspiracist content.
-- Top 20 topics (60.66% of videos) span four themes: COVID/anti-lockdown, political bias, global/national concerns (especially China), and pro-fossil-fuel economic policy.
-- Five topics (~1 in 50 videos) explicitly disseminate misinformation — 2020 voter fraud, climate denial and the Great Reset, hydroxychloroquine, the Hunter Biden laptop, and wildfire climate denial — often with the highest sharing counts.
+- Of 20,000 YouTube videos, only 3470 were shared at least once as YouTube links on Facebook (22,282 posts in 7955 spaces), while 11,660 native Facebook videos appeared in 37,350 posts across 5184 spaces (PDF p. 6).
+- Native Facebook videos are shared predominantly during Australian evening hours, while YouTube videos are shared uniformly across the day with a slight increase matching US daytime (PDF p. 10).
+- Video sharing increased significantly from early August 2020, dominated by YouTube sharing, coinciding with the 2020 US presidential election and Trump's vote-tampering conspiracy theories (PDF p. 10).
+- The sharing network splits into an Australian-focused cluster of committed native Facebook sharers and a US-focused cluster of less frequent but much larger YouTube sharers (PDF p. 14).
+- The top 20 topics account for 60.66% of video descriptions and fall into four themes: COVID-19/anti-lockdown, political bias and critique, global and national concerns, and economic policies and energy (PDF p. 16).
+- Five topics encompassing 386 videos (1.94%, or one in 50) explicitly spread misinformation or conspiratorial claims — voter fraud, the Great Reset/climate denial, hydroxychloroquine, the Hunter Biden laptop, and wildfire climate denial (PDF p. 18).
+- Videos widely shared in YouTube form predominantly address US topics and China, while those shared in native Facebook form more often address Australian topics (PDF p. 14).
+- YouTube's continued classification of Sky News Australia as a verified news source elevates its visibility despite the propaganda content, even after a temporary suspension over COVID misinformation (PDF p. 22).
+
+## Limitations
+
+- CrowdTangle provided data only for public groups, pages and verified profiles with incomplete coverage of very small spaces, so semi-private and private dissemination could not be analysed (PDF p. 6).
+- The study did not systematically analyse the audiovisual content of the videos, relying on text descriptions for topic modelling (PDF p. 22).
+- The analysis is limited to a single outlet, so it cannot determine whether Sky News Australia is unique or comparable to channels like Fox News, GB News or Rebel News (PDF p. 23).
+- The study is limited to one platform (Facebook) and only its public spaces, and could not cover other platforms important for far-right content (PDF p. 23).
+- Trace data analysis cannot reveal the channel's internal content creation and dissemination policies; interpretations of editorial decisions remain inferential (PDF p. 23).
+- The 6 January 2021 Capitol attack falls at the end of the dataset, but there was insufficient time period to analyse its impact on sharing (PDF p. 24).
 
 ## Connections
 
-This paper shares authorship and an interest in Australian and cross-platform propaganda dynamics with [[Graham2025-gp]] and [[Hurcombe2025-cs]]. Its focus on transnational right-wing media ecosystems and coordinated dissemination connects it to work on participatory disinformation and networked propaganda such as [[Starbird2025-jj]] and [[Marwick2025-ov]], while its concern with cross-national information disorder resonates with comparative studies like [[Humprecht2025-ml]] and [[Cazzamatta2026-lo]].
+This paper's reliance on Benkler et al.'s network propaganda and its participatory-disinformation framing connects it to work on coordinated amplification and hyperpartisan media ecosystems. Co-author Graham's broader research program on coordinated and infrastructural propaganda links it to [[Graham2025-gp]], and its concern with cross-platform right-wing information disorder sits alongside studies of disinformation campaigns and alternative media such as [[Frischlich2025-vn]] and [[Starbird2025-jj]].
 
 ## Podcast
 

@@ -1,25 +1,119 @@
 {
-  "abstract": "This paper evaluates X's Community Notes crowdsourced moderation system, which relies on inferring a latent ideological dimension and privileging notes that attract cross-partisan agreement. Drawing on the full corpus of 1.9 million notes and 135 million ratings through March 2025, the authors cross-reference this data with ideological scaling across 13 countries to assess how the system performs under different polarization conditions. They argue that the design systematically undermoderates polarizing content, with implications for electoral integrity.",
+  "abstract": "The paper evaluates X's Community Notes crowd-sourced moderation system across diverse national polarization contexts. Analyzing 1.9 million notes and 135 million ratings through March 2025 alongside multidimensional ideological scaling in 13 countries, the authors show that the system reliably captures each country's main polarizing dimension and surfaces only notes with cross-partisan support. They argue that this design feature means polarizing content—especially around elections—is systematically undermoderated, posing risks to electoral integrity.",
   "key_claims": [
-    "Community Notes' bridging-based algorithm structurally undermoderates polarizing content because such content is least likely to attract cross-partisan agreement.",
-    "The system's performance varies with the polarization context of the country in which it is deployed.",
-    "This design flaw creates risks for electoral processes as Community Notes is rolled out globally."
+    "Because Community Notes only displays notes that garner broad cross-ideological agreement, polarizing content is systematically undermoderated by design.",
+    "The latent ideological dimension inferred by Community Notes captures the main polarizing dimension across all 13 countries studied.",
+    "Notes related to recent elections are systematically less likely to be moderated than other notes, creating risks for electoral processes.",
+    "Relying on consensus rather than factuality is an inherent limitation of the system when addressing polarizing content."
   ],
   "methods": [
-    "Analysis of the complete set of approximately 1.9 million Community Notes and 135 million associated ratings up to March 2025.",
-    "Cross-referencing note and rater data with ideological scaling datasets covering 13 countries.",
-    "Evaluation of the bridging algorithm's behavior across differing national polarization contexts."
+    "The authors analyzed X's publicly disclosed Community Notes dataset of 1.88 million notes receiving 135.17 million ratings from 1.15 million contributors as of March 2025.",
+    "They replicated X's regularized matrix factorization to infer global, rater, and note biases and latent ideologies for notes and raters.",
+    "They used follower-network ideological scaling calibrated with the Global Party Survey to position accounts on Left-Right and Anti-Elite dimensions.",
+    "Topic classification used translation to English plus general topic taxonomy models and the Manifestoberta model trained on the Manifesto Corpus for political classification.",
+    "They focused on 13 geographically diverse countries with at least a thousand X accounts with inferred political positions."
   ],
   "findings": [
-    "Notes addressing polarizing content are systematically less likely to be surfaced as helpful due to lack of cross-partisan support.",
-    "Moderation coverage and effectiveness vary across the 13 countries analyzed depending on polarization structure.",
-    "The system's undermoderation of polarizing material is a design feature rather than an incidental gap (as stated in abstract framing)."
+    "Only about 12% of proposed notes arguing a post is misleading reach Helpful Status and become visible, while 85% lack sufficient diverse ratings for a conclusive status.",
+    "Election-related notes reached Helpful Status less often than overall notes in the same period across all four elections studied, e.g., 6.9% vs 14.7% in the US.",
+    "In the US, note latent ideology closely tracks Left-Right leaning, with 95% of notes on Republican members' posts having negative latent ideology.",
+    "The latent axis learned by X aligns closely with each country's most structuring political direction, averaging an AUC of 0.808 across 13 countries.",
+    "Notes citing expert fact-checking sources attained Helpful Status at significantly higher rates than average, by about 21 percentage points.",
+    "Expert fact-checking articles appeared in only 3.5% of proposed notes, while news outlets were the dominant source.",
+    "Community Notes usage is highly unequal, with 1% of eligible contributors authoring 31.2% of all proposed notes."
   ],
   "contributions": [
-    "Provides the first large-scale, cross-national empirical audit of Community Notes across diverse polarization contexts.",
-    "Identifies a structural limitation of bridging-based moderation algorithms for handling polarizing and electorally sensitive content.",
-    "Supplies evidence relevant to platform governance and electoral integrity debates as such systems scale globally."
+    "Provides the first empirical, global comparative test of the key hypothesis underlying X's Community Notes design across 13 countries.",
+    "Demonstrates that the learned latent axis aligns with both Left-Right and Anti-Elite dimensions of national politics beyond the US.",
+    "Identifies a structural asymmetry whereby politically salient and electoral content is systematically undermoderated regardless of factuality.",
+    "Offers a timely characterization relevant as other platforms (YouTube, TikTok, Meta) adopt similar crowd-sourced moderation systems."
   ],
-  "framing": "The paper situates itself within research on platform governance, crowdsourced content moderation, and computational studies of political polarization. It engages critically with bridging-based algorithms — increasingly promoted as a neutral alternative to top-down moderation — by testing their behavior against comparative ideological data.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The analysis relies on a single snapshot of data up to 1 March 2025 and disregards fine-grained temporal dynamics.",
+    "Country segmentation is based on a heuristic using MP-following and national language rather than platform metadata.",
+    "Post analysis is restricted to non-deleted content, introducing potential bias since Helpful-Status posts are more likely removed by authors.",
+    "Contributors are self-selected and the platform provides no demographic or political information to characterize them."
+  ],
+  "framing": "The paper is situated in computational social science and misinformation research, engaging the debate over expert fact-checking versus crowd-sourced moderation. It positions itself against prior work that validated Community Notes mainly in the single-dimensional US context, arguing for assessing how the system's design assumptions generalize across diverse national polarization structures.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 16,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

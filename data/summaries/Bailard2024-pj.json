@@ -1,38 +1,171 @@
 {
-  "abstract": "This study examines how online discourse by the Proud Boys on Telegram relates to their offline violent and nonviolent activities over a 31-month period (January 2020–July 2022). Using a fine-tuned DeBERTa supervised machine learning model to classify collective action frames in over 500,000 messages from 92 Proud Boys-affiliated channels, the authors merge these data with ACLED's US Crisis Monitor event records and apply Granger causality and impulse response analyses. They find that intensifying diagnostic (grievance) messaging predicts subsequent offline violence, while motivational (solidarity/pride) messaging exists in a reciprocal cycle with offline activity—nonviolent protests boost motivational framing online, which in turn predicts later violent events.",
+  "abstract": "This study examines how everyday online communication among members of the far-right Proud Boys relates to their offline violent and nonviolent activities. Using a fine-tuned supervised machine learning model, the authors classify collective action frames in over 500,000 Proud Boys Telegram messages and merge these with ACLED US Crisis Monitor event data over a 31-month period. They find that online grievance (diagnostic) framing predicts offline violence, while motivational framing shares a reciprocal relationship with offline events, suggesting an 'online messaging–offline action cycle.' The paper argues for supplementing collective action framing theory with insights on moralizing and moral convergence.",
   "key_claims": [
-    "Diagnostic collective action frames (identifying problems/assigning blame) and motivational frames (boosting in-group pride and solidarity) predict Proud Boys' participation in offline violent events.",
-    "Prognostic frames (explicit calls-to-action) are not predictive of offline events, contrary to expectations.",
-    "There exists a reciprocal 'online messaging–offline action cycle': nonviolent offline protests increase motivational framing online, which then predicts subsequent offline violence.",
-    "Effective analysis of extremist online communication requires moving beyond a content-moderation lens focused on discrete hateful posts to consider the discursive ecosystem and its temporal dynamics.",
-    "Collective action framing theory should be supplemented with theories of 'moralizing' and 'moral convergence' to explain how online speech translates into offline violent mobilization."
+    "Increases in the proportion of diagnostic (grievance/blame) messages online predict subsequent participation in offline violence by Proud Boys members.",
+    "Motivational messages that boost in-group pride, morale, or solidarity are both responsive to and predictive of offline activities, forming a cyclical dynamic.",
+    "Nonviolent protests increase subsequent motivational messaging online, which in turn predicts later violent events, constituting an online messaging–offline action cycle.",
+    "Collective action framing theory should be supplemented with research on moralizing and moral convergence to explain the observed cyclical relationship.",
+    "Prognostic frames (explicit calls to action) are not predictive of the Proud Boys' offline activities, contrary to initial hypotheses."
   ],
   "methods": [
-    "Snowball collection of Telegram data via the Telethon API, identifying ~2,900 Proud Boys-affiliated channels and focusing analysis on a core network of 92 explicitly Proud Boys channels.",
-    "Hand-annotation of 12,189 messages by trained student annotators using a codebook covering diagnostic, prognostic, motivational, injustice, and othering frames (Gwet's AC averaging 0.82, 88% agreement).",
-    "Fine-tuning of a pretrained DeBERTa language model for multi-label classification of collective action frames (macro F1 = 0.80), validated against held-out and blind-annotated samples.",
-    "Merging classified message data with ACLED US Crisis Monitor records of 376 Proud Boys-involved events, aggregated into weekly time-series.",
-    "Vector autoregression (VAR) modeling with Granger causality tests and impulse response functions, after checking stationarity (ADF), lag length (AIC/FPE), and residual diagnostics (LM tests).",
-    "A regional first-difference time-series cross-sectional analysis across 53 region-specific channels as a robustness check, and a structural equation mediation model testing whether motivational framing mediates the nonviolent-to-violent event relationship."
+    "The authors fine-tuned a pretrained DeBERTa language model using supervised machine learning to classify collective action frames (diagnostic, prognostic, motivational, plus injustice and othering subframes) at scale.",
+    "A gold-label training set of 12,189 messages was annotated by five trained students using a detailed codebook, achieving high inter-annotator agreement (averages of 0.82 Gwet's AC and 88% agreement).",
+    "Telegram data were collected via the Telethon API using a snowball crawling approach starting from a seed list of 10 channels, yielding 514,368 messages from 92 explicitly Proud Boys-affiliated channels between January 1, 2020 and July 26, 2022.",
+    "The Telegram messages were merged with ACLED US Crisis Monitor data covering 376 events involving Proud Boys members, collapsed into seven-day periods for time series analysis.",
+    "The analysis used vector autoregressive models, Granger causality tests, and impulse response functions, with lag selection, stationarity, and autocorrelation diagnostics.",
+    "A regional time series cross-sectional analysis of 53 region-identifying channels using a first-difference model served as a robustness check."
   ],
   "findings": [
-    "Diagnostic frames appeared in ~34% of weekly posts on average (injustice 13%, othering 11%), prognostic in 12%, and motivational in 9%.",
-    "Increased proportion of diagnostic frames Granger-causes subsequent offline violent events; injustice and othering subframes show similar but weaker predictive effects (p ≈ 0.07–0.09).",
-    "Increases in both the proportion and frequency of motivational frames predict subsequent violent events.",
-    "Prognostic frames do not predict either violent or nonviolent offline events.",
-    "Nonviolent protests predict an increase in the proportion of motivational frames online in following weeks, but no other frame type shows this responsiveness.",
-    "Impulse response functions suggest a roughly four-week cycle: nonviolent protest → peak motivational framing at ~2 weeks → peak violent event probability ~2 weeks later.",
-    "Structural equation modeling estimates that ~8% of the effect of nonviolent protests on later violent events is mediated by increases in motivational framing.",
-    "Regional first-difference analysis confirms motivational message frequency predicts state-level violent events, while diagnostic framing does not at the regional level."
+    "Diagnostic frames were the most prevalent, appearing in an average of 34% of weekly posts, followed by prognostic (12%) and motivational (9%) frames.",
+    "Neither the proportion nor frequency of any frame predicted participation in impending nonviolent protests.",
+    "Nonviolent protests strongly predicted an increase in the percentage of motivational-framed messages in the following weeks.",
+    "Violent events were strongly predicted by increases in the percentage of diagnostic and motivational posts and the number of motivational posts, supporting Hypotheses 1 and 3.",
+    "Increases in injustice and othering subframes also predicted violent events at marginal significance levels.",
+    "The regional robustness check confirmed that motivational-framed messages predict violent offline events in the corresponding state, though diagnostic frames were nonsignificant at that level.",
+    "A structural equation model found that the effect of nonviolent protests on violent events is partially mediated (about 8%) by the rise in motivational messaging.",
+    "Impulse response functions suggest a roughly four-week timeline, with nonviolent events predicting violent events four weeks later."
   ],
   "contributions": [
-    "Provides one of the first large-scale empirical analyses linking specific types of right-wing extremist online discourse to offline violent and nonviolent activities over time.",
-    "Introduces a fine-tuned NLP pipeline (DeBERTa) for detecting collective action frames at scale, going beyond standard hate speech or toxicity classifiers.",
-    "Identifies and theorizes a reciprocal 'online messaging–offline action cycle' between offline protest activity and online solidarity messaging.",
-    "Extends collective action framing theory by integrating moralizing and moral convergence frameworks to explain the move from grievance-based mobilization to violence.",
-    "Offers practical implications for content moderation, showing that focusing only on explicit calls-to-action or hateful posts misses the more predictive role of grievance and solidarity-building speech.",
-    "Releases documentation, classified datasets, and analysis scripts via the APSR Dataverse to support replication and further research."
+    {
+      "text": "Introduces a theoretically grounded computational approach that treats online content as a rich discursive environment rather than discrete posts, using collective action framing theory.",
+      "page": 1,
+      "quote": "by viewing online content not as a set of individual posts containing discrete messaging, but rather as a complex and rich discursive environment"
+    },
+    {
+      "text": "Provides systematic empirical evidence linking specific types of extremist online speech to offline violent and nonviolent behavior over time.",
+      "page": 2,
+      "quote": "we then examine the temporal correlation of these frames with both violent and nonviolent offline activities by members of this extremist group"
+    },
+    {
+      "text": "Proposes a new 'online messaging–offline action cycle' and an enhanced framework combining collective action framing with moralizing and moral convergence.",
+      "page": 14,
+      "quote": "we have offered an enhanced theoretical framework that attends to the cyclical nature of the observed relationship between online messaging and offline action"
+    },
+    {
+      "text": "Offers practical implications for content moderation, showing that non-hateful, non-explicit framing messages can lay groundwork for mobilization and that call-to-action (prognostic) messages were not predictive.",
+      "page": 14,
+      "quote": "we have shown how social media can be harnessed by groups to cultivate a worldview and sense of in-group identity and solidarity that lays the groundwork for mobilizing its members"
+    }
   ],
-  "framing": "The paper sits at the intersection of political communication, social movement theory, and computational social science, positioning itself within the collective action framing tradition (Snow, Benford, Goffman) and engaging debates about how social media facilitates extremist mobilization. It argues against treating online extremist content as discrete speech acts—the dominant content-moderation paradigm—and advocates instead for theoretically grounded, longitudinal analyses of discursive ecosystems, drawing additionally on social identity theory and work on moral convergence.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "The analysis uses Granger causality and IRFs, which the authors stress do not establish theoretical causality.",
+      "page": 9,
+      "quote": "these models do not test for a causal relationship in the theoretical sense"
+    },
+    {
+      "text": "A valid geolocated spatial analysis was not possible because Telegram geolocation data are sparse, self-selected, and biased.",
+      "page": 10,
+      "quote": "the sparse and unreliable nature of geolocated Telegram data renders it difficult to map online communication to offline events in a valid manner"
+    },
+    {
+      "text": "The mediation analysis results are tentative and limited by known caveats of mediation analysis.",
+      "page": 12,
+      "quote": "these results should be considered with a grain of salt"
+    },
+    {
+      "text": "The inductively derived theoretical framework requires substantial further testing across other groups, platforms, and time frames.",
+      "page": 14,
+      "quote": "this inductively derived framework will require much more testing in future research into different extremist groups, platforms, and time frames"
+    },
+    {
+      "text": "Generalizability to other platforms is constrained by differences in platform features, moderation policies, user base, and anonymity.",
+      "page": 15,
+      "quote": "unique platform characteristics will influence the way extremist group members communicate, organize, and engage with one another"
+    }
+  ],
+  "framing": "The paper positions itself within the collective action framing tradition of social movement scholarship (Goffman; Snow and Benford; Benford and Snow), combined with social identity theory and computational social science of online extremism. It argues that computational analyses of extremist content must be grounded in nuanced political communication and mobilization theory, and it extends this literature by incorporating social-psychological work on moralizing and moral convergence.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 19,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

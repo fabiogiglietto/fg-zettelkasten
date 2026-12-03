@@ -1,25 +1,114 @@
 {
-  "abstract": "This paper addresses the question of whether and how artificial intelligence systems can be considered agents, framing it as a 'demarcation problem' in social theory. Rather than treating agency as an inherent property of a system, the authors argue that agency is a social status—a socially granted and monitored license to issue actions. They develop theoretical criteria to distinguish agents from nonagents based on the abilities socially attributed to entities.",
+  "abstract": "The paper addresses the question of machine agency raised by recent AI developments, arguing against treating agency as an inherent property of a system. Instead, the authors propose that agency is a socially granted 'license' to issue actions, acquired, monitored, and revoked through social practices of attribution and recognition. Drawing on Turing, Dennett, and classical action theory, they develop criteria to demarcate agents from nonagents and construct a 'matrix of AI agency' that distinguishes types of agents by their attributed abilities and relative power in social networks, with the aim of informing empirical research on AI.",
   "key_claims": [
-    "Agency is not an inherent quality of a system but a socially granted status or license to act.",
-    "This social license is acquired and monitored through social practices.",
-    "The demarcation between agents and nonagents can be theoretically grounded in socially attributed abilities.",
-    "Recent AI developments make the question of machine agency urgent for social theory."
+    "Agency should be understood not as an ontological property of a system but as a socially granted license to issue actions, acquired and monitored in social practices.",
+    "Both restrictive anthropocentric action theory and expansive ANT/neo-materialist conceptions fail to support empirical analysis of AI agency, the former by excluding machines by definition, the latter by making agency so ubiquitous it loses informational value.",
+    "Agency attribution has performative consequences: recognition as an agent grants the enabling power to act and simultaneously binds the entity to standards of accountability.",
+    "A distinction must be drawn between weak agents (treated as agents but whose attributions do not count for instituting agency), strong agents (whose actions shape who else counts as an agent), and nonagentic 'subjectivating systems' that grant or deny agency without being agents.",
+    "The ability to institute agency in other entities is itself socially attributed rather than rooted in human substance, so agency is 'attribution all the way down.'",
+    "Agency should be distinguished as general agency (the license to act at all) and domain-specific agency (the license to perform types of action exclusive to certain fields)."
   ],
   "methods": [
-    "Conceptual and theoretical analysis grounded in social theory.",
-    "Development of demarcation criteria to distinguish agents from nonagents.",
-    "Reframing of agency as an attributed social status rather than an intrinsic system property."
+    "The paper is primarily a work of theory construction, reinterpreting the Turing test as a de-ontologizing move that reframes agency as attribution-dependent rather than substantial.",
+    "It synthesizes classical action theory (Weber, Schutz), pragmatism and symbolic interactionism (Mead), ethnomethodology, speech act/performativity theory, and Dennett's theory of intentional systems into a 'license theory of agency.'",
+    "The authors derive a two-dimensional matrix of agency types (weak/strong by general/domain-specific) to classify how AI systems relate to the social.",
+    "An empirical observational study at the University of Duesseldorf observed 113 participants interacting with ChatGPT in semi-structured tasks to detect markers of agency attribution."
   ],
   "findings": [
-    "A framework (described by the authors as a 'matrix of AI agency') can be used to classify entities according to the abilities socially attributed to them.",
-    "Machine agency is contingent on social recognition and ongoing monitoring within social practices rather than on technical capability alone."
+    "Participants interacting with ChatGPT varied markedly in attributing agency, with some using fragmentary keyword-style prompts indicating low agency imputation and others treating the system as a cooperative dialogue partner using inclusive pronouns.",
+    "Some interactions showed strong intentionality supposition, with one participant reproaching ChatGPT and feeling offended, which led the conversation to break off.",
+    "In professional chess, AI engines shifted from weak to strong domain-specific agency, reversing authority relations so that human players are now judged by how well they match engine moves.",
+    "Nonagentic scoring and surveillance algorithms (e.g., credit scores, worker-rating systems) can grant or deny domain-specific agency to humans despite not being recognized as agents themselves.",
+    "No AI systems are currently recognized as 'general strong agents' (a sociological equivalent of AGI), though legal developments such as the 'electronic person' proposal show movement in that direction."
   ],
   "contributions": [
-    "Offers a social-theoretic account of AI agency that shifts the debate from system properties to social attribution.",
-    "Proposes theoretical criteria for demarcating agents and nonagents.",
-    "Introduces a conceptual matrix for situating AI within questions of agency."
+    "Reframes the sociological 'demarcation problem' of agents versus nonagents as an empirical, attribution-dependent question rather than an ontological one.",
+    "Develops the 'license theory of agency' that integrates classical action theory, ethnomethodology, and Dennett's intentional systems into a substrate-independent account of agency.",
+    "Introduces the 'matrix of AI agency' distinguishing weak/strong and general/domain-specific agents, plus the category of nonagentic 'subjectivating systems.'",
+    "Provides a framework and concrete methodological markers for empirical and ethnographic research on how AI systems acquire, hold, or lose agentic status.",
+    "Offers a general sociological theory of nonhuman agency that avoids both anthropocentric exclusivism and ANT's pan-agentism."
   ],
-  "framing": "The paper situates itself within social theory and the sociology of agency, engaging debates over machine agency prompted by advances in AI. It positions its social-status conception of agency against views that treat agency as an inherent quality of a system.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The matrix is presented as a fallible, time-bound empirical assumption about how entities are treated, not as a definite classification, and categorizations ought to be corrected through empirical research.",
+    "Shifts in agentic status cannot be inferred from a system's architecture and can only be observed by examining empirical domains and practices of recognition.",
+    "Most current agency attributions to AI are situational, implicit, and prereflective rather than explicit reflective judgments."
+  ],
+  "framing": "The paper positions itself within sociological social theory and the structure-agency and science-and-technology-studies debates, critiquing both classical anthropocentric action theory and actor-network/neo-materialist 'pan-agentism.' It draws on Turing's and Dennett's attributionist accounts alongside Weber, Schutz, Mead, ethnomethodology, and speech act theory to build a posthumanist yet differentiated theory of agency fit for analyzing AI.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 14,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

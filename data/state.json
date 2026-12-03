@@ -21,7 +21,7 @@
       "pdf_source": "drive",
       "content_hash": "da9607d5cff7f690d6849954536517d9836460e024f273c8caa0145dfc75df9c",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:45:44.684554+00:00",
+      "last_processed": "2026-12-03T11:23:38.486619+00:00",
       "assign_fp": "67705e1c3d9f562005851979d7dfb71426185f455dbee1cca21670872a3ea67d"
     },
     "bibtex:Adam2026-tz": {
@@ -271,7 +271,7 @@
       "pdf_source": "drive",
       "content_hash": "1a4dc24b2e6a2e5cbdc58358f4d208bcad5a643b592145b00e6aa3ceecb65350",
       "podcast_linked": true,
-      "last_processed": "2026-09-08T10:20:38.909926+00:00",
+      "last_processed": "2026-12-03T11:21:45.814147+00:00",
       "assign_fp": "13377173300a59a3c0c02d88d67c4b7cf733d1235104b026c61c9f5c651da2a8"
     },
     "bibtex:Peters2026-mo": {
@@ -427,7 +427,7 @@
       "pdf_source": "drive",
       "content_hash": "a08750959c8fa4b78ab7a50632abdbf2213dc6d7a133ce2b89614731e093e6a3",
       "podcast_linked": true,
-      "last_processed": "2026-10-31T12:04:57.993541+00:00",
+      "last_processed": "2026-12-03T11:28:29.590876+00:00",
       "assign_fp": "c5b2db2ca649741ad6eabc83a84b9f625c79989318a334db6dc0bf41d3f907ff"
     },
     "bibtex:Dodds2026-df": {
@@ -899,7 +899,7 @@
       "pdf_source": "drive",
       "content_hash": "d8a5c3868c69a27ebb34b5e3182d54f6006d45ad225a67ecc4fa0770ee3a5bb6",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:59:27.173584+00:00",
+      "last_processed": "2026-12-03T11:24:31.632117+00:00",
       "assign_fp": "0296e7ef86ab4ac5e2e6546738db0b3331dc765639384d6b2b744753b1179852"
     },
     "bibtex:Gillespie2026-aa": {
@@ -1043,7 +1043,7 @@
       "pdf_source": "drive",
       "content_hash": "aca6e1505b5f3188399b49d0abfac3a223ed2336f02416e03a95c72865870495",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:59:27.173628+00:00",
+      "last_processed": "2026-12-03T11:22:35.425625+00:00",
       "assign_fp": "dc034ecedf44fdbeb788eb595600a4d569ed60374d235b984ce4110b42c55e73"
     },
     "bibtex:Bouchafra2026-ts": {
@@ -1234,7 +1234,7 @@
       "pdf_source": "drive",
       "content_hash": "3798a4576d0f8306d93ec0cf5224639cf37e35d363b1c9492bb6e480149a16cd",
       "podcast_linked": true,
-      "last_processed": "2026-07-10T14:17:32.324010+00:00",
+      "last_processed": "2026-12-03T11:31:19.069294+00:00",
       "assign_fp": "02fbcc49e49b692062327809713abcc7bede1ca2bef8b72f28984a5d63a73de2"
     },
     "bibtex:Triedman2025-uy": {
@@ -1847,7 +1847,7 @@
       "pdf_source": "drive",
       "content_hash": "b6cbee61c42252d8b1da3c8496c953029f604f8c689bcc5e52a0bf3cbcddcbba",
       "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.266779+00:00",
+      "last_processed": "2026-12-03T11:26:13.568582+00:00",
       "assign_fp": "0f9f103b13239c2b57cc4af1d2cec131fb47df70b00a515268c8e97dacf98317"
     },
     "bibtex:Humprecht2025-ml": {
@@ -2096,10 +2096,10 @@
         "platform-performance-and-authenticity",
         "social-media-platform-dynamics"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "7de49a8e7a6c77878878db11824295b2530d5241d8905674614a6fecdff494ac",
       "podcast_linked": true,
-      "last_processed": "2026-06-21T15:55:06.895480+00:00",
+      "last_processed": "2026-12-03T11:30:18.804877+00:00",
       "assign_fp": "48542e274316357096cfebf601129150ea2620fba0dc86204e0706b042f34451"
     },
     "bibtex:Gonzalez-Bailon2024-rq": {
@@ -2959,11 +2959,11 @@
         "platform-governance-and-data-access",
         "digital-media-and-political-communication-theory"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "e3acf719a14d5eab23b4f5afe9a22beb85d62bcd1221f87f6fb73befba3da203",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-07-03T06:08:36.618355+00:00",
+      "last_processed": "2026-12-03T11:25:19.440520+00:00",
       "assign_fp": "c2e956a4d48b6a91b4d333031746517aad8b95a882f8a363c270497d8b757ef2"
     },
     "bibtex:Jayaram2026-wd": {
@@ -2985,11 +2985,11 @@
         "platform-governance-and-data-access",
         "political-polarization-and-partisanship"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "dd7bc5ed1396eb2b4a161debf0f8d2a86c11fc9bc70fafc966452aced1ef01a0",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-07-03T06:08:36.618350+00:00",
+      "last_processed": "2026-12-03T11:29:19.675979+00:00",
       "assign_fp": "41d8a4dc47677f52c1afd45eb88f86ea640faec1688aae08dc201a327a3cfa44"
     },
     "bibtex:Hinck2026-yj": {
@@ -3343,11 +3343,11 @@
       "assign_fp": "0a9d1b0427f4aeac55aaa973f29111cf10e3250bf2408b7f5357d265220acee9",
       "doi": "10.1177/07352751241289925",
       "title": "The matrix of AI agency: On the demarcation problem in social theory",
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "1a40277f9df82f082d4b39a075486c344c0153eef8d0174ec4429f29dfa4cbd8",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-08-14T08:35:38.212575+00:00"
+      "last_processed": "2026-12-03T11:20:37.832351+00:00"
     },
     "bibtex:Bergeron-Boutin2026-yh": {
       "note_path": "Papers/Bergeron-Boutin2026-yh.md",
@@ -3358,11 +3358,11 @@
       "assign_fp": "1259a53bd510b41371f8dee4c8faae42ba3cde8a7fdf10e10e0c62e7947541f5",
       "doi": "10.1126/sciadv.adz6502",
       "title": "Untrustworthy sources on Facebook and Instagram in 2020: Concentrated exposure but no attitudinal effects",
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "0dedbc489af76fabc2ecd10ec527e8bf0c29e12c028cc5bf2d4bc81fc87bb457",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-08-14T08:35:38.212555+00:00"
+      "last_processed": "2026-12-03T11:27:20.164907+00:00"
     },
     "bibtex:Unknown2020-d568b728": {
       "note_path": "Papers/Unknown2020-d568b728.md",

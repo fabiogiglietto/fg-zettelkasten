@@ -6,7 +6,7 @@ year: 2025
 doi: 10.1017/s1537592724002123
 bibtex_key: Bennett2025-xs
 topics: [digital-media-and-political-communication-theory, political-polarization-and-partisanship]
-citation_count: 13
+citation_count: 29
 open_access: false
 source_url: https://doi.org/10.1017/s1537592724002123
 podcast_url: 
@@ -22,29 +22,37 @@ discovery_date: 2025-03-15T00:00:00Z
 
 ## Summary
 
-Bennett and Livingston argue that scholarship on democratic backsliding has been split between a "technocentric" paradigm fixated on individual-level cognitive effects of disinformation and an "institutionalist" paradigm focused on parties and elites — and that neither alone can explain the rise of illiberalism. Through a reflective synthesis anchored in the MAGA transformation of the Republican Party, they propose a "communication-as-organization" framework in which digitally networked publics constitute a new class of *digital surrogate organizations* that compete with, and ultimately overwhelm, traditional party gatekeepers. Memes, influencers, partisan media, operatives, and tax-exempt nonprofits weave once-scattered extremist factions into electorally consequential networks, pulling conservative parties toward authoritarianism in the US and across Europe.
+This reflection paper by W. Lance Bennett and Steven Livingston diagnoses a divide in explanations of democratic backsliding and proposes to bridge it. On one side sits a **technocentric paradigm** that attributes illiberalism to disinformation, algorithmic amplification, and individual-level cognitive effects; on the other sits an **institutionalist paradigm** focused on parties, elites, and gatekeeping (PDF p. 2). The authors argue neither alone explains the rise of illiberalism and introduce a mid-level concept—**digitally networked organizations** acting as **"digital surrogate organizations"**—to connect the two. Using Donald Trump and the MAGA movement's capture of the Republican Party as their central case, they show how once-scattered online extremist factions become integrated into conservative parties and pull them in illiberal directions, with parallels in Germany, Sweden, Italy, Hungary, and beyond (PDF p. 12).
 
 ## Key Contributions
 
-- Bridges technocentric and institutionalist accounts of backsliding through the concept of **digital surrogate organizations**.
-- Extends Ziblatt's surrogate organization theory to encompass crowd-enabled, digitally networked actors (QAnon, Proud Boys, Stop the Steal networks).
-- Reframes platform politics as *organization* rather than *persuasion*, applying Bennett & Segerberg's connective action continuum to party radicalization.
-- Identifies five interlocking networking mechanisms: partisan media/influencers, tax-exempt nonprofits, political operatives, elected leaders, and spreadable memes.
-- Offers a comparative research agenda for illiberal public spheres across democracies.
+- Proposes a mid-level framework of "digitally networked organizations" / "digital surrogate organizations" that bridges technocentric and institutionalist accounts of democratic backsliding (PDF p. 2, PDF p. 6).
+- Extends Ziblatt's "conservative dilemma" and "party surrogate organization" theory to include fluid online extremist networks (PDF p. 5).
+- Offers an explanation for why right-wing parties more readily absorb and stabilize extremist networks than left-wing ones.
+- Shifts the level of technological analysis from individual cognitive effects to organizational and institutional processes (PDF p. 6).
+- Provides a comparative lens applicable to illiberal movements across multiple democracies (PDF p. 12).
 
 ## Methods
 
-Conceptual synthesis and critical literature review spanning political communication, misinformation studies, and comparative democratization. The authors critique the technocentric paradigm (including the disputed backfire effect and the replication problems in correction research), extend institutionalist work (Ziblatt, Levitsky, Hacker & Pierson, Bermeo), and apply the connective action framework. Empirically, they draw on secondary sources, journalism, DFRLab data, and comparative European studies (AfD, Orbán, Swedish radical right, EU campaigns), with MAGA, Stop the Steal, and January 6 as illustrative cases.
+The paper is a conceptual reflection rather than an empirical study: it reviews and critiques two research literatures and proposes a synthesizing framework (PDF p. 2). The authors adapt Bennett and Segerberg's "communication as organization" and "connective action" model, arraying organizational forms along a continuum from hierarchical brokering organizations to crowd-enabled networks (PDF p. 7). They graft this onto Ziblatt's conservative-dilemma and surrogate-organization concepts from the institutionalist literature (PDF p. 5), and illustrate the synthesis with case evidence including the Stop the Steal movement, QAnon, the Willard Hotel "command center," the Michigan Whitmer kidnapping plot, and the January 6 insurrection (PDF p. 9).
 
 ## Findings
 
-- Misinformation research is conceptually fragmented and dominated by individual-level cognitive approaches with mixed, often non-replicable results.
-- Roughly $70 million in funding (2016–2021) has channeled academic attention toward individual-level correction at the expense of institutional analysis.
-- Republican Party boundaries have become "porous," absorbing extremist digital surrogates alongside legacy ones like Fox News and the Koch network.
-- The Stop the Steal meme generated over 70 million online engagements (Sept 2020–Feb 2021), acting as a cross-platform networking mechanism.
-- Acceptance of Biden's 2020 victory fell from 69% (2021) to 61% (2024); only 31% of Republicans accepted it by 2024.
-- Parallel patterns of nativist, anti-gender, and "lost greatness" mobilization appear in Germany, Hungary, Sweden, and EU-level campaigns.
+- Correction efforts show weak, short-lived effects, and the alarming "backfire effect" failed to replicate in later research, where it was traced to a poorly worded correction treatment (PDF p. 4).
+- Most of a sample of a hundred published social and cognitive psychology findings failed to replicate, undermining confidence in individual-level cognitive studies (PDF p. 4).
+- Between 2016 and 2021, over $70 million flowed to a handful of universities to establish misinformation research centers, attracting data scientists without social science grounding (PDF p. 4).
+- The "Stop the Steal" meme generated over 8,200 articles and more than 70 million engagements across platforms, with 83% of engagements on YouTube (PDF p. 10).
+- Belief in Biden's legitimate 2020 victory declined despite evidence, falling to 61% of US adults and just 31% of Republicans by 2024 (PDF p. 10).
+- Trump amplified QAnon by retweeting at least 90 posts from 49 QAnon accounts during the 2020 campaign (PDF p. 10).
+- Networked left-wing mobilizations (e.g., Occupy Wall Street) tend to dissolve back into constituent parts because diverse issue groups resist forming enduring hierarchical coalitions (PDF p. 7–8).
+
+## Limitations
+
+- The authors can offer only brief illustrations of each networking mechanism due to space constraints (PDF p. 8).
+- They caution that Trump's rhetoric alone is not responsible; the dynamics are interactive and circular, warning against single-cause explanations (PDF p. 12).
+- They acknowledge important cross-national differences in electoral and media systems that condition the framework's application (PDF p. 11).
+- They disclose that one author (Livingston) received a $5 million Knight Foundation grant of the kind the paper critiques (PDF p. 13).
 
 ## Connections
 
-This piece's organizational reframing of platform politics speaks directly to work showing that elite and partisan media supply — not algorithmic exposure alone — drives polarized information ecosystems, e.g. [[Bakshy2015-rn]], [[Gonzalez-Bailon2024-rq]], and [[Budak2024-ef]]. Its account of how memes and influencers knit extremist factions into party infrastructure resonates with research on coordinated rumoring and election denial networks ([[Starbird2025-jj]], [[Prochaska2025-ef]], [[Donovan2025-ws]], [[Marwick2025-ov]]) and on the comparative dynamics of right-wing illiberal communication ([[Frischlich2025-vn]], [[Humprecht2025-ml]], [[Kalsnes2025-zb]]). The authors' skepticism of individual-level correction paradigms also dialogues critically with the inoculation and debunking tradition represented by [[van-der-Linden2026-jt]] and [[Spampatti2026-kx]].
+This paper's diagnosis of asymmetric polarization and networked radicalization on the Right connects directly to work on partisan conflict and sorting such as [[Iyengar2019-jj]], and to the propaganda- and institution-centered accounts of the US media ecosystem exemplified by [[Benkler2018-lw]] and [[Bennett2018-ys]]. Its critique of the technocentric disinformation paradigm engages the demand-side and corrective-effects literatures represented by [[Osmundsen2021-et]] and [[Nyhan2023-gb]], while its attention to platform affordances and hybrid media organization resonates with [[Chadwick2013-ns]], [[Gillespie2010-as]], and comparative studies of cross-national illiberal resilience like [[Humprecht2020-gd]] and [[Heft2021-ky]].
