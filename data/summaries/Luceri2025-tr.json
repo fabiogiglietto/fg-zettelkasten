@@ -1,23 +1,191 @@
 {
-  "abstract": "This paper develops a computational framework for detecting coordinated inauthentic behavior (CIB) on TikTok, addressing a gap in influence-operations research that has largely focused on text-centric platforms. The authors adapt a network-based approach to TikTok's video-first content and interaction structures, building user similarity networks to surface coordinated activity. The work evaluates which behavioral signals are most diagnostic of coordination in this ecosystem and discusses the challenges and opportunities specific to video platforms.",
+  "abstract": "The paper develops and evaluates the first large-scale computational framework for detecting coordinated inauthentic behavior (CIB) on TikTok, adapting network-based coordination detection methods (previously used mainly on text-centric platforms like Twitter/X) to TikTok's video-first ecosystem. Using a dataset of about 1.35M TikTok videos related to the 2024 U.S. Presidential Election, the authors construct user similarity networks from behavioral traces such as synchronized posting, shared hashtag sequences, shared domains, and audio/video similarity, then prune these networks to isolate likely coordinated clusters. They find clear evidence of coordinated campaigns, including AI-generated voiceovers and manufactured split-screen videos, while some TikTok-native interaction features (Duet, Stitch, video replies) reflect organic rather than coordinated engagement.",
   "key_claims": [
-    "Coordinated inauthentic behavior detection methods designed for text-centric platforms do not straightforwardly transfer to video-first platforms like TikTok.",
-    "Network-based user similarity approaches can be adapted to TikTok's distinctive content and interaction structures to detect CIB.",
-    "Video-first ecosystems present both unique challenges and new opportunities for identifying coordinated influence operations."
+    "This work provides the first systematic computational study of coordinated inauthentic behavior on TikTok, a video-first platform largely unexamined in prior CIB research.",
+    "Detecting coordination on TikTok requires methodological adaptations because the platform lacks explicit interaction graphs and relies on video and audio rather than text.",
+    "Several behavioral signals effectively surface coordination clusters, but TikTok-specific interaction features like Duet, Stitch, and video replies mostly reflect organic engagement.",
+    "Generative AI, including synthetic voiceovers and audio deepfakes, is emerging as a tool in coordinated inauthentic campaigns on TikTok.",
+    "Platform enforcement appears limited, as only a small fraction of suspicious accounts were suspended or removed.",
+    "CIB signals on TikTok are fragmented, with different account subgroups within the same campaign using distinct, minimally overlapping coordination tactics."
   ],
   "methods": [
-    "Development of a computational framework for CIB detection on TikTok.",
-    "Construction of user similarity networks based on shared behavioral or content traces, adapted from prior CIB detection literature.",
-    "Empirical evaluation of the framework on TikTok data (specific dataset details not given in the abstract)."
+    "The study analyzes a subset of about 1.35M TikTok videos posted by 362K users between August 1 and October 31, 2024, drawn from a public election dataset collected via the TikTok Research API.",
+    "The framework proceeds in three stages: extracting behavioral traces, constructing similarity networks for each trace, and pruning networks via graph techniques to detect CIB clusters.",
+    "Behavioral traces examined include hashtag sequence, synchronized posting, co-domain, co-duet, co-stitch, co-reply, speech similarity, and video similarity.",
+    "Bipartite user-entity graphs are weighted using TF-IDF and projected onto user space with cosine similarity to form user-user similarity networks.",
+    "Speech is transcribed with OpenAI Whisper and embedded with a multilingual sentence-transformer, while videos are embedded using the ViSiL model; FAISS enables scalable nearest-neighbor similarity search.",
+    "Networks are pruned using eigenvector centrality thresholds (node pruning) and a combined edge-filtering plus node-pruning strategy to prioritize precision and minimize false positives.",
+    "Clusters were validated with a mixed-methods approach combining automated analysis and independent manual inspection by two annotators.",
+    "AI-generated voiceovers were identified by extracting mel-spectrograms and applying DBSCAN clustering following a voice deepfake detection methodology.",
+    "Audio authenticity was assessed using the ECAPA-TDNN speaker model, comparing suspect TikTok clips against verified recordings from the In the Wild dataset."
   ],
   "findings": [
-    "The abstract indicates the framework can detect coordinated activity on TikTok by leveraging platform-specific signals, but specific empirical results are not detailed in the available text."
+    "A fully connected cluster of 68 accounts sharing identical hashtag sequences and a candidate-linked username prefix was found in August, with posts under five minutes apart indicating tight synchronization.",
+    "Over one-third of videos in the hashtag cluster used AI-generated voiceovers, with nine distinct synthetic voice clusters emerging from spectrogram analysis.",
+    "A September cluster used manufactured split-screen videos pairing political footage with unrelated visuals, apparently to imitate Duets and evade duplication detection.",
+    "The co-domain trace revealed clusters whose accounts shared candidate-linked usernames and URLs redirecting to the same landing page promoting a film, posting without hashtags and in synchronized windows.",
+    "Synchronous posting analysis uncovered multiple distinct clusters including political news impersonation, merchandise marketing, stock-market impersonation, and Gaza donation campaigns.",
+    "Forensic audio analysis showed clear separation (Fisher's ratio approximately 5.77) between verified and suspect audio, indicating a substantial portion of suspect clips were artificially synthesized.",
+    "Coordinated accounts in the video similarity network posted almost exclusively between 6pm and 8pm UTC with a sharp peak at zero-hour posting gaps, unlike organic users.",
+    "Duet, Stitch, co-reply, and comment-based co-domain and textual similarity signals did not yield compelling evidence of coordination, reflecting organic engagement norms.",
+    "Detection methods remained robust under simulated 5% and 10% data loss, recovering nearly all coordinated accounts."
   ],
   "contributions": [
-    "One of the first computational frameworks tailored to detecting coordinated inauthentic behavior on TikTok specifically.",
-    "Extension of network-based CIB detection methodology from text-centric platforms to a video-first ecosystem.",
-    "Identification of the distinctive challenges and opportunities that video platforms pose for influence-operation detection."
+    "Provides the first empirical, large-scale computational framework for detecting coordinated inauthentic behavior on TikTok.",
+    "Adapts and extends established network-based CIB detection methods to TikTok's multimodal content and interaction structures, including novel audio and video similarity traces.",
+    "Introduces TikTok-native coordination signatures such as watermark reuse, synthetic voice patterns/audio deepfakes, and manufactured split-screen formats.",
+    "Demonstrates the role of generative AI in modern coordination campaigns and argues for multimodal detection approaches.",
+    "Highlights an enforcement gap between detection and platform moderation action, motivating proactive interventions.",
+    "Releases code to support reproducibility and future research on video-first influence operations."
   ],
-  "framing": "The paper situates itself within the literature on online influence operations and coordinated inauthentic behavior detection, which has predominantly examined platforms like Twitter/X and Facebook. It positions TikTok as an underexplored but increasingly consequential venue for influence operations, arguing that video-first platforms require methodological adaptation rather than direct importation of existing techniques.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "Some behavioral signals did not yield clusters indicative of inauthentic behavior, and it is unclear whether this reflects method limitations, lower prevalence, or dataset-specific context.",
+    "No single pruning or filtering strategy was consistently effective across all indicators, requiring trace-specific tuning.",
+    "The conservative, precision-focused approach provides only a lower bound on CIB prevalence and may miss weaker or emerging coordination signals.",
+    "Clusters across indicators were not fully overlapping, and fusion strategies integrating multiple signals remain future work.",
+    "TikTok's Research API imposes structural constraints such as rate limits, incomplete metadata returns, and inconsistent quota fulfillment."
+  ],
+  "framing": "The paper positions itself within the literature on detecting coordinated inauthentic behavior and online influence operations, which has focused heavily on text-centric platforms such as Twitter/X, Facebook, and Telegram. It extends network-based coordination detection paradigms to the understudied, algorithmically-driven, video-first TikTok ecosystem, drawing on research in misinformation diffusion, bot/troll detection, and multimodal content analysis.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": false
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": false
+      },
+      {
+        "page": 5,
+        "verified": false
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": false
+      }
+    ],
+    "findings": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": false
+      },
+      {
+        "page": 6,
+        "verified": false
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": false
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 24,
+    "verified": 16,
+    "relocated": 1,
+    "unverified": [
+      {
+        "field": "methods",
+        "index": 2
+      },
+      {
+        "field": "methods",
+        "index": 4
+      },
+      {
+        "field": "methods",
+        "index": 5
+      },
+      {
+        "field": "methods",
+        "index": 8
+      },
+      {
+        "field": "findings",
+        "index": 1
+      },
+      {
+        "field": "findings",
+        "index": 2
+      },
+      {
+        "field": "findings",
+        "index": 7
+      }
+    ],
+    "ratio": 0.708
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

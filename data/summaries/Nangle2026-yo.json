@@ -1,27 +1,121 @@
 {
-  "abstract": "This article investigates how far-right actors on Instagram leverage positive affect, humour, and memetic content to normalise extremist worldviews. Conceptualising far-right Instagram as an 'affective-discursive ecology,' the authors combine algorithmic ethnography with multimodal discourse analysis of 2,603 Reels featuring far-right adjacent themes. The study examines how platform logics, ideology, and emotion intersect to facilitate mainstreaming and mobilisation of extremist content.",
+  "abstract": "This article investigates how far-right and adjacent communication on Instagram Reels uses positively valenced affect — humour, nostalgia, pride — to normalise and mainstream extremist worldviews. Using algorithmic ethnography and multimodal discourse analysis of 2603 Reels, it conceptualises far-right Instagram as an 'affective–discursive ecology' where ideology, emotion and platform logics intersect. The authors identify three overlapping affective modalities (humorous/ironic/meta-reflexive, wholesome/nostalgic, and inspirational/glorifying) and show how algorithmic clustering politicises ostensibly neutral content through contextual adjacency. They argue that effective responses must address the emotional, aesthetic and infrastructural conditions of far-right circulation.",
   "key_claims": [
-    "Far-right communication on Instagram employs positively valenced affect and humour as strategies to normalise extremist worldviews.",
-    "Far-right Instagram constitutes an 'affective-discursive ecology' in which ideology, emotion, and platform logics are mutually constitutive.",
-    "Multimodal softening through memes and humorous Reels facilitates the mainstreaming of far-right ideas.",
-    "Algorithmic proximity on Instagram contributes to the visibility, circulation, and mobilisation of far-right content."
+    "Far-right communicators use positively valenced affect and humour to mask extremist messages and make them more acceptable and shareable, supporting their circulation across platforms.",
+    "Far-right Instagram can be understood as an affective–discursive ecology in which feeling, ideology and platform logics intertwine through everyday participation.",
+    "Three overlapping affective–discursive modalities render far-right content resonant and shareable: humorous/ironic/meta-reflexive, wholesome/nostalgic, and inspirational/glorifying/aspirational.",
+    "Algorithmic clustering politicises ostensibly non-political or oppositional material by placing it in proximity to overtly far-right content.",
+    "The analysis complicates linear models of radicalisation, showing that far-right narratives gain traction through affective circulation and algorithmic proximity rather than overt ideological solicitation."
   ],
   "methods": [
-    "Algorithmic ethnography of Instagram to trace the circulation and recommendation of far-right adjacent content.",
-    "Multimodal discourse analysis of audiovisual, textual, and affective dimensions of Reels.",
-    "Analysis of a dataset of 2,603 Reels featuring far-right adjacent themes."
+    "The study employs multimodal discourse analysis combined with iconographic and iconological methods to examine how ideological and affective cues are encoded across visual, sonic and textual layers in Instagram Reels.",
+    "Data were collected via algorithmic ethnography using two researcher-created Instagram profiles that interacted with curated content over time to approximate algorithmically mediated exposure.",
+    "A total of 2603 Instagram Reels were collected between February and November 2025, archived and coded in NVivo until thematic saturation was reached.",
+    "Accounts and Reels were classified as far-right aligned through triangulated indicators including explicit ideological markers, far-right narratives, and thematic convergence, with inclusion requiring a minimum engagement threshold.",
+    "Each Reel was coded at three levels — visual, sonic and textual — using a combined deductive–inductive codebook with four code families, with a secondary coder reviewing a subset."
   ],
   "findings": [
-    "Far-right Instagram content relies on positive affect and humour rather than overt hostility to soften extremist messaging.",
-    "Memetic and multimodal forms function as vehicles for normalisation and mainstreaming of far-right ideology.",
-    "Platform algorithmic logics produce proximity between mainstream and far-right adjacent content, supporting mobilisation."
+    "Humour and irony reframe exclusionary messages as playful and shareable, allowing uncommitted users to disavow seriousness while still amplifying extremist narratives.",
+    "World War II and Nazi-themed content circulated across a spectrum of tones, with humorous and ostensibly neutral material appearing adjacent to overt propaganda, making extremist narratives ambiently familiar.",
+    "Wholesome and nostalgic aestheticisation softens extremist messaging through tranquil imagery and sentimental music, including humanising portrayals of Adolf Hitler using coded euphemisms.",
+    "Inspirational and glorifying aestheticisation mobilises through martial, triumphant affect and idealised gendered bodies, framing ideological commitment as heroic civilisational defence.",
+    "The three modalities interlock rather than forming a sequential pipeline: humour opens participation, nostalgia creates attachment, and glorifying aesthetics channel attachment into purpose.",
+    "Recommendation systems fold benign or progressive content, often from minority or queer creators, into far-right viewing circuits because far-right users engage through ridicule and outrage."
   ],
   "contributions": [
-    "Introduces the concept of 'affective-discursive ecology' to theorise far-right communication on Instagram.",
-    "Bridges literatures on mainstreaming, memetic communication, and affective publics with platform and algorithm studies.",
-    "Provides a large-scale multimodal empirical analysis of far-right Reels, an under-studied format.",
-    "Demonstrates a methodological combination of algorithmic ethnography and multimodal discourse analysis for studying extremism on visual platforms."
+    "Introduces and develops the concept of 'affective–discursive ecologies' to describe how ideology, emotion and platform logics co-constitute far-right Instagram.",
+    "Provides an empirical typology of three overlapping affective–discursive modalities (humorous/ironic, wholesome/nostalgic, inspirational/glorifying) in far-right short-form video.",
+    "Operationalises and deepens Rothut et al.'s (2024) account of susceptibility in mainstreaming, mapping modalities to factors 7–9 of their model.",
+    "Extends Ahmed's (2004) theory of affective economies by showing how emotions acquire political force through multimodal cues and algorithmic clustering within curated feeds.",
+    "Demonstrates how algorithmic proximity politicises neutral or oppositional content, complicating linear models of radicalisation and informing moderation, governance and digital literacy."
   ],
-  "framing": "The paper positions itself at the intersection of research on the mainstreaming of the far right, memetic and affective communication, and critical platform studies. It contributes to debates about how visual social media platforms enable the normalisation of extremism through everyday, emotionally resonant content rather than overtly hostile rhetoric.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The study's qualitative scope and focus on content rather than reception limit claims about producer intent or audience uptake.",
+    "The purpose-driven algorithmic ethnography design, with researcher accounts primarily engaging far-right content, likely intensified ideological density relative to typical user experiences and constrains interpretations of recommendation dynamics (RQ2).",
+    "The content-driven classification may conflate strategic ideological signalling with opportunistic engagement-seeking practices such as 'approval farming' or ironic provocation.",
+    "Algorithmic ethnography does not grant insight into the technical workings of recommendation systems; interpretations of algorithmic dynamics are inferential and based on observed exposure patterns.",
+    "Research-persona accounts operated within Western Europe, so initial hashtag results and recommendations may reflect regionally specific visibility patterns; saturation is provisional in a dynamic environment."
+  ],
+  "framing": "The paper positions itself within research on far-right digital cultures, mainstreaming, memetic communication, multimodality and affect theory, drawing especially on Rothut et al.'s model of mainstreaming, Ahmed's affective economies, Papacharissi's affective publics and Shifman's theory of memes. It frames contemporary far-right communication as a multimodal, affectively mediated phenomenon shaped by platform affordances rather than solely explicit ideological argument.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 20,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 15,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

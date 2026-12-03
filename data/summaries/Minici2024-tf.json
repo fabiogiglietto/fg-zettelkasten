@@ -1,29 +1,112 @@
 {
-  "abstract": "This paper introduces IOHunter, a graph foundation model designed to detect coordinated information operations (IOs) on social media platforms. The approach combines language models with graph neural networks to identify IO drivers across diverse campaigns, addressing the challenge of generalization across different operations and platforms. The authors evaluate the model on datasets from six different state-sponsored campaigns on X (formerly Twitter), demonstrating improved performance in both supervised and out-of-distribution scenarios.",
+  "abstract": "The paper introduces IOHunter, a Graph Foundation Model for detecting users who orchestrate online information operations (IOs), known as IO drivers. The approach combines Language Model embeddings of user text content with Graph Neural Network message-passing over user similarity networks, fused via a cross-attention mechanism. Evaluated on six Twitter IO datasets from UAE, Cuba, Russia, Venezuela, Iran, and China, IOHunter achieves state-of-the-art performance in supervised, data-scarce, and cross-IO generalization settings.",
   "key_claims": [
-    "Existing IO detection methods struggle to generalize across different information operations and require labeled data that is often scarce.",
-    "A graph foundation model approach combining language models and graph neural networks can effectively identify IO drivers across heterogeneous campaigns.",
-    "IOHunter achieves state-of-the-art performance in detecting coordinated IO drivers, including in out-of-distribution and few-shot settings.",
-    "Foundation models for graph-based social network analysis represent a promising direction for combating online manipulation."
+    "IOHunter combines GNN message passing with multi-modal information from both network structure and textual content to detect IO drivers.",
+    "IOHunter achieves improvements of up to +20% in Macro-F1 over the prior state of the art in IO detection.",
+    "The work represents a step toward Graph Foundation Models tailored specifically to IO detection on social media.",
+    "Integrating multi-modal signals with massive pretraining while keeping LM weights frozen is an effective strategy for a GFM for IO detection."
   ],
   "methods": [
-    "Development of IOHunter, a model integrating language models with graph neural networks (GNNs).",
-    "Evaluation on six datasets of state-sponsored information operations originating from different countries on X (Twitter).",
-    "Testing under supervised learning conditions as well as out-of-distribution and generalization scenarios.",
-    "Comparison against existing baselines for IO driver detection."
+    "The task is framed as binary node classification on an undirected similarity network, optimizing a multi-modal projection and a probabilistic classifier via Binary Cross-Entropy loss.",
+    "Five similarity networks (co-URL, co-hashtag, text similarity, co-retweet, fast-retweet) are built from behavioral traces and combined into a Fused Similarity Network.",
+    "Textual content embeddings are extracted with a frozen Sentence Transformer (SBert), averaging per-user content, while structural context is encoded as bucketed degree one-hot vectors.",
+    "Content and contextual embeddings are merged with a cross-attention mechanism and fully-connected layers, then passed to a GNN (GCN or Sage) with a logit head.",
+    "Experiments use six Twitter datasets, a 60-20-20 random split, Macro-F1 as the metric, and results averaged over five random seeds.",
+    "A leave-one-out cross-country strategy pretrains on five countries and tests on the held-out one, optionally fine-tuning on 0.1% of the test country's data."
   ],
   "findings": [
-    "IOHunter outperforms baseline methods in identifying IO drivers across multiple campaign datasets.",
-    "The model demonstrates strong generalization capabilities to unseen information operations.",
-    "Combining textual (language model) and structural (graph) signals yields better detection than either modality alone.",
-    "The approach is effective even with limited labeled data, supporting few-shot detection scenarios."
+    "IOHunter consistently outperforms node2vec+RF across all six datasets, with an average Macro-F1 gain of 9.25% and gains ranging from +1.8% (UAE) to +20% (Iran).",
+    "The cross-attention mechanism outperforms simple multi-modal concatenation on all six datasets and yields more stable results.",
+    "Under data scarcity, IOHunter remains superior at all sparsification levels, achieving around 80% Macro-F1 with only 0.1% of training data on UAE, Cuba, and Venezuela.",
+    "The pretrain-only strategy surpasses the 0.1%-trained supervised baseline on four of six datasets, and fine-tuning on 0.1% yields over 10% average Macro-F1 improvement.",
+    "The ablation shows the full IOHunter outperforms versions lacking graph, text, or cross-attention components, with text via cross-attention adding roughly 9% over graph-only."
   ],
   "contributions": [
-    "Introduction of a graph foundation model paradigm for online information operations detection.",
-    "A unified framework integrating language and graph representations for coordinated behavior detection.",
-    "Empirical demonstration of cross-campaign generalization across six state-sponsored IO datasets.",
-    "Advancement of tools for protecting democratic discourse and combating coordinated manipulation on social media."
+    "Proposes IOHunter, an architecture combining GNN message passing with LM-derived text embeddings fused via cross-attention for IO driver detection.",
+    "Demonstrates state-of-the-art IO detection performance across six country datasets in supervised, data-scarce, and cross-IO regimes.",
+    "Introduces a Graph Foundation Model framework for IO detection that generalizes across geopolitical contexts via pretraining and minimal-data fine-tuning.",
+    "Provides public code and datasets for reproducibility."
   ],
-  "framing": "The paper situates itself at the intersection of computational social science, graph machine learning, and online safety research. It positions information operations detection within the emerging paradigm of foundation models, extending their promise from language and vision to graph-structured social data, and contributes to ongoing efforts to safeguard democratic processes from coordinated online manipulation.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "With extremely sparse training data (e.g., 0.1%), there is significant variability in results across random seeds.",
+    "Simple multi-modal concatenation offers limited advantage over a graph-only unimodal classifier, reflecting known challenges in training multi-modal classifiers that beat the best unimodal alternative."
+  ],
+  "framing": "The paper positions itself at the intersection of machine-learning and network-based detection of state-sponsored information operations and the emerging literature on Graph Foundation Models, arguing that integrating Language Models with Graph Neural Networks can overcome the generalization limits of prior node2vec and content-only approaches, especially for cross-IO detection across different languages and coordination strategies.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 15,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

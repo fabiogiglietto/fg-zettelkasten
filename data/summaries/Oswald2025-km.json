@@ -1,23 +1,144 @@
 {
-  "abstract": "This paper examines the 'production-consumption gap' on social media, where a small minority of highly active users generate most political content while the majority consume passively. The authors argue this skew distorts perceptions of public opinion for both ordinary citizens and researchers who rely on social media data. They frame visible online discourse as merely the 'tip of an iceberg' that obscures the broader, silent public.",
+  "abstract": "This paper argues that on social media a small, atypical minority of highly active users produces the majority of political content, while the majority passively consume it and remain silent — a pattern the authors call the production–consumption gap and illustrate with the metaphor of an iceberg whose tip is all that is visible. The authors explain how this gap distorts perceptions of public opinion for citizens, journalists, politicians, and researchers, and how it is further amplified when biased analyses are communicated publicly and when large language models are trained on social media text. They outline methodological threats to social media research and propose a 'perception-and-learning' mechanism as an alternative to echo-chamber/exposure theories of polarization, along with recommendations for study design and intervention research.",
   "key_claims": [
-    "A small minority of users produces the majority of political content on social media, a pattern that holds across platforms, time periods, and cultural contexts.",
-    "Most users consume content passively and remain silent, making observable online discourse unrepresentative of broader public opinion.",
-    "Both citizens and researchers risk drawing incorrect inferences about public opinion from this skewed visible content.",
-    "The production-consumption gap has substantive and (presumably methodological) implications for understanding democratic discourse."
+    "A persistent production–consumption gap exists across time, platforms, and political cultures, whereby a small minority of 'power users' produce most online political content and the majority 'lurk' and consume passively.",
+    "Because content on social media represents only the visible 'tip of the iceberg', citizens and scholars can draw incorrect inferences about the submerged mass of public opinion.",
+    "The gap has three consequences: citizens develop distorted perceptions of public opinion, researchers develop skewed understandings, and communicating biased analyses amplifies the distortion.",
+    "Content producers are systematically different from other users (e.g., more ideologically extreme), so the gap could have a polarizing influence on political discourse.",
+    "Using social media content as a proxy for public opinion abandons the democratic principle of equal weighting and over-weights vocal, unrepresentative users.",
+    "Polarization may be better understood as alignment between personal and perceived public opinion through social learning, rather than through self-selection into echo chambers or content exposure.",
+    "The hyper-visibility of extreme political views, rather than content exposure, may be the core problem connecting digital media and political polarization."
   ],
   "methods": [
-    "Conceptual and synthesis piece drawing on prior empirical findings about user activity distributions across social media platforms (specific methods not detailed in available abstract)."
+    "This is a conceptual/theoretical argument article that synthesizes existing literature and illustrates its claims with secondary survey data rather than reporting a new empirical study.",
+    "The authors illustrate the production–consumption gap using data from the German Longitudinal Election Study (N = 10,143), with replication materials on OSF.",
+    "They draw on cited empirical studies across platforms (Twitter, YouTube) and surveys from the U.S. and Germany to document the gap.",
+    "They propose user-centered data collection methods combining surveys with donated digital trace data and web-tracking to reach the silent majority."
   ],
   "findings": [
-    "The production-consumption asymmetry is a robust, cross-platform, cross-cultural, and temporally consistent phenomenon.",
-    "Visible online political content systematically misrepresents the views of the silent majority."
+    "In the German 2021 election data, 50.8% reported no political social media use and only 9.5% actively produced content, with 28.4% consuming passively and 11.3% liking/sharing/commenting.",
+    "In the U.S., most users say they never (37%) or rarely (34%) share their political views online.",
+    "Users overperceive moral outrage and emotionality in posts, inflating beliefs about intergroup hostility.",
+    "Pluralistic ignorance can be strong: 80 to 90 percent of Americans underestimate support for climate change mitigation policies.",
+    "Those who frequently post on a platform are more likely to comply with studies conducted on that platform, creating differential compliance and attrition.",
+    "Correlational evidence links social media use and polarization consistently, but causal evidence of polarization via content exposure is mixed; the reverse path of extreme users being more active fits the iceberg phenomenon.",
+    "A U.S. mega-study found that presenting corrective survey data about outpartisan support for undemocratic practices reduced such support."
   ],
   "contributions": [
-    "Articulates the 'tip of the iceberg' framing for understanding distortions in social media-based perceptions of public opinion.",
-    "Highlights risks for both lay citizens forming impressions of public opinion and for researchers using social media as a data source.",
-    "Synthesizes evidence of the production-consumption gap as a consistent empirical regularity."
+    "Synthesizes the production–consumption gap into a unifying 'tip of the iceberg' framework spanning substantive and methodological consequences.",
+    "Identifies two distinct methodological challenges — misleading inferences about public opinion (empirical estimand) and limited generalizability of intervention effects (theoretical estimand) — and offers concrete recommendations summarized in a table.",
+    "Advocates user-centered data collection combining surveys with digital behavioral data to capture consumers and producers alike.",
+    "Proposes an alternative 'perception-and-learning' mechanism for polarization based on alignment between personal and perceived public opinion through social learning.",
+    "Suggests metacognitive and supply-side interventions (base-rate cues, contextual annotations, content moderation of high-impact accounts, algorithmic interventions) to counteract distortions."
   ],
-  "framing": "The paper sits at the intersection of political communication, public opinion research, and computational social science, engaging with debates about the validity of using social media traces as proxies for public attitudes and about how online environments shape perceptions of collective opinion.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The iceberg metaphor oversimplifies a more fine-grained engagement hierarchy that varies across platforms and affordances.",
+    "Information about exposure to online content is largely missing from both social media data and survey data.",
+    "There is no one-size-fits-all sampling approach; user-centered data collection is costly and not always feasible under budget constraints.",
+    "The proposed perception-and-learning mechanism is presented as plausible and in line with psychological literature but requires further empirical examination.",
+    "Metacognitive myopia literature suggests distorted mental representations are difficult to fix even when people are aware of the distortion."
+  ],
+  "framing": "The paper positions itself within computational social science and political communication research on social media and politics, drawing on survey methodology (total error framework, estimands following Lundberg et al.) and on psychological theories of social norms, pluralistic ignorance, metacognitive myopia, and the feature-positive effect. It engages critically with echo-chamber and filter-bubble theories of polarization, proposing a perception-and-social-learning alternative.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": false
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 2,
+        "verified": false
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": false
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 15,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "key_claims",
+        "index": 5
+      },
+      {
+        "field": "findings",
+        "index": 0
+      },
+      {
+        "field": "findings",
+        "index": 6
+      }
+    ],
+    "ratio": 0.833
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

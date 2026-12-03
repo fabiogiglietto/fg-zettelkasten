@@ -1,23 +1,126 @@
 {
-  "abstract": "This paper examines cross-platform variation in news sharing behavior across seven social media platforms, addressing a gap in research that has predominantly focused on Twitter/X or Facebook. The authors analyze how user engagement relates to the political orientation and quality of news domains being shared. The study aims to characterize the broader, increasingly fragmented social media landscape with respect to partisan and low-quality news dissemination.",
+  "abstract": "This working paper examines how user engagement relates to the political orientation and quality of news domains shared across seven social media platforms (Twitter/X, BlueSky, TruthSocial, Gab, GETTR, Mastodon, and LinkedIn). Analyzing over 10 million posts containing news links shared in January 2024, the authors find that platforms with more conservative user bases host lower-quality news. They show that the relationship between political lean and engagement varies strongly across platforms (an 'echo platform' pattern), whereas lower-quality news consistently receives more engagement than higher-quality news on every platform studied.",
   "key_claims": [
-    "Patterns of engagement with partisan and low-quality news diverge meaningfully across different social media platforms",
-    "Single-platform studies (especially of Twitter/X) provide an incomplete picture of news sharing dynamics in the contemporary social media ecosystem",
-    "Cross-platform comparison is necessary for understanding the role of social media in news dissemination"
+    "There is no consistent 'right wing advantage' on social media; the relationship between political lean and engagement is heterogeneous across platforms.",
+    "News shared on platforms with more conservative user bases tends to be lower quality on average.",
+    "Lower-quality news posts receive higher average engagement across all platforms examined, despite higher-quality news being more prevalent.",
+    "Conservative news gets more engagement on conservative-dominated platforms and liberal news on liberal-dominated platforms, consistent with an 'echo platform' view.",
+    "The underperformance of high-quality news may reflect user preferences rather than algorithmic bias, since it persists even without ranking algorithms."
   ],
   "methods": [
-    "Comparative analysis of user engagement with news content across seven social media platforms",
-    "Examination of the relationship between engagement metrics and news domains' political orientation",
-    "Examination of the relationship between engagement metrics and news domains' quality ratings"
+    "The authors collected all posts containing links to rated news domains shared on seven platforms during January 2024, yielding nearly 11 million posts.",
+    "News quality was measured using domain trustworthiness ratings aggregated from fact-checkers, journalists, and academics across 11,520 domains.",
+    "Political lean of each news domain was estimated using GPT4o with a prompt rating domains on a -5 to 5 scale, validated against other measures.",
+    "The analysis meta-analyzes separate linear regressions per platform predicting log-transformed engagement from domain political lean or quality.",
+    "All models include user fixed effects to account for all baseline variation in engagement across users.",
+    "Data were collected via platform search features and APIs; for Mastodon a list of 345 public servers was used."
   ],
   "findings": [
-    "Engagement patterns with partisan and low-quality news vary significantly across platforms (specific findings not available from abstract alone)"
+    "There is a strong negative correlation at the platform level between average news quality and conservative lean of news shared.",
+    "High-quality news is substantially more prevalent than low-quality news overall across platforms.",
+    "There is no significant overall relationship between political lean and engagement due to significant heterogeneity across platforms.",
+    "The association between political lean and engagement is predicted by the average political lean of content shared on each platform.",
+    "Across all seven platforms, posts linking to lower-quality news sources receive significantly more engagement.",
+    "Posts linking to lower-quality sites receive roughly 10% more engagement than links to high-quality sites.",
+    "On Twitter/X, lower-quality links also receive more views (impressions).",
+    "The low-quality engagement pattern holds strongly even on Mastodon, which ranks posts chronologically, suggesting it is not purely algorithmic.",
+    "The pattern is driven more by underperformance of popular high-quality outlets than by overperformance of low-quality sites."
   ],
   "contributions": [
-    "Provides one of the first systematic cross-platform comparisons of news sharing behavior spanning seven social media platforms",
-    "Expands empirical knowledge beyond the dominant focus on Twitter/X and Facebook",
-    "Offers evidence relevant to understanding misinformation and partisan content spread in a fragmented platform landscape"
+    "Provides a rare cross-platform analysis of news-sharing engagement across seven social media platforms rather than relying on a single platform like Twitter/X.",
+    "Shows that the 'right wing advantage' is not universal but depends on platform user base, supporting an 'echo platform' perspective.",
+    "Demonstrates that the 'falsehood spreads farther' phenomenon generalizes to domain-level quality, to likes as well as shares, and to actual views on Twitter/X.",
+    "Reconciles conflicting prior findings by showing high-quality news is more prevalent in total yet low-quality news attracts relatively more engagement per post.",
+    "Highlights the diversity and fragmentation of the modern social media landscape and the risk of generalizing from one platform."
   ],
-  "framing": "The paper situates itself within research on misinformation, news sharing, and political communication on social media, critiquing the field's overreliance on Twitter/X and Facebook as proxies for 'social media' broadly. It contributes to debates about platform-specific affordances and their consequences for the quality and partisanship of news circulating online.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The analysis focuses only on posts made during January 2024, and findings may change as platforms and preferences evolve.",
+    "Some major platforms where news is shared, especially Facebook, could not be included because individual-level sharing data was unavailable from the Meta Content Library.",
+    "Understanding how findings generalize to platforms not included remains open for future work."
+  ],
+  "framing": "The paper positions itself within research on political echo chambers, misinformation spread, and partisan engagement on social media, challenging the over-reliance on single-platform (especially Twitter/X) studies and the notion of a consistent 'right wing advantage.' It engages debates between 'falsehood spreads farther' findings and work showing the predominance of high-quality news.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 3
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 8
+      },
+      {
+        "page": 8
+      },
+      {
+        "page": 8
+      },
+      {
+        "page": 4
+      },
+      {
+        "page": 4
+      },
+      {
+        "page": 8
+      }
+    ],
+    "findings": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3
+      },
+      {
+        "page": 4
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6
+      },
+      {
+        "page": 7
+      },
+      {
+        "page": 7
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 7,
+    "verified": 7,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

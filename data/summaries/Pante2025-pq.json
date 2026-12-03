@@ -1,24 +1,97 @@
 {
-  "abstract": "This paper investigates claims of coordinated influence operations between state actors on Twitter/X, questioning whether previously reported inter-state collaboration holds up under more rigorous analytical methods. The authors apply state-of-the-art coordination detection models across multiple behavioral signals and incorporate control datasets to test whether observed coordination patterns are distinctive to state-sponsored activity. The work reassesses prior findings about collaboration between state-backed information operations on social media.",
+  "abstract": "The paper investigates claims that different state actors coordinate their information operations (IOs) on Twitter/X. Prior work (Wang et al.) reported evidence of intentional inter-state coordination among thirteen states based on aggregated interaction networks, but did not use state-of-the-art coordination indicators or a control dataset. By analyzing multiple behavioral traces with network-based detection models and incorporating a control dataset of organic users, the authors find no statistical evidence of inter-state coordination, failing to replicate the earlier claims.",
   "key_claims": [
-    "Prior research suggesting collaboration between state actors in online information operations is methodologically limited because it did not use modern coordination indicators or appropriate control datasets.",
-    "Robust assessment of inter-state coordination requires analyzing multiple behavioral traces simultaneously rather than relying on single interaction patterns.",
-    "Claims of coordinated inter-state information operations need to be re-evaluated when benchmarked against control comparisons."
+    "There is no statistical evidence of coordination among different states once a proper control dataset and robust methods are applied.",
+    "Approaches relying solely on interaction patterns without control datasets are insufficient to establish online coordination.",
+    "Prior work by Wang et al. claimed to detect strategic inter-state interaction among thirteen states but only examined user interaction patterns without state-of-the-art coordination detection."
   ],
   "methods": [
-    "Analysis of multiple online behavioral traces from Twitter/X data associated with state-backed accounts.",
-    "Application of sophisticated/state-of-the-art coordination detection models.",
-    "Incorporation of control datasets to benchmark observed coordination patterns against baseline behavior.",
-    "Comparative assessment across different state actors to test inter-state coordination claims."
+    "The authors use IO and control datasets covering 26 influence campaigns from 16 countries, where control data captures organic users active in the same timeframe on similar topics.",
+    "They detect similarity-based coordination across five behavioral traces: co-retweet, co-URL, co-hashtag, fast retweet, and text similarity, representing users with TF-IDF vectors and building cosine-similarity networks.",
+    "They define interaction-based coordination via a suspiciousness score on a weighted retweet/reply network that accounts for user activity level and opportunities to engage.",
+    "They apply the Mann-Whitney U test to compare the similarity/suspiciousness distributions of IO users against control users for each state pair.",
+    "They evaluate each state pair across all similarity and interaction traces, yielding 197 experiments, with a Bonferroni-corrected significance threshold."
   ],
   "findings": [
-    "Findings not fully accessible from the available abstract excerpt; the study reassesses and scrutinizes previously reported evidence of inter-state coordination using more rigorous methodology."
+    "At the aggregate state-state level, some state pairs appear to have elevated edge weights, such as Egypt-UAE and Qatar, and Russia, China, and Iran in similarity networks.",
+    "No state-state edge in any network is statistically significant, even after Bonferroni correction.",
+    "The Egypt-UAE and Qatar pair, which looked suspicious in aggregate, yielded p-values of 0.49 (retweet) and 0.44 (reply), far from significance.",
+    "The authors conclude there is no statistical evidence of inter-state coordination."
   ],
   "contributions": [
-    "Provides a more methodologically rigorous framework for assessing inter-state coordination on social media by combining multiple coordination indicators with control datasets.",
-    "Critically re-evaluates prior claims of collaboration between state actors in online influence operations.",
-    "Advances the broader research agenda on detecting and characterizing coordinated information operations on platforms like Twitter/X."
+    "Introduces a control dataset of organic users to differentiate authentic activity from coordinated efforts in inter-state IO analysis.",
+    "Applies state-of-the-art similarity- and interaction-based coordination detection models plus statistical testing (Mann-Whitney U) to assess inter-state coordination claims.",
+    "Provides a replication attempt that challenges prior claims of inter-state coordination (Wang et al.) and finds no supporting evidence.",
+    "Demonstrates methodologically why interaction patterns alone can be misleading without control baselines."
   ],
-  "framing": "The paper situates itself within the literature on coordinated inauthentic behavior, state-sponsored influence operations, and computational methods for detecting online manipulation. It positions itself as a corrective to earlier studies that may have overstated inter-state collaboration due to weaker detection methodologies and the absence of control comparisons.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "Control data was available only for a subset of documented information operations, limiting generalizability to unrepresented states.",
+    "The hashtag-based heuristic for sampling control users may yield conversations that are either too broad or too narrow relative to the information operations."
+  ],
+  "framing": "The paper positions itself within the computational social science literature on detecting coordinated inauthentic behavior and state-sponsored influence operations on social media, directly engaging and attempting to replicate Wang et al.'s claims of inter-state coordination. It emphasizes the methodological importance of robust coordination indicators and control datasets.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 12,
+    "verified": 12,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

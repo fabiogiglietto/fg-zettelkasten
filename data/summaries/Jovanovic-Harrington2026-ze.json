@@ -1,27 +1,131 @@
 {
-  "abstract": "This paper investigates coordinated inauthentic behaviour (CIB) tied to Serbia's ruling Serbian Progressive Party (SNS), arguing that its tactics represent a more subtle and harder-to-detect form of digital authoritarianism than the centralised bot farms typical of other autocratic regimes. Through a longitudinal analysis of under-explored, largely non-English secondary sources, the authors show how SNS networks mimic authentic grassroots support and evade standard detection methods. The study calls for new analytical frameworks suited to these evolving manipulation strategies.",
+  "abstract": "This paper examines coordinated inauthentic behaviour (CIB) linked to Serbia's ruling Serbian Progressive Party (SNS), arguing that it represents an evolved, harder-to-detect form of digital authoritarianism. Through a longitudinal qualitative analysis of four under-explored and often censored secondary sources (spanning 2015-2023), the authors show that SNS coordinates CIB not through automated bot farms or paid troll farms but through the co-optation of public-sector personnel who participate in exchange for jobs and promotions. The authors coin the term 'public-sector personnel co-optation' (PSPC) and situate the practice within the framework of third-wave autocratisation and authoritarian learning.",
   "key_claims": [
-    "Digital authoritarianism is evolving toward more subtle forms of online manipulation that existing detection tools struggle to identify.",
-    "SNS-linked CIB networks differ structurally from centralised bot farms by more convincingly mimicking authentic citizen support.",
-    "Because of this mimicry, SNS networks evade detection longer than comparable operations in other autocratic contexts.",
-    "Under-explored, non-English secondary sources offer crucial evidence for understanding such manipulation that mainstream English-language scholarship overlooks."
+    "CIB can no longer be defined solely in terms of bots or automation and must include networks of real, incentivised people such as co-opted Serbian state employees.",
+    "SNS maintains its CIB network through public-sector personnel co-optation (PSPC), a novel form of coordination in which state employment and promotions serve as offline incentives rather than direct payment.",
+    "PSPC-based coordination helps SNS evade detection longer and mimic authentic support more effectively than centralised bot farms or Russian-style troll farms.",
+    "The recruitment and integration of public-sector personnel into CIB networks is a product of authoritarian learning characteristic of adaptable third-wave autocracies.",
+    "The authors propose replacing 'bot' with the term 'agent' to capture the human agency central to this form of CIB."
   ],
   "methods": [
-    "Longitudinal qualitative analysis of secondary sources documenting CIB activity linked to the SNS.",
-    "Use of sources rarely translated into English, including materials at risk of being overlooked in mainstream research.",
-    "Comparative framing of SNS tactics against centralised bot-farm models common in other autocratic regimes."
+    "The study uses a longitudinal qualitative analysis of four secondary sources to trace the evolution of CIB in Serbia over roughly a decade.",
+    "Sources were located by searching Serbian-language keywords on Google and Reddit, including 'castle.rs', 'SNS botovi', and 'botovanje'.",
+    "The four sources comprise investigative journalism from Teleprompter (2015), Gerila (2019), BIRN (Milivojevic, 2020), and an independent cybersecurity analysis using the Twitter API (Markovic, 2023).",
+    "The authors retrieved endangered sources from the Internet Archive via Reddit comment trails and included Google-translated English versions in an online Appendix for preservation."
   ],
   "findings": [
-    "SNS-linked online networks engage in coordinated inauthentic behaviour that simulates authentic grassroots support.",
-    "These networks evade detection more effectively and for longer than centralised bot-farm operations.",
-    "The Serbian case illustrates a distinct mode of digital authoritarianism that is decentralised and mimetic rather than overtly automated."
+    "SNS used two automated botnets (Valter and Skynet) plus an encrypted coordination website called Fortress, where human agents received daily guidelines on whom to defend and attack.",
+    "Participants were recruited and ranked on the platform, with better-ranked members prioritised for public-sector jobs or promotions, and some employees threatened with contract non-renewal if they refused.",
+    "In early 2015 roughly 500-600 individuals, many in the tax administration, participated, and media targets like Blic and B92 subsequently reduced critical content or changed ownership.",
+    "A successor application called Castle added a social-media section and a revised ranking system tying rewards to engagement on agents' personal Facebook and Twitter accounts.",
+    "BIRN estimated about 1500 users engaged with Castle daily, and most active agents were public servants across over 60 municipalities.",
+    "Platforms removed large numbers of accounts: Twitter deleted 8558 accounts and over 40 million posts in 2020, and Meta removed 5374 Facebook accounts in late 2022.",
+    "The cybersecurity consultant found 3410 inauthentic accounts posted nearly 60,000 times during work hours in June 2023, yielding an upper-bound estimate of roughly 33.5m euros annually in public-sector salaries.",
+    "Meta found only around 350 genuine accounts joined SNS groups and about 26,000 people unknowingly followed them, raising doubts about authentic online support."
   ],
   "contributions": [
-    "Provides an in-depth case study of CIB in Serbia, a relatively under-examined context in the digital authoritarianism literature.",
-    "Highlights the methodological value of non-English secondary sources for studying online manipulation.",
-    "Advances conceptual understanding of how authoritarian-leaning parties can evade CIB detection through authenticity mimicry.",
-    "Argues for the development of new analytical tools capable of capturing subtler forms of coordinated manipulation."
+    "Introduces the concept of public-sector personnel co-optation (PSPC) as an under-explored form of CIB coordination distinct from bot farms and paid troll farms.",
+    "Proposes the term 'agent' instead of 'bot' to reflect human agency in incentivised CIB and to enable future comparative research.",
+    "Demonstrates that longitudinal qualitative analysis of secondary sources can complement network analysis and uncover new types of CIB operations.",
+    "Preserves and translates endangered, censored, or non-English sources documenting SNS CIB for the international research community.",
+    "Situates digital authoritarianism in Serbia within the frameworks of third-wave autocratisation, authoritarian learning, and media capture."
   ],
-  "framing": "The paper situates itself within scholarship on digital authoritarianism, platform manipulation, and coordinated inauthentic behaviour, extending these debates beyond their dominant focus on centralised bot operations. It contributes to comparative political communication research on hybrid and electoral authoritarian regimes, with Serbia as a key case for understanding more covert online influence strategies.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The financial estimates are upper-bound, order-of-magnitude figures rather than precise measures of state spending on CIB.",
+    "The authors cannot determine what proportion of accounts are operated by public-sector employees, whether agents manage multiple accounts, or the share of salaries directly attributable to CIB.",
+    "Estimates fluctuate annually and do not account for other costs such as online advertising spending.",
+    "Some sources (e.g. Teleprompter and Gerila) had a strong critical stance toward SNS, though the authors argue their findings were corroborated by BIRN and platforms.",
+    "Evidence from Gerila's Castle monitoring is limited to observation of a single day."
+  ],
+  "framing": "The paper positions itself within digital authoritarianism and autocratisation studies, drawing on third-wave autocratisation (Huntington; Lührmann and Lindberg), authoritarian learning (Hall and Ambrosio), and media capture theory. It argues that as modern autocracies maintain democratic facades, coordinated inauthentic behaviour becomes an extension of media capture and a new source of legitimation requiring new analytical tools.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": false
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 16,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "key_claims",
+        "index": 1
+      }
+    ],
+    "ratio": 0.941
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

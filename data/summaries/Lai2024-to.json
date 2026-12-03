@@ -1,24 +1,123 @@
 {
-  "abstract": "This paper introduces a method for estimating the ideological position of political YouTube videos as a latent variable. The authors leverage Reddit posting behavior—specifically, which subreddits share which YouTube videos—to place videos on an ideological scale through correspondence analysis. The approach extends prior latent ideology estimation work, which has typically focused on legislators, social media users, political elites, or media outlets, to a new domain of video content.",
+  "abstract": "The paper introduces a scalable method for estimating the ideology of individual political YouTube videos using cross-platform links. The authors apply correspondence analysis to a matrix of political Reddit posts linking to YouTube videos to place videos in an ideological space, then train a BERT language model on these estimates so that the ideology of any video can be predicted from its text metadata. The estimates are validated against domain knowledge, prior channel-level labels, and human coders, and are applied to survey respondents' watch histories to study echo chambers and the relationship between video ideology and engagement.",
   "key_claims": [
-    "The ideology of political YouTube videos can be recovered as a latent variable from patterns of sharing across politically heterogeneous Reddit communities.",
-    "Reddit linking behavior provides a useful signal for placing video-level content on a left-right ideological dimension.",
-    "Extending latent ideology estimation from actors (legislators, users, media sources) to video content is both feasible and substantively informative."
+    "A labeled subset of YouTube videos posted to Reddit can be used to build an ideology estimator applicable to any political YouTube video.",
+    "The method estimates ideology at the level of individual videos rather than applying channel-level labels, operates at scale, and can be updated to reflect shifting ideological terrain.",
+    "Because a video cannot itself hold beliefs, the authors define a video's ideology as the ideology of those with affinity for it.",
+    "The approach relies on a homophily assumption that popular content in a political subreddit aligns with that subreddit's ideological leanings."
   ],
   "methods": [
-    "Construct a matrix of political Reddit posts that link to YouTube videos, capturing which subreddits share which videos.",
-    "Apply correspondence analysis (or analogous latent dimension estimation technique) to this matrix to derive ideological scores.",
-    "Build on prior latent variable ideology estimation approaches developed for legislators, ordinary users, elites, and media sources."
+    "The authors build a subreddit-video matrix from Pushshift Reddit data and apply correspondence analysis, a dimensionality-reduction technique approximating Bayesian IRT ideal point estimation, to score videos and subreddits on a latent ideological dimension.",
+    "They identify political subreddits starting from a hand-selected seed set of 424 and expand it using Leiden community detection on a subreddit network, then filter out insufficiently political subreddits via correspondence analysis.",
+    "They fine-tune a BERT language model on video text metadata, using the correspondence analysis ideology estimates as training labels to predict ideology for videos not on Reddit.",
+    "Validation relied on comparison to prior channel-level labels, structural topic modeling of transcripts, and human coders making pairwise video comparisons and seven-bin ideology placements.",
+    "They apply the trained model to the browsing histories of 3,337 YouGov survey respondents collected in 2020 to study media diets and engagement."
   ],
   "findings": [
-    "The method produces ideological estimates for political YouTube videos derived from cross-subreddit sharing patterns.",
-    "Results align with the broader literature showing that social media sharing behavior encodes recoverable ideological signal."
+    "The text-based model closely recovers the correspondence analysis scores, with a correlation of 0.891 and R-squared near 0.793 on the holdout test set.",
+    "The subreddit-level estimates match domain knowledge, placing general-interest subreddits near center and partisan subreddits like r/the_donald and r/thenewright on the right.",
+    "Human coder agreement with the scores increases as the ideological distance between compared videos grows, exceeding 75% agreement for pairs with distance greater than one.",
+    "Average human bin placements correlate reasonably strongly with the text-based scores.",
+    "Respondents' watch histories show party-level ideological differences and smaller within-user variance than the overall score distribution, consistent with a preference for ideologically congruent content.",
+    "Ideologically extreme videos are more likely than moderate ones to generate comments and likes or dislikes per view, though no clear association with view count emerges."
   ],
   "contributions": [
-    "Provides a new method for scaling the ideology of YouTube videos, a content type previously underexplored in latent ideology estimation.",
-    "Bridges the literatures on ideal point estimation, media slant measurement, and platform-based ideology inference.",
-    "Offers a resource potentially useful for studying political content consumption, recommendation dynamics, and polarization on YouTube."
+    "A scalable, fast, and low-supervision method for estimating ideology at the individual video level rather than the channel level.",
+    "A cross-platform approach leveraging Reddit community structure to generate training labels for a text-based YouTube ideology estimator.",
+    "Continuous video-level ideology scores that reveal within-channel variation and distributions obscured by categorical human labels.",
+    "Demonstrated applications to studying ideological homogeneity in user media diets and the link between video extremism and engagement.",
+    "A general methodology that could extend to estimating ideology of other forms of online media."
   ],
-  "framing": "The paper situates itself within the literature on latent variable estimation of ideology, which has progressed from legislators (ideal point models) to ordinary social media users, political elites, and media sources. It extends this trajectory by treating individual pieces of video content as objects of ideological scaling, contributing to growing interest in measuring slant of online political media.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The identification of political subreddits requires human supervision and is tied to U.S. politics in the latter half of the 2010s, so may need updating for other contexts.",
+    "Community detection may include less-political or foreign-politics subreddits.",
+    "Transcripts are available only for a minority of videos, so the model relies on text metadata.",
+    "Human coders found it difficult to compare ideologically similar videos, and some videos extend to ideological extremes beyond coders' familiarity.",
+    "The authors note further investigation would be required to fully quantify ideological homogeneity in users' YouTube diets."
+  ],
+  "framing": "The paper positions itself within the political methodology literature on estimating ideology as a latent variable, extending work from traditional actors like legislators and donors to social media users, news sources, and now individual pieces of online video media. It draws on the homophily assumption shared across ideal point estimation methods and adapts correspondence analysis and NLP to the growing importance of video as a political information medium.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": false
+      },
+      {
+        "page": 2
+      },
+      {
+        "page": 1
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": false
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 13,
+    "verified": 11,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "key_claims",
+        "index": 0
+      },
+      {
+        "field": "findings",
+        "index": 3
+      }
+    ],
+    "ratio": 0.846
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

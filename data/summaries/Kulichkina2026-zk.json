@@ -1,25 +1,129 @@
 {
-  "abstract": "This paper analyzes coordinated activity on Twitter surrounding the 2022 COVID-19 protests in the People's Republic of China, examining how social media simultaneously enabled protest mobilization and state-aligned repression. Using a coordination detection algorithm, the authors identify thousands of accounts engaged in coordinated communication and analyze their themes, temporal dynamics, and linguistic patterns. The study situates these findings within frameworks of connective action and digital repression in authoritarian contexts.",
+  "abstract": "This study examines coordinated communication on Twitter during the unprecedented COVID-19 protests in the People's Republic of China in late November 2022, when citizens used VPNs to circumvent domestic censorship and voice dissent while opponents flooded the platform with counter-narratives. Using a coordination detection algorithm, the authors identified over 13,000 Twitter accounts involved in hundreds of thousands of coordinated sharing instances, then applied topic modeling to classify tweets as supporting either protest or repression across simplified Chinese, traditional Chinese, and English. Drawing on the theory of authoritarian publics and a digital repression typology, they categorize protest-supporting content as leadership-critical, policy-critical, or descriptive, and repression-supporting content as government propaganda, distracting information, or demoralizing content. The study finds that protest amplification was most prominent in simplified Chinese while demoralizing and distracting content targeted English-speaking international audiences.",
   "key_claims": [
-    "Social media in authoritarian settings function as dual-use infrastructure, supporting both protest coordination and state repression through contesting narratives.",
-    "The COVID-19 protests in China featured unprecedented levels of coordinated tweeting activity that can be detected computationally.",
-    "Coordinated communication during these protests exhibits distinct thematic, temporal, and linguistic signatures worth analyzing systematically."
+    "Coordinated behavior on social media can serve both protesters seeking amplification and those seeking to suppress dissent, rather than being inherently malicious.",
+    "Protest amplification was most efficiently coordinated in simplified Chinese, while digital repression predominantly targeted global English-speaking audiences.",
+    "Digital repression extends beyond authoritarian publics, yet there is insufficient coordination to amplify protests and counter repression globally.",
+    "The paper identifies demoralizing content as a new, distinct form of covert information channeling aimed at undermining protests and deterring user engagement.",
+    "Under favorable crisis conditions, typically silent leadership-critical publics can surface and amplify critical discourse in authoritarian contexts."
   ],
   "methods": [
-    "Computational analysis of Twitter data related to China's COVID-19 protests.",
-    "Application of a coordination detection algorithm to identify accounts engaged in coordinated behavior.",
-    "Multilingual analysis examining linguistic patterns across coordinated activity.",
-    "Examination of thematic content and temporal dynamics of identified coordinated accounts."
+    "The authors collected over 12 million protest-related tweets using Twitter API v2 and the academictwitteR package, applying 61 keyword terms across simplified Chinese, traditional Chinese, and English from November 25 to December 19.",
+    "Coordination was operationalized as repetitive co-retweeting, detecting tweets co-retweeted at least twice within 120 seconds using the CooRTweet package with a minimum edge weight at the 99.5th percentile.",
+    "A Computational Grounded Theory approach integrated topic modeling via BERTopic with iterative qualitative interpretation, clustering unique coordinated tweets into topics.",
+    "The BERTopic model clustered 30,886 unique coordinated tweets into 161 topics, which two language-proficient authors independently tagged using representative and high-probability tweets.",
+    "Topic categorization was validated on a 5% random sample, and community detection used the Louvain algorithm combined with a dictionary-based language classification."
   ],
   "findings": [
-    "13,557 Twitter accounts were identified as involved in coordinated activity around the protests.",
-    "Coordinated communication displayed identifiable patterns across themes, time, and language (specific patterns not available from abstract excerpt)."
+    "Nine percent of the tweets captured during the protests were retweets amplified by accounts engaged in coordinated behavior, with simplified Chinese being the most coordinated language.",
+    "Policy-critical tweets formed the largest category, reflecting coordinated efforts to amplify dissatisfaction with COVID-19 policies.",
+    "Accounts posting demoralizing content and distracting information tended to be significantly younger than those associated with other topic categories.",
+    "A chi-square test confirmed demoralizing content was strongly overrepresented in English and underrepresented in Chinese, while descriptive content was overrepresented in simplified Chinese.",
+    "The ten largest communities accounted for about 85.4% of all co-retweets, each centered on one language and one goal of either supporting protests or promoting repression.",
+    "Distracting information had the shortest retweet delays while demoralizing content reactivated older material during protest peaks, differing from typical commercial spam dynamics."
   ],
   "contributions": [
-    "Provides empirical evidence on the scale and structure of coordinated communication during a major protest event in an authoritarian context.",
-    "Demonstrates the application of coordination detection methods to multilingual social media data on contentious politics in China.",
-    "Bridges connective action theory and digital repression research through a case study of competing coordinated narratives."
+    "Extends the digital repression typology by identifying demoralizing content as a distinct form of covert information channeling aimed at delegitimizing protests and deterring engagement.",
+    "Introduces a methodological framework combining coordinated behavior detection with topic modeling to identify protest- and repression-related content.",
+    "Integrates the theory of authoritarian publics with the concept of digital repression to analyze online protest-repression dynamics across multiple languages.",
+    "Demonstrates that digital repression can transcend borders on global platforms, targeting international English-speaking audiences to reduce foreign support."
   ],
-  "framing": "The paper engages with theories of connective action and digital repression, positioning itself within research on social media's contested role in authoritarian politics. It contributes to computational communication research on coordinated inauthentic behavior and protest mobilization.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The sample lacks deleted tweets, particularly those removed in the first three days of protests, and may miss self-censored content.",
+    "The analysis is limited to a single platform, which represents only one segment of a fragmented communication ecology.",
+    "Data collection relied on a comprehensive but not exhaustive keyword list, potentially excluding some protest-related tweets, especially image- or video-heavy ones.",
+    "The operationalization focused only on co-retweeting, potentially overlooking other coordination forms such as URL sharing, hashtag co-use, or coordinated replies.",
+    "The study makes no definitive claims about the identities of entities organizing protest or repression, speaking to effects rather than attribution.",
+    "The analysis focuses on tweet- and retweet-level coordination rather than systematic account-level profiling of coordinated actors."
+  ],
+  "framing": "The paper positions itself within research on connective action and digital repression in authoritarian contexts, adopting Toepfl's concept of authoritarian publics and Earl et al.'s digital repression typology. It contributes to computational social science studies of coordinated behavior on social media, disentangling coordination from the analytical lens of inauthentic behavior.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": false
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 17
+      }
+    ],
+    "methods": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": false
+      },
+      {
+        "page": 12
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 15
+      },
+      {
+        "page": 13,
+        "verified": false
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 11,
+    "verified": 8,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "key_claims",
+        "index": 0
+      },
+      {
+        "field": "findings",
+        "index": 1
+      },
+      {
+        "field": "findings",
+        "index": 5
+      }
+    ],
+    "ratio": 0.727
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

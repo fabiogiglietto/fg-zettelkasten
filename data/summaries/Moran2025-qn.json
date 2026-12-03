@@ -1,24 +1,123 @@
 {
-  "abstract": "This paper examines the recent upheavals in the professional field of trust and safety (T&S), which encompasses content moderation and online safety work at technology platforms. Drawing on interviews with T&S practitioners, the authors document how political pressures, layoffs, and shifting platform priorities have destabilized the field. The study considers what these changes mean for the future of content moderation and the broader project of maintaining safer online spaces.",
+  "abstract": "This paper examines how Trust & Safety (T&S) professionals have navigated recent professional upheaval—including widespread tech-industry layoffs between 2021 and 2023 and growing politicization of content moderation—and how they view the future of content moderation and online safety. Drawing on 20 in-depth interviews with T&S professionals at US-based technology companies, the authors document economic contraction, burnout, public misperceptions, and partisan backlash against moderation, alongside shifts toward 'T&S as a service' models and professionalization. The paper argues content moderation remains a central pillar of online safety and outlines roles for CHI researchers in supporting the field through empirical documentation, tooling, and transparency.",
   "key_claims": [
-    "The professional field of trust and safety is undergoing significant upheaval that threatens its continued viability in its current form.",
-    "External political and economic pressures, alongside internal platform decisions, are reshaping how online safety work is conducted.",
-    "These disruptions have meaningful consequences for the future of content moderation practices and online safety outcomes."
+    "T&S teams were heavily affected by the 2021-2023 tech layoffs, which were driven by both broad economic downturn and, in some cases, politically motivated targeting of content moderation work.",
+    "There is a fundamental mismatch between how T&S professionals understand their work and how the public perceives it, with public attention narrowly fixated on content moderation.",
+    "Despite backlash, politicization, and practical hurdles, T&S professionals view content moderation as a central and indispensable pillar of online safety.",
+    "T&S professionals reject the framing of their work as a 'cost center,' arguing instead that it is a profit enabler essential to platform viability.",
+    "In response to precarity, T&S work is diversifying into consulting and outsourced vendor arrangements, embodying a 'T&S as a service' model."
   ],
   "methods": [
-    "Qualitative interview-based research with trust and safety professionals",
-    "Analysis of contemporary shifts in the T&S industry and platform practices"
+    "The study is based on an interpretive, inductive analysis of 20 in-depth semi-structured interviews with T&S professionals working for US-based technology companies.",
+    "Participants were recruited through researchers' professional networks and LinkedIn, requiring self-identification as T&S workers who had been laid off or changed companies since 2020.",
+    "Interviews were semi-structured around four sections (background, job market, content moderation, Election 2024), averaged 45 minutes, and produced 219 pages of transcripts.",
+    "Analysis used a grounded-theory approach with open coding of six transcripts yielding 108 codes, then collaborative axial coding in Miro producing a codebook of 11 themes and 45 subcodes applied to all twenty transcripts.",
+    "To protect participant privacy, researchers anonymized transcripts, assigned pseudonyms, redacted company and role names, and allowed participants to request further redactions."
   ],
   "findings": [
-    "T&S practitioners report destabilization in their field through layoffs, restructuring, and changing mandates",
-    "Political pressure and shifts in platform leadership priorities are key drivers of changes to online safety work",
-    "The professional infrastructure supporting content moderation is being eroded in ways that may affect platform safety"
+    "Most interviewees (17 of 20) had changed jobs due to layoffs, and all had navigated the job market during 2020-present, reporting overwhelmingly negative perceptions of it.",
+    "Professional and personal burnout was prominent, often linked to exposure to extreme content and lack of support, with some lasting mental health effects described.",
+    "Negative and inaccurate public perceptions led to tangible harms, including death threats and personal safety measures taken by T&S professionals.",
+    "Interviewees noted that major platforms have reduced their appetite for election misinformation interventions amid a 'lose-lose' political climate.",
+    "Interviewees viewed EU regulation positively as establishing a baseline for T&S work, but worried it could become a ceiling creating a 'race to the bottom.'",
+    "Participants saw AI as a potentially productive tool for online safety, including reducing human exposure to extreme content, rather than primarily a threat.",
+    "Content moderation faces practical hurdles including ambiguity of policy, precedent-setting, interdependencies with product teams, and the speed and scale of global platforms."
   ],
   "contributions": [
-    "Provides an empirical account of the contemporary crisis in trust and safety as a professional field",
-    "Documents practitioner perspectives on industry-wide changes affecting content moderation",
-    "Frames trust and safety as a profession worthy of study in its own right, not just as a platform function"
+    "Provides empirical, interview-based documentation of how T&S professionals experienced recent layoffs, burnout, and political backlash during a period of industry upheaval.",
+    "Identifies and characterizes the emergence of a 'T&S as a service' model through consulting and outsourced vendor roles.",
+    "Articulates the gap between professional and public understandings of content moderation and how it fuels politicization and personal risk to professionals.",
+    "Outlines concrete roles for CHI research in supporting online safety through tooling development, empirical documentation of T&S value, and serving as an accountability mechanism as platforms reduce transparency."
   ],
-  "framing": "The paper situates itself within content moderation studies, platform governance, and the sociology of professional work, treating trust and safety as an emergent profession. It engages with ongoing debates about the future of online safety amid political backlash against content moderation and corporate retrenchment from safety investments.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The study focuses on professionals working primarily in the US or for US-based T&S teams, whose views are shaped by specific cultural conceptions of free speech.",
+    "As an interview study, findings are limited to the sample of 20 participants and likely do not capture the full range of industry perspectives and experiences.",
+    "The authors suggest future survey-based research and research in different cultural contexts, including decolonial perspectives, to broaden understanding."
+  ],
+  "framing": "The paper positions itself within CHI and CSCW research on content moderation, platform governance, and online safety, drawing on scholarship about the professionalization of Trust & Safety, folk theories of moderation, and the political economy of social media platforms. It frames current upheavals against debates over 'rights' versus 'public health' models of content governance and a 'crisis of legitimacy' for platform moderation.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 14,
+    "relocated": 3,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

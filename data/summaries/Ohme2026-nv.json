@@ -1,19 +1,119 @@
 {
-  "abstract": "This article examines how Article 40 of the European Union's Digital Services Act (DSA) reshapes the practical landscape of platform research by establishing new mechanisms for researcher access to platform data. The authors assess what the regulation changes in day-to-day research practice and what challenges and opportunities remain for scholars studying very large online platforms. The piece appears as a contribution to Political Communication discussing the implications of this regulatory shift.",
+  "abstract": "This paper explains how Article 40 of the EU's Digital Services Act (DSA) establishes, for the first time, a legally grounded right for independent researchers to access data from Very Large Online Platforms and Search Engines (VLOPSEs) to study systemic risks. It describes the two access pathways—Article 40(12) for publicly accessible data and Article 40(4) for non-public, vetted-researcher access via Digital Services Coordinators—and the purpose limitations tied to systemic risks and mitigation measures. The authors argue the DSA shifts platform research from dependence on corporate discretion to public-interest regulation, while flagging practical implementation challenges and offering guidance for researchers.",
   "key_claims": [
-    "Article 40 of the DSA represents a substantive change in the conditions under which platform research can be conducted in the EU.",
-    "The new access regime alters both opportunities and constraints for researchers compared to the prior environment of largely voluntary or restricted platform data access."
+    "The DSA creates, for the first time, a legal right for independent researchers to access platform data in the public interest.",
+    "Article 40 offers two distinct access routes: 40(12) for publicly accessible data and 40(4) for non-public data by vetted researchers.",
+    "The DSA marks a turning point by grounding platform research in public-interest regulation rather than corporate discretion.",
+    "The DSA's broad, non-exhaustive definition of systemic risk opens a wide and largely unexplored research space.",
+    "Researchers now hold a central role in shaping evidence-based oversight of platforms and must actively use the access regime for it to succeed."
   ],
   "methods": [
-    "Conceptual and policy-oriented analysis of Article 40 DSA and its implications for empirical platform research practice."
+    "The paper is a conceptual analysis of the DSA's Article 40 provisions rather than an empirical study.",
+    "It interprets the legal text of DSA Articles 34, 35, and 40 alongside existing scholarship and early implementation evidence.",
+    "It compares the two access procedures through a simplified procedural diagram."
   ],
   "findings": [
-    "Detailed findings are not specified in the available abstract."
+    "Article 40(12) eligibility is intentionally inclusive, covering academic and non-academic researchers free of commercial interest who can securely handle data.",
+    "Article 40(4) applications are handled by national Digital Services Coordinators rather than the platforms themselves, redistributing power away from corporate discretion.",
+    "Data access is purpose-limited to studying systemic risks in the Union, with 40(4) additionally requiring assessment of mitigation measures.",
+    "The purpose limitation imposes a geographic constraint: research must relate to systemic risk inside the EU.",
+    "Platform compliance remains uneven, prompting Commission cases against X, Meta, and TikTok, including a EUR 120 million fine on X.",
+    "The DSA does not yet define uniform technical standards for data access, leaving modalities uncertain and evolving.",
+    "A funding paradox arises because funders hesitate without guaranteed access while researchers hesitate to apply without secured funding.",
+    "Sensitive data accessed under 40(4) cannot be redistributed, so replication must rely on documentation rather than raw data sharing."
   ],
   "contributions": [
-    "Provides researchers in political communication and adjacent fields with an assessment of how DSA Article 40 reconfigures access to platform data.",
-    "Bridges regulatory developments and methodological practice in platform studies."
+    "Provides a practical, accessible explanation of how DSA Article 40 changes platform research in practice for researchers.",
+    "Clarifies the differences, eligibility criteria, and application procedures of Article 40(12) and 40(4).",
+    "Maps the broad scope of permissible research on systemic risks and mitigation measures under the DSA.",
+    "Identifies key implementation challenges (compliance, technical standards, funding, replication) and offers concrete preparation guidance for applicants."
   ],
-  "framing": "The paper is positioned within ongoing debates in political communication and platform studies about data access, transparency, and the governance of very large online platforms, engaging directly with the EU's emerging digital regulatory framework.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The paper is conceptual and does not involve collection or analysis of empirical data.",
+    "Experience with non-public data access under Article 40(4) is still emerging, as the process only started in October 2025.",
+    "Technical standards for data access remain undefined and evolving.",
+    "Replication under privacy constraints cannot rely on raw data sharing, requiring new transparency practices."
+  ],
+  "framing": "The paper positions itself within debates on platform governance, data access, and democratic oversight of digital platforms, drawing on legal scholarship around the DSA's systemic risk framework. It frames researchers as central actors in a new regime of public-interest, regulation-based platform research in Europe.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 16,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

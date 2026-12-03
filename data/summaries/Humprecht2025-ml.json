@@ -1,22 +1,119 @@
 {
-  "abstract": "This editorial introduces a special issue on political misinformation that aims to broaden research beyond WEIRD (Western, Educated, Industrialized, Rich, Democratic) contexts. It frames the included articles as comparative, cross-platform, and interdisciplinary contributions to understanding how misinformation spreads, is perceived, and is countered in diverse political, cultural, and technological settings. The introduction situates misinformation as a global democratic challenge requiring more contextually varied empirical investigation.",
+  "abstract": "This editorial introduces a special issue of The International Journal of Press/Politics on political misinformation, arguing that misinformation research has been overly concentrated on WEIRD (Western, Educated, Industrialized, Rich, Democratic) countries and major public social media platforms. It advocates for comparative, cross-platform, and interdisciplinary approaches that account for diverse political, cultural, media, and technological contexts. The piece summarizes the contributing articles, which examine how political and media systems, ideological actors, individual resilience, news authentication practices, and platform-specific affordances shape the spread and perception of misinformation across countries including non-WEIRD regions.",
   "key_claims": [
-    "Political misinformation poses serious challenges to democracies by eroding trust and distorting public discourse.",
-    "Existing misinformation research is disproportionately focused on WEIRD countries, limiting generalizability.",
-    "Comparative, cross-platform, and interdisciplinary approaches are necessary to capture how misinformation operates in different contexts."
+    "Misinformation research has disproportionately focused on WEIRD countries, limiting theoretical understanding by assuming misinformation dynamics are universal.",
+    "The effects of misinformation are highly contingent on political and media system characteristics, making cross-national comparison essential.",
+    "Research has focused too much on individual cognitive biases and neglected structural factors shaping misinformation production and amplification.",
+    "The field has over-emphasized major public platforms like X and Facebook, neglecting private messaging apps, partisan ecosystems, and video platforms.",
+    "Effective misinformation interventions must address both individual capacities and systemic conditions."
   ],
   "methods": [
-    "Editorial introduction to a curated special issue rather than original empirical research.",
-    "Synthesis and framing of articles employing comparative, cross-national, and cross-platform designs across multiple disciplines."
+    "The article is an editorial introduction that synthesizes and frames the contributions of the special issue's component studies.",
+    "It organizes the contributions around thematic areas including political/media systems, ideological actors, public perceptions, and platform/media ecosystems.",
+    "Component studies employ comparative cross-national designs, such as fact-checking culture comparison in Brazil and Germany and tweet analysis of parliamentarians in 26 countries."
   ],
   "findings": [
-    "The special issue collectively highlights variation in misinformation dynamics across political, cultural, and technological contexts (specific findings not detailed in the available abstract)."
+    "Fact-checking organizations in Brazil and Germany share core principles but differ in issue selection and verification reflecting distinct political and regulatory contexts.",
+    "Populist affinity and mistrust in expertise predict belief in COVID-19 misinformation more strongly than media consumption patterns.",
+    "Radical-right populist parties are significantly more likely to spread misinformation than other political groups, exploiting the social media attention economy.",
+    "News values such as negativity, conflict, and proximity are not uniformly expressed across WEIRD and non-WEIRD contexts, challenging universal models of newsworthiness.",
+    "In polarized societies, news authentication may reinforce preexisting beliefs rather than reduce misinformation.",
+    "Private messaging apps like WhatsApp significantly impact belief in false information by bypassing traditional gatekeeping.",
+    "In authoritarian regimes, journalistic media remain influential and can be exploited to spread misinformation.",
+    "Legacy media plays a dual role as both amplifier of and counterbalance to misinformation in contested political environments."
   ],
   "contributions": [
-    "Expands the geographic and contextual scope of political misinformation research beyond WEIRD societies.",
-    "Promotes comparative and cross-platform methodologies in the study of misinformation.",
-    "Provides an interdisciplinary agenda-setting framework for future misinformation scholarship."
+    "Broadens the empirical and theoretical scope of misinformation research toward comparative, context-sensitive approaches incorporating non-WEIRD regions.",
+    "Bridges journalism studies and political misinformation research by highlighting the role of news values and journalistic practices.",
+    "Extends analysis beyond major social media to platform-specific dynamics including private messaging apps and legacy media.",
+    "Shifts focus from individual-level explanations toward social and technological structures shaping misinformation.",
+    "Provides a comparative foundation for addressing emerging threats such as Foreign Information Manipulation and Interference (FIMI), deepfakes, and state-driven disinformation."
   ],
-  "framing": "The piece positions itself within communication and political science scholarship on misinformation, disinformation, and democratic resilience. It critiques the field's WEIRD-centric bias and aligns with calls for de-Westernizing media and communication research through comparative inquiry.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "Several component studies remain limited to single-country or single-platform analyses, constraining broader comparative insight.",
+    "The field continues to face data access limitations that bias research toward public, large-scale platform interactions.",
+    "The editorial notes open questions for future research on AI-driven misinformation, computational methods, and alternative media ecosystems rather than resolving them."
+  ],
+  "framing": "The paper situates itself within comparative political communication and misinformation research, critiquing the field's WEIRD-centric and platform-narrow focus and drawing on prior work on media, political, and economic conditions shaping misinformation ecosystems. It frames misinformation as a global, structurally embedded challenge to democratic resilience best understood through cross-national and cross-platform comparison.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 16,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

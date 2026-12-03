@@ -1,23 +1,109 @@
 {
-  "abstract": "This paper examines how the EU Digital Services Act (DSA) reshapes data access for researchers studying online election communication. It surveys the new APIs and data portals that platforms have established under DSA requirements, evaluating their scope, conditions, and limitations. The authors discuss implications for empirical election research and identify open challenges in operationalising regulated data access.",
+  "abstract": "The paper examines how data access for election research on online platforms has evolved and argues that the EU Digital Services Act (DSA) inaugurates a new 'regulated data access age'. It reviews central research questions and data types in election research, traces two decades of shifting API access, and analyses relevant DSA provisions (access to public data, vetted researcher access, moderation database, ad archives). It concludes by identifying persistent challenges and formulating requirements for robust, reproducible election research.",
   "key_claims": [
-    "Research on online election communication has been undermined by the withdrawal or commercialisation of previously available platform data sources.",
-    "The DSA has prompted platforms to (re-)establish access to 'public' data through APIs and dedicated portals, partially reopening avenues for research.",
-    "The design, content, and eligibility rules of these new data access mechanisms vary across platforms and shape what kinds of election research are feasible."
+    "The DSA introduces a new phase of mandated platform data access for election research that the authors term the 'Regulated API Age' (or regulated data access age).",
+    "Online platforms and their data have become indispensable to studying contemporary elections, making it impossible to analyse elections without the digital sphere.",
+    "Despite DSA improvements, platforms retain substantial control over who gets access and under what conditions, creating inconsistencies and challenges.",
+    "Researchers should continue developing methods that are less dependent on platforms, such as web scraping and data donations, to mitigate volatility."
   ],
   "methods": [
-    "Review and comparative analysis of data access modalities established by major online platforms in response to the DSA, focused on their relevance for election communication research."
+    "The paper is a conceptual and historical review that synthesises existing literature on election research, data access modalities, and DSA provisions rather than presenting new empirical data.",
+    "The authors distinguish supply-side (political elites) and demand-side (citizens) research, and platform-centred versus user-centred data collection designs.",
+    "The analysis presents a timeline (Figure 1) dividing platform data access into three phases across major platforms and EU regulation.",
+    "The authors review specific DSA articles: 40(12) public data, 40(4) vetted researcher access, 24(5) moderation database, and 39 ad archives."
   ],
   "findings": [
-    "Platforms differ substantially in how they implement DSA-mandated public data access, including in API design, available data fields, and access procedures.",
-    "Eligibility for accessing data is unevenly distributed across researcher communities, raising questions about equity and reproducibility.",
-    "Current access regimes leave significant gaps for studying campaigns, political advertising, and election-related discourse."
+    "APIs became central to social and behavioural science research in the early 2010s during a 'Data Golden Age', followed by closures that researchers labelled the 'APIcalypse' or 'post-API age'.",
+    "The Cambridge Analytica scandal led Facebook to close its Graph API access, affecting both practice and research tools like Netvizz.",
+    "Ad archives like Meta's and Google's have enabled large-scale studies of political advertising, such as mapping 2.5 million Meta ads across 113 elections in 95 countries.",
+    "Ad archives suffer from inconsistent definitions of political ads, weak advertiser verification, lack of delivery demographics, and technical barriers; TikTok's repository was found non-compliant by the European Commission.",
+    "Meta and Google decided to stop accepting political and social-issue ads in the EU from October 2025, which will reshape the empirical landscape for online advertising research.",
+    "Platform restrictions on data sharing, such as X allowing only post and account IDs, undermine reproducibility and replicability, especially for sensitive topics."
   ],
   "contributions": [
-    "Provides an overview of the post-DSA data access landscape relevant to election research.",
-    "Identifies practical and methodological challenges that researchers face when working under regulated data access regimes.",
-    "Offers guidance for the election research community on navigating new APIs and portals, and highlights areas where further regulatory or platform action is needed."
+    "Proposes and names a conceptual periodisation of platform data access culminating in a 'Regulated API Age' under the DSA.",
+    "Provides a historical overview of two decades of changing data access modalities with a timeline of key platform and regulatory events.",
+    "Systematically connects specific DSA articles to concrete needs of supply-side and demand-side election research.",
+    "Discusses alternatives to APIs (web scraping, data donations) and formulates concrete requirements and recommendations for improving data access."
   ],
-  "framing": "The paper is positioned within political communication and computational social science scholarship on elections and digital platforms, and engages with ongoing debates about platform governance, transparency, and researcher access following the implementation of the EU Digital Services Act.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The authors note that access solutions for non-public data via national Digital Service Coordinators are not yet in place, increasing dependency on platform-controlled 40(12) access.",
+    "Vetted researcher access under 40(4) is likely restricted to university-based researchers, excluding independent researchers, NGOs, and data journalists.",
+    "Data donation approaches face sampling biases and are difficult to implement for supply-side studies because political actors are reluctant to share strategic data.",
+    "Web scraping involves legal uncertainties and concerns about potential legal action by service providers."
+  ],
+  "framing": "The paper situates itself within computational social science and political communication debates about platform data access, engaging with discussions of the 'APIcalypse', 'post-API age', and 'data abyss', and positions the EU DSA as regulatory governance that reshapes these conditions for election research on systemic risks.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 14,
+    "verified": 14,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

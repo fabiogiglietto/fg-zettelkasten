@@ -1,19 +1,136 @@
 {
-  "abstract": "This paper investigates whether alternative social media platforms contribute to discursive polarization. Published in Comun. Politica in 2025 by Jakob Bæk Kristensen, it examines the relationship between platform choice and polarized discourse. The work situates alternative platforms within broader debates about online political communication and fragmentation of the public sphere.",
+  "abstract": "This cross-platform study examines discursive polarization by comparing posts that share the same URL across mainstream platforms (Facebook, Twitter/X, Reddit) and alternative platforms (Telegram, Gab, Vkontakte, 4Chan) in Germany between 2019 and 2022. Using large language model (LLM)-assisted comparative classification, it measures ideological, affective, and factual belief polarization. The findings show that affective and factual belief polarization are predominantly driven by alternative platforms, with factual belief polarization surging during the COVID-19 pandemic, while alignment with problematic external sources matters more than dismissal of mainstream sources. Platform-driven polarization is only weakly correlated with user engagement.",
   "key_claims": [
-    "Alternative platforms may play a role in shaping discursive polarization",
-    "Platform architecture and user composition are relevant factors in understanding polarized discourse online"
+    "Low content moderation and high anonymity on alternative platforms attract users seeking discourse marginalized on mainstream platforms, potentially fostering destructive polarization.",
+    "Affective and factual belief polarization are predominantly driven by alternative platforms rather than mainstream ones.",
+    "Alignment with problematic or hyper-partisan content shapes polarization more than outright dismissal of mainstream sources.",
+    "Differences in discourse referencing the same URL constitute instances of explicit discursive polarization.",
+    "Platform-driven polarization is only weakly associated with user engagement, suggesting other factors shape content popularity."
   ],
   "methods": [
-    "Not specified in the available abstract"
+    "A dataset of roughly 50 million posts spanning seven platforms was collected from approximately 138,000 public accounts that had shared German alternative news, covering 2019-2022.",
+    "A systematic random sample of 20,000 URLs appearing on at least three platforms was drawn, yielding ~1.3 million posts for comparative analysis.",
+    "A fine-tuned OpenAI GPT-4o-mini model performed strictly comparative classification of post pairs sharing the same URL, identifying ideological, affective, or factual belief polarization.",
+    "The comparative framework drew on judgment research showing comparative evaluations are less biased than nominal or numerical scales, and compared ~2.5 million post pairs.",
+    "A multilevel (mixed-effects) OLS regression used platform as grouping variable, polarization outcomes as predictors, and source type as control to test engagement effects.",
+    "Reliability was assessed via machine-machine (Krippendorff's alpha 0.91) and machine-human (alpha 0.80) agreement."
   ],
   "findings": [
-    "Not specified in the available abstract"
+    "Hypotheses that affective (H2B) and factual belief (H2C) polarization are driven by alternative platforms were confirmed, while ideological polarization (H2A) was slightly higher on mainstream platforms.",
+    "The most common outcome across all platforms was no significant polarization.",
+    "Factual belief polarization driven by alternative platforms surged sharply beginning in April 2020 with the onset of pandemic lockdowns, confirming H1.",
+    "Problematic content more strongly drove factual belief polarization than mainstream news, so H3 (no variation across source types) was rejected.",
+    "Factual belief polarization driven by alternative platforms was only a weak predictor of user engagement, partly confirming H4; mainstream media links were the strongest predictor.",
+    "Gab and Vkontakte were more associated with affective polarization, while Telegram and Vkontakte were more commonly associated with factual belief polarization, and 4Chan drove the least."
   ],
   "contributions": [
-    "Contributes to the literature on platform polarization by focusing specifically on alternative (non-mainstream) social media platforms",
-    "Frames a research question about whether platform migration drives discursive polarization"
+    "Advances cross-platform polarization research by directly comparing discourse on the same URL across multiple alternative and mainstream platforms.",
+    "Introduces factual belief polarization alongside ideological and affective polarization within a discursive polarization framework.",
+    "Demonstrates a novel strictly comparative LLM-assisted classification method intended to mitigate bias.",
+    "Shows that polarization driven by alternative platforms can become entrenched after major events rather than remaining stable or fleeting.",
+    "Reveals that alignment with external problematic sources, rather than dismissal of mainstream sources, drives polarization."
   ],
-  "framing": "The paper is situated within political communication research on polarization, platformization, and the fragmentation of online public discourse, engaging with debates over whether alternative platforms exacerbate ideological divisions.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    {
+      "text": "The LLM-assisted classification is inexact, and human-machine reliability (0.80) was lower and based on a small sample, casting doubt on generalizability.",
+      "page": 21,
+      "quote": "the inter-agreement score was significantly lower compared to machine-machine reliability. This casts some doubt on the overall generalizability of the classification."
+    },
+    {
+      "text": "Telegram dominates the overall results, limiting balanced platform representation.",
+      "page": 21,
+      "quote": "Telegram dominates the overall results."
+    },
+    {
+      "text": "The findings should not be interpreted as a causal relationship whereby alternative platforms directly cause polarization.",
+      "page": 21,
+      "quote": "this should not be interpreted as a causal relationship whereby alternative platforms themselves directly cause polarization"
+    }
+  ],
+  "framing": "The study situates itself within media and communication research on discursive polarization (Brüggemann and Meyer) and destructive polarization (Esau et al.), positioned in a conversation about cross-platform information flows and the comparison of alternative versus mainstream platforms. It draws on framing theory, echo-chamber/homophily concepts, and the notion of platform affordances to analyze German political discourse before and during the COVID-19 pandemic.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 15,
+    "relocated": 2,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }
