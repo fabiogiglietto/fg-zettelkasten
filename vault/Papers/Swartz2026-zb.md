@@ -6,7 +6,7 @@ year: 2026
 doi: 10.1177/20563051261437922
 bibtex_key: Swartz2026-zb
 topics: [platform-critique-anniversary-essays, platform-governance-and-data-access]
-citation_count: 0
+citation_count: 3
 open_access: false
 source_url: https://doi.org/10.1177/20563051261437922
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Swartz2026-zb.mp3
@@ -22,31 +22,31 @@ discovery_date: 2026-04-19T12:34:29.201164Z
 
 ## Summary
 
-Lana Swartz argues that social media is entering a "scam age," in which scams are not peripheral criminal deviations but a central organizing logic of platform economies and culture. Written as a reflective anniversary essay rather than an empirical study, the piece contends that the boundaries between legitimate and illegitimate economic activity are dissolving as platform rules, anti-fraud infrastructures, and hustle culture are jointly rebuilt. Drawing on the author's prior research in cryptocurrency and financial technology—plus autobiographical reflection on growing up in scam-saturated 1990s Miami—Swartz issues an agenda-setting call for scholars to treat scams, and the discursive category of "scam" itself, as a key site for understanding platform governance, economic citizenship, and possible online futures.
+This anniversary essay by Lana Swartz argues that scams are not peripheral criminal activity on social media but a central organizing logic—perhaps the dominant mode—of the contemporary digital economy (PDF p. 1). Drawing on fifteen years of research into cryptocurrency and financial technology, alongside autobiographical reflection on growing up in 1990s Miami, Swartz proposes that social media is entering a "scam age" in which the boundaries between legitimate and illegitimate economic activity blur and the systems that draw those distinctions are being rebuilt (PDF p. 1). Using Florida's "swampland" land schemes as a running analogy, she treats scams as "capitalism out of place"—a boundary-making mechanism—and calls on social media scholars to study the work that scams, and the very idea of "scams," do in producing social media and its imagined futures (PDF p. 1).
 
 ## Key Contributions
 
-- Reframes scams as a central object of study for social media research, not marginal crime.
-- Introduces the concept of **"network scams"**—massively multiplayer, multi-role fraud in which believer, shill, and victim blur—replacing the dyadic con-artist/mark model.
-- Links platform governance and anti-fraud infrastructures to questions of economic citizenship, surveillance, and data access.
-- Offers Florida as a historical and metaphorical lens (Ponzi, the 1920s land boom, the Howey Test, Miami as "crypto capital")—a "digital swampland" for theorizing scam-driven futures.
-- Argues that calling something a "scam" performs boundary work that legitimates some capitalism while delegitimating other forms.
+- Reframes scams as a central organizing logic of social media and the digital economy rather than as marginal crime (PDF p. 1).
+- Introduces the concepts of the "scam age" and "network scams" to characterize contemporary online economic life (PDF p. 3).
+- Issues an agenda for social media studies to examine scams—and the labeling of things as scams—as sites of boundary-making and governance (PDF p. 1).
+- Links anti-fraud governance to surveillance, economic citizenship, and power (PDF p. 2).
 
 ## Methods
 
-Reflective and essayistic argument, situated in an anniversary special issue rather than a data-driven study. Swartz synthesizes her prior research on cryptocurrency, fintech, and the digital economy, framing the argument autobiographically and historically through Florida as an analytic case. The piece engages secondary sources and cultural commentary, including scholarship on racial capitalism.
+The essay is a reflective, argumentative piece rather than an empirical study. Swartz draws on over fifteen years of research into cryptocurrency, financial technology, and the digital economy, combining it with autobiographical recollection of Florida's history of real estate scams (PDF p. 1). She reads historical and contemporary examples together—Florida land schemes, Charles Ponzi, the Howey Test, deepfakes, and multilevel marketing—to argue her case through analogy and critical interpretation (PDF p. 1).
 
 ## Findings
 
-- The global scam industry was estimated at **$1.03 trillion in 2024**; most Americans have experienced an online scam, and over a third report losing money or personal information.
-- Scams disproportionately target vulnerable populations: children on Roblox, teens via sextortion, immigrants via naturalization-service scams, and poor people via government-assistance scams.
-- New communication technologies historically generate new scam vectors; AI tools such as deepfakes are dramatically expanding scam scale and efficiency.
-- Scammy alternatives to failing institutions—MLMs, crypto, creator platforms, hustle courses—are routed through and dependent on social media infrastructures.
-- Anti-fraud measures legitimize behavioral data collection used for profiling, targeting, algorithmic sorting, and training AI models.
+- The global scam industry was estimated to have yielded over $1.03 trillion in 2024, with the vast majority of Americans having experienced an online scam and over a third reporting giving away money or personal information (PDF p. 2).
+- Scams flourish where many people interact on new and uncertain terms; online, everyone is perpetually a "new arrival," echoing the mid-nineteenth-century coinage of "con man" amid waves of immigration (PDF p. 2).
+- Each new communication technology (telegraph, telephone, email) creates vulnerabilities scammers exploit, making scams intrinsic to technological innovation; social media's "permanent beta" keeps it always exploitable (PDF p. 2).
+- The promise of fraud prevention legitimizes collection of intimate behavioral data used for profiling, targeting, algorithmic sorting, and feeding AI models, so anti-fraud measures become governance infrastructures defining economic citizenship (PDF p. 2).
+- In "network scams," it is often impossible to distinguish scammer from scammed; participants occupy both roles at once (e.g., an MLM's upline and downline), and the structure privileges celebrity and those with network visibility (PDF p. 2, PDF p. 3).
+- Even when promised futures fail to arrive, some future does: Florida swampland was eventually filled in and built over, crossing an "osmotic threshold" where scams become reality—as, Swartz argues, did crypto (PDF p. 3).
 
 ## Connections
 
-As a platform-critique anniversary essay, this sits alongside other reflective pieces in the same register such as [[Baym2026-tr]] and [[Marwick2026-ss]]. Its claim that anti-fraud and scam-prevention infrastructures function as expansive surveillance-legitimating governance mechanisms speaks directly to platform-governance work on data access and infrastructural control, including [[Helmond2026-ll]] and [[Rieder2026-pp]]. The essay's attention to who is authorized as a legitimate economic actor also resonates with governance debates about platform authority and access more broadly.
+This essay belongs to the anniversary-essay strand of platform critique and speaks to work on platform governance by connecting anti-fraud mechanisms to surveillance and economic citizenship. Its treatment of platforms as rule-making infrastructures resonates with governance-focused scholarship such as [[Gillespie2010-as]], [[Gillespie2022-jx]], and [[van-Dijck2018-up]], while its reflective, agenda-setting register sits alongside other anniversary pieces like [[Baym2026-tr]] and [[Marwick2026-ss]].
 
 ## Podcast
 

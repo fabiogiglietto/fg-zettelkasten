@@ -1,36 +1,151 @@
 {
-  "abstract": "This paper develops a 'law-to-design' framework that bridges HCI scholarship on dark patterns with Article 25 of the EU Digital Services Act (DSA), which prohibits design practices that deceive, manipulate, or distort/impair user autonomy. The authors qualitatively map 59 meso- and low-level dark patterns from Gray et al.'s unified ontology onto these three autonomy violation types and identify eight underlying design factors organized into an 'information space' and a 'choice space'. They demonstrate the framework's extensibility by applying it to attention-capture damaging patterns and to an ongoing EU Commission case against X (formerly Twitter) regarding its paid blue checkmarks.",
+  "abstract": "This paper bridges HCI and EU law by mapping known dark patterns to the three autonomy violation types prohibited under Article 25 of the EU Digital Services Act (DSA): deception, manipulation, and distortion/impairment. The authors analyse 59 meso- and low-level dark patterns from the Gray et al. unified ontology, map each to one or more autonomy violations, and identify eight new design factors (grouped into an Information Space and a Choice Space) that explain why a given design constitutes a particular violation. They demonstrate the framework's extensibility by applying it to attention-capture damaging patterns and to an ongoing EU Commission enforcement case against platform X over its paid 'blue checkmarks'.",
   "key_claims": [
-    "Demonstrating DSA Article 25 violations requires design-oriented reasoning that explains why a specific design constitutes deception, manipulation, or distortion/impairment.",
-    "The 59 meso- and low-level dark patterns in Gray et al.'s ontology can be systematically mapped onto the three autonomy violation types articulated by Santos et al., with most patterns (42 of 59) implicating multiple violation types.",
-    "Eight design factors—split across an 'Information Space' (Information Availability, Correctness, Framing, Presentation) and a 'Choice Space' (Choice Availability, Effort, Simplification, Presentation)—can ground reasoning about which autonomy violation(s) a given pattern triggers.",
-    "The framework is extensible to dark patterns beyond the Gray et al. ontology (e.g., attention-capture damaging patterns) and applicable to live regulatory enforcement cases such as the EU Commission's proceedings against X.",
-    "HCI methods and conceptual labor can contribute to a new field of regulatory design auditing, supporting both enforcement and compliance-by-design."
+    "The DSA Article 25 prohibits dark patterns by protecting user autonomy through three violation types: deception, manipulation, and distortion/impairment.",
+    "Demonstrating regulatory violations requires design-oriented reasoning to articulate why a design constitutes a specific autonomy violation type.",
+    "The paper maps 59 known dark patterns onto the three autonomy violation types and identifies eight new design factors.",
+    "Deception and manipulation can be visualised on a spectrum where stronger violations are deceptive and weaker ones manipulative, as can distortion/impairment and manipulation in the choice space.",
+    "When multiple dark patterns co-occur, their autonomy-violating effects compound, creating systemic risks relevant to DSA Articles 34 and 35."
   ],
   "methods": [
-    "Selected the Gray et al. (2024) unified hierarchical ontology of dark patterns as the analytical corpus, focusing on 59 meso- and low-level patterns (excluding 5 high-level strategies).",
-    "Adopted Santos et al.'s legally grounded interpretation of DSA Article 25, defining deception (interfering with perceptions of truth), manipulation (steering behavior), and distortion/impairment (constraining behavior) as the autonomy violation codebook.",
-    "Conducted iterative qualitative coding: two authors independently labeled each pattern with autonomy violations using AirTable, then resolved discrepancies in three rounds of consensus discussion.",
-    "Inductively derived design factors from coders' rationale memos, then deductively re-coded 34 low-level patterns against the 8-factor codebook (Cohen's Kappa = 0.679, substantial agreement).",
-    "Produced and cross-validated structured natural-language reasoning for each of the 59 patterns, with a third and fourth author refining labels and rationale.",
-    "Tested external validity by applying the framework to 11 attention-capture damaging patterns from Monge Roffarello et al. and to the EU Commission's case against X over paid blue checkmarks."
+    "The authors adopt the three autonomy violation definitions interpreted by Santos et al. from DSA Article 25 as their codebook.",
+    "They used the Gray et al. unified ontology as corpus, excluding the five high-level patterns and analysing the 59 meso- and low-level patterns.",
+    "Two authors independently coded all 59 patterns in AirTable, assigning autonomy violations with rationale memos, then reconciled discrepancies across three rounds.",
+    "Design factors were identified inductively from rationale memos, then deductively re-coded across the 34 low-level patterns with inter-rater reliability measured.",
+    "A final reasoning structure was written and validated by a third and fourth author, altering violation labels for 11 of 59 patterns."
   ],
   "findings": [
-    "17 of 59 dark patterns map to a single autonomy violation type, while 42 implicate multiple types, with 11 patterns triggering all three.",
-    "The deception–manipulation pair is the largest combination subset (22 patterns), suggesting these two violations often lie on a continuum, whereas manipulation–distortion combinations are rare (only 2 patterns).",
-    "High-level strategies show internal consistency: all Sneaking patterns involve deception, all Obstruction patterns involve distortion/impairment, and all Social Engineering patterns involve manipulation; Forced Action is the most diverse category.",
-    "Autonomy violations can co-occur in three modes: separately ('one or the other'), through temporal progression (e.g., initial deception transitioning into manipulation as in drip pricing), or by reinforcing each other (e.g., Sneak into Basket).",
-    "Eight design factors were identified: Information Availability and Information Correctness drive deception; Information Framing, Information Presentation, Choice Simplification, and Choice Presentation drive manipulation; Choice Availability and Choice Effort drive distortion/impairment.",
-    "Meso-level patterns sometimes carry fewer autonomy violation labels than their constituent low-level patterns because low-level definitions specify additional execution details.",
-    "Applied to X's paid blue checkmarks, the framework supports reasoning that the redesigned verification icon constitutes deception under Article 25."
+    "Of 59 dark patterns, 17 map to a single autonomy violation and 42 to multiple violations.",
+    "Some high-level categories are internally consistent: all Sneaking patterns constitute deception, all Obstruction patterns constitute distortion/impairment, and all Social Engineering patterns constitute manipulation.",
+    "Deductive coding of design factors achieved substantial inter-rater agreement (Cohen's Kappa = 0.679).",
+    "Eight design factors were identified: two for deception, four for manipulation, and two for distortion/impairment, categorised into Information Space and Choice Space.",
+    "The deception-manipulation subset was the largest combination (22 patterns), while the manipulation-distortion pair had the fewest (2 patterns).",
+    "X's paid 'blue checkmark' maps to the Parasocial Pressure dark pattern and can constitute both manipulation and deception."
   ],
   "contributions": [
-    "A systematic mapping of 59 dark patterns from the Gray et al. ontology to the three DSA Article 25 autonomy violation types, providing the first comprehensive 'law-to-design' alignment of its kind.",
-    "An eight-factor design vocabulary (organized into Information Space and Choice Space) that gives regulators, scholars, and practitioners concrete criteria for diagnosing autonomy violations.",
-    "Detailed, structured reasoning templates explaining why each pattern constitutes a given violation, released as both appendix text and a supplementary CSV.",
-    "Demonstration of how the framework extends to emerging dark pattern categories (attention-capture damaging patterns) and supports analysis of live enforcement cases (X's blue checkmarks).",
-    "A translational contribution to HCI-law scholarship, articulating how HCI methods can underpin regulatory design auditing and compliance-by-design under the DSA."
+    {
+      "text": "A 'law-to-design' framework mapping DSA autonomy violations to dark patterns and design factors, usable by scholars, regulators, and industry.",
+      "page": 3,
+      "quote": "our “law-to-design” framework is one of the first that aligns dark patterns knowledge to a legal framework of autonomy violations"
+    },
+    {
+      "text": "Eight design factors organised into Information Space and Choice Space that operationalise abstract legal autonomy concepts into concrete evidentiary indicators.",
+      "page": 18,
+      "quote": "This paper translates Article 25’s abstract autonomy violations into eight design-relevant factors (within a shared vocabulary) that connects design features to legal language"
+    },
+    {
+      "text": "Detailed reasoning for all 59 dark patterns describing the contributing mechanism of influence, provided in an appendix and supplementary CSV.",
+      "page": 12,
+      "quote": "the detailed reasoning for all 59 dark patterns is provided in § 7.1 of the Appendix"
+    },
+    {
+      "text": "Demonstration of framework extensibility to attention-capture damaging patterns and to a live EU enforcement case.",
+      "page": 14,
+      "quote": "we demonstrate that our framework is intended as a complement to extant ontologies and taxonomies, and may similarly be applied to new patterns"
+    }
   ],
-  "framing": "The paper positions itself at the intersection of HCI dark patterns scholarship and emerging EU digital regulation, building on taxonomic work (Brignull, Mathur, Gray et al.) and legal interpretive work (Santos et al., Raue) on DSA Article 25. It departs from prior design-to-law approaches by working in the reverse direction—from legal categories to design factors—and frames autonomy through the DSA's three violation types rather than broader philosophical accounts, arguing that HCI should help operationalize regulatory concepts for enforcement and compliance.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "The framework is anchored in the DSA legal interpretation and may not generalise to non-EU jurisdictions or other autonomy-oriented regulations.",
+      "page": 19,
+      "quote": "the applicability of the proposed framework is anchored in the legal interpretation of the DSA [89] and may not generalise to other non-EU-based autonomy-oriented regulations"
+    },
+    {
+      "text": "The work relies solely on the Gray et al. ontology and does not analyse the five high-level categories due to their abstraction.",
+      "page": 19,
+      "quote": "we exclusively use the consolidated Gray et al. ontology [57] and do not conduct autonomy violation or design factor mappings for the five high-level pattern categories"
+    },
+    {
+      "text": "Inferred autonomy violations may not align with actual user perception, which the study does not explore empirically.",
+      "page": 20,
+      "quote": "Our work does not explore the resultant consumer perception of each dark pattern’s autonomy violation"
+    },
+    {
+      "text": "Definitions were interpreted strictly from the ontology text, so meso- and low-level violation labels may not match 1:1 and some cases may be missed.",
+      "page": 20,
+      "quote": "we interpreted the Gray et al. [57] ontology’s dark pattern definitions strictly and did not presume other situations beyond what the definitional text provided"
+    }
+  ],
+  "framing": "The work positions itself at the intersection of HCI scholarship and emergent EU regulation of dark patterns, advancing interdisciplinary HCI-law 'translational' research. It takes a distinctive 'law-to-design' direction—starting from legal scholarship and regulation and reasoning toward design—contrasting with prior design-to-law or empirical case-law approaches, and builds directly on the Gray et al. dark patterns ontology and Santos et al.'s legal interpretation of DSA Article 25.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 15,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

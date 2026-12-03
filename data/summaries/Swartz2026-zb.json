@@ -1,33 +1,104 @@
 {
-  "abstract": "This essay argues that contemporary social media is entering a 'scam age' in which scams are not peripheral criminal activity but a central organizing logic of platform economies and culture. Drawing on the author's research in cryptocurrency and financial technology, alongside autobiographical reflections on growing up in scam-saturated 1990s Miami, Swartz contends that the boundaries between legitimate and illegitimate economic activity are dissolving as platform rules, anti-fraud infrastructures, and hustle culture are jointly rebuilt. The piece calls on social media scholars to study scams—and the discursive category of 'scam'—as a key site for understanding governance, economic citizenship, and possible futures online.",
+  "abstract": "This essay argues that scams are not peripheral criminal activity on social media but a central organizing logic of the contemporary digital economy. Drawing on the author's research in cryptocurrency and financial technology alongside personal recollections of growing up in 1990s Miami, it proposes that social media is entering a 'scam age' in which the boundaries between legitimate and illegitimate economic activity blur. The piece calls on social media scholars to study the work that scams—and the very idea of 'scams'—do in producing social media and its imagined futures.",
   "key_claims": [
-    "Scams are central, not peripheral, to the digital economy and to the affordances, business models, and governance of social media.",
-    "Calling something a 'scam' performs boundary work that legitimates some forms of capitalism while delegitimating others.",
-    "Anti-fraud and scam-prevention infrastructures function as governance mechanisms that define digital economic citizenship and authorize expansive surveillance.",
-    "Contemporary scams are better understood as 'network scams'—massively multiplayer rather than dyadic con-artist/mark relationships—where roles of believer, shill, and victim blur.",
-    "The withering of traditional institutions both produces and is deepened by a scam-saturated economy that fills unmet needs for identity, agency, community, and futurity.",
-    "Studying social media requires treating scams as a dominant mode of economic life, demanding tools from media, communication, and technology studies."
+    "Scams are central rather than peripheral to the digital economy and co-constructed with social media's affordances, business models, and governance.",
+    "Calling something a 'scam' performs boundary work that delegitimates some economic activity while legitimating other forms of capitalism and exploitation.",
+    "Anti-fraud and scam-prevention measures function as governance infrastructures that define who can participate in digital commerce and authorize surveillance of economic life.",
+    "The contemporary scam landscape takes the form of 'network scams' that resemble massively multiplayer games where everyone is both hustler and mark.",
+    "Studying social media requires treating scams as a dominant mode of economic life rather than as marginal fraud."
   ],
   "methods": [
-    "Reflective/essayistic argument in an anniversary special issue, rather than empirical study.",
-    "Synthesis of the author's prior research on cryptocurrency, financial technology, and the digital economy.",
-    "Autobiographical and historical framing using Florida (Ponzi, 1920s land boom, the Howey Test, Miami as 'crypto capital') as an analytic case.",
-    "Engagement with secondary sources and cultural commentary, including scholarship on racial capitalism and commentary by figures such as Laci Moseley."
+    "The author draws on over fifteen years of research into cryptocurrency, financial technology, and the digital economy.",
+    "The essay combines this research with autobiographical reflection on growing up in Miami and Florida's history of real estate scams.",
+    "It analyzes historical and contemporary examples, including Florida land schemes, the Howey Test, and current scam phenomena such as deepfakes and MLMs."
   ],
   "findings": [
-    "The global scam industry was estimated at $1.03 trillion in 2024, with most Americans having experienced an online scam and over a third reporting losses of money or personal information.",
-    "Scams disproportionately target vulnerable populations: children on Roblox, teens via sextortion, immigrants via naturalization services scams, poor people via government assistance scams.",
-    "New communication technologies historically generate new scam vectors, and AI tools like deepfakes are dramatically expanding scam scale and efficiency.",
-    "Scammy alternatives to failing institutions (MLMs, crypto, creator platforms, hustle courses) are routed through and dependent on social media infrastructures.",
-    "Anti-fraud measures legitimize behavioral data collection used for profiling, targeting, algorithmic sorting, and training AI models."
+    "The global scam industry was estimated to have yielded over a trillion dollars in 2024, with most Americans having experienced online scams.",
+    "Scams flourish where many people interact on new and uncertain terms, and online everyone is perpetually a 'new arrival.'",
+    "Each new communication technology creates vulnerabilities that scammers exploit, so scams are intrinsic to technological innovation.",
+    "The promise of fraud prevention legitimizes collection of behavioral data used for profiling, targeting, and training AI models.",
+    "In network scams it is often impossible to distinguish scammer from scammed, and participants occupy both roles simultaneously.",
+    "Even when promised futures fail to arrive, scams eventually become reality, as with Florida swampland that was ultimately built over."
   ],
   "contributions": [
-    "Reframes scams as a central object of study for social media research rather than as marginal criminal activity.",
-    "Introduces the concept of 'network scams' to capture the multi-role, networked structure of contemporary online fraud.",
-    "Links platform governance and anti-fraud infrastructures to questions of economic citizenship, surveillance, and access.",
-    "Offers Florida as a historical and metaphorical lens—'digital swampland'—for theorizing scam-driven futures of social media.",
-    "Provides an agenda-setting call for media, communication, and technology scholars to investigate the cultural and infrastructural work of 'scam' as a category."
+    "Reframes scams as a central organizing logic of social media and the digital economy rather than as marginal crime.",
+    "Introduces the concept of the 'scam age' and 'network scams' to describe contemporary online economic life.",
+    "Issues an agenda for social media scholars to study scams and the idea of scams as sites of boundary-making and governance.",
+    "Links anti-fraud governance to questions of surveillance, economic citizenship, and power."
   ],
-  "framing": "The essay positions itself within media and communication studies, platform governance research, and critical studies of the digital economy, extending the author's prior work on cryptocurrency and financial technology. It draws on histories of fraud and racial capitalism to argue that scams are a boundary-making mechanism of capitalism, intervening in debates about platform regulation, hustle culture, and the future of online economic life.",
-  "pdf_source": "drive"
+  "limitations": [],
+  "framing": "The essay positions itself within media, communication, and technology studies, drawing on critical scholarship on racial capitalism and on the history of fraud to treat scams as capitalism 'out of place' and as boundary-making mechanisms of economic citizenship.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 14,
+    "verified": 14,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }
