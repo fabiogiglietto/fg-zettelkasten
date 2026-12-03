@@ -1,22 +1,181 @@
 {
-  "abstract": "This paper argues that survey researchers routinely fail to provide evidence that respondents interpret questions as intended, undermining the validity of survey-based inference. The authors call for explicit tests of question comprehension and propose approaches to gather such evidence. They frame this as a foundational methodological gap in survey research practice.",
+  "abstract": "The paper argues that survey researchers rarely gather empirical evidence that respondents interpret questions the way researchers intend, despite cognitive debriefing being the recognized best practice for doing so. The authors offer a unified statistical framework formalizing survey-interpretation assumptions and introduce 'automated cognitive debriefing' (ACD), a specially tuned chatbot that conducts and scales cognitive interviews, paired with open-source software called Debriefly. Applying ACD to three widely used survey questions (confidence in the military, democracy, and party identification), they demonstrate large disconnects between researcher intentions and respondent understandings, and show how iterative rewriting can align interpretations.",
   "key_claims": [
-    "Survey research generally lacks empirical evidence that respondents understand questions in the way researchers intend.",
-    "Without such evidence, inferences drawn from survey responses rest on unverified assumptions about shared meaning.",
-    "Researchers should systematically test and document respondent comprehension as part of standard survey methodology."
+    "Writing good survey questions requires substantial expertise, yet is often done without evidence that respondents share the researcher's intended interpretation.",
+    "Cognitive debriefing is universally recognized as best practice but is rarely used in practice, especially outside major survey organizations.",
+    "All sensible survey questions depend on three core interpretation-related assumptions, plus a fourth assumption that debriefing itself is valid.",
+    "Automating cognitive debriefing with a chatbot standardizes conversations and scales to arbitrarily large numbers of respondents.",
+    "Common survey questions carry multiple divergent interpretations that can reverse or substantially alter substantive conclusions.",
+    "Comparing mean responses across self-selected interpretation groups cannot validate whether interpretations matter; alignment must be verified directly."
   ],
   "methods": [
-    "Methodological critique and prescriptive argument regarding survey research practice.",
-    "(From abstract only) Discussion of approaches for eliciting and evaluating evidence of respondent comprehension."
+    "The authors content-analyzed 12,656 articles from ten JSTOR social science journals plus Public Opinion Quarterly, using gpt-5-mini to classify whether each mentions pretesting or cognitive interviewing, with manual validation.",
+    "They developed a formal mathematical framework with notation for question information sets, respondent meanings, and potential responses, and stated formal assumptions.",
+    "They built Debriefly, software embedding a multi-turn LLM-based cognitive debriefing module into the survey flow immediately after flagged items.",
+    "For applications, they fielded ACD interviews targeting ~100 respondents per question on CloudResearch Connect, clustered transcripts into up to five interpretation categories using ChatGPT (GPT-5.3), and classified conversations with gpt-4.1-mini.",
+    "They ran randomized experiments assigning respondents to original versus reworded questions (target ~100 per arm) to test effects of wording on interpretation and responses.",
+    "They also conducted traditional in-person cognitive debriefing with 50 respondents for the military confidence question for comparison.",
+    "In an appendix, they derive partial-identification (Manski and trimming) bounds treating misinterpretation as a missing-data problem, generalizing beyond the mean to estimating equations."
   ],
   "findings": [
-    "The abstract does not report specific empirical findings; the central observation is that evidence of comprehension is largely absent from published survey work."
+    "Only about 19.9% of survey-related articles on average report any pretesting, and fewer than a dozen across the entire corpus report cognitive debriefing.",
+    "The standard military confidence question was interpreted in four distinct ways: capability (58.2%), personal safety (41.8%), trust in leadership (40.8%), and morality (28.6%).",
+    "Reworded military questions produced markedly different mean confidence scores, with capability wording averaging about 4 and civilian-control or moral wording about 3.25.",
+    "Men interpreted the original military question as about capability far more than women (71% vs 40%), largely disappearing after rewriting.",
+    "The democracy question was interpreted five ways, most often as government responsiveness (54.5%) or formal institutions (49.5%), and reworded versions produced democracy ratings differing by more than 20 points.",
+    "Iterative rewriting of the formal-institutions democracy question raised researcher-aligned interpretation from 49.5% to 66.7% to 83.5% across three waves.",
+    "Only 4 of 99 respondents interpreted the party identification question as the psychological identification originally intended, with most reading it as ideological alignment (90.9%) or voting behavior (45.4%)."
   ],
   "contributions": [
-    "Foregrounds respondent comprehension as an underexamined validity threat in survey research.",
-    "Advocates a shift in norms toward providing explicit evidence that questions are understood as intended.",
-    "Sets an agenda for developing and adopting tools to test question interpretation."
+    {
+      "text": "A unified statistical formalization of survey-question interpretation yielding explicit assumptions required of all sensible survey questions.",
+      "page": 4,
+      "quote": "we offer a unified formalization of what is meant by the proper interpretation or misinterpretation of survey questions"
+    },
+    {
+      "text": "Automated cognitive debriefing (ACD): a method and open-source software (Debriefly) to conduct, scale, and analyze cognitive interviews via a tuned chatbot.",
+      "page": 13,
+      "quote": "what we call “automated cognitive debriefing” (ACD), which uses a specially tuned chatbot to conduct interviews"
+    },
+    {
+      "text": "Empirical demonstrations of large researcher–respondent interpretation gaps in widely used survey questions.",
+      "page": 4,
+      "quote": "examples of large disconnects between how we and our research subjects understand our survey questions"
+    },
+    {
+      "text": "Partial-identification bounds that incorporate residual misinterpretation uncertainty into downstream estimates, usable when ACD is run only in a pilot.",
+      "page": 27,
+      "quote": "we show how researchers can use ACD only in the pilot survey, and finally we generalize this situation to estimators beyond the mean"
+    }
   ],
-  "framing": "The paper positions itself within survey methodology and measurement validity debates, extending long-standing concerns about question wording and cognitive interviewing into a broader claim about evidentiary standards. It speaks to political science and social science audiences that rely heavily on survey data for causal and descriptive inference.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    {
+      "text": "The validity of debriefing depends on an assumption that can be wrong: interviewers or transcript analysis may be biased, or respondents may not answer sincerely.",
+      "page": 9,
+      "quote": "it can of course be wrong: The interviewer or the analysis of the transcript may be biased, or the respondent may not give sincere answers"
+    },
+    {
+      "text": "Using a chatbot loses the personal connection of human interviewing.",
+      "page": 13,
+      "quote": "Talking to a bot loses the personal connection, which has obvious disadvantages"
+    },
+    {
+      "text": "Reworded questions do not achieve perfect alignment, so residual misalignment widens bounds and can render some differences statistically indistinguishable.",
+      "page": 33,
+      "quote": "the revised questions do not achieve perfect respondent–researcher alignment"
+    },
+    {
+      "text": "The informativeness of the bounds depends on the quality of the revised questions; high misalignment produces bounds too wide for sharp conclusions.",
+      "page": 33,
+      "quote": "when many respondents still interpret a revised question differently from its intended meaning, the resulting bounds may be too wide to support sharp conclusions"
+    },
+    {
+      "text": "Historical interpretation claims (e.g., for 1950s party ID) cannot be directly tested because ACD cannot be run on past respondents.",
+      "page": 26,
+      "quote": "We obviously cannot run ACD with a sample of 1950s respondents"
+    }
+  ],
+  "framing": "The paper positions itself within the long tradition of survey methodology and cognitive interviewing (Lazarsfeld, Cantril, Merton, Tourangeau, Schwarz) that treats respondent comprehension as central to measurement validity. It bridges this qualitative foundation with modern quantitative formalizations of statistical inference and causal identification, and with emerging uses of large language models in survey research.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": false
+      }
+    ],
+    "methods": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 28,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 20,
+        "verified": true
+      },
+      {
+        "page": 23,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      },
+      {
+        "page": 26,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 20,
+    "verified": 18,
+    "relocated": 1,
+    "unverified": [
+      {
+        "field": "key_claims",
+        "index": 5
+      }
+    ],
+    "ratio": 0.95
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

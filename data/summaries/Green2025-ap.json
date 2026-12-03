@@ -1,36 +1,135 @@
 {
-  "abstract": "This paper argues that social media information consumption is shaped by networked curation processes in which users select other users to follow, and those users selectively share stories that promote their identities and interests. The authors introduce the concept of 'partisan curation bubbles'—sets of users who share and consume content with consistent partisan appeal drawn from a variety of sources—and demonstrate that conventional source-level (domain) measures of audience partisanship mischaracterize the partisan valence of individual stories, especially for sources scored as moderate. Using large-scale Twitter and Facebook datasets, they show that story-level partisan heterogeneity within sources is substantial and that moderate domain scores frequently mask divergent partisan audiences for constituent stories.",
+  "abstract": "The paper argues that information on social media is shaped by networked curation, in which users select accounts to follow and those accounts selectively share content to promote their identities and interests. This produces partisan 'curation bubbles'—sets of users who share and consume content with consistent partisan appeal drawn from a variety of sources. The authors show that because most research measures partisan slant at the source (domain) level rather than the story (URL) level, domain-level audience measures can mischaracterize the appeal of individual stories, especially for sources that appear moderate. Using Twitter and Facebook data, they find consistent evidence of curation bubbles across sharing and viewing behavior.",
   "key_claims": [
-    "Information sharing on social media involves 'unbundling' stories from their parent sources and re-bundling them via networked curation, producing partisan curation bubbles.",
-    "Source-level (domain) measures of audience partisanship mistake heterogeneity for moderation, because individual stories from a single source can reach very different partisan audiences.",
-    "Story-level heterogeneity is greatest for sources with moderate domain-level audience scores; extreme sources have more uniform partisan audiences across stories.",
-    "Variation in story-level audience scores reflects substantive differences in the partisan appeal of content, not noise or hate-sharing.",
-    "Networked curation makes information consumption on social media more politically homogeneous than domain-level analyses suggest, but this reflects democratic participation (identity performance, social signaling) rather than necessarily threatening democracy."
+    "Networked curation unbundles stories from their sources and re-bundles them into user-level streams, so source-level partisan estimates can mistake story-level heterogeneity for moderation.",
+    "Partisan curation bubbles are sets of users who share and consume content with consistent partisan appeal from many different sources.",
+    "Information consumption on feed-based social media is more politically homogeneous than prior empirical work suggested, but this reflects democratic participation rather than a threat to democracy.",
+    "Moderate domain-level audience scores are especially likely to mischaracterize the partisan appeal of their constituent stories because a moderate average can arise from stories reaching divergent partisan audiences.",
+    "The framework applies beyond partisanship, as curation bubbles are a general property of social media around any dimension of interest."
   ],
   "methods": [
-    "Analysis of Twitter sharing behavior (2017–2018) from a panel of ~1.6 million U.S. user accounts matched to a TargetSmart commercial voter file with modeled partisanship scores; ~369,675 political URLs from 718 domains after filtering.",
-    "Analysis of Facebook data (2017–2021) from the Social Science One Facebook Open Research & Transparency (FORT) URLs Shares dataset, including shares, views, clicks, and reactions; ~214,995 political URLs from 780 domains after filtering for differential-privacy noise.",
-    "Classification of URLs as political vs. non-political using a convolutional neural network with GloVe embeddings trained on NYT, Wikipedia, and Facebook data (99% precision, 92% recall).",
-    "Construction of URL-level and domain-level audience partisanship scores on a [−1,1] scale by averaging the partisanship of users sharing/viewing/clicking/reacting to content.",
-    "Statistical test comparing each URL's audience score to its parent domain's distribution, using a confidence interval widened by 0.1 for substantive significance (analogous to equivalence testing).",
-    "Hand-coding of partisan appeal for a sample of 1,000 URLs by graduate students/postdocs (Krippendorff's α = 0.673), with oversampling of URLs showing large URL–domain score discrepancies.",
-    "Kolmogorov–Smirnov and Wasserstein distance tests comparing URL- and domain-level score distributions."
+    "The authors analyze a panel of over 1.6 million Twitter accounts matched to a commercial voter file, examining URLs shared or retweeted in 2017 and 2018.",
+    "They analyze Facebook sharing, clicking, reacting, and viewing via the Facebook Open Research & Transparency (FORT) URLs Shares dataset accessed through Social Science One, covering 2017 to 2021.",
+    "A URL's partisanship is estimated as the average partisanship of interactions, using modeled voter-file party identification on Twitter and five ideology categories on Facebook, normalized to a -1 to 1 scale.",
+    "Political content was classified using a convolutional neural network with GloVe word embeddings, trained on New York Times, Wikipedia, and Facebook data, achieving 99% precision and 92% recall.",
+    "A team of graduate students and postdocs hand-coded the partisan appeal of 1,000 news stories sampled from the Twitter data to validate story-level scores.",
+    "They test whether each URL's audience score is statistically and substantively distinguishable from its domain's average, using equivalence-style tests widening intervals by 0.1."
   ],
   "findings": [
-    "URL-level audience score distributions are significantly more extreme than domain-level distributions on both Twitter (KS D=0.23) and Facebook (KS D=0.12), supporting productive curation (H1a).",
-    "Story-level heterogeneity extends to consumptive measures (views, clicks, reactions) on Facebook, with public-facing behaviors (shares, reactions) showing more extremity than private behaviors (clicks, views); supports H1b.",
-    "Hand-coded partisan appeal correlates strongly with URL-level audience scores (r=0.75) and much less with domain-level scores (r=0.55); adding domain scores to regression yields minimal improvement in R², supporting H2.",
-    "The proportion of stories whose audience scores are substantively distinct from their domain's average rises sharply as domain scores approach zero; extreme partisan domains (e.g., Breitbart, Daily Kos, Fox News) show consistent audiences while moderate-scoring domains (e.g., Wall Street Journal, Mediaite, NY Post) show high within-domain heterogeneity, supporting H3.",
-    "Illustrative case of the Wall Street Journal: a domain-level score of −0.34 conceals that its most Republican-shared stories are conservative editorials while its most Democratic-shared stories are mainstream reporting unfavorable to Republicans.",
-    "Under domain measures, 28% of unlikely Democrats' political URL sharing appears right-leaning, but under URL-level measures this rises to 39.1%, indicating that some users share stories with right-leaning audiences from generally left-leaning sources."
+    "Distributions of URL-level and domain-level audience scores differ significantly on both platforms, with URL-level scores showing more extremity, supporting productive curation.",
+    "Domain scores mischaracterize sharing profiles especially for users unlikely to be Democrats, who often share right-skewed stories from left-leaning sources.",
+    "Story-level heterogeneity found in sharing (productive curation) carries through to viewing behavior (consumptive curation) on Facebook across clicks, reactions, and views.",
+    "Hand-coded partisan appeal correlates strongly with URL-level audience scores (r=0.75) and more weakly with domain-level scores (r=0.55), confirming story-level scores reflect substantive appeal.",
+    "Moderate domains have the highest proportion of constituent stories that are substantively distinct from the domain average, while extreme domains have fewer such stories.",
+    "The Wall Street Journal, with a centrist domain score around -0.34, does not have a consistent moderate audience but produces stories with differential partisan appeal."
   ],
   "contributions": [
-    "Introduces the concept of 'partisan curation bubbles' as a theoretical framework distinct from echo chambers and filter bubbles, emphasizing networked story-level curation rather than source-level selection.",
-    "Demonstrates a measurement critique: domain-level audience partisanship scores systematically mischaracterize moderate sources by aggregating away substantial story-level partisan heterogeneity.",
-    "Provides cross-platform empirical evidence using both Twitter (voter-file-matched panel) and Facebook (FORT URL Shares) data, validating findings across productive and consumptive curation.",
-    "Reconciles competing literatures: explains how aggregate exposure to politically diverse sources can coexist with substantial partisan homogeneity in actual story consumption.",
-    "Reframes polarized information consumption as partly a feature of democratic participation and identity performance rather than purely a pathology, highlighting trade-offs between cross-cutting exposure and active participation."
+    "Introduces the concept of 'curation bubbles' to align theory and measurement of political information consumption on social media.",
+    "Demonstrates that source-level audience measures can systematically mischaracterize the partisan appeal of individual stories, especially for moderate-seeming sources.",
+    "Provides cross-platform (Twitter and Facebook) and cross-behavior (sharing, viewing, clicking, reacting) validation of story-level partisan heterogeneity.",
+    "Connects networked curation to the classic two-step flow of communication while arguing it operates at far greater scale and structure.",
+    "Reframes polarized online information consumption as a feature of democratic participation rather than solely a threat to democracy."
   ],
-  "framing": "The paper positions itself within debates over echo chambers, filter bubbles, and political polarization in online information consumption (Sunstein, Pariser, Bakshy et al., Guess, González-Bailón et al.), and within the 'two-step flow' tradition (Katz and Lazarsfeld). It bridges work on selective exposure, opinion leadership, and the social functions of information sharing (Marwick and boyd, Settle) with computational measurement of partisan audience scores, arguing that prevailing source-level methodologies are misaligned with the networked, story-level reality of social media curation.",
-  "pdf_source": "drive"
+  "limitations": [
+    "The authors cannot isolate the contribution of platform recommendation algorithms to their observed findings.",
+    "The Twitter and Facebook datasets differ in structure and user base, requiring slightly different partisanship estimation approaches and limiting direct comparability.",
+    "Facebook data are constrained by privacy-preserving Gaussian noise, so analysis focuses on high-engagement URLs and domains.",
+    "The Twitter panel is somewhat more white and female than the broader Twitter user base, and the overall sample is left-leaning.",
+    "Source-level aggregation may still be warranted in settings outside social media where consumption is not characterized by networked curation."
+  ],
+  "framing": "The paper positions itself within the debate over echo chambers, filter bubbles, and selective exposure in online political communication, bridging empirical work that finds low partisan segregation at the source level with theoretical accounts of networked curation and the two-step flow of communication. It intervenes on measurement practices in the political science and communication literatures that quantify audience partisanship at the domain rather than the story level.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": false
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": false
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 15,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "key_claims",
+        "index": 3
+      },
+      {
+        "field": "methods",
+        "index": 1
+      }
+    ],
+    "ratio": 0.882
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

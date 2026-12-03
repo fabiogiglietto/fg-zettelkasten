@@ -651,7 +651,7 @@
       "pdf_source": "drive",
       "content_hash": "7703bebf843297c6e8c5f39884bac5fe2e25edd89f8deddbefb5b141852ab84d",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:59:27.173468+00:00",
+      "last_processed": "2026-12-03T11:41:23.907831+00:00",
       "assign_fp": "5231ed8523338182734424d367a2e35d8b56dbacc7de87c58b300087786ad18d"
     },
     "bibtex:Stanusch2026-ec": {
@@ -791,7 +791,7 @@
       "pdf_source": "drive",
       "content_hash": "275a85650ccf90ac64ffefc88e86b130d2108c45f2d5868290d685be2903490d",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:59:27.173534+00:00",
+      "last_processed": "2026-12-03T11:44:22.920559+00:00",
       "assign_fp": "4f52b5e86636885bb02c2705b1819c51e0a0ea0afc5addfad8321ce17d01debd"
     },
     "bibtex:Rohrbach2026-rc": {
@@ -947,7 +947,7 @@
       "pdf_source": "drive",
       "content_hash": "34f04d1a108b5499945b9e569ca6f20f2d54e1b8bb0ef3cc6663d7f6f3266ea3",
       "podcast_linked": true,
-      "last_processed": "2026-12-01T11:44:41.226502+00:00",
+      "last_processed": "2026-12-03T11:36:46.942256+00:00",
       "assign_fp": "bae7dd90e36672f15219d2a34d6939cf36302f33370ae0a6f3b1446f80e208a2"
     },
     "bibtex:Bak-Coleman2026-mk": {
@@ -1007,7 +1007,7 @@
       "pdf_source": "drive",
       "content_hash": "3dd7e855b8bcdf3dafe1771c147e1d594da58fd303b0cd52c80a7081d001c0c4",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:59:27.173664+00:00",
+      "last_processed": "2026-12-03T11:38:42.056910+00:00",
       "assign_fp": "f47b830be453b3daa7b8a9042f687e7e9a3f61e30a82b8bb2722ba3c54d2ef3b"
     },
     "bibtex:Voelkel2026-lc": {
@@ -1279,10 +1279,10 @@
         "coordinated-inauthentic-behavior",
         "information-disorder"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "8e01b3c86bad19916d05d6b2dac36e7511b2f07e3da6bcd0d88eb47e4cab5a74",
       "podcast_linked": true,
-      "last_processed": "2026-07-10T14:17:32.324022+00:00",
+      "last_processed": "2026-12-03T11:39:32.416662+00:00",
       "assign_fp": "22da4a9b3359ba7f5285e8bddb998f5ca0cbbc98c527dd45acf74947d0ae2431"
     },
     "bibtex:Murtfeldt2025-wu": {
@@ -1581,7 +1581,7 @@
       "pdf_source": "drive",
       "content_hash": "076bb1b142bbae1dc87555778ad0baf3b065771afac33819d808d6e884d0d719",
       "podcast_linked": false,
-      "last_processed": "2026-07-10T14:17:32.324099+00:00",
+      "last_processed": "2026-12-03T11:43:21.302483+00:00",
       "assign_fp": "6d3ec36b9bf2842360b7096dd351979af4b7c36087158f8f72fc9a73db72492c"
     },
     "bibtex:Renault2025-uh": {
@@ -1677,7 +1677,7 @@
       "pdf_source": "drive",
       "content_hash": "86a4604d00a06ee25864ca12d99477a8d357da59fc8d3d87a5d1085dcfda9394",
       "podcast_linked": true,
-      "last_processed": "2026-07-10T14:17:32.324123+00:00",
+      "last_processed": "2026-12-03T11:42:20.069844+00:00",
       "assign_fp": "5a43b4933a7305f62f19e969d3165c7c0f8db33e99f3b72f97ea39a5f4e564ba"
     },
     "bibtex:Hartmann2025-px": {
@@ -1746,10 +1746,10 @@
         "information-disorder",
         "political-polarization-and-partisanship"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "5b3a80e76323f62e66f803a24bf0a9559586e70b4413ded40d2a944ecec28d0c",
       "podcast_linked": false,
-      "last_processed": "2026-07-10T14:17:32.324141+00:00",
+      "last_processed": "2026-12-03T11:40:27.802273+00:00",
       "assign_fp": "16316d2f1fb661dcd011233dd4a7bc5f0e892f783cbfaed20a38d8824419baff"
     },
     "bibtex:Smith2025-kc": {
@@ -1919,7 +1919,7 @@
       "pdf_source": "drive",
       "content_hash": "0c14b64ad01b15cdd74595037a814fdefe2412021eba20f45edb28c91ba63053",
       "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.267477+00:00",
+      "last_processed": "2026-12-03T11:45:23.703697+00:00",
       "assign_fp": "831180f192a30fc96e8049039b9197afda64b2df0c994e8f1b33862baf09f02d"
     },
     "bibtex:Munger2025-cz": {
@@ -2811,7 +2811,7 @@
       "content_hash": "00eefc3ea2eac964c29fd014836c0261081412a71212b3a88f75e9626069e865",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-06-21T15:55:06.895431+00:00",
+      "last_processed": "2026-12-03T11:34:40.252298+00:00",
       "assign_fp": "681b4e56620809692059410fa4c616d0e4d82a5ea7c42e16945437dcfed65e33"
     },
     "bibtex:Giglietto2025-ed60bc90": {
@@ -2997,11 +2997,11 @@
       "topics": [
         "survey-methodology-validity"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "b9affc30e26de312c570638b7c86c436599d74ef5a0e50ee5d5227aee92df4c4",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-07-09T10:54:19.685187+00:00",
+      "last_processed": "2026-12-03T11:46:27.546915+00:00",
       "assign_fp": "9f31703fd874086481ea97862ed0ad593c58e2d6e5e2b18109fb44feb7cc4d32"
     },
     "bibtex:Mosca2026-yh": {
@@ -3537,11 +3537,11 @@
       "assign_fp": "0a07813190309540d355673b07adff77f3585d91a9192f261d6db1a349ab06b6",
       "doi": "10.31235/osf.io/grne7_v1",
       "title": "The political weaponization of online content: From direct to networked exposure",
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "9a7c614ac93a2b587e9ffae6af40cc2164b70a0a01aa6f3a0d611a67a8a9cb67",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-10-13T14:54:32.234567+00:00"
+      "last_processed": "2026-12-03T11:35:45.943500+00:00"
     },
     "bibtex:Park2026-tr": {
       "note_path": "Papers/Park2026-tr.md",
@@ -4490,11 +4490,11 @@
       "assign_fp": "1403f835c580525d7125a115ef9d445e7fe1668bf0e64392f69c8672e4037c6a",
       "doi": "",
       "title": "Optimal and heuristic strategies for evaluating the influence of coordinated behavior in information cascades and retweet networks",
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "aa03044fec142e2d46101d37bfc487dfc9b2849382e195c800c9afb6e91cee61",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-10-01T14:15:18.388489+00:00"
+      "last_processed": "2026-12-03T11:37:46.038085+00:00"
     },
     "bibtex:Perez-Curiel2026-ld": {
       "note_path": "Papers/Perez-Curiel2026-ld.md",

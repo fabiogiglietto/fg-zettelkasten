@@ -1,43 +1,156 @@
 {
-  "abstract": "This paper reports a 2023 field experiment with 4,965 active US-based X (formerly Twitter) users who were randomly assigned for seven weeks to either X's algorithmic 'For you' feed or its chronological 'Following' feed. Switching from a chronological to an algorithmic feed increased engagement and shifted political attitudes in a conservative direction on policy priorities, the criminal investigations into Donald Trump, and the war in Ukraine, while switching from algorithmic to chronological had no comparable effect. The authors document that X's algorithm promotes conservative and political-activist content while demoting traditional media, and that exposure causes users to follow conservative activist accounts whom they continue to follow even after the algorithm is switched off — a persistence mechanism that helps reconcile prior null findings from Meta's 2020 study.",
+  "abstract": "The paper reports a 2023 field experiment on Elon Musk's platform X in which active US-based users were randomly assigned to an algorithmic or chronological feed for about seven weeks. Switching from a chronological to an algorithmic feed increased engagement and shifted political opinions in a conservative direction on policy priorities, views of criminal investigations into Donald Trump, and the war in Ukraine, while switching the algorithm off had no comparable reversing effect. The authors trace the asymmetry to a mechanism whereby algorithmic exposure causes users to follow conservative activist accounts that they keep following after the algorithm is switched off. Neither switching direction affected affective polarization or self-reported partisanship.",
   "key_claims": [
-    "X's algorithmic feed causally shifts users' political attitudes toward more conservative positions on policy priorities, the Trump investigations, and the Ukraine war.",
-    "The political effects are asymmetric: switching the algorithm on changes attitudes, but switching it off does not reverse them.",
-    "Neither switching the algorithm on nor off significantly affects affective polarization or self-reported partisanship, consistent with the 2020 Meta study.",
-    "X's algorithm systematically promotes conservative content, political activist accounts, and entertainment, while demoting traditional news outlets.",
-    "Algorithmic exposure leads users to follow conservative activist accounts, and these follows persist after the algorithm is turned off, explaining why deactivating the algorithm alone does not undo its effects.",
-    "Feed algorithms shape content exposure more than previously believed because they alter which accounts users choose to follow, not just what is shown."
+    "Switching users from a chronological to an algorithmic feed shifts their political attitudes toward more conservative positions on policies and current news.",
+    "The effect is asymmetric: turning the algorithm on changes attitudes, but turning it off does not reverse them.",
+    "Neither switching the algorithm on nor off significantly affected affective polarization or self-reported partisanship.",
+    "The algorithm promotes conservative content and demotes posts from traditional news media.",
+    "Algorithmic exposure leads users to follow conservative political activist accounts that they continue to follow even after the algorithm is switched off, explaining the asymmetry."
   ],
   "methods": [
-    "Pre-registered randomized controlled trial (AEARCTR-0011464) conducted July–September 2023 with US-based YouGov panelists who were active X users.",
-    "Two simultaneous experiments leveraging X's 2023 'For you' vs 'Following' tab feature: users initially on chronological feed randomized to algorithmic or chronological; users initially on algorithmic feed randomized to either.",
-    "Seven-week treatment phase with pre- and post-treatment surveys measuring engagement, partisanship, affective polarization, policy priorities, views on Trump investigations, attitudes on Ukraine, and life satisfaction.",
-    "Custom Google Chrome extension capturing the first 100 posts each user saw under each feed setting (784 pre-treatment, 599 post-treatment participants).",
-    "Scraping of followed-account lists for 2,387 consenting participants.",
-    "Llama 3-based natural language processing to classify posts and accounts by political leaning (conservative/liberal) and type (political activist, news outlet, entertainment, official), validated against ML classifiers and human annotators.",
-    "Intention-to-treat (ITT) regressions controlling for initial feed setting, with both unconditional specifications and conditional specifications using Generalized Random Forests (GRFs) for covariate adjustment.",
-    "Local Average Treatment Effect (LATE) estimates via two-stage least squares using assignment as instrument for self-reported compliance; Lee bounds for attrition; re-weighting and placebo tests to address selection.",
-    "Poisson pseudo-maximum likelihood and OLS regressions with user and survey-wave fixed effects to estimate algorithm-induced content differences."
+    "A pre-registered randomized field experiment assigned active US-based X users to algorithmic or chronological feeds for roughly seven weeks in summer 2023, run independently of the platform.",
+    "Participants were recruited through YouGov, screened for being active X users at least several times a month, and surveyed before and after treatment; the main sample comprised 4,965 completers.",
+    "A custom Google Chrome extension captured the first 100 posts seen under each feed setting, enabling content analysis and observed compliance measurement.",
+    "Feed content and followed accounts were annotated by political leaning and type using a Llama 3-based natural language processing classifier, with human and machine-learning validation.",
+    "Intention-to-treat effects were estimated with regressions controlling for the initial feed setting, using both unconditional specifications and generalized random forests for covariate adjustment; LATE and Lee bounds were also estimated."
   ],
   "findings": [
-    "Users switched from chronological to algorithmic feed showed a 0.12 SD increase in conservative policy priorities, 0.08 SD higher belief that Trump investigations are unacceptable, and 0.12 SD more pro-Kremlin attitudes on Ukraine.",
-    "Engagement (first principal component) rose 0.14 SD when the algorithm was switched on; switching it off produced a non-significant 0.06 SD decline.",
-    "Effects were precisely null for partisanship and affective polarization in both directions.",
-    "Switching the algorithm off produced no significant change in any political attitude outcome, confirming asymmetry.",
-    "The algorithm increased likes, reposts, and comments on shown posts by approximately 480%, 408%, and 508% respectively.",
-    "Conservative posts were 2.9 percentage points (19.9%) more likely under the algorithmic feed; news outlet posts were 15.5 percentage points (58.1%) less likely; political activist posts were 5.9 pp (27.4%) more likely; entertainment posts 9.1 pp (21.5%) more likely.",
-    "Users switched onto the algorithm became more likely to follow conservative accounts (+0.17 SD) and conservative political activist accounts (+0.18 SD); these following patterns persisted.",
-    "Effects appear concentrated among Republicans and Independents; Democrats' views were largely unaffected.",
-    "Even on subsequent chronological feeds, users previously exposed to the algorithm saw 9 pp more posts by conservative accounts, indicating that algorithm-induced following choices reshape content exposure persistently."
+    "Users switched to the algorithmic feed were 4.7 percentage points more likely to prioritize Republican policy issues and 5.5 points more likely to view the Trump investigations as unacceptable.",
+    "Switching to the algorithmic feed increased pro-Kremlin attitudes on the Ukraine war by 0.12 standard deviations.",
+    "Effects on partisanship and affective polarization were precisely estimated nulls for both switching directions.",
+    "Conservative posts were about 2.9 percentage points (19.9%) more likely and news organization posts 15.5 percentage points less likely in the algorithmic feed.",
+    "Switching the algorithm on increased the likelihood of following conservative accounts and conservative political activist accounts, while switching it off did not change following behaviour.",
+    "The political effects were driven by Republicans and Independents, with Democrats largely unaffected."
   ],
   "contributions": [
-    "Provides the first independent (non-platform-cooperative) randomized evidence that a major social media feed algorithm causally shifts political attitudes.",
-    "Resolves the apparent puzzle of null effects in the 2020 Meta study by showing that algorithm effects are asymmetric and persist through users' follow choices.",
-    "Documents the partisan slant of X's algorithm post-Musk-acquisition, showing it amplifies conservative and activist content while demoting traditional media.",
-    "Introduces a methodological design exploiting platform-provided feed-choice features to conduct platform-independent randomized experiments.",
-    "Demonstrates that feed algorithms shape exposure not only directly but indirectly by altering whom users follow, broadening the conceptualization of algorithmic influence.",
-    "Distinguishes malleable outcomes (policy attitudes, current-event views) from rigid outcomes (partisanship, affective polarization) in response to algorithmic exposure."
+    {
+      "text": "Provides the first independent experimental evidence that X's feed algorithm causally shifts political attitudes in a conservative direction.",
+      "page": 1,
+      "quote": "switching the algorithm on substantially shifts attitudes on policies and current political news towards more conservative opinions"
+    },
+    {
+      "text": "Resolves the puzzle of prior null findings by showing that initial algorithmic exposure has persistent effects via changes in which accounts users follow.",
+      "page": 7,
+      "quote": "This mechanism helps explain why previous research found no political effects of switching the algorithm off on Meta platforms"
+    },
+    {
+      "text": "Demonstrates a two-sided design that simultaneously estimates effects of switching the algorithm on and off, conducted without platform cooperation.",
+      "page": 2,
+      "quote": "this feature allowed us to conduct the experiment independently, without cooperation from X"
+    },
+    {
+      "text": "Documents what X's algorithm promotes and demotes, linking content exposure to downstream following behaviour and attitudes.",
+      "page": 1,
+      "quote": "We then quantify which posts the algorithm promotes and demotes, estimate its causal effects on users' attitudes and behaviour"
+    }
   ],
-  "framing": "The paper positions itself within the empirical literature on social media's political effects, particularly in dialogue with the 2023 Meta/Facebook–Instagram collaborative studies that found null effects of feed algorithm changes on political attitudes. It also engages with debates about filter bubbles, algorithmic amplification, platform ownership effects, and the methodological tradeoffs between platform-cooperative and independent research designs.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "The effects are specific to the platform X and the particular time period studied, and depend on the owner's preferences.",
+      "page": 8,
+      "quote": "The effects are specific to the platform and the time period. For example, they depend on the platform owner's preferences."
+    },
+    {
+      "text": "Because the study focuses on active X users, effect sizes may not generalize to irregular or inactive users.",
+      "page": 8,
+      "quote": "because we focus on active X users, effect sizes may not generalize to the broader user base"
+    },
+    {
+      "text": "Platforms can modify algorithms at any time, including during the study, without researchers' knowledge.",
+      "page": 8,
+      "quote": "platforms can modify their algorithms at any time, including during the study, without researchers being aware of such changes"
+    },
+    {
+      "text": "Independence from the platform meant reliance on self-reported compliance for most of the sample and a smaller sample that limited heterogeneity tests.",
+      "page": 8,
+      "quote": "our study's independence came at the cost of relying on self-reported compliance for most of the sample"
+    },
+    {
+      "text": "Unobserved differences such as personality traits between users who initially chose different feed settings cannot be ruled out as contributing to the asymmetry.",
+      "page": 5,
+      "quote": "selection on unobserved factors may contribute to this asymmetry"
+    }
+  ],
+  "framing": "The paper situates itself within research on social media, feed algorithms, and political attitudes, directly engaging the puzzle raised by Meta-partnered studies that found no political effects of switching off feed algorithms. It argues that initial algorithmic exposure can have persistent effects even when deactivation shows none, positioning algorithmic amplification and account-following as a mechanism of political influence.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 16,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

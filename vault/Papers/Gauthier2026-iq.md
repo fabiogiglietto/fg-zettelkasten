@@ -6,7 +6,7 @@ year: 2026
 doi: 10.1038/s41586-026-10098-2
 bibtex_key: Gauthier2026-iq
 topics: [social-media-platform-dynamics, electoral-social-media-analysis]
-citation_count: 8
+citation_count: 33
 open_access: false
 source_url: https://doi.org/10.1038/s41586-026-10098-2
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Gauthier2026-iq.mp3
@@ -22,39 +22,39 @@ discovery_date: 2026-02-19T06:33:46.898860Z
 
 ## Summary
 
-This paper reports a pre-registered field experiment (July–September 2023, 4,965 US-based X users) that randomly assigned participants for seven weeks to either X's algorithmic "For you" feed or its chronological "Following" feed. The core finding is that switching from a chronological to an algorithmic feed causally shifted users' political attitudes in a conservative direction — on policy priorities, the criminal investigations into Trump, and the war in Ukraine — while switching the algorithm *off* produced no comparable reversal. The authors trace this asymmetry to a persistence mechanism: algorithmic exposure leads users to follow conservative activist accounts, and those follows (and the exposure they create) endure even after the algorithm is deactivated. In doing so, the paper offers an explanation for why Meta's 2020 collaborative studies found null feed-algorithm effects, and documents the partisan slant of X's algorithm following Musk's acquisition.
+This paper reports a pre-registered, independent field experiment conducted on Elon Musk's platform X during July–September 2023, in which about 4,965 active US-based X users were randomly assigned to either an algorithmic ("For you") or chronological ("Following") feed for roughly seven weeks. The study exploits X's user-facing choice of feed setting to run two experiments at once: switching the algorithm *on* for users who were previously on the chronological feed, and switching it *off* for users previously on the algorithmic feed. The central finding is an asymmetry: moving from a chronological to an algorithmic feed increased engagement and shifted political attitudes in a conservative direction on policy priorities, views of the criminal investigations into Donald Trump, and the war in Ukraine — while switching the algorithm off produced no comparable reversal (PDF p. 1). The authors argue that initial algorithmic exposure has persistent effects because it leads users to follow conservative activist accounts that they keep following even after the algorithm is turned off, which helps explain why earlier Meta-partnered studies found no political effects from deactivating the algorithm. Neither direction of switching affected affective polarization or self-reported partisanship.
 
 ## Key Contributions
 
-- First independent (non-platform-cooperative) randomized evidence that a major feed algorithm causally shifts political attitudes.
-- Resolves the puzzle of null effects in the 2020 Meta study by demonstrating that algorithmic effects are asymmetric and persist through users' follow choices.
-- Documents the conservative/activist slant of X's post-acquisition algorithm, which amplifies conservative and activist content while demoting traditional media.
-- Introduces a design that exploits platform-provided feed-choice features to run platform-independent randomized experiments.
-- Reframes algorithmic influence as operating not only directly (what is shown) but indirectly (whom users choose to follow).
-- Distinguishes malleable outcomes (policy attitudes, current-event views) from rigid ones (partisanship, affective polarization).
+- Provides the first independent experimental evidence that X's feed algorithm causally shifts political attitudes toward more conservative positions on policies and current political news (PDF p. 1).
+- Resolves the puzzle of prior null findings by showing that initial algorithmic exposure has persistent effects via changes in which accounts users follow, so that deactivation shows no effect even though content changes (PDF p. 7).
+- Deploys a two-sided design that simultaneously estimates the effects of switching the algorithm on and off, conducted without platform cooperation by exploiting X's user-selectable feed setting (PDF p. 2).
+- Documents what X's algorithm promotes and demotes, linking content exposure to downstream following behaviour and attitudes (PDF p. 1).
 
 ## Methods
 
-- Pre-registered RCT (AEARCTR-0011464) with US-based YouGov panelists who were active X users; two simultaneous experiments based on users' initial feed setting.
-- Seven-week treatment with pre/post surveys covering engagement, partisanship, affective polarization, policy priorities, Trump-investigation views, Ukraine attitudes, and life satisfaction.
-- Custom Chrome extension captured the first 100 posts each user saw under each feed setting; scraping of followed-account lists for 2,387 consenting participants.
-- Llama 3-based NLP classified posts and accounts by political leaning and type (activist, news outlet, entertainment, official), validated against ML classifiers and human annotators.
-- ITT regressions (unconditional and GRF-adjusted), LATE via 2SLS instrumenting self-reported compliance, Lee bounds and re-weighting for attrition, and Poisson/OLS with fixed effects for content differences.
+A pre-registered (AEARCTR-0011464) randomized field experiment recruited active US-based X users through YouGov, screening for self-reported use "at least several times a month" and compensating participants to stay on their randomly assigned feed for about seven weeks; the main completer sample was 4,965 (PDF p. 2). All pre-treatment characteristics were balanced except a slight imbalance in initial feed setting (77% vs 75% algorithmic), which is controlled for throughout (PDF p. 2). A custom Google Chrome extension captured the first 100 posts seen under each feed, enabling content analysis and observed compliance measurement (observed compliance 89.15%; self-reported 85.38%) (PDF p. 2). Feed content and followed accounts were annotated by political leaning and type using a Llama 3-based classifier validated against human annotators and an alternative ML classifier (PDF p. 9). Intention-to-treat effects were estimated with regressions controlling for initial feed setting, using both unconditional specifications and generalized random forests for covariate adjustment; LATE (instrumenting actual feed use with assignment) and Lee bounds for attrition were also estimated (PDF pp. 9–10).
 
 ## Findings
 
-- Switching onto the algorithm produced a 0.12 SD rise in conservative policy priorities, 0.08 SD greater belief that Trump investigations are unacceptable, and 0.12 SD more pro-Kremlin attitudes on Ukraine.
-- Engagement rose 0.14 SD when the algorithm was switched on; switching it off gave a non-significant 0.06 SD decline.
-- Effects were precisely null for partisanship and affective polarization in both directions.
-- The algorithmic feed made conservative posts 2.9 pp (19.9%) more likely, political-activist posts 5.9 pp (27.4%) more likely, and entertainment posts 9.1 pp more likely, while cutting news-outlet posts by 15.5 pp (58.1%).
-- It increased likes, reposts, and comments on shown posts by roughly 480%, 408%, and 508%.
-- Users switched onto the algorithm became more likely to follow conservative accounts (+0.17 SD) and conservative activist accounts (+0.18 SD) — follows that persisted.
-- Even on later chronological feeds, previously exposed users saw ~9 pp more conservative-account posts, showing persistent reshaping of exposure.
-- Effects concentrated among Republicans and Independents; Democrats were largely unaffected.
+- Users switched to the algorithmic feed were 4.7 percentage points more likely to prioritize Republican policy issues and 5.5 points more likely to view the Trump investigations as unacceptable (PDF p. 3).
+- Switching to the algorithmic feed increased pro-Kremlin attitudes on the Ukraine war by 0.12 s.d. and raised a combined index of attitudes on policies and current news by about 0.12 s.d. (PDF p. 4).
+- Effects on partisanship and affective polarization were precisely estimated nulls for both switching directions (PDF p. 4).
+- In the algorithmic feed, conservative posts were about 2.9 percentage points (19.9%) more likely to appear and news-organization posts 15.5 percentage points (58.1%) less likely, while posts by political activists and entertainment accounts were promoted (PDF p. 5).
+- Switching the algorithm on increased the likelihood of following conservative accounts and (especially) conservative political activist accounts, whereas switching it off did not change following behaviour — the proposed source of the asymmetry (PDF pp. 5, 7).
+- The political effects were driven by Republicans and Independents, with Democrats largely unaffected (PDF p. 4).
+
+## Limitations
+
+- The effects are specific to platform X and the particular time period, and depend on the platform owner's preferences (PDF p. 8).
+- Because the study focuses on active X users, effect sizes may not generalize to irregular or inactive users with lower treatment intensity (PDF p. 8).
+- Platforms can modify their algorithms at any time, including during the study, without researchers' knowledge (PDF p. 8).
+- Independence from the platform meant reliance on self-reported compliance for most of the sample and a smaller sample that constrained finer heterogeneity tests (PDF p. 8).
+- Unobserved differences (e.g. personality traits) between users who initially chose different feed settings cannot be ruled out as contributing to the asymmetry (PDF p. 5).
 
 ## Connections
 
-This is a rare independent, causal counterpoint to platform-cooperative feed experiments, and it directly engages the algorithmic-amplification and filter-bubble debates that run through much of this literature — including [[Bakshy2015-rn]]'s foundational work on selective exposure and algorithmic curation on social platforms. Its focus on X's post-Musk partisan slant and content ranking connects to platform-behavior and amplification studies such as [[Bouchaud2026-lr]] and [[Efstratiou2025-gs]], while its distinction between malleable attitudes and stable affective polarization speaks to the partisan-news and polarization strand represented by work like [[Green2025-ap]] and [[Tornberg2025-ir]].
+This paper directly engages the puzzle raised by the Meta-partnered 2020 election studies, including the large chronological-feed experiment and the asymmetric-segregation work of Guess, Nyhan, Gonzalez-Bailon and colleagues — most closely related here to [[Gonzalez-Bailon2024-rq]] on asymmetric ideological exposure on Facebook — by arguing that initial algorithmic exposure has persistent effects even when deactivation shows none. It also connects to foundational work on algorithmic exposure and ideological diversity in feeds such as [[Bakshy2015-rn]]. Within these topics its focus on X's algorithmic amplification of partisan content and account-following as a mechanism of political influence is a distinctive, platform-independent complement to the broader social-media-platform-dynamics literature.
 
 ## Podcast
 

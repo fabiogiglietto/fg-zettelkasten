@@ -1,21 +1,145 @@
 {
-  "abstract": "This paper investigates how the electoral performance of far-right parties in the 2024 European Parliament elections affected European voters' concerns about disinformation. Drawing on evidence from across EU member states, the authors examine whether stronger far-right showings are associated with heightened public worry about disinformation. The study contributes to understanding the political and contextual drivers of citizen perceptions of information integrity in contemporary European democracies.",
+  "abstract": "This article examines how the electoral performance of far-right parties shaped European voters' concerns about disinformation following the 2024 European Parliament (EP) elections. Drawing on motivated reasoning theory, the authors argue that election winners and non-populist party voters are generally less concerned about disinformation, but that higher far-right vote shares in a country moderate these effects. Using survey data from the 2024 European Election Study across all 27 EU member states, they find that far-right electoral success appears to intensify disinformation concerns across the political spectrum, including among winners and non-populist voters.",
   "key_claims": [
-    "Far-right party performance in the 2024 European Parliament elections shapes the level of disinformation concern among European voters.",
-    "Electoral context, and not only individual-level predispositions, influences how citizens perceive the threat of disinformation."
+    "Voters of winning (plurality winner) parties are less concerned about disinformation in EP election media reporting than voters of losing parties.",
+    "Voters of non-populist parties are less concerned about disinformation than voters of populist parties, with populist voting serving as a proxy for populist attitudes.",
+    "Higher far-right vote shares in a country are associated with greater individual-level disinformation concerns.",
+    "The electoral context of strong far-right presence weakens the dampening effects of winning and of non-populist voting on disinformation concerns.",
+    "The far-right, whether populist or not, contributes disproportionately to the disinformation discourse, both by spreading it and by accusing media of spreading it."
   ],
   "methods": [
-    "Empirical analysis using data from the 2024 European Parliament elections context.",
-    "Cross-national comparison across EU member states linking far-right electoral outcomes to voter concerns about disinformation."
+    "The study analyses the voter survey of the 2024 European Election Study (EES), conducted in all 27 EU member states directly after the June 2024 elections.",
+    "The analysis is restricted to self-reported voters, yielding an analytic sample of 19,339 respondents, with observations ranging from 426 (Malta) to 902 (Belgium) per country.",
+    "The dependent variable measures agreement with the statement that there was a lot of disinformation in media reporting of the EP election, on a recoded 5-point Likert scale.",
+    "Winners are operationalised as voting for the domestic plurality winner and as vote gains/losses compared with the last national general election; populism is identified using The PopuList classification.",
+    "Far-right electoral strength is measured as the combined vote share of far-right parties per country, identified via The PopuList and EP far-right party group membership (ECR, PfE, ESN).",
+    "The authors estimate multilevel models with respondents nested in countries, using random slopes and controlling for demographics, campaign attention, political interest, satisfaction with democracy, ideology, press freedom, and time since last election."
   ],
   "findings": [
-    "Variation in far-right electoral performance across countries is associated with variation in voters' disinformation concerns (specific direction and magnitude not available from the abstract alone)."
+    "Voters of domestic plurality winners were significantly less concerned about disinformation, supporting H1, though the effect reaches significance only in a handful of countries.",
+    "The alternative winning measure (vote gains compared to the last general election) showed no significant relationship with disinformation concerns.",
+    "Voters of non-populist parties were less concerned about disinformation than populist party voters, supporting H2.",
+    "Higher far-right vote share was associated with higher disinformation concerns under the second-order model, but this association disappears when Hungary is excluded.",
+    "There is a moderate country-level correlation between mean disinformation concerns and far-right vote share, with Hungary being most concerned (far-right vote share 52.5%).",
+    "In contexts with higher far-right vote shares, the dampening effects of winning and non-populist voting on disinformation concerns were weakened, lending support to H4a and H4b.",
+    "Where the far-right was currently or previously in government, voters of plurality winners or non-populist parties were not less concerned about disinformation."
   ],
   "contributions": [
-    "Connects research on far-right party success with research on public perceptions of disinformation in the European context.",
-    "Provides empirical evidence from the 2024 EP elections, a recent and politically salient case, on contextual drivers of disinformation concern.",
-    "Advances understanding of how electoral outcomes can shape citizens' attitudes about information ecosystems in the EU."
+    "Extends the winner-loser gap literature from electoral integrity and satisfaction with democracy to disinformation concerns.",
+    "Demonstrates that national electoral context, particularly far-right vote share, moderates individual-level motivated reasoning effects on disinformation concerns.",
+    "Provides comparative, EU-wide evidence from all 27 member states using the 2024 European Election Study to study disinformation concerns as a discursive phenomenon.",
+    "Highlights policy implications: alarmist elite discourse about disinformation may itself contribute to heightened citizen concerns."
   ],
-  "framing": "The paper sits at the intersection of European elections research, far-right party studies, and the political communication literature on disinformation. It positions itself within debates about how populist and far-right politics interact with citizens' trust in and concerns about the integrity of public information.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    {
+      "text": "The study design is cross-sectional, limiting the ability to capture dynamics during the campaign that would require a multi-wave panel.",
+      "page": 22,
+      "quote": "the design, as part of the EES, is merely cross-sectional"
+    },
+    {
+      "text": "The EES does not include direct measures of populist attitudes, so voting for a populist party is used as a proxy.",
+      "page": 9,
+      "quote": "the EES does not include any measures of populist attitudes"
+    },
+    {
+      "text": "The far-right vote share relationship with disinformation concerns is largely driven by Hungary and does not hold when Hungary is excluded.",
+      "page": 18,
+      "quote": "this association no longer holds if we omit Hungary"
+    },
+    {
+      "text": "The authors acknowledge more work is needed to capture the multiple dimensions of citizens' disinformation concerns.",
+      "page": 20,
+      "quote": "We also believe more can be done to grasp the dimensionality of citizens’ disinformation concerns."
+    }
+  ],
+  "framing": "The paper situates itself within research on disinformation as a discursive crisis, the winner-loser gap in electoral behaviour, motivated reasoning theory, and the second-order nature of European Parliament elections. It positions disinformation concerns as perceptions rather than actual prevalence, linking far-right party performance to variation in those perceptions across the EU.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 15,
+    "relocated": 3,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

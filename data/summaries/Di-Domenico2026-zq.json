@@ -1,38 +1,137 @@
 {
-  "abstract": "This study examines how the source of brand-related misinformation—social media influencers (SMIs) versus regular users—shapes the intensity and nature of toxic audience responses online. Using a mixed-method design that combines automated toxicity detection (Google's Perspective API), Biterm topic modeling, logistic and OLS regression, and thematic analysis on 101 posts and 48,821 comments across six platforms (2020–2023), the authors show that influencer-driven misinformation generates more frequent and qualitatively distinct toxicity than identical content from regular users. They identify five categories of toxicity and two influencer-specific mechanisms—brand-related misinformation legitimation and community enmeshment—that sustain toxic echo chambers by converting credibility and parasocial bonds into collective antagonism.",
+  "abstract": "This paper investigates how the source of brand-related misinformation—social media influencers (SMIs) versus regular users—shapes the intensity and nature of toxic audience reactions on social media. Using a mixed-method design combining automated toxicity detection, topic modeling, and thematic analysis on 101 brand-related misinformation posts (48,821 comments), the authors show that influencer-driven misinformation generates markedly more toxicity that is also qualitatively distinct and relationally embedded. They theorize toxicity as a source-amplified, relational phenomenon sustained through two influencer-specific mechanisms—brand-related misinformation legitimation and community enmeshment—and propose ecosystem-level interventions across publishers, platforms, and people.",
   "key_claims": [
-    "Misinformation source (influencer vs. regular user), not just content, is a primary driver of online toxicity, reframing toxicity as a source-amplified phenomenon.",
-    "Influencer credibility functions not only as a persuasive asset but as an infrastructural mechanism that legitimizes misinformation and lowers normative barriers to incivility.",
-    "Parasocial bonds redirect follower hostility away from the influencer toward external targets (typically the implicated brand), producing more homogeneous, echo-chamber-like toxicity.",
-    "Social influence mechanisms—compliance, identification, and internalization—convert isolated reactions into sustained collective antagonism around influencer misinformation.",
-    "Influencer-driven toxicity is amplified by high engagement, sociopolitical issue salience, and low-pseudonymity (identity-based) platforms, contradicting assumptions that toxicity thrives mainly under anonymity."
+    "Misinformation research has focused on message content and cognitive bias while neglecting how the type of source shapes toxic engagement.",
+    "Influencer-driven misinformation not only increases toxicity but reconfigures its nature and persistence through relational and social influence mechanisms.",
+    "Credibility shifts from being a persuasive asset to an infrastructural mechanism through which toxicity is normalized.",
+    "Two influencer-specific mechanisms—misinformation legitimation and community enmeshment—sustain toxic echo chambers by converting credibility and parasocial bonds into collective antagonism.",
+    "Compliance, identification, and internalization operate as collective alignment mechanisms, meaning misinformation persistence stems from social reinforcement and identity dynamics rather than informational deficits alone."
   ],
   "methods": [
-    "Empirics-first, three-stage sequential mixed-method design integrating top-down automated text analysis, bottom-up topic modeling, and theory-building thematic analysis.",
-    "Construction of a novel multiplatform dataset from Snopes-verified brand-related misinformation (2020–2023), yielding 101 posts and 48,821 comments across 47 brands, 9 industries, and 6 platforms (Facebook, Instagram, TikTok, YouTube, X/Twitter, Reddit).",
-    "Toxicity detection via Google's Perspective API (binary threshold of 0.6), validated through construct, concurrent, convergent, discriminant, predictive, and face validity checks, plus comparison with Detoxify and Hurtlex.",
-    "Logistic regression predicting comment-level toxicity from source type, controlling for 15 post-, brand-, platform-, and comment-level variables; robustness checks including propensity score matching, Gaussian copula for endogeneity, and CPS charts.",
-    "Biterm Topic Model (BTM) on the top quartile of toxic comments (n=11,871), producing 48 topics tuned for coherence, with human verification yielding 41 coherent topics grouped into 5 toxicity categories.",
-    "Category-level OLS regressions with robust standard errors and FDR adjustment to link source type to specific toxicity categories.",
-    "Hybrid thematic analysis (theory-driven plus inductive coding) of 1,800 representative toxic comments and 45 SMI posts, with intercoder reliability checks (κ = 0.87–0.96)."
+    "The authors adopted an empirics-first approach, building a multiplatform dataset of brand-related misinformation posts and comments spanning 47 brands across nine industries over 2020–2023.",
+    "Misinformation cases were identified via systematic keyword search of items verified by the fact-checking site Snopes, then manually screened to isolate brand references, yielding a final set of 101 posts and 48,821 comments after cleaning and bot detection.",
+    "A three-stage analytical protocol was used: comment-level logistic regression for RQ1, topic modeling with regression for RQ2, and thematic analysis for RQ3.",
+    "Toxicity was detected using Google's Perspective API, with comments scored 0–1 and a 0.6 threshold used to code a binary toxic/nontoxic outcome.",
+    "Logistic regression modeled the odds of toxicity controlling for 15 post-, brand-, platform-, and comment-level variables.",
+    "The Biterm Topic Model (optimized for short texts) was applied to the top quartile of comments by toxicity score to uncover discursive patterns, producing 41 coherent topics.",
+    "A hybrid thematic analysis combining theory-driven and inductive coding was conducted on 1800 representative toxic comments and 45 SMI-generated posts."
   ],
   "findings": [
-    "Posts by regular users have ~44% lower odds of eliciting toxic comments than influencer posts (OR = 0.56, p < 0.001); predicted toxicity probability is 3.8% for SMIs versus 2.2% for users.",
-    "A toxicity–engagement spiral exists for influencers (higher engagement → more toxicity) but reverses for regular users (engagement aligns with civility).",
-    "Influencers produce significantly more toxicity than users specifically in sociopolitical misinformation (OR = 1.87), with no significant difference for commercial or health/safety content.",
-    "Influencer-driven toxicity is highest on low-pseudonymity (identity-based) platforms like Meta, not on anonymous platforms as commonly assumed.",
-    "Five toxicity categories emerged: anti-brand reactions, consumer-to-consumer (C2C) conflicts, flame-bait firestorms, toxic debunking, and trolling/flaming.",
-    "Regular users elicit more diverse toxicity (anti-brand reactions, toxic debunking) directed at multiple targets, whereas influencers predominantly trigger homogeneous flame-bait firestorms aimed at the implicated brand.",
-    "Two influencer mechanisms sustain toxic echo chambers: brand-related misinformation legitimation (via amplifying and sheltering strategies, activating compliance) and community enmeshment (via bonding and endearing strategies, activating identification and internalization)."
+    "Posts by regular users are significantly less likely to generate toxic comments than influencer posts, with 44% lower odds of toxicity.",
+    "A toxicity–engagement spiral unique to influencers emerged: for SMIs toxicity increased with engagement, whereas for regular users engagement aligned with more civil exchanges.",
+    "Influencers triggered more toxicity than users specifically in sociopolitical discussions, with no significant difference for commercial or health and safety content.",
+    "Influencer toxicity peaked on low-pseudonymity, identity-based platforms, indicating it is not confined to anonymous environments.",
+    "Five distinct toxicity categories emerged: anti-brand reactions, C2C conflicts, flame-bait firestorms, toxic debunking, and trolling and flaming.",
+    "Regular users' posts provoke a greater diversity of toxic behaviors and targets, while influencers' comment sections are more homogeneous and dominated by flame-bait firestorms.",
+    "Thematic analysis identified two mechanisms—brand-related misinformation legitimation (via amplifying and sheltering) and community enmeshment (via bonding and endearing)—through which influencers cultivate toxic echo chambers."
   ],
   "contributions": [
-    "Reframes online toxicity as a source-amplified, relational phenomenon rather than a property of message content or cognitive bias alone.",
-    "Extends typologies of online incivility (e.g., Fombelle et al. 2020; Martel et al. 2024) by identifying emergent influencer-specific patterns such as flame-bait firestorms and toxic debunking.",
-    "Integrates source credibility, parasocial interaction, and social influence theories into a unified framework explaining how influencer authority becomes infrastructural to misinformation-driven toxicity.",
-    "Challenges cognition-centric accounts of misinformation by demonstrating that compliance, identification, and internalization operate as collective alignment mechanisms sustaining toxicity.",
-    "Provides actionable, ecosystem-level managerial guidance structured around publishers, platforms, and people for detecting and mitigating influencer-driven harm.",
-    "Introduces a large-scale, multiplatform, cross-industry brand misinformation dataset and a validated mixed-method analytical protocol applicable to similar research."
+    "Advances influencer marketing literature by showing misinformation from SMIs produces more and qualitatively different toxicity than identical content from regular users, theorizing toxicity as a source-amplified outcome.",
+    "Reconceptualizes online toxicity as a relational and performative outcome, extending existing typologies with emergent patterns such as flame-bait firestorms and toxic debunking.",
+    "Challenges cognition-centric accounts of misinformation processing by showing compliance, identification, and internalization operate as collective alignment mechanisms.",
+    "Provides a novel multiplatform, verified-misinformation dataset and a mixed-method empirical protocol combining automated toxicity detection, topic modeling, and thematic analysis.",
+    "Offers ecosystem-level managerial guidance structured around three actors—publishers, platforms, and people."
   ],
-  "framing": "The paper situates itself at the intersection of misinformation research, influencer marketing, and online incivility scholarship in marketing and consumer behavior. It positions itself against content- and cognition-centric accounts of misinformation (e.g., Pennycook and Rand 2021) by foregrounding source effects, and extends influencer marketing research that has emphasized positive outcomes (e.g., Leung et al. 2022) by theorizing the dark side of credibility and parasocial bonds. The work responds to calls for empirics-first, theory-building inquiry in marketing (Golder et al. 2023).",
-  "pdf_source": "drive"
+  "limitations": [
+    "The dataset may be incomplete because collection depended on content that remained publicly accessible at the time of retrieval.",
+    "The study did not examine the underlying psychological mechanisms or broader social factors driving toxic reactions.",
+    "The design captures naturalistic toxicity but does not establish causal mechanisms, which could be tested in controlled experiments.",
+    "The typology distinguishes toxicity by form rather than intensity, leaving magnitude variation unmeasured.",
+    "Interactions were analyzed at a single point in time, leaving the longitudinal evolution of influencer behavior unexamined.",
+    "The sample predominantly reflects Western, English-language digital environments due to reliance on the US-based fact-checker Snopes."
+  ],
+  "framing": "The paper positions itself at the intersection of misinformation research, influencer marketing, and online incivility within marketing and consumer psychology scholarship. It integrates source credibility theory, parasocial interaction theory, and social influence theory to argue that toxicity is a source-amplified, relational phenomenon rather than merely a product of message content or individual cognitive bias.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 18,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

@@ -1,37 +1,143 @@
 {
-  "abstract": "This paper introduces Cluster Affiliation Network Embedding (CANE) and its temporal extension t-CANE, a platform-agnostic framework for reconstructing user-user discourse networks by linking users through shared participation in latent narrative clusters rather than platform-specific signals like reposts or follower ties. The authors benchmark the method against interaction- and similarity-based baselines on information operation detection, ideological stance prediction, and a novel cross-platform engagement prediction task, finding state-of-the-art performance with substantially less data. Applied to Truth Social and X during the 2024 U.S. Presidential election, the framework reveals a small set of 'bridge users' (0.33% of users, 2.14% of posts) who introduce roughly 70% of narratives that migrate between platforms. The work reframes cross-platform influence as a structural phenomenon rooted in shared discursive alignment rather than direct interaction.",
+  "abstract": "The paper introduces CANE (Cluster Affiliation Network Embedding), a platform-agnostic framework for reconstructing user-user social graphs from shared participation in latent discourse narratives rather than platform-specific interaction signals. Applied to Truth Social and X during the 2024 U.S. Presidential election, it identifies a tiny set of 'bridge users' who disproportionately drive cross-platform narrative migration. The method achieves state-of-the-art performance on information operation detection, ideological stance prediction, and a new cross-platform engagement prediction benchmark while requiring far less data than alternatives.",
   "key_claims": [
-    "Modeling users as distributions over latent narrative clusters yields more robust, scalable, and platform-agnostic user networks than interaction-based or pairwise semantic similarity approaches.",
-    "CANE and t-CANE match or exceed existing methods on information operation detection, ideological stance prediction, and cross-platform engagement prediction while requiring significantly less data.",
-    "Political narrative diffusion between Truth Social and X during the 2024 U.S. election was structured, directional, and disproportionately seeded by Truth Social despite its smaller post volume.",
-    "A small subset of 'bridge users' embedded at the structural intersection of platform discourse communities act as the primary initial carriers of migrating narratives, paralleling sociological concepts of brokers, boundary spanners, and weak ties.",
-    "Discourse-centered network modeling reveals cross-platform connective structures (bridge zones) that remain invisible to traditional behavior- or metadata-based graph construction methods."
+    "Modeling users as distributions over latent narratives, rather than through interactions or surface text similarity, enables robust and scalable network construction across fragmented ecosystems.",
+    "A very small set of bridge users (0.33% of users, 2.14% of posts) served as the first cross-platform carriers for nearly 70% of migrating narratives.",
+    "Truth Social disproportionately functions as an incubator and upstream source for narratives that later spread to X.",
+    "Bridge users' influence stems from structural position within the discourse network, not from activity volume or popularity.",
+    "The discourse-centered framework matches or exceeds existing methods while requiring significantly less data and capturing a broader set of users."
   ],
   "methods": [
-    "Embedding posts with MPNet (768-dim) after preprocessing, then clustering with DP-Means using a cosine distance threshold (λ≈0.65) to identify latent narratives.",
-    "Constructing user-user graphs via TF-IDF-weighted cluster affiliation vectors with cosine similarity, accelerated by FAISS-HNSW approximate nearest neighbor search (CANE); temporal extension (t-CANE) applies a Hawkes-process-inspired memory update over discrete timesteps.",
-    "Benchmarking on labeled state-backed information operation datasets (China and Iran, from Seckin et al. 2024), using node2vec embeddings and a random forest classifier to distinguish IO drivers from organic users.",
-    "Ideological stance prediction on 2024 U.S. election data from X (24,000 sampled users, 2,100 manually labeled) and TikTok (52,859 users, 1,758 labeled via descriptions and Whisper-transcribed audio), using GCN/node2vec-based classifiers with structure-only features.",
-    "A new cross-platform engagement prediction benchmark using X and Truth Social posts (May–Nov 2024) clustered into 321 narrative themes; GCNs predict future user-topic engagement from graph structure alone.",
-    "Cross-platform narrative migration analysis using Transfer Entropy with permutation tests (1,000 shuffles) to detect statistically significant directional flow; Louvain community detection plus Shannon entropy to identify mixed-platform 'bridge zones'.",
-    "Validation procedures including human evaluation of clustering thresholds, two-stage de-duplication (Ratcliff/Obershelp string similarity plus manual audit of 200 users), k-NN matched-pair comparisons on z-normalized engagement metrics, and fear speech classification using a model from Saha et al. (2023)."
+    "CANE embeds posts with MPNet into 768-dimensional vectors, clusters them into latent narratives with DP-Means, and connects users via TF-IDF-weighted cluster affiliation cosine similarity.",
+    "A temporal extension (t-CANE) uses a Hawkes-process-inspired memory update rule to reinforce repeated alignment and decay lapsed connections across timesteps.",
+    "The framework is evaluated on three tasks: information operation detection, ideological stance prediction, and a new cross-platform engagement prediction benchmark, holding the downstream model fixed to isolate graph quality.",
+    "IO detection uses labeled China and Iran state-backed campaigns, with graphs embedded via node2vec and classified with a random forest.",
+    "Narrative migration between Truth Social and X is characterized using DP-means clustering of multilingual MPNet embeddings, Transfer Entropy for directional flow, and permutation tests for significance.",
+    "Discourse communities are detected with the Louvain algorithm, and cross-platform composition is measured via Shannon entropy to identify bridge zones."
   ],
   "findings": [
-    "t-CANE achieves top performance across tasks: e.g., F1 0.83/AUC 0.98 on China IO, F1 0.90/AUC 0.94 on Iran IO, F1 0.83/AUC 0.76 on X ideology, F1 0.82–0.83/AUC 0.83 on TikTok ideology, and F1 0.35/AUC 0.94 on cross-platform engagement (vs. best baseline F1 0.11/AUC 0.64).",
-    "CANE/t-CANE reach 95% of peak AUC with only 5–10% of available content data, far outperforming baselines on data efficiency.",
-    "Of 1,552 narratives showing simple cross-platform migration, 238 (15.3%) exhibit statistically significant directional diffusion via Transfer Entropy; Truth Social is overrepresented as origin by ~11–14× relative to its post share.",
-    "Narratives seeded on Truth Social contain significantly more fear-laden language than X-originating narratives (log-odds +0.22, ~22.5% relative increase, p<0.01).",
-    "A single high-entropy discourse community (entropy 0.72) of 2,864 users (0.33% of users, 2.14% of posts) serves as the first cross-platform carrier for ~68–69% of migrating narratives and seeds 19–26% of them; just 122 such users account for all earliest introductions of Truth Social narratives into X, with 4 users responsible for ~25%.",
-    "Narratives in which bridge users engage early (within the first 5% of participants) receive significantly more likes, replies, and reposts than matched controls (Mann–Whitney U, p<0.01; rank-biserial 0.60 likes, 0.46 reposts, 0.34 replies), robust across thresholds and even for low-virality narratives.",
-    "Ablations show TF-IDF-weighted affiliations outperform raw count and softmax weighting, and FAISS-HNSW yields performance statistically equivalent to brute-force similarity at much lower compute cost."
+    "t-CANE achieved the highest IO detection performance, reaching 0.90 Macro-F1 and 0.94 AUC on the Iran dataset and strong results on the China dataset.",
+    "The method reaches near-optimal performance with just 5-10% of training data, far outperforming baselines that plateau at lower performance.",
+    "On cross-platform engagement prediction, t-CANE reached 0.35 Macro-F1 and 0.94 AUC, more than tripling the best baseline's accuracy.",
+    "They identified 1,552 narratives with simple migration and 238 with statistically significant directional migration between platforms.",
+    "Truth Social-seeded narratives contained significantly more fear-laden language than X-originating ones, with a +0.22 log-odds ratio and 22.5% relative increase.",
+    "A single high-entropy bridge community (entropy 0.72) of 2,864 users served as first cross-platform carriers for 68% of simple and 69% of significant migrating narratives.",
+    "Narratives with early bridge-user participation received significantly more engagement, with large effect sizes for likes (0.60) and reposts (0.46).",
+    "The discourse method identified 67.7% of cross-platform narrative introductions using only 0.33% of users, over 21x more efficient than the best baseline Fused Graph."
   ],
   "contributions": [
-    "A novel platform-agnostic, content-driven framework (CANE and temporal t-CANE) for constructing user-user discourse networks based on latent narrative participation rather than platform-specific behavioral signals.",
-    "A new benchmark task for cross-platform engagement prediction, designed to test whether user graphs encode behavioral alignment across fragmented ecosystems.",
-    "Empirical evidence that cross-platform narrative diffusion during the 2024 U.S. election is highly structured, directional, and concentrated in a small subset of structurally embedded bridge users.",
-    "A theoretical bridge connecting computational discourse network analysis to classic sociological concepts (Granovetter's weak ties, Gould and Fernandez's brokers, boundary spanners), reframing online influence in terms of structural position within shared narrative space.",
-    "Released anonymized code and datasets supporting reproducibility, including a cross-platform Truth Social/X corpus and narrative cluster annotations."
+    "A content-driven, platform-agnostic, unsupervised framework (CANE and temporal t-CANE) for constructing discourse networks robust to missing behavioral metadata.",
+    "A new benchmark task for cross-platform engagement prediction that tests whether graph structure captures behavioral alignment across ecosystems.",
+    "Empirical evidence that cross-platform narrative diffusion during the 2024 U.S. election is structured, directional, and driven by a small set of structurally embedded bridge users.",
+    "Connection of empirical bridge-user findings to classic network theories of weak ties, boundary spanners, and brokerage."
   ],
-  "framing": "The paper situates itself at the intersection of computational social science, social network analysis, and political communication, responding to the growing fragmentation of online discourse and the decline of API access that has undermined traditional interaction-based network methods. It contributes to literatures on coordinated inauthentic behavior, ideological stance detection, and cross-platform information diffusion, while explicitly tying its structural findings to sociological theories of brokerage, boundary spanning, and weak ties as mechanisms of influence in fragmented information ecosystems.",
-  "pdf_source": "drive"
+  "limitations": [
+    "Analysis is limited to two platforms (X and Truth Social) and does not capture the full broader information ecosystem.",
+    "Semantic clustering may miss subtle variations or near-synonymous discursive drift.",
+    "Observational data cannot definitively establish intentional coordination among bridge users.",
+    "The temporal extension is slightly less computationally efficient than the k-NN Embedding Graph baseline."
+  ],
+  "framing": "The paper positions itself within computational social science and social network analysis of fragmented, siloed online political ecosystems, responding to the limitations of platform-specific interaction graphs and semantic-similarity methods in the post-API era. It draws on sociological theories of structural influence—boundary spanners, brokers, and Granovetter's weak ties—to interpret cross-platform narrative diffusion.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": false
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": false
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 21,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 17,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "key_claims",
+        "index": 2
+      },
+      {
+        "field": "methods",
+        "index": 3
+      }
+    ],
+    "ratio": 0.895
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

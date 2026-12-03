@@ -1,19 +1,109 @@
 {
-  "abstract": "This paper examines how coordinated informational manipulation campaigns persist over time by adapting to and appropriating emerging events. The authors argue that such campaigns are not static but evolve by latching onto new topics and crises to maintain relevance and influence. Based on the abstract alone, the work appears to contribute to understanding the longevity and adaptive strategies of online manipulation operations.",
+  "abstract": "This chapter introduces the concept of 'conspiratorial publics' to explain how enduring, digitally networked communities of conspiracy theorists persist on social media and repeatedly integrate new events into an existing body of conspiratorial belief. Using a case study of the #MauiPsyOps hashtag that emerged after the 2023 Maui wildfires on X (formerly Twitter), the authors show how conspiracy theorists exploit platform affordances—especially co-hashtagging and 'trading up the chain'—to amplify conspiratorial narratives alongside legitimate crisis information. They argue these practices constitute a form of Strategic Digital Information Operation (SDIO) and that a maintained 'conspiratorial canon' explains the recurrence of tropes across different events.",
   "key_claims": [
-    "Informational manipulation campaigns persist over extended periods rather than being short-lived phenomena.",
-    "Such campaigns appropriate emerging events as a strategy to sustain themselves and remain influential."
+    "Conspiracy theories persist because of a dynamic interaction between the social nature of digital communication and the technical affordances of the platforms where that communication occurs.",
+    "The authors introduce 'conspiratorial publics' as enduring, digitally networked collectives that sustain and propagate conspiracy theories by continually integrating emerging events into an evolving conspiratorial canon.",
+    "Conspiratorial publics differ from ad hoc and issue publics because they are consistently present rather than forming in response to a single crisis or verified real event.",
+    "Conspiratorial publics can be understood as a form of SDIO because members deliberately manipulate the online information environment to reinforce ideologically aligned beliefs.",
+    "Conspiratorial canon functions as a narrative 'hook' that lets developing events be incorporated into existing conspiratorial narratives, positioning conspiracy theorists like fans engaging with a fictional world."
   ],
   "methods": [
-    "Not specified in the available abstract."
+    "The authors collected posts containing the #MauiPsyOps hashtag via the Twitter API over a defined period in August 2023, purposively sampling the hashtag for its high proportion of conspiratorial content.",
+    "They conducted a qualitative reading of the key originator account that initiated the hashtag to trace how conspiratorial narratives were attached to the Maui fires.",
+    "Accounts were anonymised based on audience size, with nano-sized accounts anonymised and micro-influencers (over 25,000 followers) displayed by username.",
+    "They analysed co-hashtag usage and post volume over time, visualising hourly post volume and the hashtags most frequently paired with #MauiPsyOps."
   ],
   "findings": [
-    "Not specified in the available abstract."
+    "The #MauiPsyOps hashtag was used from the outset alongside both mainstream crisis hashtags like #MauiFires and dedicated conspiratorial hashtags like #WEF and #DEW, allowing conspiratorial content to reach new audiences.",
+    "The hashtag spread through 'trading up the chain,' moving from a nano-sized originator account to micro- and meso-influencers with hundreds of thousands of followers.",
+    "The conspiratorial public formed in two stages: an initial mobilisation period of fringe accounts, followed by an amplification stage where blame was ascribed to groups such as the WEF, the Democratic party, and Oprah Winfrey.",
+    "Conspiratorial hashtags such as #DEW, #WEF, and #SaveTheChildren persist at low but consistent levels across platforms and are reinvigorated by new events, never fully disappearing.",
+    "Epistemic uncertainty from power and telecommunication outages during the Maui fires left the community especially vulnerable to misinformation."
   ],
   "contributions": [
-    "Advances understanding of how informational manipulation operations endure by adapting to new events.",
-    "Frames manipulation as a dynamic, opportunistic process rather than a discrete or static campaign."
+    "Introduces the concept of 'conspiratorial publics' to describe persistent, networked communities that sustain and evolve conspiracy narratives over time.",
+    "Develops the notion of 'conspiratorial canon' to explain the recurrence of specific tropes across different conspiracy theories and events.",
+    "Connects conspiratorial community practices to the volume's framework of Strategic Digital Information Operations (SDIOs).",
+    "Provides an empirical case study (#MauiPsyOps) demonstrating co-hashtagging and 'trading up the chain' as mechanisms of conspiratorial amplification.",
+    "Distinguishes conspiratorial publics from existing frameworks of issue publics and ad hoc publics."
   ],
-  "framing": "The paper situates itself within research on online disinformation, coordinated inauthentic behavior, and information operations, with attention to the temporal dynamics and adaptive strategies of such campaigns.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The case study is situated within the Anglosphere and is therefore Western-centric.",
+    "Further research is needed to examine how conspiratorial publics emerge outside Western contexts and across cultural, linguistic, and platform-specific differences.",
+    "Future work should explore how localised sociopolitical conditions, digital infrastructures, and algorithmic ecosystems shape conspiratorial public dynamics."
+  ],
+  "framing": "The chapter positions itself within scholarship on networked publics, digital affordances, and the epistemology of conspiracy theories, building on concepts such as populist expertise, participatory disinformation, algorithmic amplification, and fandom logic. It explicitly situates conspiratorial publics within the volume's framework of Strategic Digital Information Operations by authoritarian and populist actors.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 14,
+    "verified": 14,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

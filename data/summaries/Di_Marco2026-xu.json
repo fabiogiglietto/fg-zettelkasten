@@ -1,23 +1,121 @@
 {
-  "abstract": "This paper addresses the problem of quantifying the influence of Coordinated Inauthentic Behavior (CIB) on information diffusion, rather than merely detecting it. The authors introduce two complementary frameworks for the post-hoc evaluation of coordinated accounts, one formulated on information cascades and another related to retweet networks. They develop both optimal and heuristic strategies for assessing how much coordinated accounts shape diffusion outcomes.",
+  "abstract": "The paper addresses a gap in research on Coordinated Inauthentic Behavior (CIB): while much work focuses on detecting coordinated accounts, little quantifies their actual influence on information diffusion once detected. The authors propose two complementary post-hoc evaluation frameworks: a cascade-based framework that solves a constrained influence maximization problem on directed trees optimally via dynamic programming, and a network-based framework that estimates influence on retweet networks using the independent cascade model against heuristic baselines. Applied to 2019 UK General Election Twitter data and verified state-backed information operations, the frameworks find limited CIB influence in UK cascades but substantial, heterogeneous influence across state-backed campaigns, with consistent results when cascades are reconstructed from retweet networks.",
   "key_claims": [
-    "Existing CIB research overemphasizes detection while neglecting the quantification of coordinated behavior's actual influence on information diffusion.",
-    "The impact of coordinated inauthentic behavior once detected can be systematically evaluated using post-hoc analytical frameworks.",
-    "Both optimal and heuristic strategies are viable for assessing the influence of coordinated accounts in diffusion structures."
+    "Detecting coordinated behavior has received much attention, but quantifying how much coordinated accounts influence information diffusion once detected remains largely unexplored.",
+    "The authors contribute both an optimal algorithm for maximum influence in directed trees and a heuristic framework operating directly on retweet networks, offering complementary perspectives.",
+    "The constrained influence maximization problem on directed trees, relevant to coordinated cascades, can be solved in polynomial time.",
+    "The cascade-based and network-based frameworks produce consistent results, indicating the observed effects are intrinsic structural properties rather than methodological artifacts."
   ],
   "methods": [
-    "Formulation of the CIB influence evaluation problem on information cascades.",
-    "A second complementary framework related to retweet networks (details not fully available in the abstract).",
-    "Development of optimal strategies alongside heuristic approaches for evaluating coordinated account influence."
+    "The cascade problem is formulated as a Constrained Influence Maximization Problem (CIMP) seeking a k-node labeling that maximizes the number of non-coordinated nodes directly reached by coordinated ones on a directed tree.",
+    "A dynamic programming algorithm stores maximal-influence vectors S0 and S1 per node, exploiting optimal substructure proved in Property 1.",
+    "Trees are transformed into equivalent binary trees to reduce the exponential dependence on node degree to a quadratic dependence on k, yielding O(nk^2) runtime.",
+    "For retweet networks, influence is modeled with the independent cascade model using a uniform infection probability, with coordinated accounts as seeds compared against k-shell and random baselines.",
+    "Two datasets are used: reconstructed Twitter cascades from the 2019 UK election debate and retweet networks from verified state-backed information operation campaigns across countries.",
+    "Retweet networks are built by linking users to those who repost their content, filtered with the disparity filter at α=0.05, keeping the largest weakly connected component with at least 100 nodes and one coordinated account."
   ],
   "findings": [
-    "Specific empirical findings are not available from the provided abstract fragment, which cuts off before describing results."
+    "In the UK election cascades, coordinated accounts achieve only about 10% of the optimal attainable influence, stabilizing around 10^-1 as cascade size and number of coordinated accounts grow.",
+    "The optimal algorithm yields values close to the earlier greedy heuristic, with points clustering near the diagonal, but is generally more time-efficient.",
+    "On retweet networks, coordinated accounts often perform comparably to or better than the k-shell heuristic, notably in most Iran-related networks and Ecuador, while random selection is consistently lowest.",
+    "There is marked geographical heterogeneity: Iran, Ecuador and Cuba campaigns show higher influence ratios, while Russia, China and Thailand show lower ones.",
+    "The influence ratio R is only weakly and non-significantly correlated with the number of coordinated accounts, implying network position matters more than account count.",
+    "Cascades reconstructed from retweet networks mostly achieve high ρ values near optimal, and networks with the highest ρ are also those with the largest R scores, showing coherence between frameworks."
   ],
   "contributions": [
-    "Introduces two complementary frameworks for the post-hoc evaluation of coordinated accounts in information diffusion.",
-    "Shifts focus in CIB research from detection toward influence quantification.",
-    "Provides both optimal and heuristic strategies applicable to information cascades and retweet networks."
+    "A polynomial-time O(nk^2) dynamic programming algorithm that computes the optimal placement of coordinated nodes on directed trees, providing an upper bound on achievable influence.",
+    "A network-based simulation framework using the independent cascade model to estimate coordinated-account influence directly from retweet networks, benchmarked against k-shell and random baselines.",
+    "An empirical demonstration bridging cascade-based and network-based perspectives, showing the two frameworks yield consistent results across state-backed information operation datasets.",
+    "Evidence of geographic heterogeneity in the structural positioning and diffusion potential of coordinated accounts across campaigns from different countries.",
+    "Practical tools that platforms or organizations with full diffusion data could use to retrospectively assess the impact of coordinated campaigns, complementing detection methods."
   ],
-  "framing": "The work is positioned within the study of coordinated inauthentic behavior and information diffusion on social media platforms, arguing that the field has concentrated on detection at the expense of understanding CIB's downstream impact on how information spreads.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "Information cascades are reconstructed via heuristics because true diffusion paths are generally unavailable from public social media data, and detailed cascade data remain scarce.",
+    "The empirical evaluation is restricted to Twitter/X and may not generalize to other platforms with different interaction and coordination mechanisms.",
+    "The framework is inherently post-hoc and cannot assess the impact of coordinated campaigns in real time.",
+    "Labels differ in nature: UK dataset accounts reflect coordinated behavior from a detection pipeline rather than verified inauthentic behavior, while the IO datasets are platform-released state-backed accounts.",
+    "The independent cascade model abstracts away temporal ordering, repeated exposures, platform ranking, content heterogeneity, and user susceptibility, so simulation results estimate structural diffusion potential rather than actual spreading."
+  ],
+  "framing": "The paper positions itself within research on coordinated inauthentic behavior and information operations on social media, shifting the conversation from detection toward quantifying influence. It draws on influence maximization theory (independent cascade model, NP-hard seed selection) and graph algorithms on directed trees, situating the contribution at the intersection of network science, computational social science, and algorithm design.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 16,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

@@ -1,36 +1,135 @@
 {
-  "abstract": "This paper examines 'botting' — repetitive posting that may be manual, semi-automated, or fully automated — through a case study of Reddit's 'Anus_Fungi' accounts, which spammed mushroom emojis across the platform in 2020-2021. Using a mixed-methods analysis of 9,728 Reddit comments and a thematic analysis of the counter-fungi subreddit r/stopanusfungi, the authors show that what was perceived as a bot invasion was largely a human-driven imitative phenomenon embedded in Reddit's participatory culture. The paper challenges binary distinctions between human and automated content, arguing that authenticity is a culturally negotiated performance rather than a technical property.",
+  "abstract": "This paper examines 'botting' — repetitive online posting enacted through manual, semi-automated, or fully automated means — through a case study of Reddit's 'fungi accounts', which spread a mushroom emoji across the platform beginning in August 2020. Using a mixed-methods analysis combining computational tracing of 9,728 mushroom emoji comments with thematic analysis of a counter-fungi subreddit, the authors show that these accounts were largely human copycats performing bot-like behaviour rather than automated bots. The paper argues that the human/bot binary is analytically unstable and that authenticity online is a culturally negotiated value rather than a technical property of authorship, situating botting within Reddit's participatory culture and counterpublic formations.",
   "key_claims": [
-    "The binary distinction between human and bot-generated content is analytically unstable and obscures hybrid practices of participation.",
-    "'Botting' should be reconceived as a spectrum of repetitive posting practices (manual, semi-automated, automated) shaped by platform vernaculars rather than a purely technical phenomenon.",
-    "On Reddit, which lacks the monetisation and personal branding affordances of platforms like Instagram or YouTube, botting is motivated by playful in-group signalling and participatory culture rather than fame-seeking or commerce.",
-    "Authenticity online is a culturally performed and community-evaluated norm rather than an essential property of human versus machine authorship.",
-    "Community-based, context-sensitive moderation is better suited than technical bot detection for governing repetitive or bot-like content, given high error rates in automated detection."
+    "Repetitive posting does not necessarily indicate automation; humans also engage in bot-like posting, so 'botting' should be understood as a spectrum encompassing manual, semi-automated and automated activity.",
+    "Reddit differs from platforms like Instagram, X and YouTube because it is pseudonymous and lacks monetisation or personal-branding affordances, so manual botting there cannot be explained by fame-seeking or commercial logics.",
+    "On Reddit, whether content is automated or human matters less than its perceived quality and cultural relevance as judged by community evaluation.",
+    "The counter-fungi subreddit functioned as a 'performative counterpublic' that ironically amplified rather than eliminated the phenomenon it claimed to oppose.",
+    "The fungi phenomenon exposes an 'online authenticity paradox': human accounts were read as inauthentic bots despite their human authorship, destabilising the authentic/inauthentic distinction."
   ],
   "methods": [
-    "Mixed-methods case study of Reddit's 'fungi' accounts and the mushroom emoji phenomenon (Jan 2020–March 2023).",
-    "Computational collection of 9,728 Reddit comments containing a single mushroom emoji via the Pushshift dataset queried through Google BigQuery, validated against the official Reddit API.",
-    "Identification of 155 'fungi' accounts using four criteria: naming conventions, posting patterns, cross-referencing with r/BotDefense and r/BotTerminator ban lists (yielding 62 additional accounts, ~217 total), and manual review of ambiguous cases.",
-    "Descriptive and temporal analysis of posting frequency, account creation rates, and account lifecycles using Python.",
-    "Network analysis with NetworkX and modularity-based community detection in Gephi to map fungi accounts' activity across subreddits.",
-    "Inductive thematic analysis (Braun and Clarke) of the 25 most upvoted posts and associated comment threads in the counter-fungi subreddit r/stopanusfungi, with dual-researcher coding and validation."
+    "The authors used a mixed-methods design combining computational analysis of the scale and patterns of mushroom emoji activity with qualitative thematic analysis of community responses.",
+    "They collected all Reddit comments containing a single mushroom emoji between 1 January 2020 and 31 March 2023 by querying the Pushshift dataset via Google BigQuery, yielding 9,728 distinct comments, and verified completeness using the official Reddit API.",
+    "They identified fungi accounts using four criteria — naming patterns, posting patterns, cross-referencing with anti-fungi subreddit ban lists, and manual review of ambiguous cases — with independent classification by both authors.",
+    "They triangulated account counts against ban lists from r/BotDefense and r/BotTerminator, finding 217 fungi accounts versus the 155 in the comments dataset.",
+    "A weighted directed network of fungi accounts and subreddits was built in NetworkX and visualised in Gephi, with modularity-based community detection to assess whether activity was coordinated or dispersed.",
+    "They conducted an inductive thematic analysis of the 25 most upvoted posts and their comment threads in the counter-fungi subreddit r/stopanusfungi, with a collaboratively developed codebook cross-checked by both researchers."
   ],
   "findings": [
-    "The fungi phenomenon was smaller than its cultural footprint suggested: 83.2% of fungi accounts posted 10 or fewer mushroom comments and only 8.4% posted more than 20.",
-    "Account creation peaked between September 2020 and April 2021, with most accounts following a 'spoke' pattern of posting in their own preferred subreddits rather than coordinated mass campaigns.",
-    "The most-targeted subreddit was the ostensibly anti-fungi r/stopanusfungi, indicating a paradoxical relationship between opposition and propagation.",
-    "Counterpublics formed on both sides: anti-fungi (e.g., r/stopanusfungi) and pro-fungi (e.g., r/AnusFungiFanClub) subreddits, both using the mushroom emoji as a symbolic boundary marker.",
-    "Thematic analysis identified four discussion themes in r/stopanusfungi — reporting the spread, propagating the mushroom, expressing sentiment (often ironic/performative), and speculating about the phenomenon's nature — with little focus on actual moderation.",
-    "Fungi accounts posting in r/stopanusfungi were rarely downvoted and often upvoted, suggesting the community playfully indulged the behaviour it claimed to oppose.",
-    "Whether accounts were technically bots or humans was treated as secondary by community members; cultural relevance and 'freshness' of the meme mattered more than ontological status."
+    "Of 9,728 mushroom comments, only 1,453 came from 155 identified copycat fungi accounts, and the phenomenon was far smaller than users imagined.",
+    "Most fungi accounts posted at low volume: 83.2% commented 10 times or fewer and only 8.4% more than 20 times, with just two accounts exceeding 200 comments, suggesting manual copycat behaviour rather than mass automation.",
+    "Copycat accounts were created mainly between September 2020 and April 2021, peaking in February–March 2021.",
+    "The network analysis showed mostly 'spoke' structures where each account posted to its own set of subreddits, indicating dispersed imitative behaviour rather than a coordinated campaign.",
+    "The counter-fungi subreddit r/stopanusfungi paradoxically received the highest volume of mushroom emoji comments of any subreddit.",
+    "Fungi accounts and mushroom emojis were rarely downvoted in the anti-fungi subreddit and were often upvoted, revealing performative rather than genuine opposition.",
+    "The subreddit showed no interest in proactive moderation or in resolving whether the accounts were bots or humans, with critique centring instead on the content having become stale."
   ],
   "contributions": [
-    "Extends Schäfer's (2024) concept of 'botting' beyond automated visibility strategies to encompass manual, playful, and community-driven repetitive posting.",
-    "Provides one of the first platform-specific studies of botting on Reddit, contrasting it with prior research on Instagram, Twitter/X, and YouTube.",
-    "Offers an empirical case study (the Reddit fungi accounts) that illustrates the limits of human/bot binaries and the analytic value of treating classification ambiguity as a finding.",
-    "Argues for a shift from technical provenance detection toward community-based, context-sensitive moderation models in evaluating content authenticity.",
-    "Contributes to theoretical debates on digital authenticity, participatory culture, counterpublics, and platform vernaculars by showing how authenticity is performed and negotiated rather than inherent."
+    "Extends the concept of 'botting' beyond automation and beyond commercial, political or fame-seeking motivations to include playful, community-driven, manual repetitive posting.",
+    "Provides a platform-specific analysis of botting on Reddit, a pseudonymous, bot-permissive platform rarely studied in this context compared to Instagram, X and YouTube.",
+    "Introduces the notion of 'performative counterpublics' to explain how oppositional communities can ironically amplify the phenomena they claim to resist.",
+    "Challenges the analytic utility of human/bot and authentic/inauthentic binaries, arguing authenticity is a negotiated cultural value rather than a technical category.",
+    "Suggests implications for platform governance, favouring community-based, context-sensitive evaluation of content over error-prone technical bot detection."
   ],
-  "framing": "The paper situates itself at the intersection of platform studies, participatory culture theory (Jenkins; Van Dijck et al.), counterpublics theory (Warner), platform vernaculars (Gibbs et al.), and critical bot studies (Gorwa and Guilbeault; Assenmacher et al.). It positions itself against techno-deterministic framings of bots as inherently inauthentic or malicious and against binary authentic/inauthentic distinctions, drawing on work on the 'online authenticity paradox' (Haimson et al.) and algorithmic pedagogy (Liang and Ye) to argue for culturally and platform-specific approaches to understanding automated and bot-like content.",
-  "pdf_source": "drive"
+  "limitations": [
+    "Identification methods may have missed fungi accounts with non-standard naming conventions or misclassified some accounts.",
+    "Comment data could not be retrieved for 62 additional accounts that were deleted or suspended, so analysis focused on highest-confidence classifications.",
+    "Many propagation attempts in r/stopanusfungi were likely deleted by moderators and thus not captured, so the extent of mushroom propagation was probably higher than observed.",
+    "The true intentions of Reddit users (e.g. ironic versus earnest sentiment) cannot be definitively ascertained from their comments."
+  ],
+  "framing": "The paper positions itself within platform studies and participatory culture theory, drawing on Jenkins' participatory culture, Van Dijck et al.'s platform society, Warner's theory of publics and counterpublics, Gibbs et al.'s 'platform vernacular', and Haimson et al.'s 'online authenticity paradox'. It extends existing bot and 'botting' scholarship (notably Schafer, Matamoros-Fernandez and Carlon) to interrogate the human/machine binary in an increasingly hybrid online ecosystem.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 34,
+        "verified": true
+      },
+      {
+        "page": 31,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": false
+      },
+      {
+        "page": 25,
+        "verified": true
+      },
+      {
+        "page": 30,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 17,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "findings",
+        "index": 4
+      }
+    ],
+    "ratio": 0.944
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

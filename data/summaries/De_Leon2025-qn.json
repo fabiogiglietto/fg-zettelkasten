@@ -1,21 +1,166 @@
 {
-  "abstract": "This paper introduces the concept of 'networked exposure' to expand understanding of how audiences encounter political information online. It argues that beyond direct encounters with misinformation, conspiracy content, or hyperpartisan outlets, people are also exposed to seemingly ordinary content—such as traditional news stories or Wikipedia articles—that is circulated and weaponized within extremist and conspiracy-aligned networks. The paper positions this as a corrective to prior exposure research that overlooked how ordinary content is repurposed in these networked contexts.",
+  "abstract": "This paper introduces the concept of 'networked exposure' to capture how ordinary, seemingly innocuous online content (such as mainstream news stories, Wikipedia pages, or social media posts) is circulated and weaponized within extremist and conspiracy-aligned networks, reaching broader audiences. Combining individual-level web-tracking and survey data from 864 Swiss and German users with an aggregate dataset of over 21 million URLs shared across eight social media platforms, the authors measure how people who visit hyperpartisan, alternative, and conspiracy (HAC) media also encounter co-shared non-HAC content. They find that networked exposure predicts lower political and media trust even after controlling for direct HAC media exposure. The study argues that measuring exposure only via visits to known problematic sites systematically underestimates the reach of extremist and conspiracy narratives.",
   "key_claims": [
-    "Existing research on online political information exposure has been too narrowly focused on direct encounters with problematic content like misinformation, conspiracy material, and hyperpartisan outlets.",
-    "Audiences are also exposed to 'ordinary' content (e.g., traditional news stories, Wikipedia articles) that is circulated and weaponized within extremist and conspiracy-aligned networks.",
-    "'Networked exposure' is a distinct and analytically useful concept that captures how ostensibly neutral content gains political meaning through its circulation in ideologically charged networks."
+    "Weaponization operates through selection, reframing, and decontextualization rather than authorship, so it evades site-level detection methods that equate problematic exposure with visits to fixed lists of suspicious domains.",
+    "Direct exposure measures that match browsing to curated lists of problematic sites overlook the broader networked exposure through which HAC-aligned narratives circulate.",
+    "Networked exposure is conceptually distinct from direct exposure: it captures exposure to all links co-shared in aggregate networks that include HAC media but are not HAC sites themselves.",
+    "The anti-establishment dimension of HAC media, rather than the veracity of individual content, is what is most concerning for democracy."
   ],
   "methods": [
-    "Conceptual/theoretical development introducing the notion of networked exposure (specific empirical methods not detailed in the available abstract)."
+    "The study combines survey data with passively collected web-tracking data via a custom browser plugin from quota samples in Germany and German-speaking Switzerland, surveyed in March 2020 with tracking from March to May 2020.",
+    "HAC media were identified using a list developed by de Leon et al. (2024) matched against the web-tracking data to determine individual-level exposure.",
+    "An aggregate dataset of URL-containing posts from eight platforms (Facebook, X, Instagram, YouTube, Reddit, Telegram, Vkontakte, Gab) collected 2019-2022 was used, focusing on accounts that shared German HAC news sites.",
+    "A bipartite network connecting accounts sharing HAC media with other co-shared URLs was constructed, totaling 40,245 nodes and 2,840,351 edges.",
+    "Networked exposure was measured by matching co-shared URLs to individual web-tracking data, categorizing non-HAC URLs into mainstream media, social media, and miscellaneous content.",
+    "Validation used minimalist Facebook URL-referral tracing and a maximalist approach examining the five sites visited immediately before each co-shared site visit, plus negative binomial regression and Bayesian MCMC analysis.",
+    "OLS regression models related networked exposure to political and media trust, controlling for direct HAC exposure, demographics, and political interest."
   ],
   "findings": [
-    "The available abstract does not report specific empirical findings; it emphasizes the conceptual contribution of distinguishing direct from networked exposure."
+    "Co-shared content (mainstream news, social media, miscellaneous) is accessed at levels comparable to or exceeding HAC media visits, indicating wide access alongside HAC media.",
+    "HAC media consumers visit co-shared content at over ten times the rate of non-HAC consumers; each additional HAC visit predicts increased visits to co-shared content types.",
+    "The Bayesian analysis showed a user is 4.1 times more likely to be exposed to content shared by the social media actors that shared the same specific HAC articles they accessed (5% vs 1.2%).",
+    "Using the maximalist approach, 58% of users who accessed co-shared URLs did so at least once directly after a social media visit, supporting social media as a delivery mechanism.",
+    "Individuals highly embedded in HAC networks exhibit stronger versions of HAC consumer traits: more male, more politically interested, far higher news use, and lower political and media trust.",
+    "Networked exposure to co-shared social media and miscellaneous content predicts lower political and media trust even after controlling for direct HAC media exposure.",
+    "A placebo test showed general news exposure was positively related to trust, indicating the negative effects are not merely a product of reading more news.",
+    "An example leaked government COVID-19 document, containing no suggestive rhetoric, was shared over 200 times almost exclusively among conspiracy and anti-system communities."
   ],
   "contributions": [
-    "Introduces the concept of 'networked exposure' to complement the existing focus on direct exposure.",
-    "Highlights the political weaponization of ordinary content within extremist and conspiracy-aligned networks.",
-    "Offers a framework for rethinking how online political information exposure is studied and measured."
+    {
+      "text": "Introduces and operationalizes the concept of 'networked exposure' as a second-order dynamic distinct from direct exposure to problematic sites.",
+      "page": 4,
+      "quote": "we address this gap by introducing the concept of ‘networked exposure’, which stands in contrast to ‘direct exposure’"
+    },
+    {
+      "text": "Develops a novel method bridging individual-level web-tracking and survey data with large aggregate social media sharing networks.",
+      "page": 5,
+      "quote": "We do so by introducing a novel method that bridges individual-level web tracking and survey data"
+    },
+    {
+      "text": "Challenges interpretations that source diversity in media diets indicates the absence of echo chambers, by showing innocuous content can be weaponized.",
+      "page": 38,
+      "quote": "networked exposure challenges those studies that take source diversity as the indicator for the lack of echo chambers as it shows that seemingly innocent content can be weaponized"
+    },
+    {
+      "text": "Reframes what counts as problematic information, showing the influence of extremist and conspiracy networks extends beyond known websites.",
+      "page": 1,
+      "quote": "the influence of extremist and conspiracy networks extends far beyond exposure to known websites"
+    }
   ],
-  "framing": "The paper situates itself within research on online political information exposure, misinformation, and conspiracy/extremist media ecosystems, seeking to move the conversation beyond direct exposure to networked patterns of content circulation and weaponization.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    {
+      "text": "The study is observational and relies on URL-based web-tracking, which may not capture the full spectrum of content interactions, such as content seen but not clicked within social media platforms.",
+      "page": 38,
+      "quote": "limited by its observational nature and dependence on URL-based web-tracking data, which may not capture the full spectrum of content interactions"
+    },
+    {
+      "text": "The behavioral trace approach only captures explicit visits, offering a conservative lower-bound estimate of networked exposure.",
+      "page": 38,
+      "quote": "our behavioral trace approach, which only uses explicit visits, offers a conservative measure"
+    },
+    {
+      "text": "The sample is limited to German-language users, so further research is needed to see if patterns hold across different contexts.",
+      "page": 38,
+      "quote": "while our sample includes a diverse range of German language users, further research is needed to understand if these patterns hold across different contexts"
+    },
+    {
+      "text": "Some statistical relationships (e.g., co-shared 'other' websites and political trust) were not significant, attributed to the small HAC-consumer subsample.",
+      "page": 33,
+      "quote": "this is likely due to the small sample used in this analysis (only those who consumed HAC media)"
+    }
+  ],
+  "framing": "The paper positions itself within research on online misinformation, political information exposure, and digital trace methods, critiquing the dominant site-centric approach that matches browsing to lists of problematic domains. It draws on the concept of 'curation bubbles' (Green et al.), 'information laundering' (Klein), networked public spheres (Bruns), and information diffusion models from computer science to argue for a narrative-centered, network-level understanding of exposure.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 23,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 27,
+        "verified": true
+      },
+      {
+        "page": 27,
+        "verified": true
+      },
+      {
+        "page": 31,
+        "verified": true
+      },
+      {
+        "page": 27,
+        "verified": true
+      },
+      {
+        "page": 31,
+        "verified": true
+      },
+      {
+        "page": 34,
+        "verified": true
+      },
+      {
+        "page": 33,
+        "verified": true
+      },
+      {
+        "page": 26,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 18,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

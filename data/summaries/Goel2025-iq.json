@@ -1,39 +1,143 @@
 {
-  "abstract": "This paper argues that source-level (domain-list) approaches to measuring online misinformation systematically miss a potentially larger phenomenon: users repurposing factually true content from mainstream outlets to support misleading narratives. Using Twitter/X data (May 2018–November 2021) from a panel of 1.6M U.S. users matched to a voter file, the authors identify mainstream news articles disproportionately co-shared with 'fake news' and test whether these articles more often contain narrative structures present in fake news and fact-checked false claims. They find that co-shared mainstream articles are significantly more likely than control articles from the same outlets to contain potentially misleading narratives, and illustrate the mechanism through case studies on vaccine and voter-fraud misinformation.",
+  "abstract": "The paper argues that source-level measures of online misinformation, which classify whole domains as reliable or unreliable, miss a potentially larger problem: users repurposing factually true articles from mainstream sources to advance misleading narratives. Using Twitter/X data (May 2018–November 2021) matched to a U.S. voter file, the authors identify mainstream articles that are disproportionately co-shared with 'fake' news and automatically extract narratives present in misinformation content. They find that narratives prevalent in misinformation occur significantly more often in co-shared mainstream articles than in non-co-shared articles from the same outlets, consistent with strategic repurposing of credible reporting. Two qualitative case studies (vaccine and voter-fraud misinformation) illustrate how such articles are reused.",
   "key_claims": [
-    "Domain-level classifications of news reliability obscure the prevalent phenomenon of users repurposing true information from reliable sources to advance misleading narratives.",
-    "Mainstream articles co-shared on Twitter with fake news are significantly more likely to contain narratives present in misinformation content than non-co-shared articles from the same outlets.",
-    "This effect persists after controlling for partisan curation and audience partisanship, with co-shared articles having roughly 1.24 times the odds of containing potentially misleading narratives.",
-    "Reach of co-shared mainstream articles is roughly twice that of fake news articles, making the cross-source diffusion of misleading narratives a larger phenomenon than fake-news-only metrics suggest.",
-    "Journalistic framing choices — especially headlines — meaningfully affect whether mainstream content can be repurposed into misinformation, implying responsibility beyond strict factual accuracy."
+    "Source-level binary classification of domains as reliable or unreliable obscures that reliable sources can produce content used to advance misleading narratives, representing a potentially more prevalent form of misinformation.",
+    "Mainstream articles disproportionately co-shared with fake news are significantly more likely to contain narratives prevalent in misinformation than control articles from the same outlets.",
+    "Users strategically repurpose factually correct mainstream information to promote misleading narratives, leveraging the credibility of reliable sources.",
+    "The observed effect is not fully attributable to partisan curation of articles."
   ],
   "methods": [
-    "Twitter panel of >1.6M U.S. users exact-matched to a TargetSmart commercial voter file; tweets sharing English-language news articles collected via Twitter API v1 from May 2018 to November 2021.",
-    "Filtering to URLs shared by ≥20 distinct users, yielding ~420,000 URLs from ~2,400 domains shared by ~450,000 users; article text scraped using the Newspaper3k Python library.",
-    "NewsGuard annotations used to classify domains: 'fake news' outlets defined narrowly as those flagged for 'regularly publishing false content'; mainstream outlets identified using prior Twitter-based domain ratings and YouGov passive-metering popularity data.",
-    "Construction of a weighted bipartite co-sharing graph between fake news URLs and reliable news URLs, with a graph-pruning algorithm controlling for popularity to score edges; top 1% of co-sharing scores define the co-shared set; articles outside the top 5% form the control group.",
-    "Narrative extraction via the open-source 'relatio' tool, producing AGENT–VERB→PATIENT narrative strings at both low- and high-dimensional granularities.",
-    "Three libraries of 'potentially misleading narratives' built from: recurring narratives in fake news articles (~24k URLs / ~30k unique texts), fake news headlines, and ~24k fact-checked false claims aggregated from public fact-check datasets.",
-    "One-sided Wilcoxon signed-rank tests comparing narrative occurrence in co-shared vs. control mainstream articles, repeated across narrative libraries, dimensionalities, all reliable outlets, trustworthy-only subsets, and liberal-only subsets; robustness checks with two-sided tests, audience-partisanship controls, domain fixed effects, and removal of direct quotations.",
-    "Two qualitative case studies (vaccine misinformation; 2020 U.S. election voter-fraud claims) examining specific co-shared mainstream articles, accompanying fake news content, and tweet-level uses by misinformation-sharing users."
+    "The authors use a panel of over 1.6 million U.S. Twitter users matched to voter registration records via a commercial voter file, retaining English tweets sharing news articles from May 2018 to November 2021.",
+    "They construct a weighted co-sharing graph between fake news and reliable URLs and apply a graph-pruning algorithm to score edges by co-sharing likelihood, controlling for individual article popularity.",
+    "Narratives are extracted using the open-source relatio package, producing entity-action structures at low- and high-dimensional granularity.",
+    "Potentially misleading narrative libraries are built from fake news articles (recurring narratives, top 1%) and from combined publicly available datasets of fact-checked false claims.",
+    "Hypotheses are tested using a one-sided Wilcoxon signed-rank test comparing presence of potentially misleading narratives in co-shared versus control articles, repeated across outlet subsets and narrative granularities."
   ],
   "findings": [
-    "Across all three potentially-misleading-narrative libraries and both granularities, co-shared mainstream articles contain such narratives at significantly higher rates than control articles from the same outlets.",
-    "On average a co-shared mainstream article contains ~0.94 potentially misleading narratives vs. ~0.58 for control articles; as a share of all extracted narratives, 2.2% vs. 1.3%.",
-    "Results hold when restricting to trustworthy outlets and to liberal-leaning outlets, indicating findings are not artifacts of partisan composition.",
-    "Co-shared mainstream articles reach about twice the audience of fake news articles (≈121 vs. ≈58 sharing users; ≈45 vs. ≈23 average followers among exclusive sharers).",
-    "Vaccine case study identifies three article types repurposed for anti-vaccine narratives: clickbait headlines, older articles recontextualized, and ambiguous content; identified articles were disproportionately popular among users who share vaccine-related fake news.",
-    "Voter-fraud case study identifies 11 mainstream articles usable to support the 2020 mail-in-ballot fraud conspiracy, grouped into clickbait/easily repurposable pieces, reports on isolated fraud cases, and articles quoting fraud claims without pushback.",
-    "Preliminary analysis removing direct quotations shows the effect holds in 16 of 18 testing instances, indicating the result is not driven solely by quoted speech.",
-    "Manual annotation of 100 sampled tweets suggests 'share-to-criticize' behavior is rare (only 3 cases), supporting the interpretation that sharing reflects endorsement or use rather than rebuttal."
+    "Across all reliable, trustworthy, and liberal outlet subsets and narrative libraries, potentially misleading narratives occur at significantly higher rates in co-shared articles.",
+    "On average, a co-shared mainstream article contains 0.94 potentially misleading narratives versus 0.58 for control articles; by ratio, 2.2% versus 1.3% of all narratives are misinformation-linked.",
+    "Even controlling for audience partisanship, co-shared articles have about 1.24 times the odds of containing potentially misleading narratives.",
+    "Co-shared mainstream articles reach more than twice the audience of fake news articles, with about 121 sharers on average versus 58 for fake news.",
+    "Case studies group co-shared articles by their susceptibility to repurposing, such as clickbait headlines and older news articles reintroduced in new contexts.",
+    "A manual annotation of 100 tweets found only 3 cases of 'share-to-criticize' behavior, suggesting it did not drive the results."
   ],
   "contributions": [
-    "Introduces a scalable, generalizable co-sharing-based method to identify mainstream news articles likely repurposed for misinformation, complementing domain-level approaches.",
-    "Operationalizes 'potentially misleading narratives' using automated narrative extraction over fake news content and fact-checked false claims, producing reusable narrative libraries.",
-    "Provides empirical evidence that misinformation networks extend substantially beyond fake-news domains, broadening the conceptual scope of misinformation research.",
-    "Offers two detailed qualitative case studies (vaccines, 2020 voter fraud) demonstrating concrete mechanisms by which mainstream articles are repurposed.",
-    "Surfaces implications for journalistic practice, suggesting framing and headline choices should be evaluated for repurposing risk, and releases code and data resources to support follow-on research."
+    {
+      "text": "Introduces a scalable, generalizable co-sharing-based method to identify mainstream articles used in misinformation that domain-level classification would miss."
+    },
+    {
+      "text": "Systematizes conceptual frameworks emphasizing users' own roles in advancing false and misleading claims."
+    },
+    {
+      "text": "Demonstrates implications for responsible journalistic practice, encouraging vetting of framing and headlines for repurposing risk."
+    },
+    {
+      "text": "Provides a processed dataset, codebase, and extracted narrative libraries to enable replication and future research."
+    }
   ],
-  "framing": "The paper situates itself within misinformation and political communication research that has relied heavily on source-level (domain blocklist) measures of fake news, critiquing this paradigm for ignoring the social and narrative functions of information sharing. It draws on work on partisan information curation, 'deep stories,' agenda-setting between fake and mainstream media, and computational narrative extraction to argue for a user-behavior- and narrative-centered conception of online misinformation.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "The analysis examines only the content of shared articles, not the text users wrote when sharing them.",
+      "page": 29,
+      "quote": "we only considered the articles shared and not the text generated by the user while sharing the article"
+    },
+    {
+      "text": "The approach only considers external links shared on Twitter and not claims circulating without references.",
+      "page": 30,
+      "quote": "while our approach in this work focuses only on external links shared on Twitter, false and misleading claims can and do often circulate in social media posts without external references or links"
+    },
+    {
+      "text": "The narrative extraction tool works at the sentence level, which can miss cross-sentence negations or context.",
+      "page": 33,
+      "quote": "This limits the context to just the sentence, which can result in some artifacts."
+    },
+    {
+      "text": "The study uses one particular NewsGuard criterion to classify fake news outlets and does not quantify actual amount of misinformation in mainstream articles.",
+      "page": 32,
+      "quote": "Our work uses one particular way to categorize outlets as fake news — outlets annotated as 'regularly publishing false content' — aiming for precision."
+    },
+    {
+      "text": "The specific values of narrative presence depend on the keyword-based extraction method and are not intended as precise quantification.",
+      "page": 32,
+      "quote": "The specific values for the presence of potentially misleading narratives in mainstream articles rely on the method itself"
+    }
+  ],
+  "framing": "The paper positions itself within misinformation research that has relied on source-level domain reliability ratings, challenging the reliable/unreliable and true/false dichotomies by emphasizing the social function of information and users' role in collective sensemaking. It draws on literatures on selective partisan curation, 'deep stories', and computational narrative extraction to argue for measurement approaches that incorporate user behavior and cross-source interaction.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 26,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 26,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 30,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 13,
+    "relocated": 2,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

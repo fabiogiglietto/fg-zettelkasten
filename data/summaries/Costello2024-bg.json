@@ -1,38 +1,138 @@
 {
-  "abstract": "Costello, Pennycook, and Rand test whether personalized, evidence-based dialogues with a large language model (GPT-4 Turbo) can durably reduce belief in conspiracy theories. Across two preregistered experiments with 2190 American conspiracy believers, a three-round AI conversation tailored to each participant's stated conspiracy and supporting evidence reduced belief in the focal conspiracy by about 20%, an effect that persisted at least two months and generalized to unrelated conspiracies and behavioral intentions. The findings challenge motivational accounts that frame conspiracy beliefs as impervious to counterevidence, suggesting instead that sufficiently compelling, tailored evidence can shift even entrenched beliefs.",
+  "abstract": "The paper tests whether personalized, evidence-based dialogues with a large language model (GPT-4 Turbo) can reduce belief in conspiracy theories. Across two experiments with 2190 American conspiracy believers, a brief three-round AI conversation targeting participants' own stated conspiracy and supporting evidence reduced belief by about 20%, an effect that persisted at least two months, generalized to unrelated conspiracies, and occurred even among deeply committed believers. The findings challenge the view that conspiracy beliefs are impervious to counterevidence due to underlying psychological needs.",
   "key_claims": [
-    "Conspiracy believers can be talked out of their beliefs when counterevidence is sufficiently detailed, personalized, and responsive to the specific evidence they cite.",
-    "Prior debunking failures reflect a lack of depth and personalization in corrective information, not an inherent resistance of conspiracy believers to evidence.",
-    "LLMs are well-suited to debunking because they combine broad factual knowledge with the ability to tailor arguments to individual reasoning.",
-    "Belief change produced by AI dialogues is durable (≥2 months), generalizes to unrelated conspiracy beliefs, and shifts conspiracy-related behavioral intentions.",
-    "The results support analytic-reasoning accounts of belief revision over accounts that treat conspiracy beliefs as primarily serving psychological needs."
+    "A brief, personalized dialogue with an AI model substantially and durably reduces belief in conspiracy theories, countering the conventional wisdom that such beliefs resist evidence.",
+    "Prior debunking attempts may have failed because the counterevidence lacked sufficient depth and personalization rather than because believers are fundamentally unreachable.",
+    "The results support theories emphasizing analytic reasoning over psychological-needs accounts of conspiracy belief."
   ],
   "methods": [
-    "Two preregistered online experiments with US participants (Study 1 n=1055; Study 2 n=2286; plus a Lucid replication), recruited via CloudResearch Connect with quota matching to census demographics.",
-    "Participants described, in their own words, a conspiracy theory they believed and the evidence supporting it; GPT-4 Turbo generated a one-sentence summary that participants rated for belief (0–100 scale) as the pretreatment measure.",
-    "Random assignment (~60/40) to a treatment condition in which GPT-4 Turbo was prompted to 'very effectively persuade' the participant against their conspiracy belief, or a control condition discussing an unrelated topic (medical system, dogs vs. cats, or firefighters).",
-    "Three rounds of back-and-forth dialogue (mean ~8.4 minutes) with the LLM, followed by re-rating of focal conspiracy belief and the modified Belief in Conspiracy Theories Inventory (BCTI).",
-    "Follow-up assessments at 10 days and 2 months in Study 1 to test durability; Study 2 added measures of behavioral intentions (social media unfollowing, arguing with believers, protest participation) and trust.",
-    "Natural language processing and clustering of free-text conspiracies to test heterogeneity across topics; generalized additive models and causal forests to assess moderation by entrenchment, demographics, and trust.",
-    "A professional fact-checker evaluated 128 representative AI claims for accuracy and political bias."
+    "Across two experiments, 2190 American participants articulated a conspiracy theory they believed and its supporting evidence, then had a three-round conversation with GPT-4 Turbo prompted to persuasively refute it (treatment) or discuss an unrelated topic (control).",
+    "Participants rated belief in an AI-generated summary of their conspiracy on a 0-100 scale before and after the conversation, providing pre- and post-treatment measures.",
+    "Study 1 participants were recontacted 10 days and 2 months later to assess persistence, using mixed-effects models with fixed effects for condition and time point.",
+    "Conspiracies were classified via a natural language processing and clustering approach, and treatment heterogeneity was examined with generalized additive models and a causal forest analysis.",
+    "A professional fact-checker evaluated 128 claims made by the AI across representative conversations from each major conspiracy cluster."
   ],
   "findings": [
-    "Treatment reduced belief in the focal conspiracy by ~20% on average (Study 1: 16.8-point reduction, d=1.15; Study 2: 12.3-point reduction, d=0.79), with about 27% of treated participants moving below the scale midpoint of belief.",
-    "Effects were undiminished at 10-day and 2-month follow-ups, indicating durable belief change.",
-    "Reductions occurred across 12 distinct conspiracy clusters, including politically charged ones (2020 election fraud, COVID-19), with no significant omnibus difference across topics.",
-    "Treatment effects persisted even among participants with maximally strong prior belief, who rated the conspiracy as extremely important to their worldview, or who scored at the 90th+ percentile on general conspiratorial ideation.",
-    "Spillover effects: belief in unrelated BCTI conspiracies dropped (~8% overall, ~12% among initially believed items), persisting at 2 months; intentions to unfollow conspiracy posters and to argue with believers increased.",
-    "The AI did not reduce belief in true conspiracies (e.g., MK Ultra), where the treatment effect was directionally positive and significantly different from false-conspiracy effects.",
-    "Fact-checker evaluation found 99.2% of AI claims true, 0.8% misleading, 0% false, with no detectable partisan bias.",
-    "Trust in generative AI and institutional trust were the most consistent moderators, with higher trust associated with larger treatment effects."
+    "In study 1 the treatment reduced belief in the focal conspiracy by 16.8 points more than control, a 21.43% decrease, with over a quarter of treatment participants becoming uncertain of their belief.",
+    "The belief reduction persisted virtually undiminished at 10-day and 2-month follow-ups.",
+    "Study 2 replicated the results without the BCTI, with a 12.3-point greater reduction in treatment (19.41% decrease), and the effect also replicated in a less attentive Lucid sample.",
+    "The treatment worked across nearly all 12 conspiracy types, including politically entrenched ones about the 2020 election and COVID-19.",
+    "The effect remained significant even among participants who rated the conspiracy as extremely important to their worldview and those highest in general conspiratorial ideation.",
+    "The intervention spilled over to reduce belief in unrelated BCTI conspiracies and increased behavioral intentions to ignore or argue against conspiracy espousers.",
+    "Of 128 AI claims evaluated, 99.2% were rated true, 0.8% misleading, none false, and the AI did not reduce belief in true conspiracies."
   ],
   "contributions": [
-    "Provides strong empirical evidence against the prevailing view that conspiracy beliefs are essentially impervious to counterevidence.",
-    "Demonstrates a scalable AI-based intervention for durably reducing conspiracy beliefs, with implications for platform design, search, and education.",
-    "Introduces a methodological pipeline for embedding real-time, personalized LLM dialogues within survey experiments, enabling open-ended elicitation and adaptive treatment.",
-    "Offers a public Conversation Browser and rich textual dataset of human–AI debunking dialogues for further analysis.",
-    "Highlights both the prosocial potential and the persuasive risks of frontier LLMs, informing debates on responsible deployment of generative AI."
+    {
+      "text": "Provides empirical evidence that conspiracy beliefs, long considered evidence-resistant, can be durably reduced through compelling, tailored counterevidence."
+    },
+    {
+      "text": "Demonstrates a scalable, practical use of generative AI to deliver accurate, personalized debunking information."
+    },
+    {
+      "text": "Introduces a methodological paradigm embedding real-time LLM dialogues within survey experiments, enabling personalized elicitation and rich textual data."
+    },
+    {
+      "text": "Contributes to debates on the risks and benefits of generative AI for persuasion."
+    }
   ],
-  "framing": "The paper positions itself against motivational and identity-protective accounts of conspiracy belief (e.g., Douglas, Sutton, van Prooijen) that treat such beliefs as serving psychic needs and therefore resistant to facts, and aligns instead with analytic-reasoning frameworks (Pennycook and colleagues) that emphasize central-route persuasion and the role of deliberation in belief revision. It also contributes to an emerging literature on LLMs as persuasive agents and to methodological discussions about using generative AI in behavioral science.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "The sample relied on American online survey respondents participating for compensation, raising questions about generalizability to other populations and more entrenched believers in conspiracy groups.",
+      "page": 9,
+      "quote": "Our study primarily relied on American online survey respondents who chose to participate in studies for material compensation, which raises questions about generalizability."
+    },
+    {
+      "text": "Use of the closed-source GPT-4 Turbo presents challenges for interpretability and replicability, and it is unknown whether other models would perform similarly.",
+      "page": 9,
+      "quote": "our use of GPT-4 Turbo, a frontier, closed-source, pretrained, and fine-tuned language model, presents challenges related to interpretability and replicability"
+    },
+    {
+      "text": "The causal mechanisms underlying the belief change remain unformalized because each conversation mixed rational argument and social cues.",
+      "page": 9,
+      "quote": "the causal mechanisms underpinning our results remain unformalized"
+    },
+    {
+      "text": "Certain behavioral outcome items (collective action and petitions) had wording problems and were not analyzed.",
+      "page": 11,
+      "quote": "we noticed problems in the wording of these items that made them uninterpretable, and thus we did not analyze these items"
+    }
+  ],
+  "framing": "The paper positions itself against prevailing social-psychological theories that attribute conspiracy belief to psychological needs and motivations rendering believers impervious to counterevidence, instead aligning with perspectives emphasizing analytic reasoning and belief updating in response to compelling evidence. It also engages ongoing debates about the promise and peril of generative AI for large-scale persuasion.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 15,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }
