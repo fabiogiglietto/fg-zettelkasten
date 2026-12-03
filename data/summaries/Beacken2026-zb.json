@@ -1,25 +1,120 @@
 {
-  "abstract": "This paper examines how generative AI (GenAI) is used for political propaganda across six democratically weakened countries: Bolivia, Hungary, India, Nigeria, Tunisia, and Turkey. Challenging assumptions that GenAI's transformative impact is inevitable and uniform, the authors argue that geographic, political, economic, and social structures shape distinct patterns of adoption and use. The study contributes comparative international insights to debates on digital authoritarianism and computational propaganda.",
+  "abstract": "This paper examines how political elites in six democratically weakening countries—Bolivia, Hungary, India, Nigeria, Tunisia, and Turkey—adopt and use generative AI (GenAI) for political propaganda. Drawing on 93 in-depth interviews analyzed through iterative qualitative thematic analysis, the authors argue that GenAI adoption is shaped more by local political, economic, and social conditions than by the technology's inherent technical capacities. They find that elites adapt existing propaganda repertoires—cheapfakes, bots, deepfakes, and voice clones—to national contexts, representing a gradual, creeping spread of digital authoritarian tactics into semi-democratic spaces rather than a sudden transformation.",
   "key_claims": [
-    "GenAI adoption and use for propaganda varies significantly across weakening democracies rather than following a uniform trajectory.",
-    "Prevailing scholarship overstates the inevitability and transformative power of AI, neglecting the structural conditions that shape propaganda practices.",
-    "Understanding GenAI propaganda requires comparative, context-sensitive analysis attentive to local political, economic, and social conditions."
+    "GenAI propaganda adoption is driven more by local contextual factors than by the technology's inherent technical capacities.",
+    "Elites adapt pre-existing propaganda repertoires rather than uniformly adopting new technology, challenging AI hype narratives of inevitable transformation.",
+    "GenAI propaganda reflects the creeping spread of digital authoritarian tactics into semi-democratic spaces, consolidating elite power while eroding democratic norms.",
+    "Political elites need not seize total information control to engage in digital authoritarianism and erode democratic pillars.",
+    "The distinctions between authoritarian and democratic propaganda are increasingly blurring in semi-democratic regimes."
   ],
   "methods": [
-    "Comparative qualitative study across six countries: Bolivia, Hungary, India, Nigeria, Tunisia, and Turkey.",
-    "Focus on countries characterized as democratically weakened or backsliding.",
-    "Analysis of political elites' adoption and deployment of generative AI for propaganda purposes (specific methods not detailed in abstract)."
+    "The authors conducted 93 in-depth, semi-structured interviews across the six studied countries between November 2023 and August 2024, via Zoom and in-person fieldwork.",
+    "Interviewees were experts and practitioners in media, technology, and politics, recruited via email and snowball sampling, including journalists, fact checkers, activists, consultants, and political officeholders.",
+    "Data were analyzed using iterative qualitative thematic analysis following Braun and Clarke's systematized approach, with three iterative stages of coding and comparison.",
+    "Countries were selected based on four parameters: documented democratic recession, history of independence/revolution, recent elections with a strongman candidate, and waning media independence."
   ],
   "findings": [
-    "GenAI propaganda uses differ across the six cases, shaped by contextual structural factors.",
-    "Political, geographic, economic, and social conditions mediate how and whether elites integrate GenAI into propaganda strategies."
+    "All participants described GenAI propaganda as an inevitable future development even where they had not seen it used, reflecting AI hype.",
+    "In India and Nigeria, emerging and advanced technologies including GenAI are being more actively integrated into political campaigns.",
+    "In Hungary, GenAI content is not yet widespread because the existing non-GenAI propaganda machine is already highly organized and effective.",
+    "Cheapfakes and bots remain widely used because they cost less, require less technical expertise, and remain reasonably believable, especially where literacy is low.",
+    "Deepfakes and voice clones were used for political endorsements, such as impersonating deceased politicians and fabricating endorsements from public figures.",
+    "GenAI gives politicians plausible deniability, allowing them to disavow authentic audio or video by claiming it was AI-fabricated, subverting transparency.",
+    "GenAI enables mass translation of propaganda into multiple dialects, which was particularly important for India's hundreds of dialects."
   ],
   "contributions": [
-    "Provides one of the first comparative international analyses of GenAI-enabled propaganda across multiple weakening democracies.",
-    "Responds to calls in the field for cross-national empirical work on GenAI and political communication.",
-    "Critiques technologically deterministic framings of AI's political impact by centering structural and contextual variation.",
-    "Extends scholarship on digital authoritarianism and computational propaganda to include GenAI-specific dynamics."
+    "Answers calls for comparative international research on GenAI propaganda, showing how local political and technological histories shape adoption across diverse contexts.",
+    "Advances critical disinformation studies by revealing how geography, politics, and economics shape propaganda and political power.",
+    "Extends digital authoritarianism scholarship by tracing the creeping expansion of authoritarian tactics into semi-democratic environments.",
+    "Provides empirical evidence challenging techno-deterministic 'AI hype' that frames GenAI adoption as uniform and inevitable.",
+    "Reframes GenAI as a 'propaganda accelerator' that builds on existing dynamics rather than an external force that upends political systems."
   ],
-  "framing": "The paper situates itself within scholarship on digital authoritarianism, computational propaganda, and democratic backsliding, engaging critically with technologically deterministic accounts of AI's political effects. It advances a comparative, structurally grounded framework for analyzing how emerging technologies are adopted in illiberal or weakening political contexts.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "Participants did not give written consent for data to be shared publicly, so supporting data is not available due to the sensitive nature of the research.",
+    "Concrete examples of GenAI deployment were often limited, with no definitive accounts of existing widespread GenAI integration into political campaigning.",
+    "The study acknowledges the subjectivity of human-led categorical coding while defending its appropriateness for the research questions.",
+    "The authors raise but leave open whether variation in adoption stems from technical/economic infrastructure or from differences in democratic resilience."
+  ],
+  "framing": "The paper positions itself within the subfield of critical disinformation studies, which foregrounds questions of power, and draws on scholarship on state-led democratic weakening, competitive authoritarianism, and digital authoritarianism. It explicitly pushes against techno-deterministic 'AI hype' narratives, instead advocating a holistic, context-sensitive view of how propaganda is embedded in political, economic, and social structures.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 15,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

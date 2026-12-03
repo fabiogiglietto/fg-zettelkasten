@@ -1,25 +1,131 @@
 {
-  "abstract": "This study reconceptualizes influence operations (IOs) as a contemporary form of political brokerage, examining how covert campaigning enterprises orchestrate manipulative and inauthentic activities to secure electoral advantage. Using qualitative field research on the 2022 Philippine General Elections, the authors analyze how IOs operate as intermediaries between political clients and voters. The paper draws on 22 in-depth interviews with IO leads and staff to characterize the broker attributes, brokerage processes, and political-economic infrastructures that enable manipulation.",
+  "abstract": "This paper conceptualizes influence operations (IOs)—organized, covert, manipulative political campaigning on social media—as a contemporary form of brokerage embedded within existing electoral mobilization regimes rather than an anomalous deviation from democratic norms. Drawing on 22 in-depth interviews with IO leads and staff involved in the 2022 Philippine General Elections, it characterizes IOs' broker attributes, brokerage processes, and value generation. The authors identify four distinct mechanisms of brokerage: infrastructural capacity, reputation manipulation, relationship building at scale, and obscured accountability. They argue IOs complement and extend the work of traditional brokers such as political consultants and community leaders.",
   "key_claims": [
-    "Influence operations during elections function as a contemporary form of political brokerage rather than as isolated disinformation campaigns.",
-    "IOs possess distinctive broker attributes that allow them to mediate between political clients, digital platforms, and voting publics.",
-    "The manipulative capacity of IOs is sustained by political-economic infrastructures, not merely individual actors or content."
+    "IOs should be understood as a logical extension of existing political infrastructures and brokerage practices rather than as an extraneous deviation from democratic norms.",
+    "IOs perform a brokerage function similar to political consultants and community leaders, bridging politicians, messages, and voters.",
+    "IOs differ from traditional brokers through four distinct brokerage mechanisms: infrastructural capacity, reputation manipulation, relationship building at scale, and obscured accountability.",
+    "In the 2022 cycle, IOs shifted from disinformation and black propaganda toward inorganic positive campaigning and mythmaking about candidates.",
+    "The Philippines is an exemplary case of IOs operating within a political patronage system that both fuels and reflects democratic backsliding."
   ],
   "methods": [
-    "Qualitative field research situated in the 2022 Philippine General Elections.",
-    "22 in-depth interviews with leads and staff working inside influence operations.",
-    "Conceptual analysis applying brokerage theory to the empirics of covert political campaigning."
+    "The study uses qualitative field research based on 22 in-depth interviews with individuals confirmed to be paid IO workers during the 2022 Philippine elections.",
+    "Six field researchers connected to adjacent fields recruited informants by leveraging trusted personal networks to overcome the secrecy of IOs.",
+    "A two-step verification process confirmed informants had worked on political campaigns using nonconventional tactics and received regular financial remuneration.",
+    "Interviews used a semistructured guide, were transcribed, anonymized, and analyzed in Atlas.ti via thematic analysis using abductive coding.",
+    "Informants comprised 8 IO leads (strategists, coordinators, campaign managers) and 14 IO staff (troll managers, trolls, content contributors, creators, microinfluencer) with varying partisanship and level."
   ],
   "findings": [
-    "IOs exhibit specific broker attributes that position them as intermediaries in electoral politics.",
-    "Brokerage processes structure how IOs translate political demands into covert online campaign activities.",
-    "Political-economic infrastructures underpin and enable IO manipulation during Philippine elections."
+    "IO teams have two tiers: leads who handle strategy and management, and staff who develop and deploy content, with differing required skills and connections.",
+    "IOs bridge the gap between a candidate's ideal brand and actual reputation by seeding 'organic' word-of-mouth conversations and mythmaking.",
+    "IOs use data analytics and social listening tools to identify and tailor messaging to target communities, building relationships with voters at scale.",
+    "IOs manufacture the appearance of overwhelming support through quotas for creating accounts and engagement, and 'like guarantors'.",
+    "The IO organization operates parallel to the official campaign, bridged by a political intermediary, with leads managing teams and outsourcing specialized tasks.",
+    "IOs maintain covertness by siloing operations, using dummy accounts, and creating make-believe firms to hide paper and digital trails, thereby evading accountability.",
+    "IO infrastructure is malleable and serves multiple political and economic clients simultaneously across national and local races."
   ],
   "contributions": [
-    "Introduces a brokerage framework for theorizing influence operations in electoral contexts.",
-    "Provides empirical documentation of IO practices in the 2022 Philippine elections through insider interviews.",
-    "Shifts analytical attention from content-level disinformation to the political-economic infrastructures that sustain manipulation."
+    "Introduces brokerage as a theoretical framework for understanding IOs, situating them within normative political communication rather than treating them atheoretically.",
+    "Provides empirical documentation of the political-economic infrastructure and organizational structure of IOs in the 2022 Philippine elections.",
+    "Identifies and elaborates four specific mechanisms of IO brokerage that distinguish them from traditional brokers.",
+    "Advances brokerage as an analytical tool in political communication research, distinguishing it from the vaguer concept of 'intermediary'.",
+    "Highlights how IOs operate differently in democratically precarious contexts compared to centralized authoritarian states like China."
   ],
-  "framing": "The paper situates itself at the intersection of political communication, disinformation studies, and political sociology, extending classical brokerage theory to digital electoral manipulation. It contributes to scholarship on the Global South and Philippine politics by foregrounding the organizational and economic scaffolding of influence operations rather than treating them as ad hoc propaganda.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    {
+      "text": "The secrecy of IOs may mean the data does not account for all roles, comparative national-local dynamics, or relationships with other campaign components.",
+      "page": 7,
+      "quote": "such as potentially not accounting for other roles in the IOs, comparative dynamics of IOs between national and local races"
+    },
+    {
+      "text": "The lack of documentary evidence and reluctance of participants to admit involvement or name clients constrained the research.",
+      "page": 5,
+      "quote": "The secrecy surrounding online IOs makes them notoriously difficult to study."
+    }
+  ],
+  "framing": "The paper positions itself within propaganda and disinformation studies while intervening to supply a theoretical anchor via brokerage theory (Stovel & Shaw; Aspinall et al.'s electoral mobilization regimes). It engages debates about democratic backsliding in Global South democracies and the political-economic study of covert political campaigning, building on ethnographic and field research on IOs.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 16,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

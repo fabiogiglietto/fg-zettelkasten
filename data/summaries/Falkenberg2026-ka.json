@@ -1,23 +1,126 @@
 {
-  "abstract": "This paper is a perspective/commentary calling for a more integrated and globally equitable approach to studying political polarization. The authors argue that current research is fragmented across disciplines and disproportionately focused on a small number of Western democracies, particularly the United States. They advocate for frameworks and methods that can capture polarization dynamics across diverse political, cultural, and media contexts worldwide.",
+  "abstract": "This review argues that political polarization research is dominated by U.S.-focused studies and lacks global equity, with nearly half of all country-specific studies referencing the United States. The authors synthesize cross-national evidence on ideological and affective polarization, socio-economic and institutional drivers, and the role of news media, social media, and AI, distinguishing findings that generalize across countries from those unique to specific contexts. They identify systemic and cultural barriers—including data-access restrictions and misaligned academic incentives—and call for interdisciplinary, globally representative research to avoid grounding anti-polarization interventions on unsuitable evidence.",
   "key_claims": [
-    "Research on political polarization is fragmented across disciplines and lacks integration.",
-    "Existing scholarship is geographically skewed toward Western, especially U.S., contexts, limiting global generalizability.",
-    "A globally equitable and integrated understanding of polarization is needed to accurately characterize the phenomenon across different societies."
+    "Polarization research is heavily skewed toward the United States, undermining a globally relevant understanding of the phenomenon.",
+    "Several prominent U.S. findings are outliers when viewed globally, challenging normative understandings of what polarization is and how to address it.",
+    "Studying polarization in disciplinary silos perpetuates a disconnect that prevents understanding the complex societal feedback loops driving it.",
+    "The changed information ecosystem (internet, social media, AI) must be integrated into any coherent understanding of polarization.",
+    "Whether AI drives or mitigates polarization depends on how it is used and in what cultural context, not on an intrinsic property of the technology."
   ],
   "methods": [
-    "Perspective/synthesis article drawing on cross-disciplinary expertise from a large, multinational authorship spanning computational social science, political science, communication, network science, and psychology.",
-    "Reviews and synthesizes existing literature rather than presenting new empirical data (based on available abstract information)."
+    "The authors compiled a bibliometric dataset of academic papers using polarization-related terms to document the geographic imbalance of the literature.",
+    "The paper is a narrative review synthesizing cross-national evidence on ideological and affective polarization, institutional and socio-economic factors, news media, social media, and AI.",
+    "The review draws on comparative survey datasets covering many countries, including estimates from 53 countries and expert-based indices such as V-Dem."
   ],
   "findings": [
-    "The field's evidence base is disproportionately concentrated on a limited set of countries, creating gaps in understanding polarization elsewhere.",
-    "Disciplinary silos hinder a coherent, comparable account of polarization dynamics."
+    "Among the mass public, ideological polarization has not increased globally, contrasting with the documented increase in the United States.",
+    "The United States falls in the middle of international rankings of affective polarization, while Turkey, Hungary, and Kenya show high levels and the Philippines, Netherlands, Belgium, and Japan show low levels.",
+    "High affective polarization correlates with democratic backsliding across 53 countries, whereas high ideological polarization does not.",
+    "Affective polarization tends to be higher in majoritarian political systems and where income inequality and unemployment are high.",
+    "News makes up only a small part of online activity, with just 3.4% of visited URLs being news and less than 3% of U.S. Facebook feeds being news.",
+    "The large Meta Facebook field experiment found that reducing exposure to like-minded content did not measurably affect affective polarization or ideological extremity.",
+    "Deactivating Facebook reduced polarization in the U.S. but increased it in Bosnia-Herzegovina, indicating country-dependent effects.",
+    "LLMs can be highly effective for political persuasion but can also be used to correct misconceptions and reduce conspiracy beliefs.",
+    "Social cleavages such as ethnic or religious differences do not inherently predict damaging polarization; they become polarizing through elite agency and divisive rhetoric."
   ],
   "contributions": [
-    "Proposes an agenda for integrating disparate strands of polarization research.",
-    "Advocates for global equity in the geographic and cultural scope of polarization studies.",
-    "Brings together a broad international, interdisciplinary group of scholars to frame future directions for the field."
+    "Documents and quantifies the geographic imbalance in polarization research, showing the United States dominates country-specific studies.",
+    "Synthesizes which polarization findings generalize across countries and which are U.S.-specific outliers.",
+    "Integrates traditionally siloed streams (social science survey research and computational social media research) into a single interdisciplinary narrative.",
+    "Identifies systemic and cultural barriers to global equity, including data-access restrictions and misaligned academic incentives.",
+    "Offers concrete recommendations, such as mandating U.S.-only studies declare their scope and producing polarization 'consensus statements'."
   ],
-  "framing": "The paper positions itself within interdisciplinary computational social science and political communication research, addressing critiques that polarization scholarship is both siloed by discipline and biased toward Western democratic contexts.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The review is narrow in scope, focusing on cross-national patterns in ideological and affective polarization and excluding many adjacent topics.",
+    "Quantitative estimates of affective polarization remain unavailable for many countries, especially authoritarian states.",
+    "Expert-based measures such as V-Dem are subjective, open to confirmation bias, and may lag behind survey-based trends.",
+    "Causal evidence on media and digital drivers of polarization is limited and often U.S.-based, with unclear generalizability.",
+    "Data-access restrictions imposed by social media companies constrain the research that can be conducted."
+  ],
+  "framing": "The paper positions itself within interdisciplinary political polarization research spanning political science, communication, and computational social science, critiquing the field's U.S.-centric normative framing and calling for a globally equitable, integrated understanding that accounts for the information age.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 17,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

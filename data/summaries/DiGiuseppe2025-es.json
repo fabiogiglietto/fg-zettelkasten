@@ -1,24 +1,160 @@
 {
-  "abstract": "This paper proposes a method for analyzing open-ended survey responses by combining Large Language Models (LLMs) with paired comparison techniques to produce continuous latent scales of respondent characteristics. The approach addresses limitations of closed-ended survey items (which constrain depth) and traditional open-ended coding (which is labor-intensive), while also improving on existing LLM-based approaches. The authors position LLM-paired comparisons as a scalable way to measure latent traits such as knowledge, ideology, emotions, and policy positions from free-text responses.",
+  "abstract": "The paper proposes a method for scaling open-ended survey responses on a continuous latent dimension by using large language models (LLMs) to make zero-shot pairwise comparisons between pairs of responses, then fitting a Bayesian Bradley-Terry model to recover a score for each respondent. The authors argue this approach reduces anchoring bias, captures measurement uncertainty, allows finer discrimination, and is more flexible than one-shot numeric ratings or MLE-based methods. They demonstrate the approach on an open-ended question about how interest rates are determined in the US economy, comparing six LLMs of varying sizes and validating against near-expert human raters.",
   "key_claims": [
-    "Closed-ended survey questions limit the depth and variability of measured respondent characteristics.",
-    "Open-ended responses contain richer information but are prohibitively labor-intensive to code at scale.",
-    "LLMs can be leveraged to process open-ended responses, but existing LLM-based approaches have limitations.",
-    "Pairing LLMs with paired comparison methods offers an improved approach to scaling open-ended responses into latent measures."
+    "Pairwise comparison with LLMs produces more consistent latent scales across models than zero-shot 0-10 numerical ratings.",
+    "Forcing binary ordering of pairs washes out unobserved biases that do not change rank order, reducing bias relative to scale placement.",
+    "The Bayesian approach to Bradley-Terry estimation allows latent estimates even with sparse comparisons, without requiring every item to be compared with every other item.",
+    "LLM pairwise judgments correspond closely to near-expert human coders on the interest-rate knowledge task.",
+    "LLMs possess embedded domain knowledge sufficient to replace expert coders in some classification and scaling tasks."
   ],
   "methods": [
-    "Use of Large Language Models to evaluate open-ended survey responses.",
-    "Application of paired comparison techniques to LLM judgments to construct latent scales.",
-    "Comparison of the proposed approach against existing LLM-based coding methods (details not specified in the abstract)."
+    "Each open-ended response was randomly paired with 20 other responses without replacement, yielding roughly 28,000 comparisons across about 1,400 responses.",
+    "Six LLMs of varying sizes (GPT-4o, GPT-4o mini, Llama 3.1 405B, Gemma 3 27B, Gemma 3 4B, Llama 3.1 8B) were prompted zero-shot to pick which of two statements is more knowledgeable or declare a tie.",
+    "A Bayesian Bradley-Terry model was fitted as a multimembership mixed effects logistic regression using Stan and the brms R package, with varying intercepts per respondent.",
+    "The survey data came from a Prolific sample (N=1,400) collected 6 August 2024 using quota sampling for age, gender, and partisanship, asking an open-ended question about how interest rates rise or fall.",
+    "A human benchmark was created by recontacting 20 top-rated respondents to perform 300 pairwise comparisons, compared to LLM judgments via F1 scores.",
+    "AI-generated responses were detected using a hidden HTML instruction asking respondents to mention Alan Greenspan."
   ],
   "findings": [
-    "The abstract does not report specific empirical findings; it frames the proposed method as a solution to the limitations of both closed-ended questions and prior LLM coding approaches."
+    "The LLMs produced relatively few ties and high transitivity scores (ranging from about 95.95 to 99.06), indicating consistent judgments.",
+    "The large frontier models and the mid-sized Gemma 3 27B exceeded an F1 score of 0.8 against human raters, while smaller models lagged.",
+    "BT estimates aligned with closed-ended measures: respondents with more accurate self-reported and factual knowledge of the Federal Reserve scored higher.",
+    "Correlations among BT estimates across LLMs all exceeded 0.87, and exceeded 0.95 for the two largest models.",
+    "Zero-shot 0-10 ratings were less consistent across models than BT estimates (e.g., 0.85 vs 0.95 between the two largest models) and several models used only a fraction of the scale.",
+    "In downstream regression predicting support for central bank independence, BT coefficients were about 75% the size of rating coefficients and had wider confidence intervals reflecting incorporated uncertainty.",
+    "The hidden-instruction test found 5 of 20 top respondents had used AI to answer the open-ended question."
   ],
   "contributions": [
-    "Introduces an LLM-paired comparison methodology for scaling open-ended survey responses.",
-    "Provides survey researchers with a tool to measure latent characteristics (knowledge, ideology, emotion, policy positions, etc.) from open-ended text.",
-    "Bridges quantitative survey measurement with the richer information available in open-ended responses."
+    {
+      "text": "Introduces and validates a zero-shot LLM pairwise-comparison framework combined with a Bayesian Bradley-Terry model to scale open-ended survey responses on a continuous latent dimension.",
+      "page": 4,
+      "quote": "we introduce a framework for using LLMs to scale latent dimensions in open-ended responses with pairwise comparisons (PWC)"
+    },
+    {
+      "text": "Extends prior LLM pairwise-comparison work from sentiment analysis to open-ended survey responses, using zero-shot prompting validated against a near-expert benchmark.",
+      "page": 5,
+      "quote": "Our contribution is to demonstrate the utility of this approach within the realm of open- ended survey responses and with zero-shot prompting and validate against a close-to-expert benchmark"
+    },
+    {
+      "text": "Shows how BT models can be estimated as multimembership mixed effects models in standard software (Stan/brms) without customized packages, and provides reproducible R code.",
+      "page": 12,
+      "quote": "these models can be estimated using binomial or logistic regression and are generally easy to fit without relying on customized BT packages"
+    },
+    {
+      "text": "Demonstrates a method to incorporate latent-variable uncertainty into downstream analyses by sampling from the posterior distribution.",
+      "page": 10,
+      "quote": "the researcher can sample from the posterior distribution and incorporate the sample values into subsequent analyses"
+    }
   ],
-  "framing": "The paper sits at the intersection of survey methodology, measurement of latent traits in political and social science, and the growing use of LLMs as research tools. It engages with debates over the tradeoffs between closed- and open-ended survey instruments and seeks to advance computational methods for extracting structured measures from unstructured text.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "Researchers must be able to phrase a question that reveals the latent dimension; some concepts are better probed by discrete factual questions.",
+    "Some concepts are harder to identify than others — an additional 'uncertainty' illustration showed less agreement across LLMs, though still more consistent than numerical ratings.",
+    "The accuracy and stability of LLM evaluations depend on the integrity of the model and training data, which may not be stable over time.",
+    "The study uses a non-probability convenience (Prolific quota) sample, limiting generalizability, and the analysis covers only one (or two) domains.",
+    "Respondents may use LLMs to complete open-ended questions, threatening the authenticity of survey data; the authors detected and removed such cases.",
+    "Participation/response rates from Prolific were not provided."
+  ],
+  "framing": "The paper is positioned within public opinion and survey methodology research on measuring latent respondent traits, engaging the text-as-data and LLM-annotation literature while drawing on the established social-science tradition of pairwise comparison scaling (Carlson and Montgomery; Bradley-Terry models). It responds to concerns about LLMs producing unanchored scores, lacking uncertainty estimates, and exhibiting inconsistency across models.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": false
+      },
+      {
+        "page": 26,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 14,
+        "verified": false
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": false
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      },
+      {
+        "page": 26,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 15,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "methods",
+        "index": 4
+      },
+      {
+        "field": "findings",
+        "index": 0
+      },
+      {
+        "field": "findings",
+        "index": 2
+      }
+    ],
+    "ratio": 0.833
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

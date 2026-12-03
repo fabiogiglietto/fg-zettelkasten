@@ -1,26 +1,121 @@
 {
-  "abstract": "This paper proposes a methodological approach for studying online news circulation that addresses limitations in existing research on partisan news sharing. The authors argue that prior work tends to oversimplify political leaning, focus only on the outlet level, and examine narrow national contexts. They introduce a 'political cartography' framework that maps news sharing on Twitter across story, outlet, and content levels.",
+  "abstract": "This methodological paper introduces a research pipeline for mapping news sharing on Twitter that goes beyond prevailing approaches by combining a multi-dimensional political space, both outlet and content levels of analysis, and a bottom-up inductive classification of news content. Using a dataset from the German Twittersphere in March 2023, the authors demonstrate that this approach reveals patterns in political news circulation that remain hidden in simpler study designs. As a proof of concept they show news diversification along a second political dimension, topic-dependent sharing of outlets, and outlets that serve different content to different audiences.",
   "key_claims": [
-    "Existing research on partisan news sharing relies on an overly simplified, often unidimensional measurement of political leaning.",
-    "Most prior studies analyze only the outlet level, neglecting story-level and content-level dynamics of circulation.",
-    "News circulation studies have been overly concentrated in particular national contexts, limiting generalizability.",
-    "A multi-level cartographic approach better captures the political structure of news sharing on social platforms."
+    "Most existing approaches to news sharing research rely on an overly simplified one-dimensional measure of political leaning, study only the outlet level, and/or make ex-ante distinctions between partisan and non-partisan news.",
+    "A two-dimensional political space reveals systematic insights about news sharing that are unobservable in a one-dimensional left-right approach.",
+    "Including the news story level reveals systematic insights unobservable in a purely outlet-centered approach.",
+    "Including content at different levels of granularity reveals systematic differences between political partisans.",
+    "News cannot be measured by a single feature; a broader methodological perspective incorporating the whole information environment is needed."
   ],
   "methods": [
-    "Analysis of news sharing trace data on Twitter.",
-    "Multi-level analysis across story, outlet, and content dimensions.",
-    "Construction of a more nuanced (presumably multi-dimensional) measure of political leaning among news sharers.",
-    "Note: specific datasets, sample sizes, and analytical techniques are not detailed in the available abstract."
+    "The pipeline infers a political space from the Twitter follower network of 433 German MPs using Correspondence Analysis, including only users following at least three MPs (1.2 million followers).",
+    "Axes of the political space are interpreted by rotating the embedding and correlating dimensions with party positions from the Chapel Hill Expert Survey (CHES).",
+    "Link sharing data comprises roughly 500,000 unique tweets from March 2023 containing links to one of 26 German news outlets, collected via the Twitter Research API.",
+    "Full article texts (around 60,000 unique articles, ~75% of shares) were crawled with the newspaper3k Python library.",
+    "A Structural Topic Model inferred 220 topics, which two authors then hand-coded into 12 coarser metatopics using a codebook based on prior news classification research."
   ],
   "findings": [
-    "Findings are not specified in the available abstract."
+    "The resulting embedding shows a triangular structure in which AfD and its followers are placed far from other parties along the second dimension (elite-/EU-skeptical/protectionist).",
+    "Outlets that look gradually different in the one-dimensional view are fundamentally separated in two dimensions: welt.de circulates across the EESP fault line while sueddeutsche.de and faz.net are more similar.",
+    "focus.de's articles are shared mostly on one side or the other of the EESP cleavage, whereas nachdenkseiten.de produces content shared by both left- and right-wing users simultaneously.",
+    "The same outlet is shared differently depending on metatopic: focus.de's environmental coverage is shared more to the left, while welt.de's climate coverage is shared disproportionately by right-wing EESP users.",
+    "Within the climate/environment metatopic, different partisans focus on different aspects: extreme weather is shared left of center, while climate institutions/research are shared by right-wing EESP users."
   ],
   "contributions": [
-    "Introduces a 'political cartography' framework for mapping news circulation online.",
-    "Advances measurement of political leaning beyond simple left-right scales in news-sharing research.",
-    "Integrates story, outlet, and content levels into a unified analytical approach.",
-    "Provides a methodological critique of dominant approaches in partisan news circulation research."
+    "Introduces a holistic research pipeline that maps news sharing in a multi-dimensional political space at the story, outlet, and topic levels.",
+    "Combines state-of-the-art network embeddings (Correspondence Analysis) with CHES-based axis interpretation and multi-scale content and outlet analysis.",
+    "Demonstrates a bottom-up, inductive approach to classifying news content via topic models and metatopics rather than ex-ante binary categories.",
+    "Provides empirical proof-of-concept findings from the German Twittersphere that would be overlooked by one-dimensional, outlet-only, or top-down study designs.",
+    "Shares code for the Correspondence Analysis and space rotation openly."
   ],
-  "framing": "The paper situates itself within computational communication and political communication research on online news circulation, audience partisanship, and platform-based media exposure. It engages critically with the established literature that uses trace data from social platforms to characterize partisan asymmetries in news sharing.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The method is primarily tailored to Twitter/X data, and API access has become increasingly difficult.",
+    "The study covers only a single country (Germany), though it is applicable to other countries with CHES data.",
+    "Only about 60 percent of all sharing events could be embedded because the embedding requires users to follow at least three MPs.",
+    "Paywall policies vary across outlets, so full-text retrieval was uneven, which can skew topic-level analyses.",
+    "The study focuses on introducing the pipeline rather than providing a comprehensive analysis of systemic sharing patterns."
+  ],
+  "framing": "The paper positions itself as a methodological contribution within computational social science and communication research on online news circulation, engaging debates about political polarization, news fragmentation, and partisan news sharing. It draws on political science arguments that European (and German) political space requires two dimensions rather than a single left-right axis, and on literature using social media network embeddings to estimate ideology.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 20,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 6,
+        "verified": false
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 14,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "methods",
+        "index": 0
+      }
+    ],
+    "ratio": 0.933
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

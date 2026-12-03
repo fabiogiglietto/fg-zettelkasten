@@ -1,27 +1,116 @@
 {
-  "abstract": "This paper reports a two-wave online experiment examining how the experience of trying to authenticate (deep)fake news affects responses to subsequent disinformation. Participants were exposed to celebrity (deep)fake news in either text or video format on social media, and the study tracked carryover effects on self-confidence in truth discernment and susceptibility to later fake content. The author proposes a 'modality-congruent carryover effect,' whereby difficulty experienced with one modality of fake news shapes reactions to later fake news in the same modality.",
+  "abstract": "This paper investigates how the difficulty of authenticating (deep)fake news during an initial exposure affects people's self-confidence in truth discernment and their susceptibility to subsequent, unrelated fake news. Using a two-wave online experiment where U.S. participants encountered celebrity (deep)fake news in text and video formats on Instagram Stories, the study draws on the framework of categorization disfluency to explain these carryover effects. Results show that engaging in news authentication lowered self-confidence, which in turn reduced perceived credibility and viral behavioral intention toward subsequent fake news — but only when the modality of the initial and subsequent exposures matched.",
   "key_claims": [
-    "Difficulty in authenticating initial (deep)fake news produces carryover effects on responses to subsequent (deep)fake news exposure.",
-    "These carryover effects are modality-congruent, meaning they operate within the same format (text-to-text or video-to-video) in which the initial difficulty was experienced.",
-    "Experienced difficulty in news authentication influences self-confidence in truth discernment and susceptibility to later disinformation."
+    "Engaging in the cognitively effortful act of news authentication reduces people's self-confidence in their ability to discern truth from falsehood, via categorization disfluency.",
+    "Reduced self-confidence from authentication can carry over to lower credibility judgments and reduced sharing intentions toward subsequent unrelated fake news.",
+    "The carryover effects are contingent on modality congruence, being more pronounced when the modality of initial and subsequent fake news exposures matches.",
+    "Recalibration of self-confidence, triggered by the difficulty of authentication, is proposed as an underutilized mechanism for reducing susceptibility to disinformation, countering harmful overconfidence."
   ],
   "methods": [
-    "Two-wave online experiment with temporal separation between initial and subsequent (deep)fake news exposure.",
-    "Manipulation of news modality, presenting celebrity (deep)fake news in both text and video formats.",
-    "Social media context used as the platform for stimulus presentation.",
-    "Measurement of authentication difficulty, self-confidence in truth discernment, and susceptibility to subsequent (deep)fake news."
+    "A two-wave online experiment with a 2 (news authentication: yes vs. no) × 2 (modality congruence: same vs. cross) between-subjects design, recruiting U.S. adults via Prolific.",
+    "A power analysis via G*Power 3.1 indicated 356 participants were needed; 560 were recruited, 540 completed Wave 1 and 446 completed Wave 2, with waves one week apart.",
+    "Fake news stimuli featured celebrities (Timothée Chalamet at Wave 1, Lucas Hedges at Wave 2) in text and video formats shown via Instagram Stories; deepfake videos were created using Midjourney, ElevenLabs, and D-ID AI tools.",
+    "In the authentication condition, participants categorized whether the news was real (human-produced) or fake (AI-produced), while the control condition did not perform this categorization task.",
+    "Hypotheses were tested using the PROCESS macro for SPSS (v4.2) with 5,000 bootstrapped samples and 95% confidence intervals, using models 4, 6, 14, and 91."
   ],
   "findings": [
-    "Difficulty induced during initial authentication of (deep)fake news carried over to influence responses to subsequent fake content.",
-    "Carryover effects were modality-congruent, occurring when initial and subsequent fake news shared the same format.",
-    "Authentication difficulty affected both users' self-confidence in their truth-discernment abilities and their susceptibility to later disinformation."
+    "Engaging in news authentication significantly lowered self-confidence in truth discernment, supporting H1.",
+    "The indirect effect of authentication on subsequent fake news credibility via self-confidence was not significant without considering modality, so H2 was not supported.",
+    "The serial mediation to viral behavioral intention via self-confidence and credibility was also not significant overall, so H3 was not supported.",
+    "The indirect effects on credibility and viral behavioral intention were significant only in the same-modality condition, partially supporting H4 and H5.",
+    "Participants identified the authentication source with a mean accuracy of 69.23%, indicating the task was challenging but not impossible."
   ],
   "contributions": [
-    "Introduces the concept of a 'modality-congruent carryover effect' in (deep)fake news processing.",
-    "Provides experimental evidence linking authentication experiences with one piece of fake content to vulnerability toward subsequent fake content.",
-    "Extends disinformation research by considering sequential exposure dynamics rather than single-exposure effects.",
-    "Highlights modality (text vs. video) as a moderating factor in cumulative disinformation susceptibility."
+    "Introduces the underutilized categorization disfluency framework into communication research on fake news authentication.",
+    "Extends categorization disfluency research by showing disfluency affects judgments toward oneself (self-confidence), not only toward target objects.",
+    "Provides one of the first empirical demonstrations of modality-congruent carryover effects between successive fake news exposures.",
+    "Positions recalibration of self-confidence as a scalable mechanism for reducing susceptibility to disinformation, suggesting source-verification nudges for platforms.",
+    "Employs a two-wave longitudinal experiment embedding a subsequent (deep)fake news exposure, moving beyond immediate short-term effect designs."
   ],
-  "framing": "The paper is situated within media psychology and disinformation research, particularly the growing literature on deepfakes, AI-generated content, and the cognitive challenges of distinguishing human- from AI-produced news. It contributes to ongoing conversations about truth discernment, metacognitive confidence, and how repeated encounters with synthetic media on social platforms shape audience vulnerability.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "Stimuli used only celebrity fake news across both waves and did not counterbalance presentation order, raising potential order effects.",
+    "Participants were exposed to a single message at each wave rather than multiple messages.",
+    "Categorization disfluency was treated as a theoretical rationale rather than directly measured (e.g., via classification time).",
+    "Only highly sophisticated deepfakes were used, missing comparison with easy-to-categorize or less sophisticated fakes.",
+    "Only self-confidence was examined as a mediator, though other mechanisms such as negative affect may also operate."
+  ],
+  "framing": "The paper situates itself within communication and misinformation scholarship on multimodal (deep)fake news, bridging it with psychology literatures on metacognitive processing fluency, categorization disfluency, confidence–accuracy dissociation, and implicit memory priming. It positions its contribution against prior work focused on immediate persuasive effects and corrective interventions by instead examining longitudinal carryover effects and self-directed judgments.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": false
+      },
+      {
+        "page": 13,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 14,
+    "verified": 13,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "methods",
+        "index": 3
+      }
+    ],
+    "ratio": 0.929
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

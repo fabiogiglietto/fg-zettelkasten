@@ -1,23 +1,114 @@
 {
-  "abstract": "This chapter offers a retrospective on Twitter's role as a foundational platform for social science research prior to its 2023 rebranding as X. It reviews the suite of APIs Twitter made available to developers and researchers and examines how this access shaped a distinct body of scholarship often termed 'Twitter studies,' especially in political communication. The chapter reflects on what the loss of this research infrastructure means for the field.",
+  "abstract": "This chapter offers a historical retrospective of Twitter as a research platform before its rebranding to X in July 2023, documenting how the company's open data-access policies made it a dominant source for social sciences, especially political communication research dubbed 'Twitter studies.' It catalogues the various Application Programming Interfaces (REST, Search, Streaming, Academic, and Compliance) and curated databases (notably the Twitter Moderation Research Consortium) that Twitter offered to researchers. It concludes by assessing the 'post-API era' following Elon Musk's 2022 acquisition and the extent to which research approaches can be transferred to alternatives like Bluesky and Mastodon or preserved through regulation like the EU's Digital Services Act.",
   "key_claims": [
-    "Twitter functioned as an unusually open platform for social science research, enabling a distinctive scholarly subfield sometimes called 'Twitter studies.'",
-    "The platform's various APIs (REST, Search, Streaming, Academic, Compliance) were central to making large-scale social data accessible to researchers.",
-    "The rebranding to X and accompanying changes in data access mark a significant rupture for computational social science and political communication research."
+    "The ease and openness of Twitter's data access, more than its user base, made it exceptionally influential and over-represented in academic social media research.",
+    "Twitter's open APIs were an exception in a social media ecosystem that otherwise trended toward restricted data access, as exemplified by Facebook's limited Public Feed API.",
+    "Elon Musk's acquisition ended Twitter's generous data-access policy, contradicting his stated pledge for openness and free speech.",
+    "The notion of a 'Post API Age' is misplaced; APIs remain central to the web, so the more accurate framing is a 'post-research-API access age.'",
+    "Web scraping cannot replace APIs because the volume, type, fidelity, timeliness, and metadata of data differ substantially between methods."
   ],
   "methods": [
-    "Historical and reflective review of Twitter as a research platform.",
-    "Survey of the platform's APIs and their respective affordances for researchers and developers."
+    "The chapter is a historical literature review and documentation of Twitter's data-access infrastructure before the X Corp acquisition.",
+    "It systematically reviews and compares Twitter's suite of public APIs by their temporal coverage, latency, and request limits.",
+    "It documents the Twitter Moderation Research Consortium database and its contents of flagged and removed accounts and influence operations."
   ],
   "findings": [
-    "Twitter was disproportionately prevalent as a data source in early 21st-century social science, particularly in political communication scholarship.",
-    "The range of APIs Twitter offered (REST, Search, Streaming, Academic, Compliance) shaped what kinds of research questions could be asked and answered."
+    "Twitter's APIs had differing constraints: REST capped users at 3,200 most recent tweets, Search covered only about 7 days with a request limit, and Streaming offered near real-time data under volume caps.",
+    "The Streaming API free tier ('spritzer') returned 5% of the stream from 2006 to 2010 and 1% thereafter, with higher tiers ('gardenhose'/'decahose', 'firehose') sold via GNIP.",
+    "The Compliance API uniquely provided a rolling record of removed, blocked, suspended or deleted content, indicating tweet deletion rates exceeding 15% of the public stream.",
+    "The final TMRC dataset comprised 115,474 unique accounts, millions of tweets, over a terabyte of media, and spanned 57 influence operations across many countries.",
+    "Access to both the public APIs and the TMRC database was terminated after the ownership transition to Elon Musk, with free API access ending in February 2023.",
+    "Musk's acquisition was associated with increased engagement with contentious posts and growing influence of political-right actors.",
+    "Alternatives differ in openness: Mastodon restricts data collection to single instances via ActivityPub, while Bluesky's AT Protocol offers a radically open, centrally indexed firehose that cannot yet be filtered by keyword."
   ],
   "contributions": [
-    "Provides a historical account of Twitter's contribution to social science research before its transition to X.",
-    "Documents the API ecosystem that underpinned a generation of computational and political communication scholarship.",
-    "Frames the end of open Twitter access as a turning point worth reflecting on for the discipline."
+    "Provides a comprehensive historical catalogue of Twitter's data-access infrastructure (REST, Search, Streaming, Academic, and Compliance APIs) and its research uses.",
+    "Documents the Twitter Moderation Research Consortium (TMRC) database, detailing its evolution from the Elections Integrity initiative and the influence operations it covered.",
+    "Reframes the debate over data access by proposing 'post-research-API access age' as a more precise characterization than 'Post API Age.'",
+    "Assesses the transferability of Twitter research methods to successor platforms and to regulatory regimes like Article 40 of the EU Digital Services Act."
   ],
-  "framing": "The chapter situates itself within computational social science and political communication, treating Twitter as both a research object and a research infrastructure. It contributes to ongoing disciplinary conversations about platform dependence, data access, and the sustainability of digital social research after the closure of open APIs.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "Retrospective data collection via the Academic API could only return data still present on the platform, excluding deleted users and tweets (orphaned data).",
+    "The REST API's rehydration process was slow and could not recover deleted posts, accounts, or flag modified posts and metadata.",
+    "The Streaming API worked only proactively, could not retrieve past tweets, lacked Boolean operators, and limited queries to 400 keywords or 5,000 monitored accounts.",
+    "The ephemeral and dynamic nature of social media data makes it difficult for two researchers to collect identical real-time datasets."
+  ],
+  "framing": "The chapter situates itself within political communication and internet research traditions concerned with networked publics, gatewatching, connective action, and the democratizing promise of social media, while engaging the emerging 'post-API' and data-lockdown literature. It positions Twitter's open-data legacy against the corporate restriction of digital trace data and argues for regulatory oversight, such as the EU Digital Services Act, to restore transparent public-data access.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 15,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

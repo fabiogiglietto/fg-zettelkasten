@@ -1,25 +1,126 @@
 {
-  "abstract": "This paper analyzes the Twitter Moderation Research Consortium dataset, comprising 115,474 accounts, millions of tweets, and over a terabyte of media from influence operations removed between 2017 and 2022. Using Google's Vision API and Keras with TensorFlow, the author examines whether foreign influence operations can be distinguished by the visual self-presentation of fake user profiles, including features like gender, race, camera angle, and sensuality. The study probes whether troll farms exhibit identifiable visual signatures tied to their country of origin.",
+  "abstract": "This paper analyses the Twitter Moderation Research Consortium (TMRC), a database of network propaganda and influence operations that contains 115,474 unique Twitter accounts, over 100 million tweets, and more than one terabyte of media removed from Twitter between 2017 and 2022. Using Google's Vision API, Teachable Machine (Keras/TensorFlow), and the DeepFace library, the author trains custom machine-learning models to test whether foreign influence operations can be identified from the visual presentation of fake user profiles (gender, race, camera angle, sensuality, emotion). Results show that sensuality is strongly associated with campaigns replicating the Kremlin-linked Internet Research Agency (IRA) playbook and that the visual identities of fake profiles are predictive of influence operations through their use of selfies, sensual young women, K-pop aesthetics, or nationalistic iconography overlaid with text.",
   "key_claims": [
-    "Foreign influence operations exhibit identifiable visual identities in the profile imagery of fake accounts.",
-    "Visual self-presentation features such as gender, race, camera angle, and sensuality can serve as signals for detecting and attributing troll farm activity.",
-    "Large-scale image analysis of removed platform content offers a tractable avenue for distinguishing among state-linked information operations."
+    "The visual parameters of individual Twitter accounts are predictive of influence operations.",
+    "Sensuality, particularly images of young women, is a central trope in operations that replicate the IRA's campaign targeting American and other audiences.",
+    "Visual information from profile images outperforms numeric and textual metrics typically used to detect bots, trolls, and sockpuppets.",
+    "Fake profiles are segmented into groups with distinct visual presentations tailored to target subcultures."
   ],
   "methods": [
-    "Analysis of the Twitter Moderation Research Consortium database: 115,474 unique accounts, millions of tweets, and over 1 TB of media removed from Twitter between 2017 and 2022.",
-    "Computer vision analysis of profile images using Google's Vision API.",
-    "Deep learning classification with Keras and TensorFlow to code visual attributes (e.g., gender, race, camera angle, sensuality).",
-    "Comparative analysis of visual features across influence operations attributed to different state actors."
+    "The study probes the TMRC database of 40,407 profile-image-bearing accounts (from 115,474 total) using custom machine-learning models of visual attributes such as age, gender, race, camera angle, composition, emotion, and sensuality.",
+    "The analysis combines Google Vision API, Teachable Machine (producing Keras models with transfer learning via MobileNet), and the DeepFace library for automated image classification.",
+    "Vision API likelihood ratings across six values were converted to a discrete numeric scale to estimate emotions and the incidence of adult and sensual content via the 'adult' and 'racy' parameters.",
+    "The sensuality classifier was trained on a culturally diverse set of images using visual identifiers such as makeup, skin exposure, and emotion, given sensuality's subjectivity.",
+    "The study tests two hypotheses: whether visual parameters predict influence operations (user-level) and whether visual identities predict campaign source and target (campaign-level)."
   ],
   "findings": [
-    "Troll farm accounts display distinctive visual presentation patterns across attributes such as gender, race, camera angle, and sensuality.",
-    "Visual identity features vary systematically across foreign influence operations, supporting attribution by country of origin (specifics not available from abstract)."
+    "Google Vision API achieved higher overall accuracy (0.87) than Teachable Machine (0.72), though Teachable Machine had higher recall (0.80 vs lower precision 0.35).",
+    "Shot frames are segmented by gender, with women using more selfies (38%) and big close-ups (22%) and men using more mid-shots (28%).",
+    "Sensual images of young women were significantly more likely in IRA operations targeting American audiences, Russian domestic propaganda, and Venezuelan audiences.",
+    "Over three-quarters of profiles targeting Iranian audiences consisted of illustrations and cartoons, often flags and icons overlaid with ideological text.",
+    "An Indonesian domestic operation (TMRC14_APAC_1) favored indoor long/mid-shot photos of unassuming males with K-pop aesthetics, resembling the IRA playbook.",
+    "The Vision API model accounted for over a quarter of variance when user-reported location was included, but under 10% without it; the Keras model accounted for nearly one-fifth of variance.",
+    "Hypothesis H1 was accepted while H2 (predicting source at the aggregate campaign level) was rejected as not significant (p = 0.136).",
+    "At campaign level, sensuality correlated strongly with being female (r = 0.75) and with selfies (r = 0.80)."
   ],
   "contributions": [
-    "Introduces and leverages the Twitter Moderation Research Consortium as a large-scale resource for studying influence operations.",
-    "Demonstrates a computer-vision-based methodology for profiling and potentially attributing troll farm activity through profile imagery.",
-    "Extends influence operations research beyond textual and network signals to include the visual self-presentation of inauthentic accounts."
+    "Introduces an analytical framework for scalable detection of visual propaganda on social media, bridging computer vision and propaganda studies through predefined visual concepts.",
+    "Provides a large-scale empirical analysis of the TMRC database, covering 57 influence operations across the Global North and Global South.",
+    "Demonstrates that visual attributes of profile images can outperform conventional numeric/textual metrics for identifying coordinated inauthentic accounts.",
+    "Documents how disinformation outfits tailor visual self-presentation (sensuality, selfies, K-pop aesthetics, nationalistic iconography) to specific cultural target audiences."
   ],
-  "framing": "The work sits at the intersection of platform governance, computational propaganda studies, and computer vision, contributing to debates on detection and attribution of state-linked information operations. It positions visual identity as a previously underexplored dimension of inauthentic behavior alongside more established text- and network-based approaches.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "Of 115,474 accounts, only 40,407 contained downloadable profile images; 75,067 lacked usable profile photos.",
+    "Teachable Machine suffers from inherent opacity, with performance evaluation relying solely on model output.",
+    "Off-the-shelf computer vision tools are optimized for Global North data, posing a cultural bias challenge for the Global South-heavy TMRC database.",
+    "Camera angle classification was difficult due to the absence of consistent patterns distinguishing low, high, and neutral angles.",
+    "Hypothesis H2 (campaign-level source prediction) was not significant at the 5% level, indicating aggregate visual data must be disaggregated.",
+    "The TMRC data has since been deleted following Twitter's acquisition by Elon Musk, limiting replication."
+  ],
+  "framing": "The paper situates itself at the intersection of propaganda/disinformation studies, visual communication research, and computer vision, responding to the challenge of network propaganda following the IRA's 2016 election operation. It draws on theories of image composition (power, sensuality, categorization) and social identity theory to interpret the strategic self-presentation of fake profiles.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 17,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

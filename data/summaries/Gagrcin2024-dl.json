@@ -1,24 +1,129 @@
 {
-  "abstract": "This paper presents a systematic integrative literature review of research on algorithm literacy across the social sciences and humanities, synthesizing 169 studies. The authors map how algorithm literacy has been conceptualized and examine the endogenous, exogenous, and other factors associated with users' understanding of algorithms on digital platforms. The review responds to a rapidly growing but fragmented field by proposing a more cohesive framework for studying algorithmic media use.",
+  "abstract": "This paper presents a systematic integrative literature review of 169 social science and humanities publications (2000–2023) on algorithm literacy (AL)—users' understanding of algorithms and their effects on algorithmic media. The authors synthesize how AL is conceptualized and measured, which endogenous, exogenous, and personal factors shape it, and what outcomes it enables. They propose Kolb's Experiential Learning Theory as an integrative framework for understanding AL acquisition and outline a future research agenda focused on defining core competencies, standardizing measures, integrating subjective and factual aspects, and pursuing task- and domain-specific approaches.",
   "key_claims": [
-    "Algorithm literacy is an increasingly important construct given algorithms' pervasive influence on digital platform experiences and their potential negative effects.",
-    "Existing research on algorithm literacy lacks a unified conceptual framework, limiting cumulative knowledge-building.",
-    "An integrative synthesis can clarify how algorithm literacy is conceptualized and what factors shape it."
+    "Algorithm literacy research is expanding rapidly but lacks a cohesive, integrating framework, which impedes scientific progress in the field.",
+    "Existing AL research can be productively framed in terms of experiential learning cycles, which can benefit the acquisition of algorithm literacy.",
+    "Algorithm literacy comprises cognitive, affective, and behavioral dimensions, and studies distinguish subjective (perceived) from objective (factual benchmark) assessments of it.",
+    "Because algorithms are opaque, dynamic, and proprietary, there is no definitive 'ground truth' baseline for assessing cognitive algorithm literacy, so most research addresses subjective AL.",
+    "Adverse outcomes stem not only from a lack of algorithm literacy but also from the deliberate ambiguity cultivated by platform capitalism, so AL is also about reshaping power dynamics rather than just individual empowerment."
   ],
   "methods": [
-    "Systematic integrative literature review methodology.",
-    "Corpus of 169 publications drawn from social sciences and humanities.",
-    "Analysis of key conceptualizations of algorithm literacy and of endogenous, exogenous, and other associated factors."
+    "The authors conducted a systematic integrative review combining systematic mapping with integrative aggregation across social sciences and humanities disciplines.",
+    "A Web of Science search (2000–2023) used the term 'algorithm' within two words of literacy-related terms in titles, abstracts, and keywords, following a PRISMA process, followed by forward and backward searches.",
+    "The final dataset comprised 169 articles after applying formal and substantive exclusion criteria with double-coding (Krippendorff's alpha = .71).",
+    "Articles were analyzed through iterative deductive and inductive coding, with two team members independently coding about 40% of the sample to ensure rigor.",
+    "Coding categories drew on Oeldorf-Hirsch and Neubaum's AL dimensions and DeVito et al.'s exogenous factors to build an organizing framework."
   ],
   "findings": [
-    "Algorithm literacy is conceptualized in diverse and inconsistent ways across the reviewed literature.",
-    "User understanding of algorithms is shaped by a combination of endogenous (individual-level) and exogenous (contextual/platform-level) factors, among others (specific details not available from the abstract excerpt)."
+    "Scholarly work on users' perspectives toward algorithms increased strongly after 2018, likely linked to the Cambridge Analytica scandal and the global rise of TikTok.",
+    "Empirical work dominates the field (89.3%), with qualitative methods such as interviews and content analyses being most common, while conceptual work is rare.",
+    "The cognitive dimension is the most studied, but most studies fall under subjective AL (n=102) rather than objective AL (n=15).",
+    "The literature identifies four recurring affective responses to algorithms: appreciation, apprehension, aversion, and resignation.",
+    "The behavioral dimension includes four responses: alignment, compliance, subversion, and resistance.",
+    "Algorithm awareness is higher among men, younger users, and users with higher education, and general media and digital literacy relates to AL.",
+    "Research on AL outcomes predominantly emphasizes the negative consequences of lacking literacy, particularly for vulnerable groups, risking exacerbated inequalities.",
+    "Users who engage with algorithmic media strategically for specific long-term goals are more likely to have higher levels of AL."
   ],
   "contributions": [
-    "Provides the first systematic integrative review of algorithm literacy spanning social sciences and humanities.",
-    "Offers a synthesized framework for conceptualizing algorithm literacy and its determinants.",
-    "Identifies gaps and directions for future research on algorithmic media use."
+    "Provides the first systematic integrative framework organizing algorithm literacy research across its cognitive, affective, and behavioral dimensions together with endogenous, exogenous, and personal factors and outcomes.",
+    "Introduces Kolb's Experiential Learning Theory as a conceptual umbrella for understanding how users acquire algorithm literacy through algorithmic media use.",
+    "Maps outcomes of AL across individual, social, economic, political, and societal domains.",
+    "Proposes a future research agenda including standardizing AL measures, integrating subjective and objective aspects, defining domain-specific competencies, and user-centric versus algorithm-centric cross-platform comparisons."
   ],
-  "framing": "The paper situates itself within media and communication scholarship on digital literacy, datafication, and platform studies, addressing concerns about the societal impact of algorithmic curation. It contributes to ongoing debates about how users comprehend and navigate algorithmically mediated environments.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The review notes an absence of longitudinal studies and of a definitive factual 'ground truth' baseline against which to assess cognitive AL.",
+    "Outcomes of AL are rarely explicitly examined in the reviewed literature, remaining relatively uncharted territory.",
+    "The initial search excluded preprints, unpublished work, reports, and (initially) conference proceedings due to peer-review quality variations, and the full volume of proceedings was beyond the authors' resources.",
+    "Experiential learning alone may not provide a comprehensive account of AL, as experientially developed AL can be self-referential and based on impressions rather than thorough understanding."
+  ],
+  "framing": "The paper is positioned within media and communication studies, extending the longstanding media and digital literacy scholarship to the particularities of algorithmic media. It responds directly to calls to develop frameworks incorporating sub-dimensions of algorithm literacy and situates its discussion within debates on platform capitalism, datafication, and digital inequalities.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 17,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

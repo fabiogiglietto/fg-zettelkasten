@@ -1,24 +1,131 @@
 {
-  "abstract": "This article proposes 'practice mapping' as an analytical approach for studying social media interactions, using vector embeddings of network actions to identify commonalities and divergences in user practices. The method is presented as an advance over conventional network analysis and visualization, particularly because it can integrate multiple modes of interaction into a single map. The authors position this framework as a way to overcome longstanding limitations of network visualizations such as the 'hairball' or 'furball' problem.",
+  "abstract": "This article introduces 'practice mapping,' an analytical framework that uses vector embeddings of social media users' actions and interactions to map similarities and differences in their communicative practices, as an advance beyond conventional social network analysis and visualization. Rather than directly mapping connections between accounts, the approach treats each account's sum of actions as a practice vector, computes pairwise similarities (e.g. via cosine similarity), and analyzes the resulting undirected similarity network to reveal distinct practice clusters. The authors illustrate the method using Twitter data on the Australian 'Robodebt' debate, where conventional network analysis produced an uninterpretable 'furball,' while practice mapping revealed four clearly distinct and temporally differentiated clusters. The approach can incorporate multiple modes of interaction, account-level attributes, and cross-platform data.",
   "key_claims": [
-    "Conventional social network analysis and visualization have methodological limitations when applied to multimodal social media interactions.",
-    "Vector embeddings of network actions and interactions can be used to map similarities and differences in user practices.",
-    "Practice mapping enables the integration of multiple distinct interaction modes into a single analytical representation.",
-    "The approach offers a methodological advance over existing network visualization techniques."
+    "Conventional network analysis often oversimplifies multimodal, directional social media interactions into undifferentiated 'furball' graphs that fail to represent complex interaction patterns.",
+    "Practice mapping, using vector embeddings of actions and interactions, offers a framework to move beyond the limitations of conventional network analysis and visualization.",
+    "The central innovation is to treat interaction and activity data as input for an intermediary vector embedding stage rather than as a direct network representation.",
+    "The most central accounts in a practice cluster are the most representative of its practices, not necessarily the most prominent or influential participants.",
+    "Practice mapping is a mixed-methods approach that combines computational comparison with qualitative interpretation to identify communities of practice."
   ],
   "methods": [
-    "Introduction of a methodological framework called 'practice mapping'.",
-    "Use of vector embeddings to represent network actions and interactions of social media users.",
-    "Mapping commonalities and disjunctures across user practices within a unified analytical space."
+    "Each account's actions and interactions are represented as multi-dimensional practice vectors, treating each combination of account and interaction type as a unique dimension.",
+    "Pairwise similarity between account practice vectors is computed using cosine similarity, which measures the angle between vectors and is robust to differences in vector length.",
+    "Vectors are normalized by dividing each dimension by its sum to remove the influence of differing activity volumes between accounts.",
+    "Low-activity accounts are filtered out and a minimum cosine similarity threshold (e.g. the cosine of 45 degrees, ~0.707) is applied before analyzing the similarity network.",
+    "The approach was applied to a Twitter dataset of #robodebt retweets and @mentions from late 2016 to mid-2023, including only accounts with at least 100 combined interactions, visualized with Force Atlas 2 and clustered with the Louvain algorithm in Gephi.",
+    "Weighted degree within each cluster is used to identify archetypal accounts, and the E-I Index is used to assess whether clusters constitute genuine communities with internal mutual awareness."
   ],
   "findings": [
-    "Findings are not detailed in the available abstract excerpt; the article primarily introduces and outlines the framework rather than reporting specific empirical results."
+    "Conventional network visualization of the #robodebt data produced an amorphous furball because there were no distinct internal structures in the interaction data.",
+    "The practice map of the same data revealed considerably more defined clusters of accounts than the conventional interaction map.",
+    "Four practice clusters emerged that were distinct not only in interaction practices but also in when they were prominent over the six-year period.",
+    "Cluster A (early activists) showed a strong inward communicative focus with E-I Index values near −0.5, suggesting it represents a genuine online community.",
+    "Later clusters (C and D) were progressively more outward-focussed, scoring E-I Index values near or above +0.5."
   ],
   "contributions": [
-    "Introduces practice mapping as a novel analytical approach for social media research.",
-    "Provides a framework for incorporating multimodal interaction data into integrated visual analyses.",
-    "Offers a methodological alternative to conventional, often illegible, network 'furball' visualizations."
+    "Introduces practice mapping as a novel analytical framework for social media data that overcomes key limitations of conventional network analysis, including loss of multimodality, directionality, and binary cluster membership.",
+    "Provides a concrete methodological workflow: vector construction, normalization, cosine similarity computation, filtering, and network analysis, including sample BigQuery SQL in an appendix.",
+    "Demonstrates how account-level attributes (hashtags, URLs, images, topics, profile data, external information) can be combined into multi-feature practice vectors with optional weighting.",
+    "Shows how the approach generalizes beyond Twitter to platforms like Mastodon, Reddit, and Facebook, and to collective spaces such as pages, groups, and subreddits.",
+    "Bridges practice theory from sociology and media studies with large-scale computational network analysis, enabling identification and interpretation of communities of practice at scale."
   ],
-  "framing": "The paper positions itself within debates in social network analysis, digital methods, and social media research, responding to long-acknowledged limitations of network visualization (the 'hairball'/'furball' problem). It contributes to ongoing methodological innovation around representing complex, multimodal online interactions.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "Determining whether practice clusters are genuine communities (with shared beliefs and self-identification) typically requires further data such as interviews or ethnographic work beyond the social media dataset.",
+    "The Robodebt demonstration is based solely on @mention and retweet interaction data without incorporating other available attributes, and is presented as preliminary rather than complete.",
+    "Combining incoming and outgoing interaction practices into a single vector may water down clear distinctions if the practices do not overlap.",
+    "There is no universal solution for selecting activity thresholds or similarity cutoff values; these depend on the nature of the dataset.",
+    "Pairwise comparison is computationally demanding, growing at roughly n^2/2, though this can be mitigated through filtering, sparse matrices, or dimensionality reduction.",
+    "The transformation from amorphous furball to differentiated structure in the Robodebt case is acknowledged as an extreme, if not uncommon, case."
+  ],
+  "framing": "The paper situates itself within media, communication, and cultural studies debates on social network analysis methods, drawing on practice theory (Schatzki, Couldry, Bourdieu) and the concept of communities of practice (Lave & Wenger) to reconceive network analysis as the mapping of communicative practices rather than direct connections. It positions practice mapping as distinct from related approaches such as issue mapping, controversy mapping, and node2vec, which remain focused on interaction networks rather than the broader range of practices.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": false
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": false
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 14,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "key_claims",
+        "index": 2
+      },
+      {
+        "field": "methods",
+        "index": 4
+      }
+    ],
+    "ratio": 0.875
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

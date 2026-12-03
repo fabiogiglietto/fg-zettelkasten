@@ -1,24 +1,135 @@
 {
-  "abstract": "This paper examines how TikTok has become a major vector for mis- and disinformation about the Russian invasion of Ukraine, with particular attention to the role of sound as a platform-specific propaganda technique. Drawing on data from the first three months after the February 2022 invasion, the authors analyze how audio elements on TikTok contribute to the circulation of misleading war-related content. The study highlights sound as an under-examined but distinctive feature of TikTok's computational propaganda affordances.",
+  "abstract": "This paper examines how TikTok's sound feature has become a platform-specific vehicle for spreading mis- and disinformation about the 2022 Russian invasion of Ukraine. Using the framework of computational propaganda (automation, scalability, anonymity), the authors analyze war-related sounds in over 25,000 videos and classify them into a typology of six types of audio-based information disorder, spanning low, mid, and high volume. They argue that TikTok's recommendation system functions as a 'sound space' where semi-automated 'soft' propaganda thrives by leveraging audio practices such as reusing sounds, creating audio meme templates, and deleting original sounds to conceal orchestrators' identities.",
   "key_claims": [
-    "TikTok has emerged as a significant platform for the spread of mis- and disinformation related to the war in Ukraine.",
-    "Sound functions as a novel, platform-specific audiovisual technique for spreading disinformation, beyond traditional image- and text-based methods.",
-    "The scale of war-related content circulation on TikTok (e.g., 36.9 billion views under #Ukraine in three months) makes it a critical site for studying computational propaganda."
+    "Sound is a novel, platform-specific audiovisual technique for spreading mis- and disinformation on TikTok, going beyond traditional image- and text-based methods.",
+    "TikTok's recommendation system acts as a 'sound space' where semi-automated 'soft' propaganda thrives through audio features and user intervention.",
+    "Computational propaganda on TikTok relies on a combination of algorithmic and human factors, making its tactics best described as 'semi-automated' rather than fully automated.",
+    "Both Ukraine and Russia employ a wide range of propaganda tactics, approaching 'full-spectrum propaganda capabilities' via sound.",
+    "The 'reuse sound' feature is a key mechanism that semi-automates content production and amplifies misleading information while enabling anonymity through remixes detached from original creators."
   ],
   "methods": [
-    "Analysis of TikTok content posted in the first three months following Russia's February 2022 invasion of Ukraine.",
-    "Examination of videos circulating under war-related hashtags such as #Ukraine, including metrics like view counts.",
-    "Focus on sound as an analytical category alongside image and text in studying disinformation."
+    "The authors used an exploratory, user-centric walkthrough method, creating a research-focused account to engage daily with war-related content on the 'for you' page.",
+    "A research account was set up with separate SIM cards while maintaining the original geolocation to ensure exposure to international content and mitigate feed bias.",
+    "After a month of daily scrolling, approximately 300 videos with primary auditory components were collected via the in-app bookmark system.",
+    "Purposive sampling was used to find information-rich, war-related cases, filtering by hashtags such as #ukraine, #putin, and #invasion and visual cues.",
+    "The authors applied multimodal content analysis per sound and classified examples into Wardle and Derakhshan's six-type framework of mis- and disinformation.",
+    "Ethical guidance from the AoIR Ethics Working Committee was followed, including removing personal information from saved videos."
   ],
   "findings": [
-    "Videos under the hashtag #Ukraine accumulated 36.9 billion views in the first three months after the invasion, with individual videos reaching up to 88 million views.",
-    "Sound on TikTok operates as a distinct audiovisual mechanism through which misleading information is conveyed and amplified."
+    "Low-volume disorder includes the dancing soldier Alex Hook, whose 'Smooth Criminal' video reached 88 million views in 24 hours and propagated a pro-Ukrainian narrative.",
+    "The Bayraktar patriotic song spread through many musical remixes, detaching the sound from its source and demonstrating anonymity.",
+    "Mid-volume disorder examples such as the 'Russian warship go f***' meme garnered up to 80 billion views and spread misleading claims about events on Snake Island.",
+    "Imposter content ('Fake eyewitness reports') reached 50 billion views, with POV videos using added sound effects of sirens and gunshots to simulate war incidents from old footage.",
+    "Perpetrators concealed their identities by deleting the original source video while the sound continued to spread across the platform.",
+    "High-volume disorder included manipulated content like 'Stop Moving' (Austrian protesters falsely framed as staged Ukrainian casualties) and fabricated #RussianLivesMatter campaigns.",
+    "Coordinated pro-Russian campaigns were revealed by identical typographical errors and Russian-language instructions in captions, indicating orchestration.",
+    "Ukraine predominantly used low and mid-level tactics (satire, parody, misleading content), while Russia employed more advanced fabricated and manipulated content."
   ],
   "contributions": [
-    "Foregrounds sound as a previously underexplored modality of disinformation in platform studies.",
-    "Provides an empirical account of TikTok's role in the information environment surrounding the Ukraine war.",
-    "Extends the concept of computational propaganda to account for TikTok-specific affordances."
+    "Introduces the concept of 'sound spaces' as automation-based environments where auditory practices enable persuasion, social bonding, and the spread of semi-automated propaganda.",
+    "Shifts attention from the dominant visual and textual focus of computational propaganda research toward the overlooked auditory dimension of TikTok.",
+    "Provides a typology of six types of audio-based mis- and disinformation mapped onto Wardle and Derakhshan's low/mid/high volume information disorder framework.",
+    "Applies computational propaganda features (automation, scalability, anonymity) to TikTok's sound feature, coining the notion of 'semi-automated' propaganda.",
+    "Offers concrete case analysis of pro-Ukrainian and pro-Russian sound-based campaigns during the 2022 invasion."
   ],
-  "framing": "The paper is positioned within research on computational propaganda, platform studies, and disinformation, and contributes to emerging scholarship on TikTok as a distinctive media environment. It expands prevailing text- and image-centric approaches to disinformation by foregrounding the sonic dimension of platform-specific propaganda.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The Wardle and Derakhshan framework provides only an initial classification with limited informativeness, requiring a more comprehensive future model.",
+    "The qualitative approach could not provide a comprehensive quantification of the extent of misleading information networks on TikTok.",
+    "The walkthrough method has limitations when applied to highly personalized and algorithmically driven apps.",
+    "Some users may lack the skills to identify and combat misinformation, leading to unwitting spread of war-related audio memes."
+  ],
+  "framing": "The paper positions itself within computational propaganda studies (Woolley and Howard) and mis-/disinformation 'information disorder' research (Wardle and Derakhshan), extending these frameworks to the auditory and memetic affordances of TikTok. It draws on platform vernacular theory and the 'aural paradigm shift' in TikTok scholarship to argue that sound is an underexplored vector of wartime propaganda.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 20,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 20,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 19,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

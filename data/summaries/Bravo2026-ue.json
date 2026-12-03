@@ -1,28 +1,118 @@
 {
-  "abstract": "This paper presents a systematic and scoping literature review combined with content analysis of research on climate change visualizations in traditional and digital media from 2005 to 2024. The authors map the current state of the field, identifying imbalances in media type and geographic coverage, and highlight methodological and substantive gaps. They argue for greater attention to social media imagery, non-Western contexts, and computational approaches to image analysis.",
+  "abstract": "This paper presents a combined systematic and scoping literature review of research published between 2005 and 2024 on climate change visualizations in traditional and digital media. Analyzing a final sample of 124 journal publications through quantitative content analysis, the authors map theoretical frameworks, methodologies, media types, and geographic scope in the field. They find a concentration on traditional media, Western/Global North contexts, framing theory, and qualitative methods, and identify key gaps and future research directions, including the potential of computational methods and the need to study the Global South and social media.",
   "key_claims": [
-    "Climate change visualizations in media are central to public awareness, information transmission, and mobilization of action.",
-    "Existing research disproportionately focuses on traditional media while underexamining social media visuals.",
-    "The literature is geographically skewed toward Western contexts, leaving non-Western media visualization underexplored.",
-    "Methodological and thematic gaps remain that future research, including computational and cross-cultural approaches, should address."
+    "There is no comprehensive review examining how climate change imagery is studied across both traditional and digital media using an integrated systematic framework, a gap this study addresses.",
+    "Most existing research concentrates on traditional media, with limited focus on social media and a predominance of studies on Western countries.",
+    "Framing theory is the predominant theoretical framework in climate change visualization research, especially in qualitative studies.",
+    "Computational and large-scale visual methods remain underused and offer major untapped potential for the field."
   ],
   "methods": [
-    "Systematic literature review covering publications from 2005 to 2024.",
-    "Scoping review to map the breadth of research on climate change visualizations.",
-    "Content analysis of the reviewed studies to characterize media types, regions, methods, and themes."
+    "The study integrates systematic and scoping literature review approaches with quantitative content analysis of research on climate change imagery published 2005–2024.",
+    "Relevant publications were identified via the Scopus and Web of Science databases using Boolean keyword searches for visuals, climate change, and media in English-language works.",
+    "The initial search returned 845 publications, which were reduced through duplicate removal and manual screening to a final sample of 124 journal publications.",
+    "Two coders applied a codebook capturing formal attributes and content categories, with intercoder reliability assessed via Krippendorff's alpha."
   ],
   "findings": [
-    "Most studies examine traditional media (e.g., newspapers, television) rather than social or digital media.",
-    "Research is dominated by case studies of Western countries, with limited representation of the Global South.",
-    "There is limited use of computational or large-scale image analysis methods in the existing literature.",
-    "Substantive gaps exist regarding how visualizations shape audience perception across cultural contexts."
+    "More than half of the sampled publications appeared in the last five years, with a sharp rise from 2022 onward reflecting growing academic interest.",
+    "Empirical studies dominate the field far more than theoretical or methodological studies.",
+    "Framing theory is the most used theoretical approach, followed by risk perception, visual narratives, and emotional response theories.",
+    "Qualitative methods predominate, with content analysis most common, while computational methods such as automated image classification play only a marginal role.",
+    "Most research focuses on traditional media rather than social media, and studies combining both media types are nearly absent.",
+    "Images are by far the most studied visual data, while videos receive comparatively little attention.",
+    "The geographic scope is strongly biased toward English-speaking Global North countries, led by the US, UK, and Germany."
   ],
   "contributions": [
-    "Provides a comprehensive 2005–2024 overview of the climate change visualization literature in media studies.",
-    "Identifies key methodological, geographic, and media-type gaps in the field.",
-    "Outlines a future research agenda emphasizing social media, non-Western contexts, and computational methods.",
-    "Offers a structured framework combining systematic and scoping review methodology with content analysis."
+    "Provides the first integrated systematic and scoping review mapping climate change visualization research across both traditional and digital media.",
+    "Identifies dominant topics, theoretical frameworks, methodologies, media types, and geographic trends in the field across 2005–2024.",
+    "Highlights key research gaps, including the underuse of computational methods, the neglect of social media and video, and the Western-centric bias.",
+    "Proposes future directions combining computational scale with qualitative depth and greater inclusion of Global South perspectives."
   ],
-  "framing": "The paper situates itself at the intersection of climate communication, media studies, and visual studies, contributing to debates on how imagery mediates public understanding of climate change. It engages with concerns about Western-centric scholarship and calls for methodological innovation in analyzing visual climate discourse.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The sample is restricted to English-language publications, which may introduce language bias by excluding relevant non-English studies.",
+    "The review excludes disciplines beyond social and computer science, such as remote sensing and environmental sciences.",
+    "Reliance on Scopus and Web of Science may omit studies in less widely indexed journals or grey literature."
+  ],
+  "framing": "The paper situates itself within interdisciplinary climate change communication research, drawing on communication studies, environmental science, political science, and psychology. It positions framing theory as the field's dominant lens while arguing for methodological innovation through computational social science and more geographically inclusive research agendas.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": false
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 14,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "methods",
+        "index": 1
+      }
+    ],
+    "ratio": 0.933
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

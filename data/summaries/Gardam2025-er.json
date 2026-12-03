@@ -1,24 +1,122 @@
 {
-  "abstract": "This paper introduces a visual-first methodological approach for analysing multimodal climate denial and conspiracy theory discourse on Instagram. The authors argue that existing text-centric methods are insufficient for studying platforms where images carry primary communicative weight, and propose a framework that foregrounds visual elements while integrating accompanying textual and contextual cues. The methodology is positioned as a contribution to discourse and media studies concerned with how conspiracy narratives circulate on image-driven social media.",
+  "abstract": "The paper develops a visual-first, mixed-methods methodology for analysing problematic climate change content on Instagram, using a corpus of 7,878 posts tagged #climatechangehoax. Combining unsupervised machine learning (the Image Machine), co-hashtag analysis, and multimodal critical discourse analysis (MCDA), the authors identify a dominant visual cluster of sky images and show how it aligns climate denial with the chemtrails conspiracy theory. They argue that across image, caption text, emoji, hashtags, and @-tagging, posts privilege embodied perception ('Look to the skies') over scientific authority, reconfiguring ordinary visual cues as evidence of elite deception.",
   "key_claims": [
-    "Climate denial discourse on Instagram is fundamentally multimodal and cannot be adequately understood through text-focused analytical methods alone.",
-    "A visual-first methodology offers a more faithful approach to analysing conspiracy theory narratives on image-centric platforms.",
-    "Integrating visual analysis with textual and contextual interpretation reveals narrative strategies of climate denial that would otherwise be missed."
+    "The most salient visual signature in the dataset aligns climate denial with the chemtrails conspiracy theory, consisting mainly of photographs of skies with clouds or condensation trails.",
+    "Within these posts, multiple modalities together construct an interdiscursive formation where embodied perception is privileged over scientific authority, turning visual cues into evidence of elite deception.",
+    "Despite being defined by a climate denial hashtag, broader conspiratorial discourse dominated and overtook climate denial discourse in the corpus.",
+    "Conspiracy theorists should be understood as operating within an alternative post-truth epistemology, rejecting the sociopolitical dynamics generating climate data rather than merely the data itself.",
+    "Reading Instagram posts critically requires accounting for intermodal and intertextual discursive interplay, not merely a summative reading of individual elements."
   ],
   "methods": [
-    "Development and articulation of a novel visual-first methodological framework for multimodal discourse analysis.",
-    "Application of the methodology to Instagram content related to climate denial and conspiracy theories.",
-    "Combination of visual analysis with attention to captions, hashtags, and platform context."
+    "The authors scraped a comprehensive set of 7,878 Instagram posts containing #climatechangehoax from December 2012 to February 2023 using a Python-based web scraping approach.",
+    "They used the Image Machine, an open-source unsupervised machine learning tool that embeds images as vectors and clusters them by visual similarity into a nested hierarchy.",
+    "Hashtag co-occurrence analysis complemented visual clustering to identify topical communities and treat hashtags as discursive markers.",
+    "Representative centroid posts from the dominant cluster were examined through multimodal critical discourse analysis to interpret the articulation of image, caption, emoji, hashtags, and @-tagging."
   ],
   "findings": [
-    "Instagram climate denial discourse relies heavily on visual rhetorical strategies that text-first methods underrepresent.",
-    "Multimodal narrative structures play a central role in how conspiracy theories about climate are constructed and circulated on the platform."
+    "The largest and most consistent visual cluster at the primary tier comprised 820 sky-dominant images and became the basis for analysis.",
+    "In the chemtrails cluster, four chemtrails-related hashtags appeared more frequently than #climatechange or #sky, with #geoengineering and #chemtrails surpassing the corpus-defining hashtag in salience.",
+    "Nearly half of the cluster's posts came from accounts whose usernames referenced chemtrails discourse, and account names also alluded to Flat Earth, climate hoax, and truth-seeking themes.",
+    "Caption text used imperatives and performed personal witnessing (noting time, date, location) and entreated viewers to use their own senses as proof.",
+    "The medical mask emoji was the most frequently used emoji in the corpus, far above its global ranking, linking chemtrails discourse to COVID-19 conspiracy narratives.",
+    "Exact replica images were rare across the dataset, suggesting little automated propagation within the corpus.",
+    "Posts framed the discourse as a fight against a nefarious 'other' using third-person pronouns, hyperbole, and in-group conspiracy hashtags."
   ],
   "contributions": [
-    "Introduces a novel visual-first methodology for studying multimodal discourse on image-driven social media.",
-    "Extends discourse analytic tools for examining climate denial and conspiracy theory communication.",
-    "Provides a replicable analytical framework applicable to other domains of visual conspiracy discourse on platforms like Instagram."
+    "Introduces a novel visual-first, human-in-the-loop methodology combining unsupervised machine learning (Image Machine), co-hashtag analysis, and MCDA to study multimodal conspiracy discourse at scale.",
+    "Demonstrates the critical interdiscursive overlap of climate denial and chemtrails (and COVID-19) conspiracy discourses through multimodal reading.",
+    "Extends prior work (Vécsey, 2025) by analysing the articulation of modalities—emoji, video dialogue, and @-tagging—rather than treating visual and textual narratives separately, and by including video content.",
+    "Treats the hashtag both as a sampling parameter and as a discursive modality that articulates meaning within the post's assemblage.",
+    "Conceptualises 'embodied witnessing' as a phenomenological rhetorical claim through which conspiracists privilege their own senses over elite authority."
   ],
-  "framing": "The paper is situated within multimodal discourse analysis, media and communication studies, and emerging scholarship on conspiracy theories and climate denial on social media. It responds to a perceived gap in methodologies that adequately address image-first platforms, positioning visual analysis as central rather than supplementary.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The dataset is not representative of all Instagram posts, being deliberately selected via a climate change hoax hashtag.",
+    "Source intent and identity are not known or knowable; only the discourse itself is available for analysis.",
+    "The study is confined to a single platform, Instagram, and would benefit from cross-platform replication.",
+    "Significant conspiratorial discourse occurs in private accounts or spaces inaccessible to researchers, so public posts capture only part of the story.",
+    "The Image Machine clusters may reflect the logics of 'Instagram-ness', and video stills may not adequately represent full video content.",
+    "Highlighting specific conspiracy theories risks making them appear more significant than they are."
+  ],
+  "framing": "The paper positions itself within multimodal critical discourse analysis and climate change communication scholarship, addressing a gap in research on multimodal (and especially video) climate misinformation on the visually-oriented platform Instagram. It engages post-truth epistemology and social constructivist accounts of conspiracy theories, arguing that climate deniers and conspiracists operate within alternative sensemaking systems that demand a shifted analytic perspective.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 16,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

@@ -1,25 +1,132 @@
 {
-  "abstract": "This paper argues that public discourse about online misinformation has diverged significantly from the empirical scientific evidence. The authors identify three widespread misperceptions held by journalists, public intellectuals, and commentators regarding the prevalence of problematic content, the role of algorithms in driving exposure, and the relationship between social media and broader societal harms. They contend that correcting these misperceptions is necessary to align public debate and policy responses with what research actually shows.",
+  "abstract": "This Perspective argues that public discourse about online misinformation has diverged from empirical research, generating three common misperceptions: that average exposure to problematic content is high, that algorithms are mainly responsible for exposure, and that social media is a primary cause of broader social problems like polarization. Reviewing behavioural science research, the authors document that exposure to false and inflammatory content is actually low on average and concentrated among a small fringe of users who actively seek it out. They recommend holding platforms accountable for exposure in the tails of the distribution, increasing platform transparency and researcher data access, and expanding research outside the USA and Western Europe where data are scarce and harms may be more severe.",
   "key_claims": [
-    "Public discourse about the harms of online misinformation is inconsistent with much of the current empirical evidence.",
-    "Average exposure to problematic content online is lower than commonly claimed.",
-    "Algorithms are not the primary driver of exposure to misinformation as often assumed.",
-    "Claims that social media is a primary cause of broad societal harms are overstated relative to evidence."
+    "Public discourse rests on three largely unsupported claims: that average misinformation exposure is high and growing, that exposure is primarily driven by algorithms rather than user demand, and that correlations between social media and bad outcomes reflect causation.",
+    "Empirical evidence shows a pattern of low exposure to false and inflammatory content concentrated among a narrow fringe with strong motivation to seek it out.",
+    "Compelling empirical evidence that exposure to false social media content causes massive social harms does not exist.",
+    "Audience demand, not algorithms, is the most important factor driving exposure to false and extremist content.",
+    "Unsupported claims about misinformation are concerning because they shape the actions of platforms, legislators and regulators, diverting attention from other harms.",
+    "The evidence base is heavily concentrated in the USA and Western Europe, and social media harms may be larger in non-Western contexts where research and moderation are scarce."
   ],
   "methods": [
-    "Review and synthesis of existing empirical literature on online misinformation exposure and effects.",
-    "Critical analysis comparing claims made in public discourse against research findings."
+    "The paper is a narrative review and synthesis of behavioural science research on online misinformation, contrasting public discourse with academic findings.",
+    "The authors identify four specific ways public discourse overstates exposure, summarized in a table, including neglect of denominators and conflation of engagement with exposure.",
+    "The authors analysed Google Scholar article counts to quantify geographic concentration of social media research across 91 countries with populations of 10 million or more."
   ],
   "findings": [
-    "Exposure to false or problematic content is concentrated among a small subset of users rather than being widespread on average.",
-    "Algorithmic recommendation systems play a smaller role in misinformation exposure than commonly asserted, with user choice and social networks also contributing.",
-    "Causal links between social media use and large-scale societal outcomes are weaker or more contested than public narratives suggest."
+    "Russian Internet Research Agency content represented an estimated 0.004% of content US citizens saw in the Facebook news feed, despite reaching up to 126 million people.",
+    "Untrustworthy websites made up only 5.9% of US citizens' news site visits around the 2016 election and just 0.1% of total media diets when television is included.",
+    "Exposure is highly concentrated: 1% of Twitter users were responsible for 80% of exposures to links from dubious websites during the 2016 campaign.",
+    "A large randomized experiment switching Facebook and Instagram users to a reverse-chronological feed for three months had no measurable effect on political attitudes, and the algorithmic feed showed less content from untrustworthy sources.",
+    "Only 0.4% of algorithmic recommendations directed users to extremist channel videos on YouTube, while most extremist viewing came via subscriptions and external links.",
+    "Deplatforming Parler had no discernible effect on overall consumption of fringe content, which shifted to similar sites.",
+    "Facebook deactivation studies found no measurable effect on affective polarization in the USA, and panel data suggest polarization predicts media use rather than the reverse.",
+    "Publicly shared URLs are more likely to be fake news than privately consumed ones, making sharing a suboptimal proxy for exposure.",
+    "In 2020 just 13% of the 3.2 million hours Facebook spent on false or misleading content was outside the USA, indicating under-investment in the Global South."
   ],
   "contributions": [
-    "Articulates and names three specific misperceptions that recur in public commentary about online misinformation.",
-    "Highlights the gap between popular narratives and scientific consensus on misinformation harms.",
-    "Provides a framework for journalists, policymakers, and researchers to more accurately characterize the harms of online misinformation."
+    "Systematically identifies and documents three widespread misperceptions about online misinformation harms in public discourse.",
+    "Synthesizes behavioural science evidence showing exposure to false and extremist content is low and concentrated among a fringe.",
+    "Distinguishes exposure from engagement and highlights methodological pitfalls such as neglecting denominators.",
+    "Offers concrete policy recommendations for measuring tail exposure, reducing demand, increasing transparency and data access, and funding global research.",
+    "Draws attention to the geographic imbalance of misinformation research toward the Global North."
   ],
-  "framing": "The paper positions itself within ongoing debates in communication research, political science, and science-policy interfaces about how to characterize the societal effects of social media and misinformation. It engages with the tension between alarmist public narratives and a growing body of empirical work that finds more limited or heterogeneous effects.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "Most studies rely on source-level indicators of trustworthiness rather than content-level measures, which can overestimate exposure since not all content from untrustworthy sites is false.",
+    "Incomplete fact-checker coverage can lead to underestimation of total exposure by missing untrustworthy sites or false articles from trustworthy sources.",
+    "Methodological challenges and feedback loops make it difficult to disentangle algorithmic effects from audience demand.",
+    "Questions about the aggregate effect of entire platforms on society are probably unanswerable because of counterfactual inference problems.",
+    "The evidence base is limited and concentrated in the USA and Western Europe, constraining conclusions about other regions.",
+    "The paper focuses strictly on exposure to false and inflammatory content, not other potential harms such as effects on mental health or social trust."
+  ],
+  "framing": "The paper positions itself within behavioural and communication science debates on social media effects, deliberately engaging with and correcting prominent public-intellectual and journalistic claims. It situates misinformation discourse alongside broader concerns about disjunctures between science and public discourse, while advocating for causal inference standards and platform transparency.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 18,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

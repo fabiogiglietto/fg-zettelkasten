@@ -1,28 +1,135 @@
 {
-  "abstract": "This paper proposes a multi-modal approach to analyzing framing in political news communication, jointly considering textual, visual, and multi-modal cues rather than text alone with predefined frame sets. The authors apply discourse-analytic framing categories across modalities to a corpus of news articles about gun violence in the U.S., extracting both per-modality and cross-modal frames. They demonstrate how this richer framing extraction enables analyses of how outlets across the political spectrum differ in their editorial framing choices.",
+  "abstract": "The paper introduces a method for conducting multi-modal, multi-label framing analysis of news articles at scale using large language models and vision-language models. Grounded in framing theory, the authors analyze both the text and accompanying images of news articles to compare how frames differ across modalities, topics, and political leanings. They release a dataset of about 500k U.S. news articles annotated for generic and issue-specific frames in both text and images, and demonstrate meaningful differences between visual and textual framing.",
   "key_claims": [
-    "Existing automated frame analysis is overly narrow because it relies on fixed predefined frames and ignores visual context.",
-    "News framing is inherently multi-modal, encompassing text, accompanying images, and their interaction, all of which reflect editorial choices.",
-    "Discourse-analytic framing categories can be operationalized and extracted automatically across modalities and their combinations.",
-    "Multi-modal framing analysis reveals systematic differences in how outlets across the political spectrum frame the same topic."
+    "Framing in news is conveyed through both text and images, and prior computational work ignoring images leaves out valuable editorial information.",
+    "Large vision and language models are well suited to perform framing analysis at scale due to pre-training-derived semantic understanding.",
+    "This is the first computational study of multimodal framing in the news with an LLM/VLM methodology.",
+    "Text and image frames differ meaningfully, and accounting for images is crucial when analyzing framing in news."
   ],
   "methods": [
-    "Construction of a U.S. gun violence news corpus paired with accompanying images.",
-    "Automated extraction of frames separately from text, from images, and from text-image combinations.",
-    "Use of discourse-analytic framing categories rather than a fixed predefined frame inventory.",
-    "Comparative analysis of extracted frames across news outlets of differing political orientation."
+    "The authors crawled about 500k U.S. news articles with images from 28 agencies across the political spectrum over a 12-month period using the newsplease library and Common Crawl.",
+    "They used Mistral-7B for text annotations and the multi-modal Pixtral-12B for image annotations, with vLLM for high-throughput inference.",
+    "Generic framing uses the 15 frames of the Media Frames Corpus in a multi-label setting rather than single-label.",
+    "Prompts were iteratively engineered using Entman and Gamson definitions and benchmarked on a validation set, correcting biases like Pixtral associating professional attire with economic framing.",
+    "Text frame extraction was evaluated against the Media Frames Corpus benchmark, taking the top 3 most frequent annotator frames as labels.",
+    "For images, two authors manually annotated 600 images for generic frames, using inter-annotator agreement measures Krippendorff's alpha and mean Jaccard Index.",
+    "Lexical analysis used the 'Fightin' Words' algorithm to find bigrams most associated with image versus text frames."
   ],
   "findings": [
-    "Frames can be reliably extracted at the textual, visual, and multi-modal levels using the proposed approach.",
-    "Different outlets exhibit distinct framing patterns across modalities when covering gun violence, varying with political leaning.",
-    "Visual and cross-modal cues capture editorial framing information that purely textual analysis misses."
+    "On the MFC benchmark, 95.7% of articles had at least one overlapping frame between model and human labels, with a micro-averaged F1 of 0.5.",
+    "Image annotation inter-annotator agreement was Krippendorff's alpha 0.393 and mean Jaccard Index 0.614, and model predictions matched at least one human frame 84.2% of the time.",
+    "Texts express more frames than images, averaging 3.6 predicted frames per text versus 1.3 per image.",
+    "Economic and policy frames appear more frequently in text, while capacity & resources and culture are more prevalent in images.",
+    "There is often alignment between text and image frames (visible as a diagonal in the PMI matrix), but with many intuitive deviations.",
+    "For immigration, text uses crime, external regulation, and economic framing more, while images use capacity & resources and public opinion framing.",
+    "Right-leaning publishers focus more on security & defense in immigration coverage, and emphasize immigrants as an economic burden or national security threat while left and center emphasize humanitarian crisis.",
+    "Bigrams associated with image frames tend to be concrete and single-meaning compared to text frames."
   ],
   "contributions": [
-    "Introduces a multi-modal framework for automated framing analysis of news that integrates text, images, and their interaction.",
-    "Moves beyond fixed frame typologies by leveraging discourse-analytic framing categories.",
-    "Provides a case study and corpus on U.S. gun violence coverage demonstrating the framework's analytical value.",
-    "Offers a methodological resource for computational social science research on political communication."
+    "The first computational study of multimodal framing in news using LLMs and VLMs.",
+    "A large-scale dataset of about 500k U.S. news articles labeled with generic and issue-specific frames for both text and images, validated by human annotation.",
+    "A multi-label (rather than multi-class) framing analysis approach closer to qualitative scholarship.",
+    "Corpus-level and fine-grained (immigration case study) analysis revealing differences in framing across modalities, topics, and political leanings."
   ],
-  "framing": "The work positions itself within computational social science and NLP research on automated frame analysis of political communication, critiquing the field's reliance on text-only methods and predefined frame sets. It draws on discourse-analytic traditions of framing theory and extends them with multi-modal computational methods to better capture editorial decision-making in news media.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The method assumes both text and image contribute meaningfully to framing, but one modality may dominate, and evaluating modality dominance remains an open problem.",
+    "It assumes equal salience across all predicted frames within an article, whereas some frames may be more dominant; salience ordering experiments produced noisy outputs with no suitable evaluation dataset.",
+    "Interpretability of automated framing predictions is limited and does not fully replicate qualitative human analysis.",
+    "Generalizability to other media contexts or platforms requires further investigation, and models become static while news is dynamic.",
+    "Models are sensitive to prompting and over-rely on surface-level visual features, and may encode societal biases."
+  ],
+  "framing": "The paper situates itself within computational social science and communication studies on framing, drawing on Entman's and De Vreese's framing theory and the distinction between generic and issue-specific frames. It positions itself as advancing integrative framing analysis—studying visual and textual framing together—in contrast to prior computational work that focuses only on text and single-label prediction.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 19,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

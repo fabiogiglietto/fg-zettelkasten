@@ -1,23 +1,128 @@
 {
-  "abstract": "This paper evaluates TikTok's Research API, which was expanded in Europe in July 2023 to comply with the Digital Services Act (DSA) requirements that Very Large Online Platforms facilitate data access for independent researchers. The authors examine whether the expanded API actually delivers the transparency and data accessibility the DSA envisions. Their findings indicate that significant limitations and inconsistencies persist in the API, undermining its utility for systemic risk research.",
+  "abstract": "This report from AI Forensics tests the completeness and consistency of TikTok's Research API, which the platform expanded in Europe in July 2023 in response to the EU Digital Services Act. Through data-donation and scraping experiments, the authors show that a substantial share of publicly available videos cannot be retrieved via the API, including TikTok's own company videos, advertisements, and content from specific accounts, with no explanation given in error messages. They conclude that the API is unreliable for independent research and argue that data scraping should be recognized as a legitimate transparency tool and that the European Commission should enforce DSA Article 40 compliance.",
   "key_claims": [
-    "TikTok's expanded Research API does not adequately fulfill the data accessibility obligations imposed by the DSA.",
-    "Notable limitations and inconsistencies in the API hinder independent research on systemic risks.",
-    "Compliance gestures by VLOPs may fall short of the substantive transparency goals of the DSA."
+    "The API fails to return metadata for roughly one in eight videos obtained through data donations, with no apparent reason.",
+    "The API's incomplete data makes it unreliable for data-donation-based research on platform accountability and algorithm audits.",
+    "The current API lacks the capabilities needed for thorough independent research, so scraping must be supported to verify platform data quality.",
+    "TikTok company videos, advertisements, and entire accounts are consistently excluded from the API without documented justification."
   ],
   "methods": [
-    "Empirical assessment and testing of TikTok's Research API access in the European context.",
-    "Analysis of API limitations, inconsistencies, and gaps relative to DSA transparency requirements (specific methodological details not available from the abstract)."
+    "Experiment 1 began with a list of TikTok URLs from donated data and made API requests to populate video metadata, starting from roughly 260,000 TikToks.",
+    "The authors scraped TikTok to check whether non-retrievable posts were still publicly available on the platform.",
+    "They reverse-engineered the API by testing different batch sizes, including requesting IDs individually to work around corrupted batches and the 1,000 daily call limit.",
+    "Experiment 2 collected the first 100 videos on the German For You Page daily for one week (May 14-20, 2025) and tested availability of 10 videos per featured creator on the Research API.",
+    "The authors built a public dashboard that performs a daily check on 10 selected high-view videos that were not retrievable over the prior month."
   ],
   "findings": [
-    "Despite the July 2023 expansion, TikTok's Research API exhibits persistent limitations and inconsistencies.",
-    "These shortcomings constrain researchers' ability to study transparency and systemic risks on the platform (further specifics not provided in the abstract)."
+    "From an initial sample of about 260,000 TikToks, metadata for 70,239 could not initially be retrieved.",
+    "Of the 70,239 non-retrieved posts, about 36% were not public while 62.7% were publicly available but not retrievable via the API.",
+    "The API provided no informative error codes explaining why metadata could not be downloaded.",
+    "Batches containing IDs for unavailable posts became corrupted, causing still-public posts in the same batch to also not be returned.",
+    "163 accounts had none of their listed videos retrievable, and 73 of these could not be explained by the Canada restriction, including creators who were in fact Canadian despite differing listed regions.",
+    "Advertisements, including those with faked usernames or promoted/restricted music, are publicly accessible but not returned by the research API.",
+    "For the original 260k-video data donation, roughly 1 in 8 posts (12.46%) could not be analyzed.",
+    "In the FYP scraping experiment, all 10 videos were retrievable for 69.3% of creators, while 1.5% of creators had no videos available, including major profiles like @thesun and @barstoolsports.",
+    "Dashboard monitoring over one month found that the majority of the 10 tested videos were consistently unavailable, with some functionality unavailable since December 2024."
   ],
   "contributions": [
-    "Provides an early empirical evaluation of TikTok's DSA-driven Research API expansion.",
-    "Documents concrete shortcomings of platform-provided research access mechanisms under the DSA.",
-    "Contributes to ongoing policy and academic debates about effective platform transparency and researcher data access."
+    "Provides empirical evidence quantifying the incompleteness and inconsistency of TikTok's DSA-mandated Research API across data-donation and scraping use cases.",
+    "Identifies and categorizes specific classes of publicly available but non-retrievable content: TikTok company videos, excluded accounts, and advertisements.",
+    "Introduces a public dashboard that monitors daily availability of selected videos to provide ongoing transparency about API functionality.",
+    "Argues for the legitimacy of data scraping as a transparency tool and for stronger European Commission enforcement of DSA Article 40."
   ],
-  "framing": "The paper is situated within the emerging literature on platform governance and the implementation of the EU Digital Services Act, particularly debates over researcher access to platform data as a tool for accountability and systemic risk assessment.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The report draws no legal conclusions and is not intended to make accusations against the platform, but to test the API in a real-case scenario.",
+    "Testing of remaining posts was interrupted on May 16, 2025, to write the report and was still ongoing.",
+    "For about 21% of videos, the authors could not determine why the API returned no information; a random check did not confirm minors as the sole reason."
+  ],
+  "framing": "The paper positions itself within debates on platform transparency and accountability under the EU Digital Services Act (especially Article 40), using data-quality criteria (accuracy, completeness, timeliness, consistency, validity) from Daikeler et al. (2024) to assess the Research API as part of broader scholarly efforts to audit social media APIs and defend data scraping for public-interest research.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 18,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }
