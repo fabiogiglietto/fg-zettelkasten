@@ -1,21 +1,148 @@
 {
-  "abstract": "This paper investigates how ad delivery algorithms shape the reach and cost of online political campaigns, focusing on platforms like Meta and Google. The authors examine whether algorithmic decisions influence which audiences see political ads and at what price, raising questions about transparency and fairness in digital political advertising. The study contributes to ongoing debates about platform power in democratic processes.",
+  "abstract": "The study investigates how Meta's ad delivery algorithm shapes the pricing and distribution of political advertisements beyond advertisers' explicit targeting choices. Collaborating with three Dutch political parties (VVD, GroenLinks, PvdA), the authors ran 135 identical get-out-to-vote ads across nine audiences during the 2022 Dutch municipal elections, holding everything constant except the advertiser account and target audience. They find systematic, unequal pricing and reach between parties and audiences that do not consistently align with expectations derived from vote share or issue ownership, raising fairness concerns for democratic competition and voter access to political information.",
   "key_claims": [
-    "Ad delivery algorithms play a substantive role in determining the reach and cost of political ads beyond advertiser targeting choices.",
-    "Algorithmic delivery decisions can shape political communication outcomes in ways that are opaque to campaigners, voters, and regulators."
+    "Ad delivery algorithms, not just advertiser targeting intentions, are a central and understudied facilitator that determines which citizens are reached by political ads and at what price.",
+    "This is the first study to use real political party advertising accounts to audit Meta's ad delivery algorithm during a nationwide election in a multi-party (Dutch) context.",
+    "Unequal ad pricing between parties creates an unfair playing field, and exclusion of certain groups from ad delivery can limit their access to election information.",
+    "Restricting only targeting capabilities without addressing ad delivery algorithms would leave pricing disparities unchecked and untransparent."
   ],
   "methods": [
-    "Empirical analysis of online political advertising data, likely drawing on platform ad libraries (e.g., Meta, Google).",
-    "Testing how delivery algorithms affect ad cost and audience reach metrics."
+    "The authors conducted a pre-registered algorithm audit study, placing 135 identical ads across three parties' real Facebook and Instagram accounts targeting nine mutually exclusive audiences during the 2022 Dutch municipal elections.",
+    "All ads used the same get-out-to-vote text and images, the same 'Reach' objective optimizing for unique users, identical budgets of 2 Euros per ad per day, and ran simultaneously for 7 days (Feb 1–8, 2022) to hold time and competition constant.",
+    "Each party ran one campaign with individual ad sets each containing a single ad to prevent Meta's internal boosting from distorting comparisons across ads.",
+    "Analysis relied on linear regression and contrast analyses with cost per 1000 users and total reach as outcomes, and target audience, party account, and engagement as predictors.",
+    "Ad delivery bias was computed by subtracting the Meta demographic distribution at delivery (from the Marketing API) from the distribution the ads actually delivered to, by age, gender, and region."
   ],
   "findings": [
-    "Specific findings are not available from the abstract alone; the paper reportedly demonstrates that ad delivery algorithms materially affect campaign reach and cost dynamics."
+    "The social democratic PvdA consistently paid the least and reached the most people, paying 9.24% to 10.74% less per 1000 users than GroenLinks and the VVD despite having a small vote share.",
+    "No support was found for H1: the party with the plurality of votes (VVD) actually paid the most to reach 1000 users.",
+    "Issue-ownership expectations (H2) received only mixed support: GroenLinks reached environmental audiences more cheaply than VVD, but VVD did not pay less to reach economic audiences.",
+    "No support was found for H3: GroenLinks had no advantage in reaching higher-educated audiences despite having the highest share of college-educated voters.",
+    "Lower-educated audiences were the most expensive and least reached for every party, costing about 5 to 7 cents more per 1000 users.",
+    "Women were about 6 cents more expensive to reach than men, and 18-24 year olds were the most expensive age group (19-24 cents more per 1000 users).",
+    "Not targeting any specific audience consistently produced the cheapest price and greatest reach, suggesting the algorithm finds cheap audiences on its own."
   ],
   "contributions": [
-    "Adds empirical evidence to debates about the role of platform algorithms in political advertising.",
-    "Informs discussions about transparency, accountability, and regulation of political ad delivery systems.",
-    "Bridges political communication research with platform governance and algorithmic accountability scholarship."
+    {
+      "text": "Theorizes and empirically takes seriously the role of ad delivery algorithms within political microtargeting, showing they introduce unequal treatment not explained by targeting or relevance alone.",
+      "page": 27
+    },
+    {
+      "text": "Proposes a novel field experiment design that uses real verified political party accounts rather than researcher accounts, improving external validity of ad delivery audits.",
+      "page": 27
+    },
+    {
+      "text": "Documents concrete pricing and reach inequities between parties and across demographic groups, informing policy debates on fairness and transparency in political advertising (DSA, draft EU Regulation on Political Advertising).",
+      "page": 27
+    }
   ],
-  "framing": "The paper situates itself within political communication and platform studies, engaging with concerns about algorithmic mediation of democratic discourse and the governance of online political advertising. It connects to broader literatures on computational propaganda, microtargeting, and platform power.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    {
+      "text": "Within-party audience comparisons are confounded by competitive spillovers (differing supply and demand for audiences), so differences cannot be fully attributed to the ad delivery algorithm; these analyses are treated as exploratory.",
+      "page": 26
+    },
+    {
+      "text": "Chosen interest-based targeting criteria may not align with how Meta measures relevance, and Meta is known to make mistakes assigning interest audiences.",
+      "page": 25
+    },
+    {
+      "text": "Only three parties were studied (n=3), limiting the ability to explain between-account pricing differences such as account history or tiered payment.",
+      "page": 26
+    },
+    {
+      "text": "Parties ran additional ads during the study period, introducing unavoidable internal competition as a confounding factor.",
+      "page": 26
+    },
+    {
+      "text": "The study deviated from its pre-registration (restructured hypotheses, exploratory within-party analyses, dropped delivery-share and relevance variables) due to methodological issues identified in peer review.",
+      "page": 15
+    }
+  ],
+  "framing": "The paper positions itself within political communication, computer science, and law scholarship on political microtargeting and data-driven campaigning (the 'fourth phase of political campaigning'), extending algorithm audit methods pioneered in the US to a proportional multi-party European context. It foregrounds normative concerns about a level electoral playing field, equal access to political information, and emerging EU regulation of political advertising.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 23,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 20,
+        "verified": true
+      },
+      {
+        "page": 25,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": false
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 15,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "findings",
+        "index": 6
+      }
+    ],
+    "ratio": 0.938
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

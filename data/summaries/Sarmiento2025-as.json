@@ -1,23 +1,151 @@
 {
-  "abstract": "This paper proposes an unsupervised methodology for identifying and characterizing frames in polarized online discussions on social media. The approach combines machine learning, network analysis algorithms, and natural language processing tools to surface emergent and subtle framing patterns without relying on pre-defined frame categories. The authors argue this integrative pipeline advances the study of online polarization by making latent framing structures visible at scale.",
+  "abstract": "This paper proposes an unsupervised methodology for identifying and characterizing frames in polarized online discourse, combining machine learning, network analysis, and natural language processing. Frames are operationalized as multi-word expressions (collocations) that are salient within topic models across distinct user communities, and two novel evaluation metrics—homogeneity and relevancy—are introduced. The approach is validated on a case study of the 2021 Chilean presidential run-off election using data from X (formerly Twitter) and WhatsApp, examining how frames differ across platforms with implicit versus explicit community engagement.",
   "key_claims": [
-    "Frames in polarized online discourse are often emergent, complex, and subtle, requiring methods that can detect them without predefined categories.",
-    "An integrated pipeline combining machine learning, network analysis, and NLP can effectively identify and characterize such frames.",
-    "Studying frames in this way contributes new insight into the dynamics of polarization on social media."
+    "Topic modeling outputs can serve as a proxy for frames, and frames are better captured as multi-word expressions than isolated words.",
+    "A multi-word expression must be salient in at least one topic across communities to qualify as a frame candidate.",
+    "The method is unsupervised and requires minimal prior knowledge, offering advantages over supervised, seed-dependent approaches for rapidly evolving discourse.",
+    "The paper introduces two novel metrics, homogeneity and relevancy, to evaluate the quality and significance of identified frames.",
+    "Coherence alone is insufficient for topic model selection because the model with best coherence (NMF) performed poorly on homogeneity and relevancy."
   ],
   "methods": [
-    "An unsupervised analytical methodology for frame detection in social media discourse.",
-    "Integration of machine learning techniques with natural language processing tools.",
-    "Use of network analysis algorithms to characterize relationships among frames or actors in polarized conversations."
+    "Users are assigned to non-overlapping communities, either implicitly via interaction-graph community detection or explicitly via group membership.",
+    "Two frame identification approaches are defined: a probabilistic-based approach using inter-topic and inter-community probabilities, and a rank-based approach using topic rankings.",
+    "Three topic modeling algorithms (HDP, LDA, NMF) are tuned over 2 to 50 topics to maximize coherence, with documents represented as single messages or concatenated user content.",
+    "Homogeneity is computed using cosine similarity of frame candidate vectors in a trained word2vec model; relevancy is computed against a manually labeled ground-truth collection.",
+    "A ground-truth relevancy collection was created by five annotators labeling the top 30 collocations of each topic model as relevant or not, yielding a Fleiss' kappa of 0.4879.",
+    "X data was collected via the platform API using candidate mentions and election-related hashtags, yielding 6.2 million messages; WhatsApp data was collected via a snowball approach from seed political groups.",
+    "X communities were derived from the retweet network using the Stochastic Block Model community detection algorithm."
   ],
   "findings": [
-    "The abstract does not report specific empirical findings; it presents the methodology and its proposed analytical capabilities."
+    "On X, the SBM algorithm identified two separate user clusters of 26,438 and 22,858 users.",
+    "The WhatsApp dataset comprised 705,413 messages from 28,048 unique users across 492 groups, with pro-Boric groups outnumbering pro-Kast.",
+    "The NMF algorithm achieved the best coherence scores on both platforms but tended to produce the worst homogeneity values.",
+    "For X, representing documents as single messages and using HDP generally performed best for frame identification.",
+    "For WhatsApp, aggregating messages by user with the HDP algorithm and probabilistic-based approach maximized results.",
+    "On X, frames with the highest probabilities also had the highest cosine similarity across communities, while less probable frames were more semantically divergent.",
+    "Word embeddings struggled to discriminate between different meanings of candidate-name frames, producing unexpected sentiment polarities.",
+    "WhatsApp content appeared more fragmented across communities than X, indicated by a much larger standard deviation in frame cosine similarity."
   ],
   "contributions": [
-    "A comprehensive, unsupervised methodology for frame identification in polarized social media discourse.",
-    "A bridging of computational techniques (ML, NLP, network analysis) with framing theory applied to online polarization.",
-    "An extension of conceptual understanding of how frames emerge and gain prominence in polarized online conversations."
+    "A comprehensive, generalizable unsupervised methodology for identifying and characterizing frames across multiple social media platforms using machine learning, network analysis, and NLP.",
+    "Two novel evaluation metrics, homogeneity and relevancy, for rigorously assessing the semantic diversity and relevance of frame candidates.",
+    "A representation of frames as multi-word expressions (collocations) rather than isolated words, grounded in the Network-Activated Frames framework.",
+    "An empirical case study on the 2021 Chilean presidential election across X and WhatsApp, illustrating platform-specific polarization dynamics.",
+    "Accounting for platform-specific engagement types (implicit vs. explicit community membership)."
   ],
-  "framing": "The paper situates itself at the intersection of communication research on framing theory and computational social science approaches to online polarization. It positions framing analysis as a tool for understanding polarized discourse dynamics on social media platforms.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The method restricts frames to multi-word textual expressions, excluding images, audio, or video.",
+    "Communities are assumed to be non-overlapping and non-hierarchical.",
+    "The method is designed for polarized settings and may overlook frames highly salient in only one community.",
+    "Ties in collocation rankings or probabilities are not resolved, potentially causing ambiguity.",
+    "Static word embeddings suffer from meaning conflation when frames contain polysemous words.",
+    "The approach does not account for how frames evolve over time within communities."
+  ],
+  "framing": "The paper positions itself within computational framing analysis and polarization research, drawing on communication-science conceptions of frames (e.g., Entman) and the Network-Activated Frames approach that treats framing as a community-driven, locally homogeneous process. It advances beyond echo-chamber and filter-bubble explanations and distinguishes itself from prior supervised, seed-dependent, and single-platform stance and framing detection methods.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 36,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 19,
+        "verified": false
+      },
+      {
+        "page": 19,
+        "verified": false
+      },
+      {
+        "page": 22,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      },
+      {
+        "page": 26,
+        "verified": true
+      },
+      {
+        "page": 27,
+        "verified": true
+      },
+      {
+        "page": 31,
+        "verified": true
+      },
+      {
+        "page": 36,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 20,
+    "verified": 17,
+    "relocated": 1,
+    "unverified": [
+      {
+        "field": "findings",
+        "index": 0
+      },
+      {
+        "field": "findings",
+        "index": 1
+      }
+    ],
+    "ratio": 0.9
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

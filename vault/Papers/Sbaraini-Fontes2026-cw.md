@@ -10,7 +10,7 @@ citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1177/02673231261473432
 podcast_url: 
-pdf_available: false
+pdf_available: true
 discovery_date: 2026-08-16T07:05:40.656134Z
 ---
 
@@ -22,25 +22,36 @@ discovery_date: 2026-08-16T07:05:40.656134Z
 
 ## Summary
 
-This paper investigates what drives Italian audiences' trust in AI when it is deployed in different configurations within the information ecosystem. The authors distinguish between two roles for AI: acting as an intermediary in automated search results, and being embedded within news organisations that produce journalism. Drawing on a representative survey of Italian adults conducted in September 2025, the study compares trust patterns across these contexts and finds that AI-generated search results command more trust than AI-involved news. The authors argue that trust in AI is not monolithic but depends heavily on the configuration in which AI operates, and they highlight the growing role of search intermediaries in shaping how publics access and trust information.
+This article examines what drives Italian audiences' trust across two configurations of AI in the information ecosystem: AI acting as an intermediary through automated search results, and AI embedded within journalistic organisations. Drawing on a representative survey of Italian adults (N=2017) conducted in September 2025, the authors find that AI-generated search results are trusted *more* than news in general, and that trust in news is *positively* associated with trust in news produced with AI regardless of source (PDF p. 1). These findings challenge the prevailing "algorithmic aversion" framework even in a traditionalist, technology-resistant media setting like Italy. The authors argue that trust in AI-produced content is better understood through pre-existing institutional trust patterns than through a human-versus-algorithm binary, pointing to a shift in the foundations of media trust toward platform-based infrastructures (PDF p. 2).
 
 ## Key Contributions
 
-- Empirical evidence on audience trust in AI across two distinct roles — intermediary search versus embedded in news production — using a representative national sample.
-- Demonstrates that trust in AI is configuration-dependent rather than a single, generalised disposition.
-- Advances understanding of the differentiated dynamics of trust in AI within the Italian media and information ecosystem.
+- Provides empirical evidence on Italian audiences' trust in AI across two configurations: AI as a search intermediary and AI embedded in journalistic production.
+- Challenges the "algorithmic aversion" framework by showing trust in news transfers positively to AI-produced content (PDF p. 1).
+- Demonstrates a potential shift in informational authority from journalistic institutions toward platform-based infrastructural systems (PDF p. 12).
+- Combines broad and granular (source-specific) measures of trust in news in one research design.
+- Raises implications for the economic sustainability of news organisations in a platform-driven ecosystem (PDF p. 14).
 
 ## Methods
 
-- Representative survey of Italian adults conducted in September 2025.
-- Comparative analysis of trust across two AI configurations: AI as an intermediary in automated search results versus AI embedded in news organisations.
+A cross-sectional online survey was administered by Doxa to a representative sample of Italian adults (N=2017) between 1 and 18 September 2025, weighted to population proportions on gender, age, region, geographic area, education and employment (PDF p. 4–5). Analysis relied on descriptive statistics, t-tests for means comparisons, and a series of linear regression models (PDF p. 5). Trust was measured on 7-point scales at multiple granularities, with indices built for news in general, television, traditional newspapers, digital outlets, and social media news accounts. Dependent variables were trust in AI-generated search results and trust in news produced with AI — the latter measured both without a source and across eight distinguished sources (PDF p. 6).
 
 ## Findings
 
-- AI-generated search results are trusted more by Italian audiences than AI-involved news produced by news organisations.
-- Audience trust in AI varies according to the configuration in which AI is deployed.
-- The relative trust advantage of search results points to the increasingly significant role of search intermediaries in how audiences access and evaluate information.
+- Trust in AI-generated search results (mean 4.48) exceeded trust in news in general (3.64) and all specific media types except information from Google (4.59) (PDF p. 7).
+- Paired t-tests showed respondents trusted AI-generated search results 0.74 more than news and 0.71 more than news produced with AI (PDF p. 7).
+- The regression model for trust in AI-generated search results explained 48.5% of variance, with use of AI-generated search results the strongest predictor (standardised beta 0.456) (PDF p. 7–8).
+- Trust in news had a positive effect on trust in AI-generated search results, contrary to algorithmic aversion expectations (PDF p. 7).
+- Across all eight source-specific models, trust in news was a positive and statistically significant predictor of trust in news produced with AI, contradicting H1b (PDF p. 10).
+- Among AI-produced news sources, traditional news organisations (3.69) and Google/YouTube (3.56) received the highest trust levels (PDF p. 9).
+- Women, younger adults (18–24), and centrist respondents tended to trust AI-generated search results most; political leaning was not a significant predictor (PDF p. 7, 13).
+- Use of AI was the strongest predictor of trust in news produced with AI, while knowledge about AI was largely not significant (PDF p. 9).
+
+## Limitations
+
+- The study did not examine how trust varies across news topics, which prior research suggests matters (PDF p. 14).
+- The analysis is based on cross-sectional data from a single country, limiting generalisability and precluding causal claims (PDF p. 14).
 
 ## Connections
 
-This paper sits within the strand of research on public perceptions of AI in the information ecosystem and complements work on how audiences evaluate AI-generated and AI-labelled content, such as [[Hameleers2026-mc]] and [[Gottfried2026-ww]]. Its focus on AI embedded in journalism and news organisations connects it to studies of newsroom AI adoption and its reception, including [[Dierickx2026-tw]] and [[Baym2026-tr]].
+This paper sits within the consumption-side literature on how audiences perceive AI in journalism and the broader debate on platformisation of trust. Its focus on public perceptions of AI-produced news connects it to [[Gilardi2026-hw]] and other work on AI's role in the information ecosystem under the same topic; its findings on media trust and platform authority relate to [[Fletcher2026-lv]]. Among the listed papers, few address the specific question of trust transfer from journalism to AI-generated content, so the intellectual overlap is primarily thematic rather than directly cumulative.

@@ -1,22 +1,149 @@
 {
-  "abstract": "This article investigates what shapes audiences' trust in different configurations of AI use within the information ecosystem, distinguishing between AI acting as an intermediary in automated search results and AI embedded within news organisations. Drawing on a representative survey of Italian adults conducted in September 2025, the study compares trust patterns across these two contexts. The findings indicate that AI-generated search results are trusted more than AI-produced news, pointing to the growing role of search intermediaries in the information ecosystem.",
+  "abstract": "This article investigates what drives Italian audiences' trust across different configurations of AI use in the information ecosystem, distinguishing between AI acting as an intermediary (automated search results) and AI embedded within journalistic organisations. Drawing on a representative survey of Italian adults (N=2017) conducted in September 2025, the authors find that AI-generated search results are trusted more than news, and that trust in news is positively associated with trust in news produced with AI. These findings challenge the assumption of 'algorithmic aversion' even in a traditional media setting like Italy, suggesting a shift in the foundations of media trust toward platform-based infrastructures.",
   "key_claims": [
-    "Audience trust in AI varies depending on the configuration in which AI is deployed within the information ecosystem.",
-    "AI-generated search results command higher trust than AI-involved news produced by news organisations.",
-    "Search intermediaries are playing an increasingly significant role in how audiences access and trust information."
+    "AI-generated search results receive higher trust than news, pointing to platforms' growing role as primary information providers.",
+    "Trust in news is positively associated with trust in news produced with AI regardless of the source, contradicting expectations of algorithmic aversion.",
+    "Trust in AI-produced content is better understood through pre-existing institutional trust patterns rather than the human-versus-algorithm binary.",
+    "Italy serves as a privileged case because of its high political parallelism and traditionalist, technology-resistant information ecosystem.",
+    "Trust may function as a general orientation toward information providers, so audiences do not clearly distinguish AI-produced from human-produced content."
   ],
   "methods": [
-    "Representative survey of Italian adults conducted in September 2025.",
-    "Comparative analysis of trust across two AI configurations: AI as an intermediary in automated search results versus AI embedded in news organisations."
+    "The authors used a cross-sectional online survey administered to a representative sample of Italian adults between 1 and 18 September 2025.",
+    "The survey, with 2017 respondents, was administered by Doxa and weighted to reflect population proportions on gender, age, region, area, education and employment.",
+    "Analysis relied on descriptive statistics, t-tests for means comparison, and a series of linear regression models.",
+    "Trust measures were built at multiple granularities using 7-point scales, including indices for news in general, television, traditional newspapers, digital outlets, and social media news accounts.",
+    "Dependent variables included trust in AI-generated search results and trust in news produced with AI measured both without a source and across eight distinguished sources."
   ],
   "findings": [
-    "AI-generated search results are more trusted by Italian audiences than AI-involved news.",
-    "The relative trust advantage of search results highlights the growing importance of search intermediaries in the information ecosystem."
+    "Trust in AI-generated search results (mean 4.48) exceeded trust in news in general (3.64) and all specific media types except information from Google (4.59).",
+    "Paired t-tests showed respondents trusted AI-generated search results 0.74 more than news and 0.71 more than news produced with AI.",
+    "The regression model for trust in AI-generated search results explained 48.5% of variance, with use of AI-generated search results the strongest predictor.",
+    "Trust in news had a positive effect on trust in AI-generated search results, contrary to algorithmic aversion expectations.",
+    "Across all eight source-specific models, trust in news was a positive and statistically significant predictor of trust in news produced with AI, contradicting H1b.",
+    "Among AI-produced news sources, traditional news organisations and Google/YouTube received the highest trust levels.",
+    "Women, younger adults (18-24), and centrist respondents tended to trust AI-generated search results most.",
+    "Use of AI was the strongest predictor of trust in news produced with AI, while knowledge about AI was largely not significant."
   ],
   "contributions": [
-    "Provides empirical evidence on audience trust in AI across distinct roles (intermediary search vs. embedded in news) using a representative national sample.",
-    "Contributes to understanding the differentiated dynamics of trust in AI within the Italian media and information ecosystem."
+    "Offers empirical evidence on Italian audiences' trust in AI across two configurations: AI as an intermediary in search results and AI embedded in journalistic production.",
+    "Challenges the prevailing 'algorithmic aversion' framework by showing trust in news transfers positively to AI-produced content.",
+    "Demonstrates a potential shift in informational authority from journalistic institutions toward platform-based infrastructural systems.",
+    "Provides a comprehensive research design combining broad and granular (source-specific) measures of trust in news.",
+    "Raises implications for the economic sustainability of news organisations in a platform-driven ecosystem."
   ],
-  "framing": "The paper is situated within research on audience trust, AI in journalism, and the evolving information ecosystem, positioning itself in debates about how automation and AI intermediaries reshape public trust in news and search.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The study did not examine how trust varies across news topics, which prior research suggests matters.",
+    "The analysis is based on cross-sectional data from a single country, limiting generalisability and precluding causal claims."
+  ],
+  "framing": "The paper positions itself within research on AI's effects on journalism from the consumption perspective, engaging debates on media trust, platformisation, and the competing frameworks of 'algorithmic appreciation' versus 'algorithmic aversion.' It frames trust as a dynamic, processual phenomenon anchored in pre-existing institutional trust rather than a static disposition or a human-versus-algorithm binary.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": false
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": false
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": false
+      },
+      {
+        "page": 9,
+        "verified": false
+      },
+      {
+        "page": 7,
+        "verified": false
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 13,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "methods",
+        "index": 3
+      },
+      {
+        "field": "findings",
+        "index": 2
+      },
+      {
+        "field": "findings",
+        "index": 4
+      },
+      {
+        "field": "findings",
+        "index": 5
+      },
+      {
+        "field": "findings",
+        "index": 6
+      }
+    ],
+    "ratio": 0.722
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

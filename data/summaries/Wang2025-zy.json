@@ -1,27 +1,135 @@
 {
-  "abstract": "This article examines how generative AI is portrayed in newspaper coverage across the UK, US, China, and India, focusing on the utopian and dystopian visions that animate public discourse. Building on the concept of sociotechnical imaginaries and Cave and Dihal's framework of AI hopes and fears, the authors develop a quantitative methodology to map these narratives comparatively across the four national press contexts. The paper situates these media imaginaries in relation to broader political, economic, and cultural conditions shaping each country's discourse on AI.",
+  "abstract": "This article examines how generative AI is imagined in newspaper coverage across four leading AI nations—the United Kingdom, United States (Global North), China and India (Global South)—using the concept of sociotechnical imaginaries. Applying Cave and Dihal's framework of four utopian/dystopian dichotomies, the authors develop a quantitative methodology combining content analysis of direct quotations with computational topic modelling. They find that UK and US coverage leans dystopian (emphasising job displacement and misinformation) while Chinese and Indian coverage leans utopian (emphasising technological leadership, economic growth and social advancement), arguing these imaginaries reveal as much about the societies producing them as about AI itself.",
   "key_claims": [
-    "Public discourse on generative AI oscillates between technologically deterministic utopian and dystopian visions of the near future.",
-    "The concept of an 'AI imaginary' is a productive analytical lens for studying contested visions of generative AI's societal impact.",
-    "National newspaper coverage of generative AI varies systematically across the UK, US, China, and India, reflecting different sociopolitical contexts.",
-    "Cave and Dihal's framework of AI hopes and fears can be operationalised quantitatively to compare imaginaries across national press systems."
+    "How AI is imagined shapes not only its use but also its regulation and future adoption, making media imaginaries consequential for policy and social acceptance.",
+    "The same technological development can be imagined in both utopian and dystopian forms, because each hope forms part of a dichotomy containing inherent instabilities.",
+    "UK and US media coverage leans dystopian while Chinese and Indian coverage leans utopian, reflecting divergent national imaginaries of generative AI.",
+    "Chinese media imaginaries align with Jasanoff's elite-driven, stable, institutionally anchored vision emphasising desirable consequences, whereas UK/US debates are marked by elite dissensus.",
+    "AI imaginaries reveal national cultural norms and sentiments as much as they reveal the actual affordances of the technology."
   ],
   "methods": [
-    "Conceptual grounding in sociotechnical imaginaries and Cave and Dihal's typology of utopian/dystopian AI narratives.",
-    "Development of a quantitative content-analytic methodology to identify and map narratives in newspaper coverage.",
-    "Cross-national comparative analysis of newspapers from the UK, US, China, and India."
+    "The study applies Cave and Dihal's framework of four utopian/dystopian dichotomies to newspaper coverage from four countries selected as key players in generative AI across the Global North and South.",
+    "The authors analysed English-language newspapers from each country, including both left- and right-leaning outlets, over the period 1 November 2022 to 31 July 2023, yielding 3707 articles.",
+    "They selected every third article for manual coding (1240 articles) and analysed up to five direct quotations per article, drawing on Ferree et al.'s concept of 'standing' to assess salient voices.",
+    "Quotations were coded into the four dichotomies plus an 'other' category and rated −1 (dystopian), 0 (neutral) or +1 (utopian), with national averages calculated; intercoder reliability was high.",
+    "BERTopic computational topic modelling was used on presorted quotations to generate country-specific interpretable topic clusters identifying key narrative components."
   ],
   "findings": [
-    "Generative AI coverage in the four national presses is structured by recurring utopian and dystopian tropes.",
-    "There are notable cross-national differences in the prevalence and framing of particular hopes and fears about generative AI.",
-    "Media imaginaries reflect and reinforce nationally specific political and economic stakes around AI development."
+    "The immortality/inhumanity and gratification/alienation dichotomies show cross-national convergence, with dystopian views dominating the former and utopian views the latter across all countries.",
+    "For the ease/obsolescence dichotomy, all four countries were utopian but UK and US scored lower (0.15 and 0.24) than China and India (0.63 and 0.59).",
+    "For the dominance/uprising dichotomy, the UK, US and India expressed dystopian concern (−0.38, −0.40, −0.33) while China uniquely viewed it as utopian, scoring highest at 0.40.",
+    "UK media coverage balances optimism about workplace productivity with pronounced concern about job displacement, copyright, and existential risks, shaped by its accommodative journalistic culture.",
+    "US media narratives are marked by apprehension emphasising risks such as misinformation and job obsolescence, combining accommodative and monitorial journalistic roles.",
+    "Chinese media uniquely frame generative AI as a tool for national dominance and global technological leadership, shaped by a collaborative, state-aligned journalistic culture.",
+    "Indian media link generative AI's expected dominance to India's human capital and STEM strength, promoting a positive national identity while acknowledging ethical and security concerns."
   ],
   "contributions": [
-    "Provides a comparative empirical mapping of generative AI imaginaries across four major media systems.",
-    "Operationalises Cave and Dihal's qualitative framework into a quantitative method for media analysis.",
-    "Extends sociotechnical imaginaries research to the specific case of generative AI in news discourse.",
-    "Offers insights for understanding how national contexts shape public narratives about emerging AI technologies."
+    "Provides methodological and conceptual tools for comparative examination of sociotechnical imaginaries of generative AI across nations.",
+    "Operationalises Cave and Dihal's qualitative dichotomy framework into a quantitative mapping methodology combining content analysis of direct quotations with BERTopic topic modelling.",
+    "Addresses a gap in genuinely comparative AI imaginary research by including Global South countries (China and India) alongside Global North ones (UK and US).",
+    "Demonstrates empirically how national journalistic cultures and socio-economic contexts shape divergent utopian and dystopian AI narratives."
   ],
-  "framing": "The paper is positioned within media and communication studies and science and technology studies, drawing on the literature on sociotechnical imaginaries and AI narratives. It engages with debates about how media discourses shape public understanding of emerging technologies, particularly in cross-national comparative perspective.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    {
+      "text": "The study captures only a snapshot of a recent and rapidly evolving discourse, and would benefit from a longitudinal approach.",
+      "page": 16,
+      "quote": "A key limitation of this study lies in the relatively recent and evolving nature of public discourse on generative AI."
+    },
+    {
+      "text": "Prioritising direct quotations excludes arguments from actors who are not directly quoted, suggesting future research incorporate broader textual analysis.",
+      "page": 17,
+      "quote": "this approach ensures analytical clarity, a manageable scope and a focused examination of amplified voices, it excludes arguments from actors who are not directly quoted"
+    },
+    {
+      "text": "The analysis was restricted to English-language newspapers, which may intertwine with social status within countries.",
+      "page": 5,
+      "quote": "We restricted our selection to English-language newspapers to maintain analytical consistency."
+    }
+  ],
+  "framing": "The paper positions itself within science and technology studies scholarship on sociotechnical imaginaries, engaging Jasanoff and Kim's foundational definition and later critiques by Mager, Katzenbach and Cave that emphasise imaginaries as multiple, contested and commodified. It applies Cave and Dihal's eight-narrative dichotomy framework and Hanitzsch et al.'s typology of journalistic roles to a comparative media analysis of generative AI across the Global North and South.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 16,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

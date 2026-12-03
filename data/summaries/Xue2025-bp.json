@@ -1,25 +1,133 @@
 {
-  "abstract": "This paper investigates the role of emotionality in fact-checking posts on social media in the United States, examining both how prevalent emotional language is in such posts and how it shapes audience engagement and sentiment toward fact-checked targets. Drawing on social psychological frameworks, the authors analyze message-level factors that influence public response to fact-checking content. The study addresses a tension between fact-checking's normative claim to objectivity and the strategic use of emotional appeals to drive engagement.",
+  "abstract": "This study examines the use of emotional language ('emotionality') in fact-checking posts on social media and its effects on public engagement and public sentiment toward fact-checked targets. Analyzing 49,270 fact-checking posts and 525,604 comments from 10 U.S. IFCN-verified fact-checking organizations on Facebook (2017–2022), the authors find that emotionality boosts engagement but is negatively associated with public sentiment toward fact-checked targets—even when the checked claims are verified as true. The findings suggest emotionality as a fact-checking strategy increases visibility but may compromise fact-checking effectiveness through a spillover effect.",
   "key_claims": [
-    "Fact-checking posts on social media frequently exhibit heightened emotionality despite the practice's association with objective information provision.",
-    "Emotionality functions as a meaningful message-level factor shaping audience engagement with fact-checking content.",
-    "Emotional framing in fact-checks influences public sentiment toward the targets being fact-checked."
+    "Emotionality in fact-checking posts increased over the study period, reflecting a broader 'emotional turn' in journalism.",
+    "Emotionality increases public engagement with fact-checking posts.",
+    "Emotionality is negatively associated with public sentiment toward fact-checked targets, including those verified as true, indicating a spillover effect.",
+    "Fact-checkers cover false information with more emotionality than true information, reflecting a negativity bias in language use.",
+    "Using emotionality to boost engagement risks undermining the core objective and effectiveness of fact-checking."
   ],
   "methods": [
-    "Computational and/or content analysis of fact-checking posts on social media in the U.S. context (specific platforms and corpus details not provided in available abstract).",
-    "Analysis informed by social psychological frameworks on message-level predictors of public engagement.",
-    "Examination of relationships between emotionality features of posts and downstream engagement and sentiment outcomes."
+    "The authors collected fact-checking posts from CrowdTangle for 10 U.S. IFCN-verified organizations on Facebook, filtering by URL keywords to identify fact-checking content over October 2017 to October 2022.",
+    "Comments were scraped using Facepager, retrieving up to the top 25 most relevant comments per post, yielding 525,604 comments.",
+    "Emotionality was operationalized as sentiment magnitude computed via the Google Cloud Natural Language API, ranging from 0 to positive infinity regardless of valence.",
+    "Fact-checking labels and topic hashtags were scraped with Beautiful Soup and annotated by two trained research assistants with acceptable intercoder reliability.",
+    "Public sentiment toward fact-checked targets was measured via entity-targeted sentiment analysis, defining targets as entities appearing in both posts and their comments.",
+    "Negative binomial regression modeled engagement, while linear regression models tested sentiment and emotionality-veracity relations, controlling for post length, posting time, and follower count."
   ],
   "findings": [
-    "Fact-checking posts contain substantial emotional content rather than purely neutral, objective framing.",
-    "Emotionality is associated with patterns of audience engagement with fact-checking posts.",
-    "Emotionality in fact-checks shapes public sentiment toward the fact-checked targets (specific directional effects not available from abstract excerpt)."
+    "Emotionality in fact-checking posts rose approximately 13.5% over the study period, with spikes around elections and the COVID-19 outbreak.",
+    "Editorial fact-checkers used higher emotionality than independent fact-checkers.",
+    "Emotionality was positively associated with overall engagement and with nearly all nine individual engagement metrics.",
+    "Emotionality was negatively associated with public sentiment toward fact-checked targets across models.",
+    "Fact-checked false information carried more emotionality than true, mixture, or unknown information.",
+    "The negative sentiment association held for both true and false fact-checked information, while emotionality was positively associated with sentiment only for unknown information."
   ],
   "contributions": [
-    "Provides empirical evidence on the prevalence of emotionality in social media fact-checking, a topic the authors identify as understudied.",
-    "Links message-level emotional features to both engagement metrics and target-directed sentiment, bridging fact-checking research and affective communication scholarship.",
-    "Offers practical implications for designing fact-checking strategies that balance objectivity with audience engagement."
+    "Provides the most comprehensive fact-checking dataset to date, combining posts and comments across five years and 10 organizations.",
+    "Introduces entity-targeted sentiment analysis to precisely assess public sentiment toward specific fact-checked targets.",
+    "Documents an 'emotional turn' and negativity bias in fact-checking language use, extending journalism theory to the fact-checking context.",
+    "Reveals an unintended spillover effect whereby emotionality lowers sentiment even toward truthful claims, with implications for fact-checking practice and policy."
   ],
-  "framing": "The paper sits at the intersection of misinformation/fact-checking research and social psychological theories of persuasive and emotional communication. It positions itself against an implicit norm that fact-checking should be dispassionate and objective, instead asking how emotional appeals operate within this corrective genre on social media.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "Public engagement is operationalized only through Facebook reception-oriented metrics, omitting production-oriented engagement.",
+    "Entity-targeted sentiment scores do not fully capture attitudinal nuance or contextual meaning in comments.",
+    "Data distribution is imbalanced, with findings predominantly influenced by independent organizations such as Snopes.com and by skewed veracity label counts.",
+    "The study is observational and correlational, not causal, so experiments are needed to establish causal effects."
+  ],
+  "framing": "The paper positions itself within digital journalism, fact-checking, and computational communication research, drawing on emotional contagion theory, affective processing theory, and the negativity bias literature to examine the tension between engagement-driven emotionality and journalistic objectivity.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": false
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": false
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 15,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "key_claims",
+        "index": 0
+      },
+      {
+        "field": "methods",
+        "index": 2
+      }
+    ],
+    "ratio": 0.882
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

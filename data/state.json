@@ -126,10 +126,10 @@
         "generative-ai-imaginaries",
         "conceptual-fragmentation-reviews"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "e986458b0204112456cd40c8917f0f772d7ecf22a4412657e44c8c6bd9fac0f7",
       "podcast_linked": false,
-      "last_processed": "2026-07-08T14:45:44.684613+00:00",
+      "last_processed": "2026-12-03T13:37:19.648819+00:00",
       "assign_fp": "077ba20ef241a7b479d8637af67d0075a4de3bcc961583091da92e8a31f56df7"
     },
     "bibtex:Achmann-Denkler2026-lx": {
@@ -1599,10 +1599,10 @@
         "information-disorder",
         "electoral-social-media-analysis"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "c7a1c58652b9abd415b1f9f4491c609af9edf48104bd72bea16fed603c6a57c2",
       "podcast_linked": false,
-      "last_processed": "2026-11-07T14:16:04.377070+00:00",
+      "last_processed": "2026-12-03T13:35:12.071279+00:00",
       "assign_fp": "22b2d9b228e5a632269fb9b434503c8ddff4722b1ac1a9ace628176d4b229593"
     },
     "bibtex:Waight2025-al": {
@@ -1695,10 +1695,10 @@
         "coordinated-inauthentic-behavior",
         "computational-methods-for-social-media-research"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "a23209aa11937b878056c7f32f0eba80aca30a6fc5958ea1524bd7a435260f41",
       "podcast_linked": false,
-      "last_processed": "2026-07-10T14:17:32.324129+00:00",
+      "last_processed": "2026-12-03T13:39:09.808116+00:00",
       "assign_fp": "5885e610b3dba94d0c2111ae9cf067b6e6059844bc0496c09cbc249e2917d640"
     },
     "bibtex:Votta2025-xz": {
@@ -1707,10 +1707,10 @@
         "platform-governance-and-data-access",
         "social-media-platform-dynamics"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "bac0fb34e310fea459f150138b593fb7366c4e81c22b4eabc95db869c5ac4e14",
       "podcast_linked": false,
-      "last_processed": "2026-07-10T14:17:32.324132+00:00",
+      "last_processed": "2026-12-03T13:36:21.501433+00:00",
       "assign_fp": "cf3e8abdbcc123f16425d7650b1dc387567589687f5362d170c1c0d27204ac10"
     },
     "bibtex:Di-Marco2025-aa": {
@@ -1961,10 +1961,10 @@
         "political-polarization-and-partisanship",
         "computational-methods-for-social-media-research"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "21bb3fa32314a739f3b1a108420584138bbe51049d061ec510ab774078673b4e",
       "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.267914+00:00",
+      "last_processed": "2026-12-03T13:32:25.641869+00:00",
       "assign_fp": "e7533510fd0b33262838da217d53aed9dfd6468ab7b610eebb62a028bf213f5d"
     },
     "bibtex:Tornberg2025-ir": {
@@ -1997,10 +1997,10 @@
         "information-disorder",
         "climate-and-misinformation-message-interventions"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "de1ceceba38b816e160b50f4dbdb9f2f827e9a3155ddb54ac57471fbd6e37323",
       "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.268236+00:00",
+      "last_processed": "2026-12-03T13:38:07.953214+00:00",
       "assign_fp": "94b39ad92c1fd739a56434817b31bd2c6753522dcfad4e1a568af6ae2ae13036"
     },
     "bibtex:Bastos2025-ol": {
@@ -2189,10 +2189,10 @@
         "llms-for-content-analysis",
         "computational-methods-for-social-media-research"
       ],
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "65b7b658a9f3a940477600541302bf68450520a6ceed238791b0cf6e973dc17c",
       "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.270781+00:00",
+      "last_processed": "2026-12-03T13:34:13.586765+00:00",
       "assign_fp": "204dbecad78459a51e60f7c10a62ef0f3e959f06096ef291edcdafc26206397c"
     },
     "bibtex:Lai2024-to": {
@@ -3444,11 +3444,11 @@
       "assign_fp": "c5317b530450c59432705fbd3c59c11e7f3950de576bff596682b3fe19e07b18",
       "doi": "10.1177/02673231261473432",
       "title": "Trust beyond algorithms: What drives Italian audiences’ perceptions of search results and news produced with AI",
-      "pdf_source": "abstract_only",
+      "pdf_source": "drive",
       "content_hash": "f2f8e7892f92132beeb85bfb53e7f05515948814ed05f56d773781735be45605",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-08-16T07:17:29.868046+00:00"
+      "last_processed": "2026-12-03T13:33:14.043245+00:00"
     },
     "bibtex:Groebner2026-pc": {
       "note_path": "Papers/Groebner2026-pc.md",

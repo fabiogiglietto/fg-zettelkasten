@@ -1,26 +1,125 @@
 {
-  "abstract": "This paper develops a new method for detecting coordinated link-sharing behavior on Facebook that goes beyond reliance on post-timing, which manipulators can easily alter. The authors exploit statistical regularities in the speed and frequency of link sharing across accounts to identify coordination. They validate the approach on a corpus of 11.2 million Facebook link posts drawn from roughly 16,000 sources.",
+  "abstract": "This paper introduces a statistical method for detecting coordinated link sharing on Facebook that goes beyond simple post-timing thresholds by modeling both the speed (inter-arrival time) and frequency of identical link shares between pages. The authors fit mixtures of exponential and negative binomial distributions to derive data-driven thresholds (27 seconds and 9 shares) and apply the method to 11.2 million link posts from 16,169 popular US-politics-focused English-language Facebook pages collected from CrowdTangle between January and April 2021. They find that roughly 23% of these pages engaged in coordinated sharing, with right-wing domains receiving nearly twice as many coordinated links as left-wing ones, and identify both overt corporate networks and covert networks of seemingly independent pages.",
   "key_claims": [
-    "Existing coordination detection methods are vulnerable to evasion because they depend heavily on post-timing signals that are trivially manipulable.",
-    "Speed and frequency of link sharing exhibit highly regular statistical patterns that can serve as more robust indicators of coordination.",
-    "These statistical regularities can be operationalized into a detection method that improves on prior timing-based approaches."
+    "Existing Facebook coordination detection relying on fixed time thresholds is fundamentally limited because those thresholds are context-dependent and easily evaded by actors who slow their sharing.",
+    "Coordination should be defined by both temporal proximity and frequency of sharing identical links, since fast sharing alone can be disguised by slow repetitive sharing.",
+    "A statistical mixture-model approach yields thresholds that can be recalibrated across contexts, platforms, and content types while remaining human-interpretable.",
+    "Coordinated sharing is common among the most popular US-politics Facebook pages, challenging claims of a diverse marketplace of ideas."
   ],
   "methods": [
-    "Analysis of a large-scale Facebook dataset comprising 11.2 million link posts.",
-    "Sourcing of posts from a curated list of approximately 16,000 accounts or domains.",
-    "Statistical modeling of sharing speed and frequency distributions to identify coordinated activity.",
-    "Empirical validation of the detection approach on the Facebook corpus."
+    "The authors collected 11.24 million link posts from 16,169 top English-language Facebook pages that referenced one of eight top US politicians, using the CrowdTangle API between January and April 2021.",
+    "They fit a mixture of exponential distributions to inter-arrival time data using the Python EMM package, selecting the best model via Decomposed Normalized Maximum-likelihood Codelength (DNML).",
+    "They fit a two-component mixture of negative binomial distributions to the frequency data using SciPy, repeating the process five times to set the repetitive-sharing threshold.",
+    "They built a daily co-sharing network where nodes are pages and edges connect pages sharing at least one identical link, running a Python CrowdTangle parser nightly.",
+    "Validation involved manual coding of page pairs near the thresholds by a co-author to look for evidence of co-management or common ownership.",
+    "Web domains were classified using Media Bias Fact Check and manual coding following Guess et al. (2021) to distinguish political from non-political sites, with two coders achieving high reliability."
   ],
   "findings": [
-    "Link-sharing speed and frequency display consistent statistical regularities across accounts.",
-    "These regularities can be leveraged to detect coordinated sharing behavior on Facebook.",
-    "The approach is validated on a large empirical dataset of Facebook link posts."
+    "The models identified thresholds of 27 seconds inter-arrival time for fast sharing and 9 shares for repetitive sharing.",
+    "About 5.5% of links and 23% of pages were involved in coordinated sharing.",
+    "Repetitive sharing dominated coordination, involving 20.47% of pages with an average inter-arrival time of roughly two hours, showing slow sharing can evade detection.",
+    "Right-leaning political domains received over 54% of coordinated links to political news sites, while left-leaning categories received only 28%.",
+    "A substantial share of coordinated links went to non-political domains, accounting for 45.5% of links to top domains.",
+    "The method revealed both overt corporate networks (Hearst, Gray TV, Epoch Media) and covert networks of seemingly independent pages controlled by the same entity (Aurora Media, 100 Percent Fed Up, Dorr brothers).",
+    "Manual validation confirmed high rates of co-management evidence, with 87% of fast-sharing pairs and 93% of fast-and-repetitive pairs showing strong evidence of common ownership."
   ],
   "contributions": [
-    "A methodological advance in coordination detection that reduces dependence on easily manipulated post-timing features.",
-    "Introduction of speed- and frequency-based statistical signatures as detection signals.",
-    "Empirical application and validation at scale using millions of Facebook link posts."
+    "A statistically grounded, recalibratable method for distinguishing coordinated from organic link sharing using both timing and frequency distributions.",
+    "The first near-platform-wide estimate of coordinated link sharing among Facebook pages in the US political context.",
+    "Demonstration that previously used fixed thresholds (e.g., 10 seconds, 5 shares) would miss substantial coordination, underscoring the need for context-specific calibration.",
+    "Documentation of specific overt and covert coordination networks and evidence of right-wing partisan asymmetry in coordinated sharing.",
+    "Practical guidance for researchers on data access challenges following the shutdown of CrowdTangle and restriction of platform APIs."
   ],
-  "framing": "The paper situates itself within the literature on detecting coordinated inauthentic behavior and social media manipulation, responding to known weaknesses in timing-based coordination detection. It contributes to computational social science and platform integrity research by proposing more evasion-resistant detection signals.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The analysis only captured coordinated sharing within a one-day window and did not examine longer time horizons due to exponentially growing computational cost.",
+    "The study focused only on co-sharing of identical links, not on content similarity such as similar links or images, which generative AI may make easier to exploit.",
+    "The follower/following network was not available from CrowdTangle and thus not used as a feature for detecting coordination.",
+    "The findings are offered as an upper bound on plausible coordinated sharing and include some sharing that may be harmless, such as promotion across pages owned by the same newspaper chain."
+  ],
+  "framing": "The paper positions itself within the post-2016 research program on platform manipulation and coordinated inauthentic behavior, which has largely focused on Twitter and on simple post-timing thresholds. It advances the smaller literature on Facebook coordination (e.g., Giglietto et al. 2020, Ayers et al. 2021) by drawing on work on long-tailed and non-Poissonian inter-arrival time distributions to build a more generalizable, interpretable statistical detection method.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 17,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

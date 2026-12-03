@@ -1,23 +1,145 @@
 {
-  "abstract": "This paper reports on a field experiment in Brazil that examined the effects of deactivating WhatsApp on users' political knowledge, beliefs, and exposure to misinformation. Conducted in the context of Brazilian elections, the study addresses how messaging platforms—distinct from traditional social media feeds—shape political information environments. The authors use a deactivation design to causally estimate WhatsApp's influence on users' informational and attitudinal outcomes.",
+  "abstract": "This paper reports a randomized field experiment conducted during the 2022 Brazilian presidential election that tested the effects of reducing exposure to multimedia content on WhatsApp—a leading messaging app in the Global South and a channel for misinformation. Treated participants were asked to disable automatic multimedia downloads and refrain from viewing images, videos, and audio on WhatsApp for three weeks before the election. The intervention significantly reduced recall of widely circulating false rumors, but, consistent with media minimal-effects theory, did not change belief accuracy, political polarization, or subjective well-being.",
   "key_claims": [
-    "WhatsApp, as an encrypted messaging platform, plays a distinct role in political information ecosystems compared to feed-based social media.",
-    "Deactivating WhatsApp has measurable effects on users' exposure to misinformation and political beliefs in Brazil.",
-    "Understanding misinformation requires looking beyond traditional public-facing social media feeds to private messaging platforms."
+    "Most misinformation scholarship focuses on feed-based platforms in advanced democracies, leaving a gap regarding messaging apps like WhatsApp that dominate the Global South.",
+    "The study is the first to measure the direct causal effects of WhatsApp usage on misinformation exposure and downstream attitudes.",
+    "Reducing multimedia exposure significantly lowered recall of false rumors but did not alter belief accuracy, polarization, or well-being, supporting a minimal-effects view.",
+    "Multimedia content is the dominant format for misinformation on WhatsApp, justifying the focus on deactivating multimedia rather than full deactivation."
   ],
   "methods": [
-    "Field experiment using a WhatsApp deactivation design, in which participants were induced to stop using the platform for a period of time.",
-    "Conducted in Brazil, likely around an electoral period, with comparisons between treated (deactivated) and control users.",
-    "Measurement of political knowledge, beliefs, and misinformation exposure as outcomes."
+    "A multimedia deactivation field experiment with Brazilian WhatsApp users during the three weeks before the October 2, 2022 presidential election.",
+    "Participants were recruited via Facebook ads leading to a Qualtrics baseline survey, then filtered by willingness, over 10 minutes daily WhatsApp use, and mobile-only use.",
+    "Treatment assignment was block randomized across age, education, and gender into a three-week treatment group and a three-day control group.",
+    "Compliance was measured behaviorally via weekly screenshots of WhatsApp storage statistics showing bytes of media downloaded, yielding a 74.8% compliance rate.",
+    "A post-treatment survey three days after the election measured self-reported exposure and belief accuracy for four true and four false stories scraped from fact-checking sites and Google News, plus polarization and well-being.",
+    "Analyses used intention-to-treat OLS models (unadjusted and covariate-adjusted) with HC2 robust standard errors and complier average causal effects models via instrumental variables."
   ],
   "findings": [
-    "The paper reports causal effects of WhatsApp deactivation on users' information environments and political attitudes in Brazil (specific magnitudes not available from abstract alone)."
+    "The deactivation reduced behavioral multimedia consumption and also led to a small reduction in overall self-reported WhatsApp usage.",
+    "Self-reported exposure to false rumors fell by 0.38 SD, a roughly 40% reduction, with treated participants recalling 0.61 versus 1.02 false headlines in control.",
+    "The reduction in self-reported exposure was larger for false stories than for true stories, with the difference being 66% higher and statistically significant.",
+    "There was no statistically significant effect of deactivation on belief accuracy for either true or false stories.",
+    "Deactivation had no significant effect on the aggregate polarization index, though social polarization showed a modest reduction.",
+    "No effects were found on the subjective well-being index or any of its five component measures.",
+    "Heavy WhatsApp political-news consumers improved at identifying false rumors after deactivation, while infrequent users became worse at it.",
+    "Treated users did not substitute other social media platforms but did report watching more television."
   ],
   "contributions": [
-    "Provides experimental causal evidence on the political effects of a major encrypted messaging platform, extending a literature that has focused predominantly on Facebook and Twitter.",
-    "Expands the empirical scope of misinformation research to private, non-feed-based platforms.",
-    "Offers evidence from Brazil, a key non-U.S. context where WhatsApp is central to political communication."
+    "Provides the first causal evidence on the effects of WhatsApp usage on misinformation exposure and political attitudes, extending deactivation research beyond Facebook and the US context.",
+    "Introduces a novel multimedia-deactivation design with behavioral compliance verification via storage screenshots, addressing challenges of studying an encrypted messaging app.",
+    "Adds evidence to the media minimal-effects tradition by showing reduced misinformation recall does not translate into changed beliefs, polarization, or well-being.",
+    "Highlights heterogeneous effects among heavy political-news consumers and underscores the need for research on social media effects in the Global South."
   ],
-  "framing": "The paper situates itself within the broader literature on social media, misinformation, and democratic politics, while pushing that conversation beyond its typical focus on feed-based platforms like Facebook and Twitter. It contributes to debates about platform effects in the Global South and the comparative role of encrypted messaging apps in shaping political behavior.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    {
+      "text": "Exposure could only be measured through self-report/recall because WhatsApp's end-to-end encryption prevents behavioral measurement of content exposure.",
+      "page": 2,
+      "quote": "This makes it impossible to get direct, be-havioral measures of exposure to any type of content"
+    },
+    {
+      "text": "The study's scope cannot rule out WhatsApp's role as a coordination and mobilization tool, such as in the January 8, 2023 events.",
+      "page": 15,
+      "quote": "This limited scope does not rule out the use of WhatsApp as a coordination and mobilization tool"
+    },
+    {
+      "text": "Running the experiment during a highly polarized election creates a high-information, high-choice environment where motivated reasoning may act as a boundary condition and television substitution may bias results.",
+      "page": 16,
+      "quote": "election periods also provide voters with a high-information environment, in which social media and news are ﬂooded with political information"
+    },
+    {
+      "text": "The study is only powered to detect small effects (Cohen's d above 0.2 SD) and may miss even smaller population effects; heterogeneous effects were not preregistered with adequate power.",
+      "page": 16,
+      "quote": "Our study is well-powered to detect small effect sizes (80% of power for Cohen’s d 1 0:2 SD)"
+    }
+  ],
+  "framing": "The paper positions itself within the literature on social media and misinformation, explicitly critiquing its concentration on feed-based platforms in advanced democracies and extending it to messaging apps in the Global South. It engages with the 'illusory truth effect' hypothesis and the mass-media minimal-effects tradition, building methodologically on prior Facebook deactivation experiments.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 18,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }
