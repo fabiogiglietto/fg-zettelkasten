@@ -58,7 +58,6 @@ Detection and analysis of coordinated link-sharing, inauthentic networks, and ma
 - [[Thiele2025-ol]]
 - [[Yang2025-iv]]
 - [[Zhao2025-ny]]
-- [[noauthor_undated-bm]]
 
 ## All papers (Dataview)
 

@@ -76,10 +76,12 @@ processing:
   # Their state entries are deliberately left in place.
   #
   # The junk keys themselves can only be fixed upstream in toread; this list is
-  # the downstream quarantine. Note that noauthor_undated-bm is NOT skipped — it
-  # is a real paper (the FIES deceptive-networks study) that merely has a junk
-  # feed title ("cib.pdf"), and it is cited from the Structures notes.
+  # the downstream quarantine. noauthor_undated-bm (the FIES deceptive-networks
+  # study, junk feed title "cib.pdf") was a real paper but was dropped on
+  # 2026-12-03 at the owner's request: its PDF no longer resolves in Paperpile
+  # or Drive. Its note was deleted, its summary and state entry kept.
   skip_keys:
+    - noauthor_undated-bm
     - noauthor_undated-bz
     - noauthor_undated-fm
     - noauthor_undated-jo
