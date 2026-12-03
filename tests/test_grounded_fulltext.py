@@ -268,3 +268,84 @@ def test_pdf_text_cache_keeps_the_source_and_refetches_legacy_files(tmp_path):
     assert _pdf_text_and_source(cfg, source, PAPER) == (TEXT, "paperpile")
     assert _pdf_text_and_source(cfg, source, PAPER) == (TEXT, "paperpile")
     assert source.calls == 1                       # second read from the v2 cache
+
+
+# -- review fixes (PR #119 follow-up) ----------------------------------------
+
+def test_a_prose_mention_of_references_is_not_a_cut():
+    pages = [(1, "body " * 800),
+             (9, "In the conclusion, these references suggest, however, that "
+                 "platforms matter. We conclude that X.")]
+    text = fulltext.prepare(pages, max_chars=100_000)
+
+    assert text.endswith("We conclude that X.")
+
+
+def _doc(pages):
+    return grounding.Document(fulltext.assemble_pages(pages))
+
+
+def test_quote_wholly_on_the_next_page_is_relocated_not_verified():
+    doc = _doc([(1, "alpha beta gamma delta"),
+                (2, "we find that the effect of exposure is strong and robust")])
+
+    assert doc.locate("we find that the effect of exposure is strong", 1) == ("relocated", 2)
+
+
+def test_scattered_phrases_do_not_add_up_to_a_quote():
+    doc = _doc([(1, "the effect of exposure"), (2, "we show the results"),
+                (3, "no effect of the treatment")])
+
+    assert doc.locate("we show the effect of the treatment", 2)[0] == "unverified"
+
+
+def test_words_far_apart_on_one_page_are_not_a_match():
+    doc = _doc([(1, "we show " + "filler " * 50 + "the effect of the treatment")])
+
+    assert doc.locate("we show the effect of the treatment", 1)[0] == "unverified"
+
+
+def test_quote_across_a_page_break_is_found_from_either_side():
+    doc = _doc([(7, "one two three four five"), (8, "six seven eight nine ten")])
+
+    assert doc.locate("four five six seven eight nine", 7) == ("verified", 7)
+    assert doc.locate("four five six seven eight nine", 8) == ("relocated", 7)
+    assert doc.locate("three four five six seven eight nine ten", 3) == ("relocated", 7)
+
+
+def test_failed_retry_keeps_the_first_summary():
+    class _Flaky(_Claude):
+        def complete_json(self, **kw):
+            if self.prompts:
+                raise ValueError("no JSON found in response")
+            return super().complete_json(**kw)
+
+    claude = _Flaky([_reply(BAD)])
+    s = summarizer.summarize_paper(PAPER, TEXT, claude, "m")
+
+    assert s["key_claims"] == ["Networks share more bad news."]
+    assert s["grounding"]["flagged"] is True
+
+
+def test_full_text_summary_without_quotes_is_retried_and_flagged():
+    plain = {"abstract": "a", "key_claims": ["k"], "methods": ["m"], "findings": ["f"],
+             "contributions": [], "framing": "f"}
+    claude = _Claude([plain, dict(plain)])
+    s = summarizer.summarize_paper(PAPER, TEXT, claude, "m")
+
+    assert len(claude.prompts) == 2
+    assert "no page and verbatim quote" in claude.prompts[1]
+    assert s["grounding"]["flagged"] is True
+
+
+def test_new_note_text_only_for_a_new_full_text_paper(tmp_path):
+    from src.main import _new_note_text
+
+    cfg = {"paths": {"cache_dir": str(tmp_path)}, "claude": {}}
+    source = _Source()
+    new = {id(PAPER)}
+
+    assert _new_note_text(cfg, source, PAPER, {"pdf_source": "drive"}, set()) is None
+    assert _new_note_text(cfg, source, PAPER, {"pdf_source": "abstract_only"}, new) is None
+    assert source.calls == 0
+    assert _new_note_text(cfg, source, PAPER, {"pdf_source": "drive"}, new) == TEXT

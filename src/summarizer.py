@@ -62,6 +62,35 @@ Your previous answer quoted passages that are not in the text:
 Answer again with the complete JSON object. Copy every quote exactly from the \
 page you cite, or drop the claim if the text does not support it."""
 
+_RETRY_NO_ANCHORS = """
+
+Your previous answer gave no page and verbatim quote for its key_claims, \
+methods and findings. Answer again with the complete JSON object, every item \
+of those three fields an object with "text", "page" and a "quote" copied \
+exactly from that page."""
+
+
+def _retry_note(report: dict) -> str:
+    if not report["unverified"]:
+        return _RETRY_NO_ANCHORS
+    failures = "\n".join(f'- "{u["quote"]}"' for u in report["unverified"])
+    return _RETRY_NOTE.format(failures=failures)
+
+
+def _effective_ratio(summary: dict, report: dict) -> Optional[float]:
+    """The grounding ratio, counting a summary with nothing checkable as 0.
+
+    A full-text summary whose items carry no usable quote (plain strings, null
+    pages, quotes too short to check) has not been grounded at all; it must
+    be retried and flagged like one whose quotes failed. Only a summary with
+    no items in the anchored fields has nothing to ground (None).
+    """
+    if report["ratio"] is not None:
+        return report["ratio"]
+    if any(summary.get(field) for field in ANCHORED_FIELDS):
+        return 0.0
+    return None
+
 # Below this share of verified quotes the summary is re-asked once and, if it
 # is still below, flagged (summary["grounding"]["flagged"]).
 DEFAULT_MIN_GROUNDING = 0.7
@@ -181,15 +210,23 @@ def summarize_paper(
     if anchored:
         summary = _split_anchors(summary)
         report = grounding.verify(summary, pdf_text)
-        if report["ratio"] is not None and report["ratio"] < min_grounding:
-            failures = "\n".join(f'- "{u["quote"]}"' for u in report["unverified"])
-            print(f"  grounding: {paper.bibtex_key} {report['ratio']:.0%} "
-                  f"verified — asking again")
-            retry = _split_anchors(ask(_RETRY_NOTE.format(failures=failures)))
-            retry_report = grounding.verify(retry, pdf_text)
-            if (retry_report["ratio"] or 0) > report["ratio"]:
-                summary, report = retry, retry_report
-        if report["ratio"] is not None and report["ratio"] < min_grounding:
+        ratio = _effective_ratio(summary, report)
+        if ratio is not None and ratio < min_grounding:
+            print(f"  grounding: {paper.bibtex_key} {ratio:.0%} verified — "
+                  f"asking again")
+            try:
+                retry = _split_anchors(ask(_retry_note(report)))
+            except Exception as exc:  # noqa: BLE001 - keep the first summary
+                # A malformed or failed retry must not lose a usable first
+                # summary, nor abort the run it is part of.
+                print(f"  grounding: retry failed for {paper.bibtex_key} ({exc}); "
+                      "keeping the first summary")
+            else:
+                retry_report = grounding.verify(retry, pdf_text)
+                retry_ratio = _effective_ratio(retry, retry_report)
+                if (retry_ratio or 0) > ratio:
+                    summary, report, ratio = retry, retry_report, retry_ratio
+        if ratio is not None and ratio < min_grounding:
             report["flagged"] = True
         print(f"  grounding: {paper.bibtex_key} "
               f"{report['verified'] + report['relocated']}/{report['anchored']} "
