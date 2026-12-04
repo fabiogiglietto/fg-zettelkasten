@@ -80,10 +80,13 @@ processing:
   # study, junk feed title "cib.pdf") was a real paper but was dropped on
   # 2026-12-03 at the owner's request: its PDF no longer resolves in Paperpile
   # or Drive. Its note was deleted, its summary and state entry kept.
+  # noauthor_undated-hb ("Untitled", no metadata, no PDF text in Paperpile or
+  # Drive) was dropped the same way on 2026-12-04.
   skip_keys:
     - noauthor_undated-bm
     - noauthor_undated-bz
     - noauthor_undated-fm
+    - noauthor_undated-hb
     - noauthor_undated-jo
     - noauthor_undated-pl
     - noauthor_undated-ue
