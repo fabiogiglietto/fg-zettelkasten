@@ -22,38 +22,38 @@ discovery_date: 2026-02-16T20:52:21.543650Z
 
 ## Summary
 
-This paper reports the design and real-world deployment of an independent auditing system, *Facebook Ad Monitor*, built to monitor political advertising on Facebook during Brazil's 2018 national elections and the 2020 local pre-election period. Motivated by the abuse of Meta's targeted advertising during the 2016 US election and by the insufficiency of Meta's voluntary self-declaration system, the authors argue that dishonest advertisers can evade scrutiny simply by not declaring ads as political (PDF p. 3). They operationalise a data-driven definition of "political" — ads similar to those self-declared in Meta's Ad Library — and demonstrate that machine learning classifiers can surface political ads missing from the Ad Library, as well as potentially illegal early electoral advertising in 2020, which Brazilian law forbids (PDF p. 22). The paper positions independent, volunteer-driven auditing as a feasible complement to weak platform self-regulation and under-enforced electoral law (PDF p. 5).
+This paper reports the design and real-world deployment of an independent auditing system, *Facebook Ad Monitor*, built to monitor political advertising on Facebook during Brazil's 2018 national elections and the 2020 local pre-election period. Motivated by the abuse of Meta's targeted advertising during the 2016 US election and by the insufficiency of Meta's voluntary self-declaration system, the authors argue that dishonest advertisers can evade scrutiny simply by not declaring ads as political (p. 3). They operationalise a data-driven definition of "political" — ads similar to those self-declared in Meta's Ad Library — and demonstrate that machine learning classifiers can surface political ads missing from the Ad Library, as well as potentially illegal early electoral advertising in 2020, which Brazilian law forbids (p. 22). The paper positions independent, volunteer-driven auditing as a feasible complement to weak platform self-regulation and under-enforced electoral law (p. 5).
 
 ## Key Contributions
 
-- Design and real-world deployment of an independent auditing system (Facebook Ad Monitor), a Chrome/Firefox browser extension forked from AdAnalyst's AdCollector and adapted for Portuguese (PDF p. 8).
+- Design and real-world deployment of an independent auditing system (Facebook Ad Monitor), a Chrome/Firefox browser extension forked from AdAnalyst's AdCollector and adapted for Portuguese (p. 8).
 - A publicly released gold-standard labeled dataset of political and non-political Facebook ads, plus open-source code.
-- An in-depth comparative evaluation of nine machine learning approaches for political ad detection, with the CNN performing strongly (PDF p. 13).
-- Empirical evidence that many political ads escape Meta's Ad Library (PDF p. 15) and that potential early electoral advertising occurred in the 2020 pre-election period (PDF p. 22).
-- A demonstration that models trained on self-declared sponsored ads can detect undeclared political content in unsponsored page and group posts (PDF p. 19).
+- An in-depth comparative evaluation of nine machine learning approaches for political ad detection, with the CNN performing strongly (p. 13).
+- Empirical evidence that many political ads escape Meta's Ad Library (p. 15) and that potential early electoral advertising occurred in the 2020 pre-election period (p. 22).
+- A demonstration that models trained on self-declared sponsored ads can detect undeclared political content in unsponsored page and group posts (p. 19).
 
 ## Methods
 
-The authors forked AdAnalyst's AdCollector into a Chrome/Firefox extension that scrapes ads tagged "Sponsored"/"Patrocinado" from volunteers' Facebook feeds, adding Portuguese support (PDF p. 8). Over 2,000 volunteers installed it, of whom 715 were active, yielding 239k unique ads from 40k advertisers between 14 March and 28 October 2018 (PDF p. 10). To train and test classifiers they built a gold-standard set of 20,000 ads — 10,000 self-declared political ads from Meta's Ad Library and 10,000 from AdCollector labeled by three independent annotators who reached near-perfect agreement (Cohen's κ 0.88–0.93) (PDF p. 13). Nine supervised classifiers (Naive Bayes, Random Forest, SVM, Gradient Boosting, Logistic Regression, RNN, LSTM, HAN, and a CNN) were evaluated with 10-fold cross-validation; the CNN used pre-trained 300-dimension Word2Vec C-BoW embeddings, dropout, convolutional filters of sizes 3/4/5 with ReLU, global max-pooling, and a sigmoid output (PDF p. 13). For the 2020 analysis, public posts from pages and groups were collected via the CrowdTangle API and filtered for election-related terms with regular expressions (PDF p. 11).
+The authors forked AdAnalyst's AdCollector into a Chrome/Firefox extension that scrapes ads tagged "Sponsored"/"Patrocinado" from volunteers' Facebook feeds, adding Portuguese support (p. 8). Over 2,000 volunteers installed it, of whom 715 were active, yielding 239k unique ads from 40k advertisers between 14 March and 28 October 2018 (p. 10). To train and test classifiers they built a gold-standard set of 20,000 ads — 10,000 self-declared political ads from Meta's Ad Library and 10,000 from AdCollector labeled by three independent annotators who reached near-perfect agreement (Cohen's κ 0.88–0.93) (p. 13). Nine supervised classifiers (Naive Bayes, Random Forest, SVM, Gradient Boosting, Logistic Regression, RNN, LSTM, HAN, and a CNN) were evaluated with 10-fold cross-validation; the CNN used pre-trained 300-dimension Word2Vec C-BoW embeddings, dropout, convolutional filters of sizes 3/4/5 with ReLU, global max-pooling, and a sigmoid output (p. 13). For the 2020 analysis, public posts from pages and groups were collected via the CrowdTangle API and filtered for election-related terms with regular expressions (p. 11).
 
 ## Findings
 
-- The CNN achieved 97% accuracy and 97% AUC on the near-balanced dataset and an 89% true positive rate at a 1% false positive rate (PDF p. 4).
-- Applying the CNN at a 0.97 threshold to 38,110 electoral-period ads classified 1,133 (about 2.9%) as political, posted by 739 advertisers (PDF p. 15).
-- Only 34 of the 1,133 detected political ads had a matching version in the FbAdLibrary2018 dataset, showing most were absent from the Ad Library (PDF p. 17).
-- Some advertisers included the required Brazilian disclaimer and tax ID (CPF/CNPJ) in their ad text yet still did not declare the ad as political to Meta, thereby evading Ad Library scrutiny (PDF p. 15).
-- In 2020 the model classified 414,874 group posts and 924,589 page posts as political content (PDF p. 19).
-- The 2020 analysis surfaced substantial coordinated sharing, with far-right groups more numerous and highly engaged than far-left ones in Brazil (PDF p. 22).
+- The CNN achieved 97% accuracy and 97% AUC on the near-balanced dataset and an 89% true positive rate at a 1% false positive rate (p. 4).
+- Applying the CNN at a 0.97 threshold to 38,110 electoral-period ads classified 1,133 (about 2.9%) as political, posted by 739 advertisers (p. 15).
+- Only 34 of the 1,133 detected political ads had a matching version in the FbAdLibrary2018 dataset, showing most were absent from the Ad Library (p. 17).
+- Some advertisers included the required Brazilian disclaimer and tax ID (CPF/CNPJ) in their ad text yet still did not declare the ad as political to Meta, thereby evading Ad Library scrutiny (p. 15).
+- In 2020 the model classified 414,874 group posts and 924,589 page posts as political content (p. 19).
+- The 2020 analysis surfaced substantial coordinated sharing, with far-right groups more numerous and highly engaged than far-left ones in Brazil (p. 22).
 
 ## Limitations
 
-- The volunteer dataset is biased toward young, male, and highly educated users relative to the general Facebook population (PDF p. 11).
-- Detailed geographic information (states/cities) about users could not be collected, limiting regional analysis (PDF p. 11).
-- Results refer exclusively to the Brazilian scenario, and models were tested only on Portuguese-language ads (PDF p. 25).
-- Only a small sample of ads actually running on the platform could be collected, so coverage is incomplete (PDF p. 25).
-- Meta's Ad Library is unstable, making it impossible to know exactly how many political ads were missed (PDF p. 10).
-- Widespread deployment could prompt campaigns to adopt adversarial strategies exploiting the false-negative rate (PDF p. 25).
-- Only regulatory bodies can officially classify content as early electoral propaganda; the authors identify only potentially irregular content (PDF p. 19).
+- The volunteer dataset is biased toward young, male, and highly educated users relative to the general Facebook population (p. 11).
+- Detailed geographic information (states/cities) about users could not be collected, limiting regional analysis (p. 11).
+- Results refer exclusively to the Brazilian scenario, and models were tested only on Portuguese-language ads (p. 25).
+- Only a small sample of ads actually running on the platform could be collected, so coverage is incomplete (p. 25).
+- Meta's Ad Library is unstable, making it impossible to know exactly how many political ads were missed (p. 10).
+- Widespread deployment could prompt campaigns to adopt adversarial strategies exploiting the false-negative rate (p. 25).
+- Only regulatory bodies can officially classify content as early electoral propaganda; the authors identify only potentially irregular content (p. 19).
 
 ## Connections
 

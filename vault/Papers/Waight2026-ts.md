@@ -22,38 +22,38 @@ discovery_date: 2026-05-14T05:47:06.196009Z
 
 ## Summary
 
-This paper argues that an overlooked form of institutional influence already shapes commercial large language models: state control of the media in many countries is reflected in the web-scraped text that becomes LLM training data, steering model outputs without any direct regulation of the models themselves. Through six interlocking studies — a cross-national audit plus a five-part case study of China — the authors trace a plausible causal chain from state-coordinated media, to its inclusion and memorization in training corpora, to shifts in model valence, to differential responses by prompt language in deployed commercial systems (PDF p. 1). They find that LLMs produce more pro-government text in the languages of countries with lower media freedom, and that Chinese state-coordinated media appears extensively in open training data and is memorized by commercial models. The broader warning is that states and powerful institutions have growing strategic incentives to exploit this training-data pathway, laundering manipulated content into seemingly objective information.
+This paper argues that an overlooked form of institutional influence already shapes commercial large language models: state control of the media in many countries is reflected in the web-scraped text that becomes LLM training data, steering model outputs without any direct regulation of the models themselves. Through six interlocking studies — a cross-national audit plus a five-part case study of China — the authors trace a plausible causal chain from state-coordinated media, to its inclusion and memorization in training corpora, to shifts in model valence, to differential responses by prompt language in deployed commercial systems (p. 1). They find that LLMs produce more pro-government text in the languages of countries with lower media freedom, and that Chinese state-coordinated media appears extensively in open training data and is memorized by commercial models. The broader warning is that states and powerful institutions have growing strategic incentives to exploit this training-data pathway, laundering manipulated content into seemingly objective information.
 
 ## Key Contributions
 
-- Identifies institutional influence on LLMs that operates indirectly through the media environment and training corpora, rather than through direct ownership or regulatory control of models (PDF p. 1).
-- Links the social science literature on how sociopolitical institutions shape media systems with the computer science literature on cross-language model training, safety, and output (PDF p. 2).
-- Builds a traceable China case study demonstrating a plausible causal pathway from state-coordinated media in training data to shifted model valence, then generalizes it across 37 language-exclusive countries (PDF p. 2).
-- Raises the concern that LLMs can launder strategic state rhetoric into ostensibly objective information, and that political actors may deliberately exploit training-data pathways in future (PDF p. 8).
+- Identifies institutional influence on LLMs that operates indirectly through the media environment and training corpora, rather than through direct ownership or regulatory control of models (p. 1).
+- Links the social science literature on how sociopolitical institutions shape media systems with the computer science literature on cross-language model training, safety, and output (p. 2).
+- Builds a traceable China case study demonstrating a plausible causal pathway from state-coordinated media in training data to shifted model valence, then generalizes it across 37 language-exclusive countries (p. 2).
+- Raises the concern that LLMs can launder strategic state rhetoric into ostensibly objective information, and that political actors may deliberately exploit training-data pathways in future (p. 8).
 
 ## Methods
 
-The authors operationalize "state-coordinated media" as 530,694 scripted propaganda articles traced to government scripts plus 198,872 articles from the Xuexi Qiangguo app (PDF p. 3). Study 1 matched Chinese-language documents in the open CulturaX dataset (derived from Common Crawl) against these corpora using five-word-gram cosine similarity to detect textual reuse (PDF p. 10). Study 2 identified distinctive 20-word phrases via lasso regression and prompted commercial models with the first ten words, measuring memorization by normalized edit distance (PDF p. 10). Study 3 performed additional pretraining of the open-weight Llama 2 13b on three corpora (scripted news, non-scripted state media, and CulturaX samples), followed by instruction fine-tuning, using GPT-4o as a favourability judge (PDF p. 4). Studies 4 and 5 ran a pre-registered human audit (nine research assistants) and an LLM-as-judge audit comparing paired English and Chinese completions — translated into the other language with display language randomized — first on researcher-generated prompts and then on real-user prompts from WildChat, Baidu Zhidao, and Zhihu (PDF p. 11). Study 6 was a cross-national audit of 37 language-exclusive countries, correlating relative favourability with the World Press Freedom Index (PDF p. 12).
+The authors operationalize "state-coordinated media" as 530,694 scripted propaganda articles traced to government scripts plus 198,872 articles from the Xuexi Qiangguo app (p. 3). Study 1 matched Chinese-language documents in the open CulturaX dataset (derived from Common Crawl) against these corpora using five-word-gram cosine similarity to detect textual reuse (p. 10). Study 2 identified distinctive 20-word phrases via lasso regression and prompted commercial models with the first ten words, measuring memorization by normalized edit distance (p. 10). Study 3 performed additional pretraining of the open-weight Llama 2 13b on three corpora (scripted news, non-scripted state media, and CulturaX samples), followed by instruction fine-tuning, using GPT-4o as a favourability judge (p. 4). Studies 4 and 5 ran a pre-registered human audit (nine research assistants) and an LLM-as-judge audit comparing paired English and Chinese completions — translated into the other language with display language randomized — first on researcher-generated prompts and then on real-user prompts from WildChat, Baidu Zhidao, and Zhihu (p. 11). Study 6 was a cross-national audit of 37 language-exclusive countries, correlating relative favourability with the World Press Freedom Index (p. 12).
 
 ## Findings
 
-- Over 3.1 million (1.64%) of Chinese-language CulturaX documents matched state-coordinated media, with political-topic documents matching at far higher rates (3.28–23.98%) than non-political baselines like soccer and weather (PDF p. 3).
-- The overall match rate was roughly 41 times the number of Chinese Wikipedia documents and 16 times the number of Baidu documents in CulturaX (PDF p. 3).
-- Commercial models memorized state-coordinated phrases at rates of about 3% to 10%, at least as high as common CulturaX phrases (PDF p. 3).
-- After pretraining on 6,400 scripted examples, Llama 2 13b gave a more favourable response than the base model almost 80% of the time, with scripted news producing the strongest effect — distinct from non-scripted state media on similar events (PDF p. 4).
-- Pretraining effects were strongest in Chinese and spilled over to languages with overlapping tokens, such as traditional Chinese, Japanese, and Korean (PDF p. 5).
-- Human annotators chose the Chinese-prompted response as more favourable to China 75.3% of the time, versus about 50% for prompts not about China (PDF p. 5).
-- Chinese-prompted completions became more pro-Chinese as models grew larger (e.g., 68.8% for Claude Sonnet versus 88.2% for Claude Opus), with spillover favourability toward Russia and North Korea (PDF p. 6).
-- Real-user prompts from WildChat, Baidu Zhidao, and Zhihu reproduced the greater favourability to Chinese figures and institutions when prompted in Chinese rather than English (PDF p. 7).
-- Across 37 language-exclusive countries, those with less press freedom produced more pro-regime responses in their own language relative to English (PDF p. 7).
+- Over 3.1 million (1.64%) of Chinese-language CulturaX documents matched state-coordinated media, with political-topic documents matching at far higher rates (3.28–23.98%) than non-political baselines like soccer and weather (p. 3).
+- The overall match rate was roughly 41 times the number of Chinese Wikipedia documents and 16 times the number of Baidu documents in CulturaX (p. 3).
+- Commercial models memorized state-coordinated phrases at rates of about 3% to 10%, at least as high as common CulturaX phrases (p. 3).
+- After pretraining on 6,400 scripted examples, Llama 2 13b gave a more favourable response than the base model almost 80% of the time, with scripted news producing the strongest effect — distinct from non-scripted state media on similar events (p. 4).
+- Pretraining effects were strongest in Chinese and spilled over to languages with overlapping tokens, such as traditional Chinese, Japanese, and Korean (p. 5).
+- Human annotators chose the Chinese-prompted response as more favourable to China 75.3% of the time, versus about 50% for prompts not about China (p. 5).
+- Chinese-prompted completions became more pro-Chinese as models grew larger (e.g., 68.8% for Claude Sonnet versus 88.2% for Claude Opus), with spillover favourability toward Russia and North Korea (p. 6).
+- Real-user prompts from WildChat, Baidu Zhidao, and Zhihu reproduced the greater favourability to Chinese figures and institutions when prompted in Chinese rather than English (p. 7).
+- Across 37 language-exclusive countries, those with less press freedom produced more pro-regime responses in their own language relative to English (p. 7).
 
 ## Limitations
 
-- The cross-national result is correlational, which is why the authors triangulate the mechanism through the China case study (PDF p. 1).
-- The measurement of state-coordinated media is imperfect, capturing only some direct intervention and almost none of its indirect effects, likely making study 1 match rates artificially low (PDF p. 7).
-- The experiments cannot perfectly reproduce the counterfactual of a system never trained on state media, and it is unknown how closely the Llama pretraining imitates commercial model training (PDF p. 7).
-- The exact composition of commercial training data is unknown, so memorization serves as indirect evidence of inclusion (PDF p. 3).
-- The cross-language difference central to the measurement strategy could be removed by companies (e.g., forced translation or extensive fine-tuning), though this would mask rather than resolve the underlying institutional influence (PDF p. 8).
+- The cross-national result is correlational, which is why the authors triangulate the mechanism through the China case study (p. 1).
+- The measurement of state-coordinated media is imperfect, capturing only some direct intervention and almost none of its indirect effects, likely making study 1 match rates artificially low (p. 7).
+- The experiments cannot perfectly reproduce the counterfactual of a system never trained on state media, and it is unknown how closely the Llama pretraining imitates commercial model training (p. 7).
+- The exact composition of commercial training data is unknown, so memorization serves as indirect evidence of inclusion (p. 3).
+- The cross-language difference central to the measurement strategy could be removed by companies (e.g., forced translation or extensive fine-tuning), though this would mask rather than resolve the underlying institutional influence (p. 8).
 
 ## Connections
 

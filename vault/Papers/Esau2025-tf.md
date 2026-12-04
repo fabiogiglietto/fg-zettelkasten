@@ -22,38 +22,38 @@ discovery_date: 2025-04-15T00:00:00Z
 
 ## Summary
 
-This theoretical article confronts destructive polarization on social media and argues that media and communication research has concentrated too narrowly on the quality of individual communication acts, at the expense of the quality of *connections* between citizens—especially reciprocal, dyadic exchange. Esau defines destructive polarization as the alignment of individuals into oversimplified camps (left/right, liberal/conservative) that refuse to recognize opponents as legitimate and decline meaningful cross-cutting communication (PDF p. 1). Drawing on connective democracy theory as a bridge between deliberative democracy theory and empirical polarization research, the paper refines the symptoms and causes of destructive polarization and proposes deliberative reciprocity and inclusive listening as its antidotes (PDF p. 1). It closes with concrete recommendations for platform providers and community managers to foster democratic online discourse.
+This theoretical article confronts destructive polarization on social media and argues that media and communication research has concentrated too narrowly on the quality of individual communication acts, at the expense of the quality of *connections* between citizens—especially reciprocal, dyadic exchange. Esau defines destructive polarization as the alignment of individuals into oversimplified camps (left/right, liberal/conservative) that refuse to recognize opponents as legitimate and decline meaningful cross-cutting communication (p. 1). Drawing on connective democracy theory as a bridge between deliberative democracy theory and empirical polarization research, the paper refines the symptoms and causes of destructive polarization and proposes deliberative reciprocity and inclusive listening as its antidotes (p. 1). It closes with concrete recommendations for platform providers and community managers to foster democratic online discourse.
 
 ## Key Contributions
 
 - Refines the concept of destructive polarization and its five symptoms as they manifest in user-generated social media content.
-- Further theorizes connective democracy to bridge the often-disconnected fields of deliberation research and polarization research (PDF p. 2).
-- Shifts the analytical focus from the quality of individual communication acts toward the quality of communicative connections in dyadic interaction (PDF p. 1).
-- Theorizes deliberative reciprocity and inclusive listening as mechanisms to counter destructive polarization (PDF p. 1).
-- Offers concrete design recommendations for platform providers and community managers to promote democratic online discourse (PDF p. 9).
+- Further theorizes connective democracy to bridge the often-disconnected fields of deliberation research and polarization research (p. 2).
+- Shifts the analytical focus from the quality of individual communication acts toward the quality of communicative connections in dyadic interaction (p. 1).
+- Theorizes deliberative reciprocity and inclusive listening as mechanisms to counter destructive polarization (p. 1).
+- Offers concrete design recommendations for platform providers and community managers to promote democratic online discourse (p. 9).
 
 ## Methods
 
-This is a theoretical article that develops connective democracy theory to connect online deliberation and polarization research, synthesizing established deliberative democracy theories (Cohen, Gutmann & Thompson, Habermas) with the newer, social-psychology-rooted connective democracy framework (PDF p. 1–2). To illustrate the symptoms of destructive polarization, Esau draws on anonymized examples of user-generated content from multiple platforms—Facebook, X/Twitter, YouTube, and Reddit (PDF p. 2).
+This is a theoretical article that develops connective democracy theory to connect online deliberation and polarization research, synthesizing established deliberative democracy theories (Cohen, Gutmann & Thompson, Habermas) with the newer, social-psychology-rooted connective democracy framework (p. 1–2). To illustrate the symptoms of destructive polarization, Esau draws on anonymized examples of user-generated content from multiple platforms—Facebook, X/Twitter, YouTube, and Reddit (p. 2).
 
 ## Findings
 
-- Destructive polarization in communication manifests in five identifiable symptoms: breakdown of constructive communication, discrediting/dismissing of information, erasure of complex identities, amplification of extreme voices, and exclusion of out-group members through emotions (PDF p. 3).
-- Breakdowns can take the form of *proforma connections* (nominal ties without meaningful interaction) or *dysfunctional connections* where cross-cutting exchange lacks respect and reciprocity (PDF p. 4).
-- Social media's encouragement of synchronicity can become *toxic synchronicity* when harnessed for anger, hate, and verbal violence (PDF p. 4).
-- Information can be discredited upfront regardless of its quality, simply through association with a stereotyped out-group, harming the epistemic function of discourse (PDF p. 4).
-- Perceptions of extreme polarization are driven by the disproportionate visibility of a small fraction of highly active users (PDF p. 6).
-- The target of expressed emotion matters more than its valence; emotions directed at political out-groups are particularly problematic (PDF p. 6).
-- Experimental research shows that *observing* demonstrations of mutual respect in dyadic interactions reduces partisan animosity, even for observers who do not themselves participate (PDF p. 7).
-- Social media platforms typically produce lower levels of argumentative reciprocity than formalized online participation platforms (PDF p. 7).
-- Factors promoting deliberative reciprocity include asynchronous formats, access to high-quality information, topic-structured threads, and trusted moderation (PDF p. 8).
-- Top-down moderation alone cannot solve destructive polarization; bottom-up fostering of constructive engagement is needed (PDF p. 9).
+- Destructive polarization in communication manifests in five identifiable symptoms: breakdown of constructive communication, discrediting/dismissing of information, erasure of complex identities, amplification of extreme voices, and exclusion of out-group members through emotions (p. 3).
+- Breakdowns can take the form of *proforma connections* (nominal ties without meaningful interaction) or *dysfunctional connections* where cross-cutting exchange lacks respect and reciprocity (p. 4).
+- Social media's encouragement of synchronicity can become *toxic synchronicity* when harnessed for anger, hate, and verbal violence (p. 4).
+- Information can be discredited upfront regardless of its quality, simply through association with a stereotyped out-group, harming the epistemic function of discourse (p. 4).
+- Perceptions of extreme polarization are driven by the disproportionate visibility of a small fraction of highly active users (p. 6).
+- The target of expressed emotion matters more than its valence; emotions directed at political out-groups are particularly problematic (p. 6).
+- Experimental research shows that *observing* demonstrations of mutual respect in dyadic interactions reduces partisan animosity, even for observers who do not themselves participate (p. 7).
+- Social media platforms typically produce lower levels of argumentative reciprocity than formalized online participation platforms (p. 7).
+- Factors promoting deliberative reciprocity include asynchronous formats, access to high-quality information, topic-structured threads, and trusted moderation (p. 8).
+- Top-down moderation alone cannot solve destructive polarization; bottom-up fostering of constructive engagement is needed (p. 9).
 
 ## Limitations
 
-- The list of symptoms of destructive polarization is not exhaustive or definitive (PDF p. 3).
-- The study drew disproportionately on US-based examples, highlighting the need for context-sensitive and comparative research across issues, countries, and platforms (PDF p. 9).
-- Inclusive listening is less well studied than deliberative reciprocity, especially regarding its preconditions in platform design and affordances (PDF p. 8).
+- The list of symptoms of destructive polarization is not exhaustive or definitive (p. 3).
+- The study drew disproportionately on US-based examples, highlighting the need for context-sensitive and comparative research across issues, countries, and platforms (p. 9).
+- Inclusive listening is less well studied than deliberative reciprocity, especially regarding its preconditions in platform design and affordances (p. 8).
 - The article is theoretical and lays groundwork for empirical studies rather than providing empirical testing of its framework.
 
 ## Connections

@@ -22,41 +22,41 @@ discovery_date: 2026-01-15T00:00:00Z
 
 ## Summary
 
-This paper provides a systematic cross-national comparison of how leading online news outlets distributed attention across political families during the 2024 European Parliament elections in five countries with distinct political and media-trust contexts: Austria, Germany, Ireland, Poland, and Portugal. Analysing close to 21,500 unique news items with a combination of LLM-based and human classification, the authors measured the share of mentions each political leaning received and compared it against 2019 election results, pre-election polls, and the 2024 outcomes. They find that the Radical Right received disproportionately high visibility relative to its past and expected electoral performance, a pattern that intensified toward election day and persisted across outlets regardless of audience size, publication frequency, or editorial orientation — suggesting a structural rather than outlet-specific asymmetry (PDF p. 1).
+This paper provides a systematic cross-national comparison of how leading online news outlets distributed attention across political families during the 2024 European Parliament elections in five countries with distinct political and media-trust contexts: Austria, Germany, Ireland, Poland, and Portugal. Analysing close to 21,500 unique news items with a combination of LLM-based and human classification, the authors measured the share of mentions each political leaning received and compared it against 2019 election results, pre-election polls, and the 2024 outcomes. They find that the Radical Right received disproportionately high visibility relative to its past and expected electoral performance, a pattern that intensified toward election day and persisted across outlets regardless of audience size, publication frequency, or editorial orientation — suggesting a structural rather than outlet-specific asymmetry (p. 1).
 
 ## Key Contributions
 
 - First systematic cross-national comparison of media visibility across the full political spectrum during the 2024 European Parliament elections.
 - A reproducible semi-automated pipeline combining LLM extraction, fuzzy matching, and human validation to map political entities from headlines and URLs across multiple languages.
 - Empirical evidence of a structural rightward visibility bias spanning outlets of different audience sizes, publication frequencies, and editorial leanings.
-- Links media salience measures to electoral results, polls, and projections to quantify over- and under-representation of party families (PDF p. 3).
+- Links media salience measures to electoral results, polls, and projections to quantify over- and under-representation of party families (p. 3).
 
 ## Methods
 
-- Articles on the European elections were collected via the open-source Media Cloud platform for the two months before the vote (9 April to 9 June 2024, or 7 June for Ireland) (PDF p. 2).
-- Outlets were pre-selected by online visibility using Semrush Traffic Analytics, taking the top 20 "Newspapers" per country and excluding social media and search engines; between 8 and 12 outlets per country yielded news (PDF p. 6).
-- Election-related articles were identified using a combinatorial keyword heuristic of three term groups (EU-elections, voting, EU-politics), translated into each national language and reviewed by native speakers, with an exclusion mechanism to filter out concurrent Irish and Polish local elections (PDF p. 5).
-- Political entities were extracted from headlines and URLs using ChatGPT-4o (run three times per country) plus fuzzy matching, followed by manual validation; the semi-automated pipeline reached ≈95% accuracy, with 94.2% of entities identified by both methods (PDF p. 8).
-- National parties were mapped to 2019–2024 European Parliament groups and to five broad leanings (Radical Left, Mainstream Left, Greens, Mainstream Right, Radical Right), using Wikipedia, EP sources, and the 2024 Chapel Hill Expert Survey (PDF p. 9).
-- Mention frequencies were compared against 2019 results, EUobserver pre-election polling, and official 2024 results, with deviations measured in standard deviations; outlets were also classified by dominant leaning, bias, Semrush popularity, and output volume (PDF p. 9).
+- Articles on the European elections were collected via the open-source Media Cloud platform for the two months before the vote (9 April to 9 June 2024, or 7 June for Ireland) (p. 2).
+- Outlets were pre-selected by online visibility using Semrush Traffic Analytics, taking the top 20 "Newspapers" per country and excluding social media and search engines; between 8 and 12 outlets per country yielded news (p. 6).
+- Election-related articles were identified using a combinatorial keyword heuristic of three term groups (EU-elections, voting, EU-politics), translated into each national language and reviewed by native speakers, with an exclusion mechanism to filter out concurrent Irish and Polish local elections (p. 5).
+- Political entities were extracted from headlines and URLs using ChatGPT-4o (run three times per country) plus fuzzy matching, followed by manual validation; the semi-automated pipeline reached ≈95% accuracy, with 94.2% of entities identified by both methods (p. 8).
+- National parties were mapped to 2019–2024 European Parliament groups and to five broad leanings (Radical Left, Mainstream Left, Greens, Mainstream Right, Radical Right), using Wikipedia, EP sources, and the 2024 Chapel Hill Expert Survey (p. 9).
+- Mention frequencies were compared against 2019 results, EUobserver pre-election polling, and official 2024 results, with deviations measured in standard deviations; outlets were also classified by dominant leaning, bias, Semrush popularity, and output volume (p. 9).
 
 ## Findings
 
-- 21,528 unique news items were extracted; roughly 50% contained direct political entity mentions in titles or URLs (PDF p. 10).
-- Entities aligned with the Radical Right were mentioned in 31% of all articles extracted through Media Cloud (PDF p. 12).
-- The Radical and Mainstream Right together received between 57% (Portugal) and 85% (Poland) of all mentions, while the Left and Radical Left never summed to more than 35% (PDF p. 12).
-- The Radical Right received more attention than expected from all three comparison criteria in Austria, Germany, and Ireland (PDF p. 12).
-- Poland was the exception: the Radical Right received fewer mentions than expected but still had the highest absolute number of mentions among the five countries (1,526) (PDF p. 12).
-- After weighting by European Parliament seats, the Radical Right remained the most overrepresented group and the Mainstream Right the most underrepresented, followed by the Greens and the Radical Left (PDF p. 13).
-- From 13 May onward the Radical Right became the most mentioned leaning in Austria, Germany, and Poland, while Mainstream Right mentions declined over time (PDF p. 14).
-- Over 59% of outlets mentioned the Radical Right more than any other political family, independent of popularity or publication frequency; even centre-left outlets like The Guardian and Der Spiegel referenced it heavily (45% and 35% of mentions respectively) (PDF p. 15).
+- 21,528 unique news items were extracted; roughly 50% contained direct political entity mentions in titles or URLs (p. 10).
+- Entities aligned with the Radical Right were mentioned in 31% of all articles extracted through Media Cloud (p. 12).
+- The Radical and Mainstream Right together received between 57% (Portugal) and 85% (Poland) of all mentions, while the Left and Radical Left never summed to more than 35% (p. 12).
+- The Radical Right received more attention than expected from all three comparison criteria in Austria, Germany, and Ireland (p. 12).
+- Poland was the exception: the Radical Right received fewer mentions than expected but still had the highest absolute number of mentions among the five countries (1,526) (p. 12).
+- After weighting by European Parliament seats, the Radical Right remained the most overrepresented group and the Mainstream Right the most underrepresented, followed by the Greens and the Radical Left (p. 13).
+- From 13 May onward the Radical Right became the most mentioned leaning in Austria, Germany, and Poland, while Mainstream Right mentions declined over time (p. 14).
+- Over 59% of outlets mentioned the Radical Right more than any other political family, independent of popularity or publication frequency; even centre-left outlets like The Guardian and Der Spiegel referenced it heavily (45% and 35% of mentions respectively) (p. 15).
 
 ## Limitations
 
-- The study did not assess tone (valence), framing, language use, or narrative context, so much of the coverage could be neutral or negative (PDF p. 15).
-- It was not designed to establish a causal link between media salience and electoral outcomes and should not be read as evidence that visibility mechanically produces electoral success (PDF p. 15).
-- Analysis focused only on titles and URLs rather than full article text, used as a proxy for high visibility and the non-subscribing reader's experience (PDF p. 12).
-- In roughly 20% of leaning-related mentions no political party could be confidently identified, and these items were excluded (PDF p. 8).
+- The study did not assess tone (valence), framing, language use, or narrative context, so much of the coverage could be neutral or negative (p. 15).
+- It was not designed to establish a causal link between media salience and electoral outcomes and should not be read as evidence that visibility mechanically produces electoral success (p. 15).
+- Analysis focused only on titles and URLs rather than full article text, used as a proxy for high visibility and the non-subscribing reader's experience (p. 12).
+- In roughly 20% of leaning-related mentions no political party could be confidently identified, and these items were excluded (p. 8).
 
 ## Connections
 

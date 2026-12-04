@@ -22,31 +22,31 @@ discovery_date: 2026-01-15T00:00:00Z
 
 ## Summary
 
-This paper tests whether "balanced news chatbots" — automated conversational agents that present an equal mix of mainstream and alternative/conspiratorial climate-change news — are trusted and valued across the spectrum of conspiracy belief. Using the Technology Acceptance Model (TAM), the authors ran two studies comparing individuals with higher versus lower conspiracy beliefs on their evaluations of a custom chatbot called "Infobot." The central finding overturns the authors' own hypotheses: rather than distrusting the balanced chatbot, participants with higher conspiracy beliefs trusted it more, held more positive attitudes toward it, and expressed stronger intentions to use it than those with lower beliefs. Perceived usefulness and trust — not ease of use or perceived risk — emerged as the key predictors of positive attitudes. The authors position balanced news chatbots as a promising, trusted tool for diversifying information and piercing ideological bubbles to help reduce polarization (PDF p. 3).
+This paper tests whether "balanced news chatbots" — automated conversational agents that present an equal mix of mainstream and alternative/conspiratorial climate-change news — are trusted and valued across the spectrum of conspiracy belief. Using the Technology Acceptance Model (TAM), the authors ran two studies comparing individuals with higher versus lower conspiracy beliefs on their evaluations of a custom chatbot called "Infobot." The central finding overturns the authors' own hypotheses: rather than distrusting the balanced chatbot, participants with higher conspiracy beliefs trusted it more, held more positive attitudes toward it, and expressed stronger intentions to use it than those with lower beliefs. Perceived usefulness and trust — not ease of use or perceived risk — emerged as the key predictors of positive attitudes. The authors position balanced news chatbots as a promising, trusted tool for diversifying information and piercing ideological bubbles to help reduce polarization (p. 3).
 
 ## Key Contributions
 
 - Extends the Technology Acceptance Model to the novel context of balanced news chatbots, confirming the dominant roles of perceived usefulness and trust in shaping user attitudes and intention to use.
-- Provides empirical evidence that conspiracy believers accept and even prefer balanced news chatbots, challenging the assumption that they would resist diversified information tools (PDF p. 3).
+- Provides empirical evidence that conspiracy believers accept and even prefer balanced news chatbots, challenging the assumption that they would resist diversified information tools (p. 3).
 - Demonstrates replicability across two studies measuring both generic conspiracy beliefs (Study 1) and climate-change-specific conspiracy beliefs (Study 2).
 - Positions balanced news chatbots as a potential depolarization tool for piercing ideological information bubbles in online media environments.
 
 ## Methods
 
-- Two preregistered online survey studies applied the TAM, comparing high versus low conspiracy belief groups on perceptions of a custom chatbot (PDF p. 4).
-- Study 1 used the 15-item Generic Conspiracist Beliefs Scale to split participants into higher (GCBS above 4, n = 84) and lower (GCBS below 2, n = 93) conspiracy belief groups (PDF p. 11).
-- The chatbot "Infobot," built with Rasa, HTML, CSS and JavaScript, presented eight climate-change article headlines (four mainstream, four alternative) in a random carousel and summarized selected articles; two alternative articles were explicitly conspiratorial and two opposed climate alarmism (PDF p. 12).
-- Constructs (perceived ease of use, usefulness, risk, trust, attitude, intention) were measured on Likert scales adapted from prior TAM studies and analyzed with structural equation modelling using robust estimators and Welch t-tests in R (PDF p. 17).
-- Study 2 recruited participants with climate-change-specific conspiracy beliefs using a self-constructed 4-item measure (below 2 = low, above 4 = high), yielding 35 low and 23 high belief individuals (PDF p. 28).
+- Two preregistered online survey studies applied the TAM, comparing high versus low conspiracy belief groups on perceptions of a custom chatbot (p. 4).
+- Study 1 used the 15-item Generic Conspiracist Beliefs Scale to split participants into higher (GCBS above 4, n = 84) and lower (GCBS below 2, n = 93) conspiracy belief groups (p. 11).
+- The chatbot "Infobot," built with Rasa, HTML, CSS and JavaScript, presented eight climate-change article headlines (four mainstream, four alternative) in a random carousel and summarized selected articles; two alternative articles were explicitly conspiratorial and two opposed climate alarmism (p. 12).
+- Constructs (perceived ease of use, usefulness, risk, trust, attitude, intention) were measured on Likert scales adapted from prior TAM studies and analyzed with structural equation modelling using robust estimators and Welch t-tests in R (p. 17).
+- Study 2 recruited participants with climate-change-specific conspiracy beliefs using a self-constructed 4-item measure (below 2 = low, above 4 = high), yielding 35 low and 23 high belief individuals (p. 28).
 
 ## Findings
 
-- In Study 1, perceived usefulness (β = .64) and trust (β = .35) significantly predicted attitude toward the chatbot, while perceived ease of use and perceived risk did not; attitude in turn strongly predicted intention to use (β = .98) (PDF p. 20).
-- Contrary to the predicted hypothesis, higher-conspiracy-belief individuals trusted the chatbot *more* than lower-belief individuals, and also held more positive attitudes and greater intention to use it (PDF p. 21).
-- In Study 1, participants overall read more mainstream than alternative articles, and higher conspiracy believers spent less time reading three of four mainstream articles (and one alternative article) (PDF p. 24).
-- Study 2 directly replicated Study 1: perceived usefulness and trust predicted attitude, and higher climate-conspiracy believers trusted and favored the chatbot more (PDF p. 33).
-- In Study 2, contrary to Study 1, participants read more alternative articles than mainstream articles (PDF p. 34).
-- In both studies, higher-conspiracy-belief participants were significantly more politically conservative than lower-belief participants; belief in anthropogenic climate change did not differ between groups in Study 1 (PDF p. 21).
+- In Study 1, perceived usefulness (β = .64) and trust (β = .35) significantly predicted attitude toward the chatbot, while perceived ease of use and perceived risk did not; attitude in turn strongly predicted intention to use (β = .98) (p. 20).
+- Contrary to the predicted hypothesis, higher-conspiracy-belief individuals trusted the chatbot *more* than lower-belief individuals, and also held more positive attitudes and greater intention to use it (p. 21).
+- In Study 1, participants overall read more mainstream than alternative articles, and higher conspiracy believers spent less time reading three of four mainstream articles (and one alternative article) (p. 24).
+- Study 2 directly replicated Study 1: perceived usefulness and trust predicted attitude, and higher climate-conspiracy believers trusted and favored the chatbot more (p. 33).
+- In Study 2, contrary to Study 1, participants read more alternative articles than mainstream articles (p. 34).
+- In both studies, higher-conspiracy-belief participants were significantly more politically conservative than lower-belief participants; belief in anthropogenic climate change did not differ between groups in Study 1 (p. 21).
 
 ## Limitations
 

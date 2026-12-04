@@ -245,8 +245,8 @@ provided, the paper's full text. The note is a faithful, transformative digest \
 full text as the authority: check names, numbers and methods against it, and \
 never state anything that neither supports.
 
-Summary items marked (PDF p. N) are anchored to page N of the PDF. Keep that \
-anchor as an inline citation, written exactly "(PDF p. N)", after the sentence \
+Summary items marked (p. N) are anchored to page N of the PDF. Keep that \
+anchor as an inline citation, written exactly "(p. N)", after the sentence \
 or bullet that uses the item; you may also cite a page you can see in the full \
 text's [p. N] markers. Never cite a page you were not given.
 
@@ -279,7 +279,7 @@ _SUMMARY_META_KEYS = {"pdf_source", "text_source", "evidence", "grounding"}
 
 
 def render_summary_for_prompt(summary: dict) -> str:
-    """The summary as `field: value` lines, verified items tagged (PDF p. N).
+    """The summary as `field: value` lines, verified items tagged (p. N).
 
     A quote that `grounding` could not find in the text keeps its item but
     loses its page, so the note never cites a page the check did not confirm.
@@ -295,7 +295,7 @@ def render_summary_for_prompt(summary: dict) -> str:
             for i, item in enumerate(value):
                 anchor = anchors[i] if i < len(anchors) else None
                 if anchor and anchor.get("verified") and anchor.get("page"):
-                    items.append(f"{item} (PDF p. {anchor['page']})")
+                    items.append(f"{item} (p. {anchor['page']})")
                 else:
                     items.append(str(item))
             value = items
@@ -334,7 +334,7 @@ def build_paper_note(
     `source_text` is the paper's page-marked full text (`fulltext`). Passed for
     a new note so it is written from the source, not only from the summary; a
     re-render of an existing note passes None and works from the summary,
-    whose verified page anchors still yield the (PDF p. N) citations.
+    whose verified page anchors still yield the (p. N) citations.
     """
     academic = paper.academic or {}
     fields: dict[str, Any] = {

@@ -22,7 +22,7 @@ discovery_date: 2024-02-15T00:00:00Z
 
 ## Summary
 
-This paper introduces a scalable method for estimating the ideology of individual political YouTube videos using cross-platform links from Reddit. Rather than attributing beliefs to a video, the authors define a video's ideology as the ideology of those with affinity for it, and recover that quantity by exploiting the ideological structure of political subreddits. They first apply correspondence analysis to a matrix of political Reddit posts linking to YouTube videos to place roughly 70,000 videos on a latent ideological dimension, then fine-tune a BERT language model on these estimates so the ideology of any political video can be predicted from its text metadata alone (PDF p. 3). The resulting video-level, continuous scores are validated against domain knowledge, prior channel-level labels, and human coders, and are applied to survey respondents' YouTube watch histories to study media diets and engagement.
+This paper introduces a scalable method for estimating the ideology of individual political YouTube videos using cross-platform links from Reddit. Rather than attributing beliefs to a video, the authors define a video's ideology as the ideology of those with affinity for it, and recover that quantity by exploiting the ideological structure of political subreddits. They first apply correspondence analysis to a matrix of political Reddit posts linking to YouTube videos to place roughly 70,000 videos on a latent ideological dimension, then fine-tune a BERT language model on these estimates so the ideology of any political video can be predicted from its text metadata alone (p. 3). The resulting video-level, continuous scores are validated against domain knowledge, prior channel-level labels, and human coders, and are applied to survey respondents' YouTube watch histories to study media diets and engagement.
 
 ## Key Contributions
 
@@ -34,25 +34,25 @@ This paper introduces a scalable method for estimating the ideology of individua
 
 ## Methods
 
-The authors situate their approach within ideal point estimation, which rests on a "homophily assumption" that popular content in a political subreddit aligns with that subreddit's ideological leaning (PDF p. 2). They build a subreddit–video matrix from Pushshift Reddit data and apply correspondence analysis — a dimensionality-reduction technique that Greenacre shows approximates Bayesian IRT ideal point estimation — to score both videos and subreddits on a latent dimension (PDF p. 3). Political subreddits are identified from a hand-selected seed set of 424 drawn from prior work, expanded via Leiden community detection on a subreddit co-posting network, then filtered down to 819 subreddits by removing insufficiently political outliers visible in the correspondence analysis space (PDF p. 4). Matrix entries are the logged post score ln(x+1) of a video in a subreddit, yielding a sparse matrix of 74,038 videos and 685 subreddits (PDF p. 6). A BERT model is fine-tuned on concatenated video title, channel title, description, and tags, using the correspondence analysis scores as training labels (PDF p. 6). Validation draws on prior channel-level labels (Hosseinmardi et al. majority-vote categories), structural topic modeling of transcripts, and human coders performing pairwise comparisons and seven-bin placements (PDF p. 9). The model is then applied to the browsing histories of 3,337 YouGov survey respondents collected in 2020 (PDF p. 12).
+The authors situate their approach within ideal point estimation, which rests on a "homophily assumption" that popular content in a political subreddit aligns with that subreddit's ideological leaning (p. 2). They build a subreddit–video matrix from Pushshift Reddit data and apply correspondence analysis — a dimensionality-reduction technique that Greenacre shows approximates Bayesian IRT ideal point estimation — to score both videos and subreddits on a latent dimension (p. 3). Political subreddits are identified from a hand-selected seed set of 424 drawn from prior work, expanded via Leiden community detection on a subreddit co-posting network, then filtered down to 819 subreddits by removing insufficiently political outliers visible in the correspondence analysis space (p. 4). Matrix entries are the logged post score ln(x+1) of a video in a subreddit, yielding a sparse matrix of 74,038 videos and 685 subreddits (p. 6). A BERT model is fine-tuned on concatenated video title, channel title, description, and tags, using the correspondence analysis scores as training labels (p. 6). Validation draws on prior channel-level labels (Hosseinmardi et al. majority-vote categories), structural topic modeling of transcripts, and human coders performing pairwise comparisons and seven-bin placements (p. 9). The model is then applied to the browsing histories of 3,337 YouGov survey respondents collected in 2020 (p. 12).
 
 ## Findings
 
-- The text-based model closely recovers the correspondence analysis scores, with correlation 0.891 and R² ≈ 0.793 on the holdout test set (RMSE 0.42, MAE 0.295) (PDF p. 7).
-- Subreddit-level estimates match domain knowledge: general-interest subreddits (r/worldnews, r/news) sit near center, Sanders/Yang subreddits on the left, and r/the_donald and the further-right r/thenewright on the right (PDF p. 7).
-- Channel-level aggregates agree with prior human labels; the "Left" category is bimodal, separating mainstream news channels from more explicitly partisan ones, and right/far-right channels appear more similar to each other than their labels suggest (PDF p. 8).
-- Human coder agreement with the scores rises with the ideological distance between compared videos, exceeding 75% agreement for pairs with distance greater than one (PDF p. 11).
-- Average human seven-bin placements correlate with text-based scores at a Pearson correlation of 0.66 (PDF p. 11).
-- Watch histories show clear party-level ideological differences (median video ideology −0.36 for Democrats vs. 0.53 for Republicans) and much smaller within-user variance than the overall score distribution, consistent with a preference for ideologically congruent content (PDF p. 13).
-- Ideologically extreme videos are more likely than moderate ones to generate comments and likes/dislikes per view, though no clear association with view count emerges (PDF p. 14).
+- The text-based model closely recovers the correspondence analysis scores, with correlation 0.891 and R² ≈ 0.793 on the holdout test set (RMSE 0.42, MAE 0.295) (p. 7).
+- Subreddit-level estimates match domain knowledge: general-interest subreddits (r/worldnews, r/news) sit near center, Sanders/Yang subreddits on the left, and r/the_donald and the further-right r/thenewright on the right (p. 7).
+- Channel-level aggregates agree with prior human labels; the "Left" category is bimodal, separating mainstream news channels from more explicitly partisan ones, and right/far-right channels appear more similar to each other than their labels suggest (p. 8).
+- Human coder agreement with the scores rises with the ideological distance between compared videos, exceeding 75% agreement for pairs with distance greater than one (p. 11).
+- Average human seven-bin placements correlate with text-based scores at a Pearson correlation of 0.66 (p. 11).
+- Watch histories show clear party-level ideological differences (median video ideology −0.36 for Democrats vs. 0.53 for Republicans) and much smaller within-user variance than the overall score distribution, consistent with a preference for ideologically congruent content (p. 13).
+- Ideologically extreme videos are more likely than moderate ones to generate comments and likes/dislikes per view, though no clear association with view count emerges (p. 14).
 
 ## Limitations
 
-- Identifying political subreddits requires human supervision and is tied to U.S. politics in the latter half of the 2010s, so may need updating for other contexts (PDF p. 3).
-- Community detection may include less-political or foreign-politics subreddits (PDF p. 5).
-- Transcripts are available for only a minority of videos, so the model relies on text metadata (PDF p. 6).
-- Human coders struggled to compare ideologically similar videos, and some videos extend to extremes beyond coders' familiarity (PDF p. 11).
-- The authors note that fully quantifying ideological homogeneity in users' YouTube diets would require further investigation (PDF p. 13).
+- Identifying political subreddits requires human supervision and is tied to U.S. politics in the latter half of the 2010s, so may need updating for other contexts (p. 3).
+- Community detection may include less-political or foreign-politics subreddits (p. 5).
+- Transcripts are available for only a minority of videos, so the model relies on text metadata (p. 6).
+- Human coders struggled to compare ideologically similar videos, and some videos extend to extremes beyond coders' familiarity (p. 11).
+- The authors note that fully quantifying ideological homogeneity in users' YouTube diets would require further investigation (p. 13).
 
 ## Connections
 

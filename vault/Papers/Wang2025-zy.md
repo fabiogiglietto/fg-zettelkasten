@@ -22,39 +22,39 @@ discovery_date: 2026-05-05T16:59:54.865190Z
 
 ## Summary
 
-This paper examines how generative AI is imagined in newspaper coverage across four leading AI nations—the UK and US (Global North) and China and India (Global South)—through the lens of sociotechnical imaginaries. The authors operationalise Cave and Dihal's framework of four utopian/dystopian dichotomies (immortality/inhumanity, ease/obsolescence, gratification/alienation, dominance/uprising) into a quantitative methodology that combines content analysis of direct quotations with computational topic modelling. They find that UK and US coverage leans dystopian, stressing job displacement and misinformation, while Chinese and Indian coverage leans utopian, stressing technological leadership, economic growth and social advancement. They argue these divergent imaginaries reveal as much about the societies producing them—their cultural norms, journalistic cultures and political economies—as about the affordances of AI itself (PDF p. 16).
+This paper examines how generative AI is imagined in newspaper coverage across four leading AI nations—the UK and US (Global North) and China and India (Global South)—through the lens of sociotechnical imaginaries. The authors operationalise Cave and Dihal's framework of four utopian/dystopian dichotomies (immortality/inhumanity, ease/obsolescence, gratification/alienation, dominance/uprising) into a quantitative methodology that combines content analysis of direct quotations with computational topic modelling. They find that UK and US coverage leans dystopian, stressing job displacement and misinformation, while Chinese and Indian coverage leans utopian, stressing technological leadership, economic growth and social advancement. They argue these divergent imaginaries reveal as much about the societies producing them—their cultural norms, journalistic cultures and political economies—as about the affordances of AI itself (p. 16).
 
 ## Key Contributions
 
 - Provides methodological and conceptual tools for comparative examination of sociotechnical imaginaries of generative AI across nations.
-- Operationalises Cave and Dihal's qualitative dichotomy framework into a quantitative mapping methodology that combines content analysis of direct quotations with BERTopic topic modelling (PDF p. 7).
-- Addresses a gap in genuinely comparative AI imaginary research by including Global South countries (China and India) alongside Global North ones (UK and US) (PDF p. 2).
+- Operationalises Cave and Dihal's qualitative dichotomy framework into a quantitative mapping methodology that combines content analysis of direct quotations with BERTopic topic modelling (p. 7).
+- Addresses a gap in genuinely comparative AI imaginary research by including Global South countries (China and India) alongside Global North ones (UK and US) (p. 2).
 - Demonstrates empirically how national journalistic cultures (drawing on Hanitzsch et al.'s role typology) and socio-economic contexts shape divergent utopian and dystopian AI narratives.
 
 ## Methods
 
-- Applies Cave and Dihal's eight-narrative/four-dichotomy framework to newspaper coverage from four nations selected as key players in generative AI across the Global North and South (PDF p. 5).
-- Analysed English-language newspapers from each country—including both left- and right-leaning outlets—over 1 November 2022 to 31 July 2023, yielding 3707 articles (PDF p. 5).
-- Selected every third article for manual coding (1240 articles) and analysed up to five direct quotations per article, drawing on Ferree et al.'s concept of "standing" to identify salient, amplified voices (PDF p. 6).
-- Coded quotations into the four dichotomies plus an "other" category, rating each −1 (dystopian), 0 (neutral) or +1 (utopian) and computing national averages; intercoder reliability was high (Cohen's Kappa and Krippendorff's Alpha of 0.92) (PDF p. 6).
-- Used BERTopic on presorted, country-specific quotations to generate interpretable topic clusters revealing key narrative components (PDF p. 7).
+- Applies Cave and Dihal's eight-narrative/four-dichotomy framework to newspaper coverage from four nations selected as key players in generative AI across the Global North and South (p. 5).
+- Analysed English-language newspapers from each country—including both left- and right-leaning outlets—over 1 November 2022 to 31 July 2023, yielding 3707 articles (p. 5).
+- Selected every third article for manual coding (1240 articles) and analysed up to five direct quotations per article, drawing on Ferree et al.'s concept of "standing" to identify salient, amplified voices (p. 6).
+- Coded quotations into the four dichotomies plus an "other" category, rating each −1 (dystopian), 0 (neutral) or +1 (utopian) and computing national averages; intercoder reliability was high (Cohen's Kappa and Krippendorff's Alpha of 0.92) (p. 6).
+- Used BERTopic on presorted, country-specific quotations to generate interpretable topic clusters revealing key narrative components (p. 7).
 
 ## Findings
 
-- The immortality/inhumanity and gratification/alienation dichotomies show cross-national convergence, with dystopian views dominating the former and utopian views the latter across all four countries (PDF p. 7).
-- For the ease/obsolescence dichotomy, all four countries leaned utopian, but the UK and US scored lower (0.15 and 0.24) than China and India (0.63 and 0.59) (PDF p. 8).
-- For the dominance/uprising dichotomy, the UK, US and India expressed dystopian concern (−0.38, −0.40, −0.33) while China uniquely viewed it utopically, scoring highest at 0.40 (PDF p. 8).
-- UK coverage balances optimism about workplace productivity with pronounced concern about job displacement, copyright and existential risk, shaped by an accommodative journalistic culture and strong creative industries/labour unions (PDF p. 10).
-- US narratives are marked by apprehension, emphasising misinformation and job obsolescence, combining accommodative and monitorial journalistic roles (PDF p. 12).
-- Chinese media uniquely frame generative AI as a tool for national dominance and global technological leadership, shaped by a collaborative, state-aligned journalistic culture; ethical and regulatory concerns are framed as manageable (PDF p. 14).
-- Indian media link generative AI's expected dominance to the country's human capital and STEM strength, promoting a positive national identity while acknowledging ethical, security and job-displacement concerns (PDF p. 15).
-- The authors conclude Chinese imaginaries align with Jasanoff's elite-driven, stable, institutionally anchored vision, whereas UK/US debates are characterised by elite dissensus (PDF p. 16).
+- The immortality/inhumanity and gratification/alienation dichotomies show cross-national convergence, with dystopian views dominating the former and utopian views the latter across all four countries (p. 7).
+- For the ease/obsolescence dichotomy, all four countries leaned utopian, but the UK and US scored lower (0.15 and 0.24) than China and India (0.63 and 0.59) (p. 8).
+- For the dominance/uprising dichotomy, the UK, US and India expressed dystopian concern (−0.38, −0.40, −0.33) while China uniquely viewed it utopically, scoring highest at 0.40 (p. 8).
+- UK coverage balances optimism about workplace productivity with pronounced concern about job displacement, copyright and existential risk, shaped by an accommodative journalistic culture and strong creative industries/labour unions (p. 10).
+- US narratives are marked by apprehension, emphasising misinformation and job obsolescence, combining accommodative and monitorial journalistic roles (p. 12).
+- Chinese media uniquely frame generative AI as a tool for national dominance and global technological leadership, shaped by a collaborative, state-aligned journalistic culture; ethical and regulatory concerns are framed as manageable (p. 14).
+- Indian media link generative AI's expected dominance to the country's human capital and STEM strength, promoting a positive national identity while acknowledging ethical, security and job-displacement concerns (p. 15).
+- The authors conclude Chinese imaginaries align with Jasanoff's elite-driven, stable, institutionally anchored vision, whereas UK/US debates are characterised by elite dissensus (p. 16).
 
 ## Limitations
 
-- The study captures only a snapshot of a recent and rapidly evolving discourse and would benefit from a longitudinal approach (PDF p. 16).
-- Prioritising direct quotations excludes arguments from actors who are not directly quoted; future work could add broader textual analysis (PDF p. 17).
-- The analysis was restricted to English-language newspapers, which may intertwine with social status within countries (PDF p. 5).
+- The study captures only a snapshot of a recent and rapidly evolving discourse and would benefit from a longitudinal approach (p. 16).
+- Prioritising direct quotations excludes arguments from actors who are not directly quoted; future work could add broader textual analysis (p. 17).
+- The analysis was restricted to English-language newspapers, which may intertwine with social status within countries (p. 5).
 
 ## Connections
 

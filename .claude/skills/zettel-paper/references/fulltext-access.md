@@ -27,14 +27,16 @@ on the summaries.
 
 ## Start from the anchors the kasten already verified
 
-Notes built since December 2026 cite pages inline as **(PDF p. N)**, and their
+Notes built since December 2026 cite pages inline as **(p. N)**, and their
 summaries carry `evidence` — a `page` per claim, method and finding — with
 `verified: true` where the pipeline found the supporting verbatim passage on
 that page (`grounding` in the summary reports how many held). For a claim
-paraphrased from a verified anchor you can cite the page without fetching
-anything; to *quote* it, read the page first (the quote is not stored).
-`N` is the page of the **PDF file** (the first page is 1), not the journal
-pagination: to cite a journal page, read it off the PDF.
+paraphrased from a verified anchor you can point to the page without
+fetching anything; to *quote* it, read the page first (the quote is not stored).
+`N` is the page of the **PDF file** (the first page is 1), **not the published
+page number** — an article printed as pp. 1234–1250 has its third page at
+(p. 3). Never put a note's N into a scholarly citation as it stands: read the
+printed page number off that PDF page, or cite without a page.
 
 ## Paperpile route
 
@@ -43,7 +45,7 @@ pagination: to cite a journal page, read it off the PDF.
    **citekey equals the bibtex key exactly**. No exact match → the paper is not
    in this library; use the Drive route.
 2. `get_text_content` on that reference's primary PDF, for the pages you need
-   (a note's (PDF p. N) anchor, or the page a `search_library` full-text hit
+   (a note's (p. N) anchor, or the page a `search_library` full-text hit
    reports with its offsets). Each call returns a limited text budget; ask for
    a page range rather than the whole paper.
 3. To find a passage, `search_library` full-text hits give the file, page and

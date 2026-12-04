@@ -22,34 +22,34 @@ discovery_date: 2026-02-06T12:31:50.153250Z
 
 ## Summary
 
-This is an expert commentary in *Science* (Expert Voices) by Stephan Lewandowsky defending the European Union's Digital Services Act (DSA) against U.S. government claims that it functions as a censorship instrument. The piece situates platform regulation within broader concerns about democratic backsliding, arguing that backsliding is historically triggered by political elites violating democratic norms such as honesty, while social media—especially algorithmic curation—constitutes a second major threat to democracy. Using evidence centered on X and the 2025 German federal election, Lewandowsky contends that platform algorithms disproportionately amplify extremist content and that the DSA is a consumer-protection and accountability measure rather than censorship. He reframes the U.S. government's accusations against DSA architects—notably the designation of a "global censorship-industrial complex"—as themselves symptomatic of the elite dishonesty that drives democratic erosion. (PDF p. 1) (PDF p. 2)
+This is an expert commentary in *Science* (Expert Voices) by Stephan Lewandowsky defending the European Union's Digital Services Act (DSA) against U.S. government claims that it functions as a censorship instrument. The piece situates platform regulation within broader concerns about democratic backsliding, arguing that backsliding is historically triggered by political elites violating democratic norms such as honesty, while social media—especially algorithmic curation—constitutes a second major threat to democracy. Using evidence centered on X and the 2025 German federal election, Lewandowsky contends that platform algorithms disproportionately amplify extremist content and that the DSA is a consumer-protection and accountability measure rather than censorship. He reframes the U.S. government's accusations against DSA architects—notably the designation of a "global censorship-industrial complex"—as themselves symptomatic of the elite dishonesty that drives democratic erosion. (p. 1) (p. 2)
 
 ## Key Contributions
 
-- Synthesizes research evidence to defend the DSA as an accountability and consumer-protection measure rather than a censorship tool. (PDF p. 2)
-- Lays out the four pillars of the DSA: systemic risk assessments, independent researcher data access, user appeal rights over moderation, and removal of illegal content. (PDF p. 2)
-- Connects empirical findings on algorithmic amplification of extremist content to broader concerns about democratic backsliding. (PDF p. 1) (PDF p. 2)
-- Reframes U.S. accusations against EU regulators as an instance of elite norm violation characteristic of democratic erosion, tied to a National Security Strategy hostile to the EU and aligned with Russian views. (PDF p. 2) (PDF p. 3)
+- Synthesizes research evidence to defend the DSA as an accountability and consumer-protection measure rather than a censorship tool. (p. 2)
+- Lays out the four pillars of the DSA: systemic risk assessments, independent researcher data access, user appeal rights over moderation, and removal of illegal content. (p. 2)
+- Connects empirical findings on algorithmic amplification of extremist content to broader concerns about democratic backsliding. (p. 1) (p. 2)
+- Reframes U.S. accusations against EU regulators as an instance of elite norm violation characteristic of democratic erosion, tied to a National Security Strategy hostile to the EU and aligned with Russian views. (p. 2) (p. 3)
 
 ## Methods
 
-This is an opinion/commentary rather than an empirical study. Lewandowsky draws on his own historical analysis of countries that experienced democratic backsliding over the last century, a 2020 report he led for the European Commission on pressure points between online technologies and cognition, two independent analyses of social media content before the 2025 German federal election (a Bertelsmann Stiftung report and an Arxiv-shared study), and a field experiment that downranked antidemocratic content in the X/Twitter algorithm. (PDF p. 1) (PDF p. 2)
+This is an opinion/commentary rather than an empirical study. Lewandowsky draws on his own historical analysis of countries that experienced democratic backsliding over the last century, a 2020 report he led for the European Commission on pressure points between online technologies and cognition, two independent analyses of social media content before the 2025 German federal election (a Bertelsmann Stiftung report and an Arxiv-shared study), and a field experiment that downranked antidemocratic content in the X/Twitter algorithm. (p. 1) (p. 2)
 
 ## Findings
 
-- On TikTok, 50% of suggested political content before the German election was AfD-related, far ahead of mainstream conservatives at 15%; this prominence cannot be explained by parties' strategies alone, as all used similar approaches. (PDF p. 2)
-- The X algorithm disproportionately amplified content from extreme parties, especially the extreme right. (PDF p. 2)
-- German politicians of the extreme right and left share more untrustworthy content on Twitter than those of the four mainstream parties. (PDF p. 2)
-- In a field experiment, downranking antidemocratic content reduced participants' outgroup animosity and negative emotions relative to the standard algorithm, both during and after the study. (PDF p. 2)
-- EU users objected to several million content removals by Meta and TikTok in the second half of 2024, and over a third of objections were successful. (PDF p. 2)
-- Germany's NetzDG did not produce the feared chilling effects and instead reduced hate speech volume and hate crimes against refugees. (PDF p. 2)
-- The American Sunlight Project catalogued over 200 instances of censorship by the Trump administration in its first year. (PDF p. 2)
-- X has been fined €120 million for violating the DSA, and Meta is said to earn $7 billion annually from scam ads, underscoring the DSA's consumer-protection role. (PDF p. 2)
+- On TikTok, 50% of suggested political content before the German election was AfD-related, far ahead of mainstream conservatives at 15%; this prominence cannot be explained by parties' strategies alone, as all used similar approaches. (p. 2)
+- The X algorithm disproportionately amplified content from extreme parties, especially the extreme right. (p. 2)
+- German politicians of the extreme right and left share more untrustworthy content on Twitter than those of the four mainstream parties. (p. 2)
+- In a field experiment, downranking antidemocratic content reduced participants' outgroup animosity and negative emotions relative to the standard algorithm, both during and after the study. (p. 2)
+- EU users objected to several million content removals by Meta and TikTok in the second half of 2024, and over a third of objections were successful. (p. 2)
+- Germany's NetzDG did not produce the feared chilling effects and instead reduced hate speech volume and hate crimes against refugees. (p. 2)
+- The American Sunlight Project catalogued over 200 instances of censorship by the Trump administration in its first year. (p. 2)
+- X has been fined €120 million for violating the DSA, and Meta is said to earn $7 billion annually from scam ads, underscoring the DSA's consumer-protection role. (p. 2)
 
 ## Limitations
 
-- The author acknowledges legitimate criticisms of the DSA, such as insufficient guidance to platforms on how to moderate content. (PDF p. 2)
-- The author discloses longstanding paid and unpaid collaboration with the European Commission's Joint Research Centre and authorship of the 2020 technology-democracy report. (PDF p. 3)
+- The author acknowledges legitimate criticisms of the DSA, such as insufficient guidance to platforms on how to moderate content. (p. 2)
+- The author discloses longstanding paid and unpaid collaboration with the European Commission's Joint Research Centre and authorship of the 2020 technology-democracy report. (p. 3)
 
 ## Connections
 

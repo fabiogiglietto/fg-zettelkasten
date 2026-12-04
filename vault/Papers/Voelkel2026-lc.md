@@ -22,38 +22,38 @@ discovery_date: 2026-01-15T00:00:00Z
 
 ## Summary
 
-This registered-report megastudy tests the robustness and relative persuasiveness of the ten most-cited climate change messaging strategies among US adults. It was preceded by five pilot replication studies (N = 3,216) that found largely null effects for three highly cited strategies, raising concerns about temporal validity, underpowered originals, or false negatives (PDF p. 2). The main megastudy (N = 13,544) deployed a single commensurate design—identical outcome measures, a pooled control condition, and a national non-probability sample matched to US benchmarks—so that strategies could be compared head-to-head rather than across incommensurable published studies. The headline finding is that many messages reliably but modestly shift pro-environmental attitudes and behavioural intentions (effects of roughly 1–4 percentage points), yet no message raised actual pro-environmental donations, and persuasiveness varied surprisingly little by political party. The authors conclude that several strategies work but short-form messaging has clear limits, especially for costly behaviours.
+This registered-report megastudy tests the robustness and relative persuasiveness of the ten most-cited climate change messaging strategies among US adults. It was preceded by five pilot replication studies (N = 3,216) that found largely null effects for three highly cited strategies, raising concerns about temporal validity, underpowered originals, or false negatives (p. 2). The main megastudy (N = 13,544) deployed a single commensurate design—identical outcome measures, a pooled control condition, and a national non-probability sample matched to US benchmarks—so that strategies could be compared head-to-head rather than across incommensurable published studies. The headline finding is that many messages reliably but modestly shift pro-environmental attitudes and behavioural intentions (effects of roughly 1–4 percentage points), yet no message raised actual pro-environmental donations, and persuasiveness varied surprisingly little by political party. The authors conclude that several strategies work but short-form messaging has clear limits, especially for costly behaviours.
 
 ## Key Contributions
 
-- Provides a rigorous, commensurate head-to-head comparison of the ten most-cited climate messaging strategies under identical conditions and measures, drawn from 157 candidate papers (PDF p. 2).
-- Offers a corrective to the widespread claim that climate messaging must be tailored differently for Democrats and Republicans (PDF p. 8).
-- Documents a divergence between messaging effects on attitudes/intentions and actual costly behaviour (donations) (PDF p. 10).
-- Measures multiple pro-environmental attitudes and behavioural intentions rather than a single outcome, clarifying how these outcomes relate to one another (PDF p. 2).
+- Provides a rigorous, commensurate head-to-head comparison of the ten most-cited climate messaging strategies under identical conditions and measures, drawn from 157 candidate papers (p. 2).
+- Offers a corrective to the widespread claim that climate messaging must be tailored differently for Democrats and Republicans (p. 8).
+- Documents a divergence between messaging effects on attitudes/intentions and actual costly behaviour (donations) (p. 10).
+- Measures multiple pro-environmental attitudes and behavioural intentions rather than a single outcome, clarifying how these outcomes relate to one another (p. 2).
 
 ## Methods
 
-Five pilot replication studies tested three highly cited strategies and generally found null effects (PDF p. 2). For the megastudy, ten highly cited strategies—spanning moral/ideological framings (care, free-market, just-world, patriotism, purity, system preservation), two scientific-consensus messages, and social-distance/gains framings—were each compared to a pooled control condition (N = 3,132) (PDF p. 2, p. 6). Treatment effects were estimated with OLS regressions controlling for the pre-treatment score of the same outcome; the study was powered to detect effects of Cohen's d ≥ 0.10 and tested effects separately among Democrats and Republicans, using Bayes factors alongside p values with p values as the primary inference criterion (PDF p. 2–3). Four primary outcomes (belief in climate change, concern, general policy support, political behavioural intentions) plus additional exploratory outcomes including donations were analysed; nine of ten author teams revised their original treatments for the study (PDF p. 7).
+Five pilot replication studies tested three highly cited strategies and generally found null effects (p. 2). For the megastudy, ten highly cited strategies—spanning moral/ideological framings (care, free-market, just-world, patriotism, purity, system preservation), two scientific-consensus messages, and social-distance/gains framings—were each compared to a pooled control condition (N = 3,132) (p. 2, p. 6). Treatment effects were estimated with OLS regressions controlling for the pre-treatment score of the same outcome; the study was powered to detect effects of Cohen's d ≥ 0.10 and tested effects separately among Democrats and Republicans, using Bayes factors alongside p values with p values as the primary inference criterion (p. 2–3). Four primary outcomes (belief in climate change, concern, general policy support, political behavioural intentions) plus additional exploratory outcomes including donations were analysed; nine of ten author teams revised their original treatments for the study (p. 7).
 
 ## Findings
 
-- Six treatments significantly increased belief in climate change with none reducing it; the overall effect was 1.16pp and Scientific Consensus 2 had the largest effect (3.12pp, ~14% of the partisan gap) (PDF p. 5).
-- Scientific Consensus 2 was the only top-performing treatment, outperforming others for increasing belief in climate change across all subgroups; for every other outcome, no single treatment stood out (PDF p. 6).
-- Largest effects on other outcomes came from System Preservation Framing (political behavioural intentions, 3.67pp), Purity Framing (concern, 2.47pp; general policy support, 1.65pp), and Gains Framing (specific policies, 2.05pp) (PDF p. 5–6).
-- No treatment increased pro-environmental donations; Scientific Consensus 2 significantly *reduced* them (−3.95pp backfire) (PDF p. 6).
-- Treatment effects were strikingly similar for Democrats and Republicans—only 12 of 90 interaction effects were significant, and treatments stronger among Democrats tended to be stronger among Republicans too (average r = 0.57) (PDF p. 6).
-- The largest treatment effects equalled only 5–19% of the baseline partisan gap between Democrats and Republicans (PDF p. 6).
-- Pre-treatment climate change concern moderated the most treatment effects (26 of 90), generally yielding stronger effects among more-concerned participants (PDF p. 6).
-- Mediation analyses suggested multiple mediators (e.g., perceived patriotism, impact on the American way of life, disgust, personal relevance) drive the largest effects, precluding clean mechanistic inference (PDF p. 7–8).
+- Six treatments significantly increased belief in climate change with none reducing it; the overall effect was 1.16pp and Scientific Consensus 2 had the largest effect (3.12pp, ~14% of the partisan gap) (p. 5).
+- Scientific Consensus 2 was the only top-performing treatment, outperforming others for increasing belief in climate change across all subgroups; for every other outcome, no single treatment stood out (p. 6).
+- Largest effects on other outcomes came from System Preservation Framing (political behavioural intentions, 3.67pp), Purity Framing (concern, 2.47pp; general policy support, 1.65pp), and Gains Framing (specific policies, 2.05pp) (p. 5–6).
+- No treatment increased pro-environmental donations; Scientific Consensus 2 significantly *reduced* them (−3.95pp backfire) (p. 6).
+- Treatment effects were strikingly similar for Democrats and Republicans—only 12 of 90 interaction effects were significant, and treatments stronger among Democrats tended to be stronger among Republicans too (average r = 0.57) (p. 6).
+- The largest treatment effects equalled only 5–19% of the baseline partisan gap between Democrats and Republicans (p. 6).
+- Pre-treatment climate change concern moderated the most treatment effects (26 of 90), generally yielding stronger effects among more-concerned participants (p. 6).
+- Mediation analyses suggested multiple mediators (e.g., perceived patriotism, impact on the American way of life, disgust, personal relevance) drive the largest effects, precluding clean mechanistic inference (p. 7–8).
 
 ## Limitations
 
-- Causal mechanism inference was limited because the most impactful messages influenced multiple mediators, and mediation analyses do not support strong causal claims (PDF p. 7).
-- The study was underpowered to rule out small heterogeneous (interaction) treatment effects (PDF p. 6).
-- Effects are likely to diminish over time and be smaller in field settings than in the experiment (PDF p. 6).
-- Pro-environmental donations were not preregistered as a primary outcome, and no pre-treatment donation measure was collected (PDF p. 10).
-- The treatment-level sample is small (n = 10), limiting analyses of correlations across outcomes (PDF p. 10).
-- The impact of collecting outcomes before treatment on effect sizes could not be directly tested (PDF p. 7).
+- Causal mechanism inference was limited because the most impactful messages influenced multiple mediators, and mediation analyses do not support strong causal claims (p. 7).
+- The study was underpowered to rule out small heterogeneous (interaction) treatment effects (p. 6).
+- Effects are likely to diminish over time and be smaller in field settings than in the experiment (p. 6).
+- Pro-environmental donations were not preregistered as a primary outcome, and no pre-treatment donation measure was collected (p. 10).
+- The treatment-level sample is small (n = 10), limiting analyses of correlations across outcomes (p. 10).
+- The impact of collecting outcomes before treatment on effect sizes could not be directly tested (p. 7).
 
 ## Connections
 

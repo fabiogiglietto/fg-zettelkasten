@@ -23,31 +23,31 @@ discovery_date: 2026-12-04T07:27:04.866064Z
 
 ## Summary
 
-This chapter is a historical retrospective on Twitter as a research infrastructure before its rebranding as X in July 2023. Bastos argues that it was the relative ease of Twitter's data access, more than its user base, that made the platform exceptionally influential in and over-represented within social science and political communication research — scholarship so prevalent it became known as "Twitter studies" (PDF p. 2). The chapter catalogues the suite of APIs (REST, Search, Streaming, Academic, and Compliance) and curated databases (notably the Twitter Moderation Research Consortium) that made Twitter uniquely open, documents how Elon Musk's acquisition and the February 2023 API lockdown ended this era, and assesses whether "Twitter research" methods transfer to what others have called the "post-API age." Bastos reframes that notion as a "post-research-API access age" and ends by looking to Bluesky and the EU's Digital Services Act as possible routes back to transparent, scalable access.
+This chapter is a historical retrospective on Twitter as a research infrastructure before its rebranding as X in July 2023. Bastos argues that it was the relative ease of Twitter's data access, more than its user base, that made the platform exceptionally influential in and over-represented within social science and political communication research — scholarship so prevalent it became known as "Twitter studies" (p. 2). The chapter catalogues the suite of APIs (REST, Search, Streaming, Academic, and Compliance) and curated databases (notably the Twitter Moderation Research Consortium) that made Twitter uniquely open, documents how Elon Musk's acquisition and the February 2023 API lockdown ended this era, and assesses whether "Twitter research" methods transfer to what others have called the "post-API age." Bastos reframes that notion as a "post-research-API access age" and ends by looking to Bluesky and the EU's Digital Services Act as possible routes back to transparent, scalable access.
 
 ## Key Contributions
 
 - Consolidated historical account of Twitter's full suite of research-relevant APIs (REST, Search, Streaming, Academic, Compliance) and their technical limitations.
-- Documentation of the Twitter Moderation Research Consortium (TMRC) and its evolution from the Elections Integrity initiative into an irreplaceable database for content-moderation and disinformation research (PDF p. 13).
-- Reframing of the "Post API Age" as a "post-research-API access age," clarifying that APIs remain central to the social web even as researcher access has narrowed (PDF p. 17).
+- Documentation of the Twitter Moderation Research Consortium (TMRC) and its evolution from the Elections Integrity initiative into an irreplaceable database for content-moderation and disinformation research (p. 13).
+- Reframing of the "Post API Age" as a "post-research-API access age," clarifying that APIs remain central to the social web even as researcher access has narrowed (p. 17).
 - Assessment of the transferability of Twitter research methods to alternatives (Mastodon, Bluesky) and to emerging regulatory frameworks such as the DSA.
 
 ## Methods
 
-The chapter is a historical and conceptual review, confined to the period before the X Corp acquisition, of Twitter's data-access offerings and the scholarship built upon them (PDF p. 2). It surveys and compares the technical characteristics of each API — temporal coverage, latency, and request limits (PDF p. 7) — and documents curated databases, including the Compliance API and the TMRC and their characteristics (PDF p. 12).
+The chapter is a historical and conceptual review, confined to the period before the X Corp acquisition, of Twitter's data-access offerings and the scholarship built upon them (p. 2). It surveys and compares the technical characteristics of each API — temporal coverage, latency, and request limits (p. 7) — and documents curated databases, including the Compliance API and the TMRC and their characteristics (p. 12).
 
 ## Findings
 
-- The initial 2006 Developer API provided near-unlimited access for whitelisted users, limited mainly by latency during data-intensive tasks (PDF p. 6).
-- The REST API capped access at a user's 3,200 most recent tweets, and the Search API was limited to roughly the past 7 days with incomplete indexing and a stringent request limit (PDF p. 7).
-- The Streaming API returned matching tweets only if they stayed under 1% (spritzer), 10% (gardenhose), or 100% (firehose) of the public stream, and worked only proactively (PDF p. 6).
-- The Academic API via Twitter API v2 enabled access to the full historical tweet archive — a long-standing challenge for researchers (PDF p. 10).
-- The Compliance API uniquely recorded content removals and indicated that tweet deletion (decay) exceeded 15% of the entire public stream (PDF p. 11).
-- The TMRC's final dataset included 115,474 unique accounts, millions of tweets, and over a terabyte of removed media tied to 57 influence operations (PDF p. 13).
-- In February 2023, Twitter ceased free access to APIs v2 and v1.1 and introduced paid tiers that rendered many prior use cases financially prohibitive (PDF p. 15).
-- Musk's acquisition was associated with increased engagement with contentious content and the rising influence of the political right (PDF p. 16).
-- Bluesky's AT Protocol offers a radically open firehose reminiscent of early Twitter, though it currently cannot be filtered by keyword, hashtag, or username (PDF p. 18).
-- Article 40 of the EU's Digital Services Act mandates that vetted researchers be able to request data from very large platforms, potentially establishing a right to API-like access (PDF p. 18).
+- The initial 2006 Developer API provided near-unlimited access for whitelisted users, limited mainly by latency during data-intensive tasks (p. 6).
+- The REST API capped access at a user's 3,200 most recent tweets, and the Search API was limited to roughly the past 7 days with incomplete indexing and a stringent request limit (p. 7).
+- The Streaming API returned matching tweets only if they stayed under 1% (spritzer), 10% (gardenhose), or 100% (firehose) of the public stream, and worked only proactively (p. 6).
+- The Academic API via Twitter API v2 enabled access to the full historical tweet archive — a long-standing challenge for researchers (p. 10).
+- The Compliance API uniquely recorded content removals and indicated that tweet deletion (decay) exceeded 15% of the entire public stream (p. 11).
+- The TMRC's final dataset included 115,474 unique accounts, millions of tweets, and over a terabyte of removed media tied to 57 influence operations (p. 13).
+- In February 2023, Twitter ceased free access to APIs v2 and v1.1 and introduced paid tiers that rendered many prior use cases financially prohibitive (p. 15).
+- Musk's acquisition was associated with increased engagement with contentious content and the rising influence of the political right (p. 16).
+- Bluesky's AT Protocol offers a radically open firehose reminiscent of early Twitter, though it currently cannot be filtered by keyword, hashtag, or username (p. 18).
+- Article 40 of the EU's Digital Services Act mandates that vetted researchers be able to request data from very large platforms, potentially establishing a right to API-like access (p. 18).
 
 ## Limitations
 

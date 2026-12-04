@@ -42,8 +42,8 @@ discovery_date: 2025-07-15T00:00:00Z
 
 Body sections (markdown `##`): **Summary**, **Key Contributions**, **Methods**,
 **Findings**, **Limitations** (newer notes, when the paper states any),
-**Connections**, **Podcast**. Newer notes cite pages inline as **(PDF p. N)** —
-the page of the PDF file, verified against the text (see the summary's
+**Connections**, **Podcast**. Newer notes cite pages inline as **(p. N)** —
+the page of the PDF file (not the published page number), verified against the text (see the summary's
 `evidence`). The `## Connections` paragraph is
 prose containing `[[bibtex_key]]` wikilinks to sibling papers — this is the edge
 list. Build citations from `authors` + `year` + `doi`; there is **no .bib file**.
