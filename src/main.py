@@ -1025,9 +1025,15 @@ def cmd_resummarize(cfg: dict, args) -> int:
         summarizer.save_summary(summary, summaries_dir, key)
         entry["pdf_source"] = summary["pdf_source"]
         related = _related_keys(state, paper.id, entry.get("topics", []))
+        # A version of record keeps the episode made for the working paper it
+        # replaced, as `update` does when it merges the two.
+        episode = episodes.get(paper.id) or (
+            episodes.get(f"bibtex:{entry['supersedes']}")
+            if entry.get("supersedes") else None
+        )
         note = note_builder.build_paper_note(
             paper, summary, entry.get("topics", []), related,
-            episodes.get(paper.id), claude, claude.note_model,
+            episode, claude, claude.note_model,
             kind=entry.get("kind"),
             supersedes=entry.get("supersedes"),
             source_text=text,
@@ -1035,7 +1041,7 @@ def cmd_resummarize(cfg: dict, args) -> int:
         if entry.get("notices"):
             note = note_builder.apply_notices(note, entry["notices"])
         note_builder.write_note(vault, papers_dir, key, note)
-        mark_processed(entry, paper.abstract, paper.id in episodes)
+        mark_processed(entry, paper.abstract, episode is not None)
         # Save after each paper so a later failure keeps the work done so far.
         state_mod.save_state(state, state_file)
         print(f"  resummarize: {key} rebuilt from full text ({len(text)} chars)")

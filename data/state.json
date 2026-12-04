@@ -1801,15 +1801,14 @@
     },
     "bibtex:Bastos2025-ya": {
       "note_path": "Papers/Bastos2025-ya.md",
-      "topics": [
-        "platform-governance-and-data-access",
-        "platform-critique-anniversary-essays"
-      ],
+      "topics": [],
       "pdf_source": "drive",
       "content_hash": "0277dd97e78de02de45b244757d521adcd06871facd4d662c35ebc7ebd001fcb",
       "podcast_linked": true,
-      "last_processed": "2026-12-03T12:53:27.549546+00:00",
-      "assign_fp": "a2f79d1eff3f1d6843d73bb75a152f6cc56838ca83e251e7006cabff57204800"
+      "last_processed": "2026-12-04T09:06:39.027721+00:00",
+      "assign_fp": "a2f79d1eff3f1d6843d73bb75a152f6cc56838ca83e251e7006cabff57204800",
+      "superseded_by": "bibtex:Bastos2026-qs",
+      "slack_posted": true
     },
     "bibtex:Arora2025-tx": {
       "note_path": "Papers/Arora2025-tx.md",
@@ -5501,6 +5500,15 @@
           "at": "2026-12-01T11:46:56.488489+00:00"
         }
       }
+    },
+    "bibtex:Bastos2026-qs": {
+      "note_path": "Papers/Bastos2026-qs.md",
+      "topics": [
+        "platform-governance-and-data-access",
+        "platform-critique-anniversary-essays"
+      ],
+      "pdf_source": "drive",
+      "supersedes": "Bastos2025-ya"
     }
   },
   "last_full_cluster": "2026-11-30T15:19:14.432067+00:00",

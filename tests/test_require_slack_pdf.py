@@ -179,3 +179,22 @@ def test_resummarize_never_revives_a_tombstoned_paper(tmp_path, monkeypatch):
 
     assert written == []
     assert json.loads(state_file.read_text())["papers"]["bibtex:Slack1-sl1"]["pdf_source"] == "abstract_only"
+
+
+def test_resummarize_keeps_the_superseded_papers_episode(tmp_path, monkeypatch):
+    cfg, state_file, _ = _setup_resummarize(
+        tmp_path, monkeypatch, {"Slack1-sl1": "full text"})
+    state = json.loads(state_file.read_text())
+    state["papers"]["bibtex:Slack1-sl1"]["supersedes"] = "Old2025-wp"
+    state_file.write_text(json.dumps(state))
+    episode = {"audio_url": "https://audio.example/Old2025-wp.mp3"}
+    monkeypatch.setattr("src.episodes_client.fetch_episodes",
+                        lambda url: {"bibtex:Old2025-wp": episode})
+    seen = []
+    monkeypatch.setattr("src.note_builder.build_paper_note",
+                        lambda *a, **k: seen.append(a[4]) or "NOTE")
+
+    main.cmd_resummarize(cfg, SimpleNamespace(keys=["Slack1-sl1"]))
+
+    assert seen == [episode]
+    assert json.loads(state_file.read_text())["papers"]["bibtex:Slack1-sl1"]["podcast_linked"] is True
