@@ -1,0 +1,118 @@
+{
+  "abstract": "This chapter reviews the historical role of Twitter as a key data source for social science and political communication research before its acquisition by Elon Musk and rebranding as X in 2023. It catalogues the various Application Programming Interfaces (REST, Search, Streaming, Academic, and Compliance APIs) and curated databases (notably the Twitter Moderation Research Consortium) that Twitter made available to researchers. The chapter concludes by assessing whether 'Twitter research' approaches can transfer to a 'post-API era' and considers emerging alternatives like Bluesky and Mastodon and regulatory initiatives such as the EU's Digital Services Act.",
+  "key_claims": [
+    "Twitter's relatively open and generous data access policy, more than its user base, made it exceptionally influential in academic research and over-represented in social media scholarship.",
+    "Open public APIs like Twitter's were an exception rather than the norm in the social media ecosystem, contrasting with Facebook's restricted access.",
+    "Musk's acquisition ended Twitter's transparent data access policy, which is at odds with his stated commitment to openness and free speech.",
+    "The notion of a 'post-API age' is misplaced; it is more accurate to speak of a 'post-research-API access age' since APIs remain essential to web and cloud applications.",
+    "Web scraping cannot substitute for API access because volume, data type, fidelity, timeliness, platform filtering, and metadata differ considerably."
+  ],
+  "methods": [
+    "The chapter is a historical review and assessment of Twitter's data-access infrastructure and the scholarship it enabled, circumscribed to the period before the X Corp acquisition.",
+    "It documents the technical specifications and limitations of each Twitter API endpoint in terms of temporal coverage, latency, and request limits.",
+    "It reviews the Twitter Moderation Research Consortium database and its contents of removed accounts and influence operations."
+  ],
+  "findings": [
+    "The REST API allowed access only to a user's 3,200 most recent tweets with no historical record, while the Search API offered incomplete indexing limited to roughly the past 7 days.",
+    "The Streaming API used a persistent HTTP connection returning matching tweets provided they did not exceed 1% of the entire public stream, with access tiers named spritzer, gardenhose, and firehose.",
+    "The Academic API provided access to the full historical archive of tweets and was a highlight of Twitter's willingness to share data, though limited by orphaned and deleted data.",
+    "The Compliance API uniquely provided a rolling record of all removed, blocked, suspended or deleted content, and the tweet deletion (decay) rate exceeded 15% of the public stream.",
+    "The final TMRC dataset included 115,474 unique accounts, millions of tweets, and over one terabyte of media across 57 influence operations following the Russian IRA campaign.",
+    "In February 2023 Twitter ended free access to its v2 and v1.1 APIs and introduced paid tiers that made many research use cases financially prohibitive.",
+    "Bluesky's AT Protocol provides a radically open firehose API echoing early Twitter, but it cannot currently be filtered by keyword, hashtag, bounding box, or username.",
+    "Musk's takeover was associated with increased engagement with contentious posts and growth in the influence of right-wing actors."
+  ],
+  "contributions": [
+    "Provides a consolidated historical account of Twitter's suite of APIs (REST, Search, Streaming, Academic, Compliance) and their respective affordances and limitations for research.",
+    "Documents the Twitter Moderation Research Consortium as a key database for content moderation and disinformation research, including its origins in the Elections Integrity initiative.",
+    "Reframes the 'post-API age' as a 'post-research-API access age' and argues against treating web scraping as a replacement for API access.",
+    "Assesses emerging alternatives (Bluesky, Mastodon) and the EU Digital Services Act Article 40 as potential avenues to restore researcher data access."
+  ],
+  "limitations": [
+    "The chapter notes that retrospective API data collection suffered from orphaned and deleted data, as APIs could only return content still present on the platform.",
+    "Access to the Compliance API was only briefly available to researchers during the COVID-19 pandemic and was not a public API.",
+    "Access to both the APIs and the TMRC database was terminated following the acquisition of the company by Elon Musk."
+  ],
+  "framing": "The chapter situates itself within political communication and internet research traditions concerned with digital trace data, networked publics, and social media methods, positioning Twitter's data openness as foundational to a body of scholarship sometimes called 'Twitter studies.' It engages debates about the data lockdown of platforms, the 'post-API age,' and regulatory efforts to restore researcher access.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 16,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}

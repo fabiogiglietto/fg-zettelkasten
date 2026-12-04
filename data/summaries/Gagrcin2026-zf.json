@@ -1,0 +1,161 @@
+{
+  "abstract": "This paper presents a systematic integrative literature review of 169 scholarly works (2000–2023) on algorithm literacy (AL) in the social sciences and humanities. It maps how AL is conceptualized and measured, identifies the endogenous, exogenous, and personal factors that shape its acquisition, and catalogues its proposed outcomes. The authors propose Kolb's Experiential Learning Theory as an integrative framework for understanding how users acquire AL and offer a future research agenda calling for standardized measures, integration of subjective and objective AL, and domain-specific approaches.",
+  "key_claims": [
+    "Existing fragmented AL research can be integrated through the lens of experiential learning cycles, which offer a suitable framework for understanding AL acquisition.",
+    "AL research is expanding rapidly but lacks a cohesive framework, and a lack of integration can impede scientific progress.",
+    "Algorithm literacy comprises cognitive, affective, and behavioral dimensions.",
+    "AL involves a mix of objective and subjective elements shaped by endogenous and exogenous learning processes, and users typically lack a foundational objective baseline.",
+    "Adverse outcomes stem not only from a lack of AL but from the deliberate ambiguity cultivated by platform capitalism, so AL is about reshaping power dynamics rather than mere individual empowerment."
+  ],
+  "methods": [
+    "The authors conducted a systematic integrative literature review combining systematic mapping with integrative aggregation across the social sciences and humanities.",
+    "They searched Web of Science for peer-reviewed English papers (2000–2023) using the term 'algorithm' within two words of literacy-related terms, then supplemented with forward and backward searches including conference proceedings.",
+    "The final dataset comprised 169 articles after applying formal and substantive exclusion criteria, with double-coding for eligibility (Krippendorff's alpha = .71).",
+    "Analysis used both deductive and inductive coding in an iterative process, with two team members independently coding about 40% of the sample."
+  ],
+  "findings": [
+    "Scholarly work on users' perspectives toward algorithms increased strongly since 2018, coinciding with events like the Cambridge Analytica scandal and the rise of TikTok.",
+    "Empirical work vastly outweighs conceptual work, and empirical studies favor qualitative methods over quantitative ones.",
+    "Most studies address subjective AL (how users reflect on algorithms) rather than objective AL, because there is no definitive 'ground truth' baseline given algorithms' opacity.",
+    "The literature identifies four recurring affective responses to algorithms: appreciation, apprehension, aversion, and resignation.",
+    "The behavioral dimension encompasses four responses: alignment, compliance, subversion, and resistance.",
+    "Algorithm awareness is higher in men, younger users, and users with higher education, suggesting AL may exacerbate existing digital divides.",
+    "Research on AL outcomes predominantly emphasizes the negative consequences of a lack of literacy, particularly for vulnerable groups.",
+    "Users who engage with algorithmic media strategically and with specific goals tend to have higher levels of AL."
+  ],
+  "contributions": [
+    {
+      "text": "Provides an integrative organizing framework that synthesizes AL conceptualizations, endogenous/exogenous/personal factors, and outcomes.",
+      "page": null,
+      "quote": ""
+    },
+    {
+      "text": "Introduces Kolb's Experiential Learning Theory as a conceptual umbrella for understanding AL acquisition in media and communication science.",
+      "page": null,
+      "quote": ""
+    },
+    {
+      "text": "Proposes a future research agenda including standardizing AL measures, integrating subjective and objective aspects, defining domain-specific competencies, and comparative cross-platform research.",
+      "page": null,
+      "quote": ""
+    },
+    {
+      "text": "Offers user-centric and algorithm-centric approaches to cross-platform comparison of AL.",
+      "page": null,
+      "quote": ""
+    }
+  ],
+  "limitations": [
+    {
+      "text": "The field lacks longitudinal studies on public awareness of algorithms.",
+      "page": 8,
+      "quote": "Though lacking longitudinal studies, authors suggest increased public awareness in recent years"
+    },
+    {
+      "text": "Establishing absolute truths about algorithms is challenging or impossible due to their proprietary and dynamic nature, limiting objective measurement of AL.",
+      "page": 18,
+      "quote": "While establishing absolute truths about algorithms is challenging (or per- haps impossible) due to their proprietary and dynamic nature"
+    },
+    {
+      "text": "Experientially developed AL may be self-referential and confined, driving adaptation based on impressions rather than genuine understanding of algorithmic processes.",
+      "page": 18,
+      "quote": "experientially developed AL might be self-referen- tial and confined since it might drive adaptation based on impressions"
+    },
+    {
+      "text": "Outcomes of AL are rarely explicitly examined, remaining a relatively uncharted territory.",
+      "page": 14,
+      "quote": "these outcomes are rarely explicitly examined, thus remaining a rela- tively uncharted territory."
+    },
+    {
+      "text": "The decision to include conference proceedings in the second search step represented a compromise given the impractical volume of proceedings.",
+      "page": 5,
+      "quote": "This decision represented a compromise"
+    }
+  ],
+  "framing": "The paper positions itself within media and communication studies, building on and complementing established media literacy and digital literacy scholarship to address algorithm literacy as an emerging but fragmented field. It responds directly to calls for developing frameworks that incorporate sub-dimensions of AL and draws on Kolb's Experiential Learning Theory to bridge disparate disciplinary conversations.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 16,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}
