@@ -12,8 +12,10 @@ Matching is on normalised word tokens (Unicode compatibility forms, so the
 ligatures and accents of PDF extraction compare equal; case and punctuation
 ignored), first exactly, then as a near match — the same words in the same
 order within one short window — for the small edits a model makes when
-quoting (a dropped word, a changed hyphenation). Page markers are never part
-of the text a quote is matched against.
+quoting (a dropped word, a changed hyphenation). Some PDFs extract without
+the spaces between words ("Inrecentyears,agrowingbody"); for those a quote
+also matches when it occurs in the page with all spaces removed. Page markers
+are never part of the text a quote is matched against.
 """
 from __future__ import annotations
 
@@ -31,6 +33,9 @@ ANCHORED_FIELDS = ("key_claims", "methods", "findings")
 _FUZZY_MIN = 0.85
 # Quotes shorter than this many words are too generic to verify either way.
 _MIN_QUOTE_WORDS = 4
+# A space-free match (text extracted without word spaces) needs at least this
+# many letters, so that a short run of letters never matches by chance.
+_MIN_SQUEEZED_CHARS = 24
 
 
 def _tokens(text: str) -> list[str]:
@@ -47,6 +52,7 @@ class _Page:
     def __init__(self, tokens: list[str]):
         self.tokens = tokens
         self.joined = " " + " ".join(tokens) + " "
+        self.squeezed = "".join(tokens)
         self._positions: Optional[dict[str, list[int]]] = None
 
     def _index(self) -> dict[str, list[int]]:
@@ -64,6 +70,9 @@ class _Page:
         words gathered from different places on the page never add up.
         """
         if " " + " ".join(quote) + " " in self.joined:
+            return True
+        squeezed = "".join(quote)
+        if len(squeezed) >= _MIN_SQUEEZED_CHARS and squeezed in self.squeezed:
             return True
         n = len(quote)
         slack = max(2, n // 5)

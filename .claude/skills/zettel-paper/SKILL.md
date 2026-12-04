@@ -1,18 +1,14 @@
 ---
 name: zettel-paper
 description: >-
-  Draft new academic papers, literature reviews, conceptual syntheses, and
-  research-agenda pieces FROM Fabio Giglietto's fg-zettelkasten
-  (github.com/fabiogiglietto/fg-zettelkasten) — a topic-anchored Zettelkasten of
-  paper notes, topic registers, and pre-written argument "Structures."
-  Use this skill WHENEVER the user wants to write, draft, outline, or assemble a
-  paper, literature review, synthesis, framing piece, or argument from their
-  zettelkasten, their notes, their "kasten," the toread feed, or "from my notes"
-  in the Luhmann sense — even if they don't say the word "skill." Also trigger
-  when the user names a topic or Structure (e.g. "coordinated inauthentic
-  behavior," "platform governance") and asks to turn it into prose, or asks what
-  non-obvious paper they could write from the corpus. The skill clones the kasten
-  fresh, builds a citation graph, and drafts with real, traceable citations only.
+  Draft papers, literature reviews, syntheses and research-agenda pieces
+  FROM Fabio Giglietto's fg-zettelkasten
+  (github.com/fabiogiglietto/fg-zettelkasten): paper notes, topic registers and pre-written argument "Structures." Use
+  WHENEVER the user wants to write, outline or assemble a paper, review or
+  argument from their zettelkasten, their notes, their "kasten," the toread
+  feed, or "from my notes" (even without saying "skill"), or names a topic or
+  Structure (e.g. "platform governance") to turn into prose. Clones the kasten
+  fresh and drafts with real, traceable citations only.
 ---
 
 # zettel-paper
