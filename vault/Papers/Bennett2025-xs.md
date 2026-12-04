@@ -26,7 +26,7 @@ This reflection paper by W. Lance Bennett and Steven Livingston diagnoses a divi
 
 ## Key Contributions
 
-- Proposes a mid-level framework of "digitally networked organizations" / "digital surrogate organizations" that bridges technocentric and institutionalist accounts of democratic backsliding (p. 2, PDF p. 6).
+- Proposes a mid-level framework of "digitally networked organizations" / "digital surrogate organizations" that bridges technocentric and institutionalist accounts of democratic backsliding (p. 2, p. 6).
 - Extends Ziblatt's "conservative dilemma" and "party surrogate organization" theory to include fluid online extremist networks (p. 5).
 - Offers an explanation for why right-wing parties more readily absorb and stabilize extremist networks than left-wing ones.
 - Shifts the level of technological analysis from individual cognitive effects to organizational and institutional processes (p. 6).

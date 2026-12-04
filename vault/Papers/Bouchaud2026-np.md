@@ -41,7 +41,7 @@ The authors used X's publicly disclosed dataset: 1.88 million notes receiving 13
 - Election-related notes reached Helpful Status less often than overall notes across all four elections studied — e.g., 6.9% vs 14.7% (US), 8.2% vs 10.9% (UK), 12.8% vs 16.8% (France), 8.6% vs 11.9% (Germany) (p. 4).
 - In the US, note latent ideology closely tracks Left-Right leaning: 95.0% of notes on Republican members' posts have negative latent ideology and 94.6% on Democratic members' posts are positive (p. 4).
 - The latent axis learned by X aligns with each country's most structuring political direction, averaging an AUC of 0.808 across 13 countries (0.850 in Poland to 0.729 in Israel) (p. 5).
-- Notes citing expert fact-checking sources attained Helpful Status at rates about 21 percentage points above average, yet appeared in only 3.5% of proposed notes; news outlets dominated sourcing (at least 25.9%) (PDF pp. 3–4).
+- Notes citing expert fact-checking sources attained Helpful Status at rates about 21 percentage points above average, yet appeared in only 3.5% of proposed notes; news outlets dominated sourcing (at least 25.9%) (pp. 3–4).
 - Usage is highly unequal: 1% of eligible contributors authored 31.2% of all proposed notes (p. 2).
 
 ## Limitations

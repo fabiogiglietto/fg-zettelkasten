@@ -29,7 +29,7 @@ This paper is a practical, conceptual guide to how Article 40 of the EU's Digita
 - Provides an accessible explanation of how DSA Article 40 changes platform research in practice, aimed at researchers rather than legal specialists.
 - Clarifies the eligibility criteria, scope, and application procedures distinguishing Article 40(12) from 40(4), including a simplified procedural comparison diagram (p. 5).
 - Maps the broad, largely unexplored research space opened by the DSA's non-exhaustive definition of systemic risk and mitigation measures (p. 6).
-- Identifies four key implementation challenges — uneven platform compliance, uncertain technical standards, a funding paradox, and replication constraints — and offers a practical preparation checklist (PDF pp. 7–9).
+- Identifies four key implementation challenges — uneven platform compliance, uncertain technical standards, a funding paradox, and replication constraints — and offers a practical preparation checklist (pp. 7–9).
 
 ## Methods
 
@@ -39,7 +39,7 @@ The paper is a conceptual analysis rather than an empirical study; it explicitly
 
 - Article 40(12) offers a predictable route to publicly accessible data (posts, accounts, search results) with intentionally inclusive eligibility, covering academic and non-academic researchers (NGOs, CSOs) free of commercial interest who can securely handle the data; non-EU researchers may also apply. The authors suggest it may become the "workhorse" of platform research (p. 3).
 - Article 40(4) gives vetted researchers access to non-public and sensitive data — exposure logs, content moderation records, recommendation-system metrics, internal risk assessments — with higher thresholds reflecting privacy and commercial sensitivity (p. 4).
-- Crucially, 40(4) applications are handled by national Digital Services Coordinators rather than by platforms, and the DSC enforces granted access against platforms; platforms cannot unilaterally reject requests without justification and must offer suitable alternatives (PDF pp. 4–5). The authors frame this redistribution of power away from corporate discretion as central to democratic oversight.
+- Crucially, 40(4) applications are handled by national Digital Services Coordinators rather than by platforms, and the DSC enforces granted access against platforms; platforms cannot unilaterally reject requests without justification and must offer suitable alternatives (pp. 4–5). The authors frame this redistribution of power away from corporate discretion as central to democratic oversight.
 - Both pathways are purpose-limited to detecting, identifying, and understanding systemic risks in the Union (Art. 34), with 40(4) additionally requiring assessment of mitigation measures (Art. 35) (p. 5).
 - The one substantive constraint of the purpose limitation is geographic: research must relate to systemic risk inside the EU (p. 7).
 - Platform compliance remains uneven, prompting Commission cases against X, Meta, and TikTok, including a EUR 120 million fine on X in December 2025, partly for blocking access to public data (p. 7).

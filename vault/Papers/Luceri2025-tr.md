@@ -39,14 +39,14 @@ The study analyzes a subset of ~1.35M TikTok videos posted by 362K unique users 
 
 ## Findings
 
-- A fully connected August cluster of 68 accounts shared identical hashtag sequences and a candidate-linked username prefix, posting under five minutes apart with an identical "Team CandidateX" watermark (p. 5, PDF p. 6).
+- A fully connected August cluster of 68 accounts shared identical hashtag sequences and a candidate-linked username prefix, posting under five minutes apart with an identical "Team CandidateX" watermark (p. 5, p. 6).
 - Over one-third of videos in that hashtag cluster used AI-generated voiceovers, with nine distinct synthetic voice clusters emerging from spectrogram analysis (p. 6).
-- A September hashtag cluster used manufactured split-screen videos pairing political debate footage with unrelated visuals (e.g., chocolate-making) to imitate Duets and evade duplication detection; 21 of 68 accounts had auto-generated "user" + numeric usernames (p. 6, PDF p. 7).
+- A September hashtag cluster used manufactured split-screen videos pairing political debate footage with unrelated visuals (e.g., chocolate-making) to imitate Duets and evade duplication detection; 21 of 68 accounts had auto-generated "user" + numeric usernames (p. 6, p. 7).
 - The co-domain trace revealed clusters of candidate-linked usernames posting URLs that redirected to the same landing page promoting a film, with no hashtags and synchronized posting windows (p. 7).
-- Synchronous-posting analysis surfaced distinct clusters: political news impersonation, merchandise marketing, stock-market impersonation, and Gaza donation campaigns (p. 7, PDF p. 8).
+- Synchronous-posting analysis surfaced distinct clusters: political news impersonation, merchandise marketing, stock-market impersonation, and Gaza donation campaigns (p. 7, p. 8).
 - Forensic audio analysis showed clear separation (Fisher's ratio ≈ 5.77) between verified and suspect audio, indicating a substantial portion of suspect clips were artificially synthesized (p. 9).
 - Coordinated accounts in the video similarity network posted almost exclusively between 6pm and 8pm UTC with a sharp peak at zero-hour posting gaps, unlike organic users (p. 10).
-- Low NMI scores across the four coordination networks confirm that even within a single campaign, distinct account subgroups use minimally overlapping tactics (p. 9, PDF p. 10).
+- Low NMI scores across the four coordination networks confirm that even within a single campaign, distinct account subgroups use minimally overlapping tactics (p. 9, p. 10).
 - Duet, Stitch, co-reply, and comment-based co-domain and textual similarity signals yielded no compelling coordination evidence, reflecting organic engagement norms (p. 10).
 - Detection methods remained robust under simulated 5% and 10% data loss, recovering nearly all coordinated accounts (p. 10).
 

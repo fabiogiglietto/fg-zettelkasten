@@ -38,8 +38,8 @@ The study draws on five ideologically diverse Italian dailies — La Repubblica,
 ## Findings
 
 - Populist parties made ~50.9% of accusations, not significantly above parity, so H1 (populists as disproportionate accusers) was **not** supported (p. 8).
-- Populist parties constituted ~70% of accused actors, strongly supporting H2 that they are disproportionate targets; a chi-square test showed a significant association between party type and rhetorical role (χ²(1) = 18.58, p < .001), driven by the accused role (p. 9, PDF p. 10). The Lega and FdI were especially likely to be accused rather than accusers.
-- Over 80% of accusation dyads crossed ideological blocs; ideological distance was positively associated with accusation frequency (~10% increase per point) but did not reach significance (p = .11), constrained by only 41 distinct party pairs (p. 10, PDF p. 11).
+- Populist parties constituted ~70% of accused actors, strongly supporting H2 that they are disproportionate targets; a chi-square test showed a significant association between party type and rhetorical role (χ²(1) = 18.58, p < .001), driven by the accused role (p. 9, p. 10). The Lega and FdI were especially likely to be accused rather than accusers.
+- Over 80% of accusation dyads crossed ideological blocs; ideological distance was positively associated with accusation frequency (~10% increase per point) but did not reach significance (p = .11), constrained by only 41 distinct party pairs (p. 10, p. 11).
 - Media selectivity operated mainly on the target dimension: four of five newspapers disproportionately emphasized accusations against ideologically distant parties (stronger support for H5 than H4), a pattern holding across the ideological spectrum (p. 12).
 - Il Giornale deviated from the dominant pattern, showing a relatively symmetrical distribution despite its right-wing positioning — interpreted as "normalizing" fake-news rhetoric rather than wielding it as a selective gatekeeping tool (p. 15).
 

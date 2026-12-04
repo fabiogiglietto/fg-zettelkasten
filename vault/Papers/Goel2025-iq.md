@@ -46,7 +46,7 @@ This paper challenges the dominant source-level paradigm in misinformation resea
 - On average a co-shared mainstream article contains 0.94 potentially misleading narratives versus 0.58 for control articles; by ratio, 2.2% versus 1.3% of all narratives are misinformation-linked (p. 13).
 - Even controlling for audience partisanship, co-shared articles have about 1.24 times the odds of containing potentially misleading narratives — the effect is not fully attributable to partisan curation (p. 14).
 - Co-shared mainstream articles reach more than twice the audience of fake-news articles, with about 121 sharers on average versus 58 for fake news (p. 26).
-- Two case studies (vaccine and voter-fraud misinformation) group co-shared articles by their susceptibility to repurposing, including clickbait or incongruent headlines, older articles reintroduced in new contexts, reports of individual fraud cases used as "proof" of widespread fraud, and quoted claims left unrebutted (p. 16, PDF p. 20).
+- Two case studies (vaccine and voter-fraud misinformation) group co-shared articles by their susceptibility to repurposing, including clickbait or incongruent headlines, older articles reintroduced in new contexts, reports of individual fraud cases used as "proof" of widespread fraud, and quoted claims left unrebutted (p. 16, p. 20).
 - A manual annotation of 100 tweets found only 3 cases of "share-to-criticize" behavior, suggesting it did not drive the results (p. 30).
 
 ## Limitations

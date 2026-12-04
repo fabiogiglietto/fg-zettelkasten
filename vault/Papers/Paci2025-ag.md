@@ -35,9 +35,9 @@ This paper asks whether current LLMs can interpret and explain *manipulative imp
 ## Methods
 
 - The authors built IMPAQTS-PID from the IMPAQTS corpus of Italian parliamentary and rally speeches, keeping implicatures and presuppositions (excluding topicalization, which depends on prosody, and vagueness, due to its looser definition) and attaching the four preceding sentences as context (p. 4).
-- A human validation study with 9 expert linguist annotators across three LimeSurvey surveys determined how much left-hand context is needed; four preceding sentences sufficed for the vast majority of samples (p. 4, PDF p. 12).
+- A human validation study with 9 expert linguist annotators across three LimeSurvey surveys determined how much left-hand context is needed; four preceding sentences sufficed for the vast majority of samples (p. 4, p. 12).
 - They tested four multilingual models suited to Italian: GPT4o-mini (proprietary), Aya Expanse 8B, LLAMA3.1 8B, and LLAMA3.2 3B (p. 4).
-- The **multiple-choice generation (MCG)** task presents four candidate explanations with distractors drawn from the same topic class (via topic modeling), evaluated by accuracy against a 25% chance level, a BLEU-4 n-gram baseline (64%), and an estimated ceiling (91%) (p. 4, PDF p. 5).
+- The **multiple-choice generation (MCG)** task presents four candidate explanations with distractors drawn from the same topic class (via topic modeling), evaluated by accuracy against a 25% chance level, a BLEU-4 n-gram baseline (64%), and an estimated ceiling (91%) (p. 4, p. 5).
 - The **open-ended generation (OEG)** task queries models under zero-shot, few-shot, and Chain-of-Thought prompting, evaluated by expert linguists on a 5-point scale (totally correct, correct among options, partially correct, totally wrong, answer not given) (p. 5).
 
 ## Findings

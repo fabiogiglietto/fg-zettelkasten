@@ -41,7 +41,7 @@ This is an editorial introduction that synthesizes and frames the special issue'
 - Fact-checking organizations in Brazil and Germany share core principles but differ in issue selection and verification, reflecting distinct political and regulatory contexts (p. 4).
 - Populist affinity and mistrust in expertise predict belief in COVID-19 misinformation more strongly than media consumption patterns, across Brazil, Poland, Serbia, and the US (p. 4).
 - Radical-right populist parties are significantly more likely to spread misinformation than other political groups, exploiting the social media attention economy (p. 5).
-- News values such as negativity, conflict, and proximity are not uniformly expressed across WEIRD and non-WEIRD contexts, challenging universal models of newsworthiness (p. 5, PDF p. 8).
+- News values such as negativity, conflict, and proximity are not uniformly expressed across WEIRD and non-WEIRD contexts, challenging universal models of newsworthiness (p. 5, p. 8).
 - In polarized societies, news authentication may reinforce preexisting beliefs rather than reduce misinformation (p. 5).
 - Private messaging apps like WhatsApp significantly impact belief in false information by bypassing traditional gatekeeping (p. 7).
 - In authoritarian regimes, journalistic media remain influential and can be exploited to spread misinformation (p. 7).

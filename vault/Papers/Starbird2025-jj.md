@@ -34,17 +34,17 @@ This paper investigates how online rumors about election integrity formed during
 
 ## Methods
 
-The authors used a grounded, interpretative, mixed-method approach to Twitter data collected in real time via the then-public Streaming API (p. 5). From a ~1T-tweet election dataset, they scoped a focused subset of 1.8M tweets posted November 8–9, 2022, related to Arizona voting issues, locations, and remedies (p. 5). Work proceeded across five stages: exploratory analysis, coding scheme development, sampling, closed coding, and analysis (p. 5). The coding scheme had four components — relevance, evidence, interpretations, and framing — applied separately to quoted tweets and their comments (p. 6). Three researchers independently coded 479 tweets across ten samples drawn at three engagement levels (top 20, random top 100, random top 500) plus top and random comments and a fully random sample of 60, using majority-rule and consensus arbitration with Krippendorff's Alpha for inter-rater reliability (PDF pp. 9–10).
+The authors used a grounded, interpretative, mixed-method approach to Twitter data collected in real time via the then-public Streaming API (p. 5). From a ~1T-tweet election dataset, they scoped a focused subset of 1.8M tweets posted November 8–9, 2022, related to Arizona voting issues, locations, and remedies (p. 5). Work proceeded across five stages: exploratory analysis, coding scheme development, sampling, closed coding, and analysis (p. 5). The coding scheme had four components — relevance, evidence, interpretations, and framing — applied separately to quoted tweets and their comments (p. 6). Three researchers independently coded 479 tweets across ten samples drawn at three engagement levels (top 20, random top 100, random top 500) plus top and random comments and a fully random sample of 60, using majority-rule and consensus arbitration with Krippendorff's Alpha for inter-rater reliability (pp. 9–10).
 
 ## Findings
 
 - About 70% of coded tweets related to election administration, underscoring the prominence of election integrity in the conversation (p. 18).
 - Asserted evidence was far more common in highly quoted tweets (82%) than in the random sample (45%), suggesting evidence was a valuable commodity for rumor-spreaders (p. 18).
 - The prevailing meta-frame was **poor election integrity**, present in 78% of coded tweets, with election fraud the most common specific frame (p. 20).
-- The three widely shared "poll worker" video tweets (from conservative activists Bowyer, Kirk, and Johnson) contained real evidence and mostly no false claims, yet their comments repeatedly added poor-election-integrity framing (PDF pp. 14–15).
+- The three widely shared "poll worker" video tweets (from conservative activists Bowyer, Kirk, and Johnson) contained real evidence and mostly no false claims, yet their comments repeatedly added poor-election-integrity framing (pp. 14–15).
 - Of 359 comment tweets, 233 took a framing action toward the tweet they quoted — adding, echoing, escalating, or countering frames (p. 21).
-- Implied frames in evidence-only quoted tweets became visible through comments, which often added or escalated the poor election integrity frame — a "call and response" dynamic observed from influencers on both sides (PDF pp. 22–23).
-- Aggregate framing actions correlated with engagement ratios: quoted tweets whose comments added or countered frames had significantly lower retweet-to-comment ratios than those whose comments supported or escalated frames (PDF pp. 23–24).
+- Implied frames in evidence-only quoted tweets became visible through comments, which often added or escalated the poor election integrity frame — a "call and response" dynamic observed from influencers on both sides (pp. 22–23).
+- Aggregate framing actions correlated with engagement ratios: quoted tweets whose comments added or countered frames had significantly lower retweet-to-comment ratios than those whose comments supported or escalated frames (pp. 23–24).
 
 ## Limitations
 

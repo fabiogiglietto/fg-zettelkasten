@@ -40,12 +40,12 @@ The study uses a longitudinal qualitative analysis of four secondary sources to 
 ## Findings
 
 - The SNS Internet team used two automated botnets (Valter and Skynet) plus an encrypted coordination website, Fortress, where human agents received daily guidelines on whom to defend (notably president Aleksandar Vučić) and whom to attack (p. 8).
-- Participants were recruited and ranked on the platform, with better-ranked members prioritised for public-sector jobs or promotions; some employees were threatened with contract non-renewal if they refused (PDF pp. 9–10).
-- In early 2015, roughly 500–600 individuals, many in the tax administration, participated; media targets such as Blic and B92 subsequently reduced critical content or changed ownership (PDF pp. 9–10).
+- Participants were recruited and ranked on the platform, with better-ranked members prioritised for public-sector jobs or promotions; some employees were threatened with contract non-renewal if they refused (pp. 9–10).
+- In early 2015, roughly 500–600 individuals, many in the tax administration, participated; media targets such as Blic and B92 subsequently reduced critical content or changed ownership (pp. 9–10).
 - A successor application, Castle, replaced Fortress, adding a "social media" section and a revised ranking system that tied rewards to engagement on agents' personal Facebook and Twitter accounts (p. 10).
-- BIRN estimated about 1500 users engaged with Castle daily, with most active agents being public servants across over 60 municipalities (PDF pp. 11, 13).
+- BIRN estimated about 1500 users engaged with Castle daily, with most active agents being public servants across over 60 municipalities (pp. 11, 13).
 - Platforms removed large numbers of accounts: Twitter deleted 8558 accounts and over 40 million posts in 2020, and Meta removed 5374 Facebook accounts in late 2022 (p. 13).
-- The cybersecurity consultant found 3410 inauthentic accounts posted close to 60,000 times during work hours in June 2023, yielding an upper-bound estimate of roughly €33.5m annually in public-sector salaries (PDF pp. 13–14).
+- The cybersecurity consultant found 3410 inauthentic accounts posted close to 60,000 times during work hours in June 2023, yielding an upper-bound estimate of roughly €33.5m annually in public-sector salaries (pp. 13–14).
 - Meta found only around 350 genuine accounts had joined SNS groups and about 26,000 people unknowingly followed them, raising doubts about the extent of authentic online support (p. 13).
 
 ## Limitations

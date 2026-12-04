@@ -27,7 +27,7 @@ This theoretical paper proposes a multilevel framework for understanding trust i
 ## Key Contributions
 
 - Advances a novel five-level framework (output, agent, system, provider, phenomenon) that foregrounds trust *targets* rather than only trust dimensions (p. 7).
-- Situates GAI on a continuum with mass and social media, generalizing the framework to media and communication technologies broadly (Tables 1–2, PDF p. 7).
+- Situates GAI on a continuum with mass and social media, generalizing the framework to media and communication technologies broadly (Tables 1–2, p. 7).
 - Integrates previously separate strands of scholarship on trust in news media, social media, and AI/automation (p. 3).
 - Provides a theoretical foundation for designing layered GAI literacy interventions, system design, and governance aimed at calibrated trust (p. 16).
 - Outlines three concrete research programs with testable hypotheses to validate and extend the framework (p. 16).

@@ -29,7 +29,7 @@ This survey organizes the fast-growing literature on using Large Language Models
 - A novel taxonomy of LLM-based data annotation spanning generation, assessment, and utilization, including an in-depth breakdown of the data types LLMs can annotate (p. 1).
 - A comprehensive review of learning strategies for models that consume LLM-generated annotations, across supervised fine-tuning, alignment tuning, and inference time (p. 1).
 - A detailed discussion of primary challenges and limitations, including ethical dilemmas, bias, hallucination, and efficiency (p. 1).
-- Compiled benchmark datasets and extensive tables of representative papers with data type, backbone model, annotation cost, venue, and code/data links, plus a publicly released paper list (p. 1, PDF p. 25).
+- Compiled benchmark datasets and extensive tables of representative papers with data type, backbone model, annotation cost, venue, and code/data links, plus a publicly released paper list (p. 1, p. 25).
 - A review of LLM-assisted annotation tools and software such as LangChain, Stack AI, UBIAI, and Prodigy (p. 23).
 
 ## Methods

@@ -27,7 +27,7 @@ This Forum contribution argues that online platforms have become infrastructural
 ## Key Contributions
 
 - Introduces **platform collective behavior** as a conceptual framework for analyzing emergent socio-algorithmic patterns—unequal participation, differential misinformation exposure, bot amplification, subgroup segregation—beyond narrow causal-effect models (p. 3).
-- Offers a four-actor typology (users, professional actors, platform companies, regulatory institutions) mapping distinct forms of agency and influence in digital democracies (Table 1, PDF p. 4).
+- Offers a four-actor typology (users, professional actors, platform companies, regulatory institutions) mapping distinct forms of agency and influence in digital democracies (Table 1, p. 4).
 - Provides a structured evaluation of what DSA Article 40 data access can and cannot enable for research on systemic democratic risks (p. 3–6).
 - Identifies specific blind spots and future research directions, including standardized auditing scripts, longitudinal data stability, and integration of AI-content and moderation labels (p. 6–7).
 

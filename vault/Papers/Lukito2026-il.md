@@ -34,7 +34,7 @@ This study introduces and applies the concept of "cross-platformization" to anal
 
 ## Methods
 
-The study proceeded in four computational steps — data collection, filtering, pairing, and comparison — plus a qualitative analysis (p. 7). News story URLs were collected from Media Cloud, and posts were gathered from the Twitter and Truth Social APIs for August 1 to November 30, 2022 (p. 8). From an initial list of 35 right-leaning outlets, the sample was narrowed to seven spanning legacy (Fox News, Washington Times, Washington Examiner), digital-first (Breitbart, MRC, The Federalist), and alt-right (OAN) segments (p. 8). Collection yielded 94,941 Truth Social posts and 165,617 Twitter posts, roughly 97% of each containing URLs (p. 8). For posts sharing the same URL across both platforms, semantic similarity was computed using Sentence-BERT embeddings and cosine similarity, then binned into identical, near-identical, similar, and dissimilar categories (PDF pp. 9–10). Two coders performed an axial-coded framing analysis of the top 20 most-engaged paired posts per outlet (p. 10).
+The study proceeded in four computational steps — data collection, filtering, pairing, and comparison — plus a qualitative analysis (p. 7). News story URLs were collected from Media Cloud, and posts were gathered from the Twitter and Truth Social APIs for August 1 to November 30, 2022 (p. 8). From an initial list of 35 right-leaning outlets, the sample was narrowed to seven spanning legacy (Fox News, Washington Times, Washington Examiner), digital-first (Breitbart, MRC, The Federalist), and alt-right (OAN) segments (p. 8). Collection yielded 94,941 Truth Social posts and 165,617 Twitter posts, roughly 97% of each containing URLs (p. 8). For posts sharing the same URL across both platforms, semantic similarity was computed using Sentence-BERT embeddings and cosine similarity, then binned into identical, near-identical, similar, and dissimilar categories (pp. 9–10). Two coders performed an axial-coded framing analysis of the top 20 most-engaged paired posts per outlet (p. 10).
 
 ## Findings
 
@@ -43,7 +43,7 @@ The study proceeded in four computational steps — data collection, filtering, 
 - The Federalist and Breitbart most often posted semantically similar messages across platforms, while Fox News was least likely to share the same message (p. 11).
 - Twitter posts generally used more incendiary and sensational framing, while Truth Social posts included more contextual cues and humanization of conservatives (p. 12).
 - Fox News mirrored its website headlines in only ~10% of tweets but ~95% of Truth Social posts, with Twitter favoring all-caps attention-grabbing framing (p. 15).
-- The authors identify a "repeat approach" (e.g., The Federalist, same framing on both platforms) versus a "curated approach" (e.g., Fox News, focusing on one platform and tailoring messages) (PDF pp. 3, 16).
+- The authors identify a "repeat approach" (e.g., The Federalist, same framing on both platforms) versus a "curated approach" (e.g., Fox News, focusing on one platform and tailoring messages) (pp. 3, 16).
 - Because the two platforms had comparable affordances during the window, observed editorial differences reflect audience ideology and outlet positioning rather than affordances (p. 16).
 
 ## Limitations

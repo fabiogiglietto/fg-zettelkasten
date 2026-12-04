@@ -40,7 +40,7 @@ The authors scraped a comprehensive set of 7,878 Instagram posts containing #cli
 
 - The top (unclustered) node was visually heterogeneous; at the primary tier the largest and most consistent visual signature was a "Skies" cluster of 820 sky-dominant images, which became the basis for analysis (p. 4).
 - The combination of sky images and conspiratorial hashtags, account names, and captions led the authors to relabel it the "Chemtrails" cluster (p. 4).
-- Four chemtrails-related hashtags (#geoengineering, #chemtrails, #weathermodification, #haarp) appeared more frequently than #climatechange or #sky, with #geoengineering and #chemtrails surpassing the corpus-defining hashtag in salience (PDF pp. 4, 6).
+- Four chemtrails-related hashtags (#geoengineering, #chemtrails, #weathermodification, #haarp) appeared more frequently than #climatechange or #sky, with #geoengineering and #chemtrails surpassing the corpus-defining hashtag in salience (pp. 4, 6).
 - Nearly half of the cluster's posts came from accounts whose usernames referenced chemtrails discourse; account names also alluded to Flat Earth, climate hoax, and truth-seeking themes (p. 4).
 - Caption text used imperatives and performed personal witnessing (noting time, date, location) and entreated viewers to use their own senses as proof, e.g. "Please look up at the sky everyone!!!" (p. 5).
 - The medical mask emoji was the most frequently used emoji in the corpus — far above its global ranking (186th in 2019, 156th in 2021) — linking chemtrails discourse to COVID-19 conspiracy narratives (p. 6).

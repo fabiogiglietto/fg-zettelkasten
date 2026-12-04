@@ -46,7 +46,7 @@ The authors analyzed 22,265 arguments across 18,602 DDO debates from 3,511 self-
 - GPT-4o consistently outperformed supervised baselines (best text-level F1: 0.612 on DDO, 0.579 on Reddit), with gains most pronounced at the user level; Llama-3.1-8B matched or exceeded the best traditional models (p. 8).
 - "Politics" yielded the highest accuracy, but general categories like Religion, Economics, Science, Society, and Health also enabled strong inference (e.g., DDO Religion F1 = 0.742) (p. 10).
 - Category-level performance correlated strongly between the two LLMs (r = 0.758 DDO, r = 0.837 Reddit) and across datasets for a given model (r = 0.673 for GPT-4o), suggesting stable discourse-level properties rather than model or platform artifacts (p. 10).
-- Semantic proximity to political discourse predicted performance (e.g., DDO title embedding similarity r = 0.617, p = 0.002), as did user overlap with "Politics" (DDO Jaccard r = 0.631, NPMI r = 0.467) (PDF pp. 12–13).
+- Semantic proximity to political discourse predicted performance (e.g., DDO title embedding similarity r = 0.617, p = 0.002), as did user overlap with "Politics" (DDO Jaccard r = 0.631, NPMI r = 0.467) (pp. 12–13).
 - High-confidence words included both overt political terms and politicized cultural references like Tesla, boomer, and Taylor Swift; inference was not driven simply by partisan frequency imbalance, since balanced-usage words like "abortion" and "minimum wage" also carried strong signal (p. 15).
 
 ## Limitations

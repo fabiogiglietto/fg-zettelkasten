@@ -38,7 +38,7 @@ The paper is a conceptual and historical synthesis of existing literature on ele
 ## Findings
 
 - APIs became central to social and behavioural science in the early 2010s during a "Data Golden Age" of generous access (e.g., Twitter's Streaming/REST APIs, the Facebook Graph API), followed by closures researchers labelled the "APIcalypse" or "post-API age" (p. 9).
-- The Cambridge Analytica scandal (2018) led Facebook to restrict its Graph API, discontinuing widely used research tools such as Netvizz; the Musk acquisition of Twitter/X later ended its free Academic Research API (p. 4, PDF p. 9).
+- The Cambridge Analytica scandal (2018) led Facebook to restrict its Graph API, discontinuing widely used research tools such as Netvizz; the Musk acquisition of Twitter/X later ended its free Academic Research API (p. 4, p. 9).
 - Ad archives (Meta's, Google's) have enabled large-scale advertising studies — e.g., mapping 2.5 million Meta ads across 113 elections in 95 countries, showing microtargeting is widespread and more sophisticated in developed democracies (p. 12).
 - Ad archives suffer from inconsistent definitions of political ads, weak advertiser verification, no delivery demographics, and technical barriers; TikTok's DSA repository was found non-compliant by the European Commission (p. 16).
 - Meta and Google decided to stop accepting political, electoral and social-issue ads in the EU from October 2025, which will reshape the empirical landscape and push budgets toward organic posts, smaller platforms, and programmatic exchanges (p. 16).

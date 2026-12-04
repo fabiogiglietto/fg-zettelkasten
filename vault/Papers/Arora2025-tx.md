@@ -33,7 +33,7 @@ This paper introduces a method for conducting multi-modal, multi-label framing a
 
 ## Methods
 
-The authors crawled about 500k U.S. news articles with images from 28 agencies spanning the political spectrum (rated via AllSides) over a 12-month period (May 2023–April 2024), using the newsplease library and Common Crawl archives (p. 3). They used Mistral-7B for text annotations and the multi-modal Pixtral-12B for image annotations, running high-throughput inference with vLLM to process the full dataset in a few days (p. 4). Generic framing drew on the 15 frames of the Media Frames Corpus in a multi-label setting (p. 4). Prompts were iteratively engineered using Entman and Gamson definitions and benchmarked on a validation set, correcting biases such as Pixtral's tendency to associate professional attire with the economic frame (p. 4). Text extraction was evaluated against the MFC benchmark (top 3 most frequent annotator frames as labels), while image frames had no existing benchmark, so two authors manually annotated 600 images, measuring agreement with Krippendorff's alpha and mean Jaccard Index (PDF pp. 4–5). A "Fightin' Words" lexical analysis identified bigrams most associated with image versus text frames (p. 6).
+The authors crawled about 500k U.S. news articles with images from 28 agencies spanning the political spectrum (rated via AllSides) over a 12-month period (May 2023–April 2024), using the newsplease library and Common Crawl archives (p. 3). They used Mistral-7B for text annotations and the multi-modal Pixtral-12B for image annotations, running high-throughput inference with vLLM to process the full dataset in a few days (p. 4). Generic framing drew on the 15 frames of the Media Frames Corpus in a multi-label setting (p. 4). Prompts were iteratively engineered using Entman and Gamson definitions and benchmarked on a validation set, correcting biases such as Pixtral's tendency to associate professional attire with the economic frame (p. 4). Text extraction was evaluated against the MFC benchmark (top 3 most frequent annotator frames as labels), while image frames had no existing benchmark, so two authors manually annotated 600 images, measuring agreement with Krippendorff's alpha and mean Jaccard Index (pp. 4–5). A "Fightin' Words" lexical analysis identified bigrams most associated with image versus text frames (p. 6).
 
 ## Findings
 
@@ -52,7 +52,7 @@ The authors crawled about 500k U.S. news articles with images from 28 agencies s
 - It assumes equal salience across all predicted frames within an article; salience-ordering experiments produced noisy outputs with no suitable evaluation dataset (p. 8).
 - Interpretability of automated predictions is limited and does not fully replicate qualitative human analysis (p. 8).
 - Generalizability to other media contexts or platforms needs further investigation, and static models cannot track dynamic news (p. 8).
-- Models are sensitive to prompting, over-rely on surface-level visual features, and may encode societal biases (PDF pp. 8–9).
+- Models are sensitive to prompting, over-rely on surface-level visual features, and may encode societal biases (pp. 8–9).
 
 ## Connections
 
