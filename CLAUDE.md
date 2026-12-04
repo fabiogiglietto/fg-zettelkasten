@@ -143,7 +143,9 @@ python -m src.main social-post [--dry-run] [--key KEY]  # announce new notes on 
   channel — the note is still built. Every new summary goes through
   `main._summarize`. A *new* note is written from the full text as well as the
   summary; a re-render of an existing note uses the summary only. Notes cite
-  verified pages as `(PDF p. N)` — the PDF page, not the journal pagination.
+  verified pages as `(p. N)`: N is the page of the PDF file (the first page is
+  1), not the journal pagination — the skill must not carry it into a
+  scholarly citation unread.
   Existing summaries are never upgraded in place: `resummarize KEY…` rebuilds
   them.
 - Derived notes (Topics/, Structures/) are regenerated, never appended to.

@@ -223,7 +223,7 @@ def test_only_verified_anchors_reach_the_note_prompt():
     }
     rendered = render_summary_for_prompt(summary)
 
-    assert "verified claim (PDF p. 3)" in rendered
+    assert "verified claim (p. 3)" in rendered
     assert "p. 9" not in rendered
     assert "grounding" not in rendered and "text_source" not in rendered
 

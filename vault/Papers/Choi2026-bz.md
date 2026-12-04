@@ -30,27 +30,27 @@ This paper asks what happens psychologically when people try—and struggle—to
 - Extends disfluency research by showing it affects judgments toward *oneself* (self-confidence), not only toward target objects.
 - Provides one of the first empirical demonstrations of **modality-congruent carryover effects** between successive fake news exposures.
 - Positions recalibration of self-confidence as a scalable anti-disinformation mechanism, suggesting **source-verification nudges** for platforms rather than direct content labeling.
-- Uses a **two-wave longitudinal experiment** that embeds a genuine subsequent exposure, moving beyond immediate short-term effect designs. (PDF p. 18)
+- Uses a **two-wave longitudinal experiment** that embeds a genuine subsequent exposure, moving beyond immediate short-term effect designs. (p. 18)
 
 ## Methods
 
-A two-wave online experiment used a 2 (news authentication: yes vs. no) × 2 (modality congruence: same vs. cross) between-subjects design, recruiting U.S. adults via Prolific. (PDF p. 9) A G*Power 3.1 power analysis indicated 356 participants were needed; 560 were recruited, 540 completed Wave 1, and 446 completed Wave 2, with waves one week apart. (PDF p. 9) Stimuli were celebrity fake news on Instagram Stories—Timothée Chalamet at Wave 1, Lucas Hedges at Wave 2—in text and video formats, with deepfake videos built using Midjourney, ElevenLabs, and D-ID. (PDF p. 10) In the authentication condition participants categorized each item as real (human-produced) or fake (AI-produced); the control condition skipped this task. Self-confidence (Wave 1), fake news credibility and viral behavioral intention (Wave 2) were measured on 7-point scales, and hypotheses were tested with the PROCESS macro for SPSS (v4.2), 5,000 bootstrap samples and 95% CIs, using models 4, 6, 14, and 91. (PDF p. 13)
+A two-wave online experiment used a 2 (news authentication: yes vs. no) × 2 (modality congruence: same vs. cross) between-subjects design, recruiting U.S. adults via Prolific. (p. 9) A G*Power 3.1 power analysis indicated 356 participants were needed; 560 were recruited, 540 completed Wave 1, and 446 completed Wave 2, with waves one week apart. (p. 9) Stimuli were celebrity fake news on Instagram Stories—Timothée Chalamet at Wave 1, Lucas Hedges at Wave 2—in text and video formats, with deepfake videos built using Midjourney, ElevenLabs, and D-ID. (p. 10) In the authentication condition participants categorized each item as real (human-produced) or fake (AI-produced); the control condition skipped this task. Self-confidence (Wave 1), fake news credibility and viral behavioral intention (Wave 2) were measured on 7-point scales, and hypotheses were tested with the PROCESS macro for SPSS (v4.2), 5,000 bootstrap samples and 95% CIs, using models 4, 6, 14, and 91. (p. 13)
 
 ## Findings
 
-- Engaging in news authentication significantly lowered self-confidence in truth discernment, supporting H1 (b = −0.40, p = .0001). (PDF p. 13)
-- The indirect effect of authentication on subsequent fake news credibility via self-confidence was *not* significant when modality was ignored, so H2 was not supported. (PDF p. 13)
-- The serial mediation to viral behavioral intention via self-confidence and credibility was also not significant overall, so H3 was not supported. (PDF p. 13)
-- The indirect effects on credibility and viral behavioral intention were significant **only in the same-modality condition**, partially supporting H4 and H5. (PDF p. 13)
-- Participants identified the authentication source with a mean accuracy of 69.23%, indicating the task was challenging but not impossible—consistent with the 60–70% range in prior fake news detection work. (PDF p. 13)
+- Engaging in news authentication significantly lowered self-confidence in truth discernment, supporting H1 (b = −0.40, p = .0001). (p. 13)
+- The indirect effect of authentication on subsequent fake news credibility via self-confidence was *not* significant when modality was ignored, so H2 was not supported. (p. 13)
+- The serial mediation to viral behavioral intention via self-confidence and credibility was also not significant overall, so H3 was not supported. (p. 13)
+- The indirect effects on credibility and viral behavioral intention were significant **only in the same-modality condition**, partially supporting H4 and H5. (p. 13)
+- Participants identified the authentication source with a mean accuracy of 69.23%, indicating the task was challenging but not impossible—consistent with the 60–70% range in prior fake news detection work. (p. 13)
 
 ## Limitations
 
-- Stimuli used only celebrity fake news across both waves and did not counterbalance presentation order, raising potential order effects. (PDF p. 18)
-- Participants saw a single message at each wave rather than multiple messages. (PDF p. 18)
-- Categorization disfluency was treated as a theoretical rationale rather than directly measured (e.g., via classification time). (PDF p. 19)
-- Only highly sophisticated deepfakes were used, omitting comparison with easy-to-categorize or less sophisticated fakes. (PDF p. 19)
-- Only self-confidence was examined as a mediator, though mechanisms such as negative affect may also operate. (PDF p. 19)
+- Stimuli used only celebrity fake news across both waves and did not counterbalance presentation order, raising potential order effects. (p. 18)
+- Participants saw a single message at each wave rather than multiple messages. (p. 18)
+- Categorization disfluency was treated as a theoretical rationale rather than directly measured (e.g., via classification time). (p. 19)
+- Only highly sophisticated deepfakes were used, omitting comparison with easy-to-categorize or less sophisticated fakes. (p. 19)
+- Only self-confidence was examined as a mediator, though mechanisms such as negative affect may also operate. (p. 19)
 
 ## Connections
 

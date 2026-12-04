@@ -22,40 +22,40 @@ discovery_date: 2024-06-15T00:00:00Z
 
 ## Summary
 
-This *Nature* Perspective argues that public discourse about online misinformation has drifted away from what empirical behavioural science actually shows. The authors—Budak, Nyhan, Rothschild, Thorson and Watts—identify three widespread but largely unsupported claims animating public debate: that average exposure to problematic content is high and growing, that platform algorithms are chiefly responsible for that exposure, and that correlations between social media and societal ills such as polarization reflect causation (PDF p. 1). Reviewing the research literature, they document instead a consistent pattern of low average exposure to false and inflammatory content that is heavily concentrated in a small, highly motivated fringe (PDF p. 1). They stress that these misperceptions matter because they shape the choices of platforms, legislators and regulators, diverting attention from more tractable and more serious harms—especially outside the USA and Western Europe, where data are scarce and harms may be worse (PDF p. 1).
+This *Nature* Perspective argues that public discourse about online misinformation has drifted away from what empirical behavioural science actually shows. The authors—Budak, Nyhan, Rothschild, Thorson and Watts—identify three widespread but largely unsupported claims animating public debate: that average exposure to problematic content is high and growing, that platform algorithms are chiefly responsible for that exposure, and that correlations between social media and societal ills such as polarization reflect causation (p. 1). Reviewing the research literature, they document instead a consistent pattern of low average exposure to false and inflammatory content that is heavily concentrated in a small, highly motivated fringe (p. 1). They stress that these misperceptions matter because they shape the choices of platforms, legislators and regulators, diverting attention from more tractable and more serious harms—especially outside the USA and Western Europe, where data are scarce and harms may be worse (p. 1).
 
 ## Key Contributions
 
-- Systematically identifies and documents three widespread misperceptions about the harms of online misinformation in public discourse (PDF p. 1).
-- Synthesizes behavioural science evidence showing that exposure to false and extremist content is low on average and concentrated among a fringe who actively seek it out (PDF p. 1).
-- Distinguishes exposure from engagement and catalogues four specific ways public discourse overstates exposure, including neglect of denominators and conflation of engagement with consumption (PDF p. 3).
-- Offers concrete policy recommendations—measuring tail exposure, reducing demand, increasing transparency and researcher data access, and funding global research (PDF p. 6).
-- Draws attention to the geographic imbalance of misinformation research toward the Global North (PDF p. 5).
+- Systematically identifies and documents three widespread misperceptions about the harms of online misinformation in public discourse (p. 1).
+- Synthesizes behavioural science evidence showing that exposure to false and extremist content is low on average and concentrated among a fringe who actively seek it out (p. 1).
+- Distinguishes exposure from engagement and catalogues four specific ways public discourse overstates exposure, including neglect of denominators and conflation of engagement with consumption (p. 3).
+- Offers concrete policy recommendations—measuring tail exposure, reducing demand, increasing transparency and researcher data access, and funding global research (p. 6).
+- Draws attention to the geographic imbalance of misinformation research toward the Global North (p. 5).
 
 ## Methods
 
-The paper is a narrative review and synthesis of behavioural science research, contrasting prominent public and journalistic claims with academic findings (PDF p. 1). The authors organize their critique around four mechanisms by which exposure is overstated, summarized in a table: aggregate statistics without population denominators, individual-level statistics without denominators for total exposure, averages skewed by extreme values in a small subpopulation, and engagement (a public act) mistaken for exposure (a private act) (PDF p. 3). To quantify the geographic skew of the field, they analysed Google Scholar article counts for "social media" plus country name across all 91 countries with populations of 10 million or more for 2018–2022 (PDF p. 5).
+The paper is a narrative review and synthesis of behavioural science research, contrasting prominent public and journalistic claims with academic findings (p. 1). The authors organize their critique around four mechanisms by which exposure is overstated, summarized in a table: aggregate statistics without population denominators, individual-level statistics without denominators for total exposure, averages skewed by extreme values in a small subpopulation, and engagement (a public act) mistaken for exposure (a private act) (p. 3). To quantify the geographic skew of the field, they analysed Google Scholar article counts for "social media" plus country name across all 91 countries with populations of 10 million or more for 2018–2022 (p. 5).
 
 ## Findings
 
-- Russian Internet Research Agency content reached as many as 126 million US citizens on Facebook but represented an estimated 0.004% of content seen in the news feed (PDF p. 3).
-- Untrustworthy websites made up only 5.9% of US citizens' news-site visits around the 2016 election, and just 0.1% of total media diets once television is included (PDF p. 3).
-- Exposure is highly concentrated: 1% of Twitter users accounted for 80% of exposures to links from dubious websites during the 2016 campaign; 6.3% of YouTube users accounted for ~80% of exposure to extremist channels in late 2020 (PDF p. 3).
-- A large randomized experiment switching Facebook and Instagram users to a reverse-chronological feed for three months had no measurable effect on political attitudes, and the algorithmic feed actually showed *less* content from untrustworthy sources (PDF p. 4).
-- Only 0.4% of algorithmic recommendations directed users to extremist YouTube channel videos; most extremist viewing came via subscriptions and external links (PDF p. 4).
-- Deplatforming Parler had no discernible effect on overall consumption of fringe content, which shifted to similar sites (PDF p. 4).
-- Facebook deactivation studies found no measurable effect on affective polarization in the USA, and panel data suggest polarization predicts media use rather than the reverse (PDF p. 4).
-- Publicly shared URLs are more likely to be fake news than privately consumed ones, making sharing a poor proxy for exposure (PDF p. 3).
-- In 2020, just 13% of the 3.2 million hours Facebook spent on false or misleading content was outside the USA, indicating under-investment in the Global South (PDF p. 5).
+- Russian Internet Research Agency content reached as many as 126 million US citizens on Facebook but represented an estimated 0.004% of content seen in the news feed (p. 3).
+- Untrustworthy websites made up only 5.9% of US citizens' news-site visits around the 2016 election, and just 0.1% of total media diets once television is included (p. 3).
+- Exposure is highly concentrated: 1% of Twitter users accounted for 80% of exposures to links from dubious websites during the 2016 campaign; 6.3% of YouTube users accounted for ~80% of exposure to extremist channels in late 2020 (p. 3).
+- A large randomized experiment switching Facebook and Instagram users to a reverse-chronological feed for three months had no measurable effect on political attitudes, and the algorithmic feed actually showed *less* content from untrustworthy sources (p. 4).
+- Only 0.4% of algorithmic recommendations directed users to extremist YouTube channel videos; most extremist viewing came via subscriptions and external links (p. 4).
+- Deplatforming Parler had no discernible effect on overall consumption of fringe content, which shifted to similar sites (p. 4).
+- Facebook deactivation studies found no measurable effect on affective polarization in the USA, and panel data suggest polarization predicts media use rather than the reverse (p. 4).
+- Publicly shared URLs are more likely to be fake news than privately consumed ones, making sharing a poor proxy for exposure (p. 3).
+- In 2020, just 13% of the 3.2 million hours Facebook spent on false or misleading content was outside the USA, indicating under-investment in the Global South (p. 5).
 
 ## Limitations
 
-- Most studies rely on source-level indicators of trustworthiness rather than content-level measures, which can overestimate exposure since not all content from untrustworthy sites is false (PDF p. 3).
-- Incomplete fact-checker coverage can lead to underestimation of total exposure by missing untrustworthy sites or false articles from trustworthy sources (PDF p. 3).
-- Methodological challenges and feedback loops make it hard to disentangle algorithmic effects from audience demand (PDF p. 4).
-- Questions about the aggregate effect of entire platforms on society are probably unanswerable owing to counterfactual inference problems (PDF p. 5).
-- The evidence base is limited and concentrated in the USA and Western Europe, constraining conclusions about other regions (PDF p. 5).
-- The paper focuses strictly on exposure to false and inflammatory content, not other potential harms such as mental health or social trust (PDF p. 1).
+- Most studies rely on source-level indicators of trustworthiness rather than content-level measures, which can overestimate exposure since not all content from untrustworthy sites is false (p. 3).
+- Incomplete fact-checker coverage can lead to underestimation of total exposure by missing untrustworthy sites or false articles from trustworthy sources (p. 3).
+- Methodological challenges and feedback loops make it hard to disentangle algorithmic effects from audience demand (p. 4).
+- Questions about the aggregate effect of entire platforms on society are probably unanswerable owing to counterfactual inference problems (p. 5).
+- The evidence base is limited and concentrated in the USA and Western Europe, constraining conclusions about other regions (p. 5).
+- The paper focuses strictly on exposure to false and inflammatory content, not other potential harms such as mental health or social trust (p. 1).
 
 ## Connections
 

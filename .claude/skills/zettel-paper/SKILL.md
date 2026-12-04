@@ -112,7 +112,8 @@ Summaries are the default substrate. When the user asks to ground a section in t
 primary source — a precise figure, a verbatim quote, a method detail the summary
 doesn't carry — pull that paper's **full text** (Paperpile MCP by bibtex key,
 else the kasten's Google Drive folders) and draft from the text. Notes cite
-pages already verified against the text as (PDF p. N); reuse those anchors. See
+pages already verified against the text as (p. N); reuse those anchors, but
+N is the PDF file's page, not the published page number. See
 `references/fulltext-access.md` for when to fetch and the recipes.
 
 ## Step 4 — integrity rules (non-negotiable)
@@ -164,7 +165,7 @@ Produce three things:
    frontmatter; flag any cited note lacking a DOI.
 3. **Provenance map** — a claim → `bibtex_key` table, with unsupported/synthetic
    claims marked, so the user can audit every sentence. Also mark which claims were
-   *verified against full text* (a Paperpile page, a verified (PDF p. N) anchor,
+   *verified against full text* (a Paperpile page, a verified (p. N) anchor,
    or Drive) versus those resting on the summary only.
 
 Offer a `.docx` of the draft as an optional final step (use the docx skill). If
@@ -183,5 +184,5 @@ hand them the CSVs and offer R/igraph code rather than redoing it ad hoc.
   should source its notes. Read at Step 3.
 - `references/fulltext-access.md` — how to reach a paper's full text: the
   Paperpile MCP (by bibtex key, page by page), else the kasten's Google Drive
-  folders; when to do it, and the verified (PDF p. N) anchors to start from.
+  folders; when to do it, and the verified (p. N) anchors to start from.
   Read when the user wants a draft grounded in the primary source, not the summary.
