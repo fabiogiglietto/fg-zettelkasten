@@ -10,7 +10,7 @@ Reflective anniversary/position essays diagnosing the current state of social me
 
 ## Papers
 
-- [[Bastos2025-ya]]
+- [[Bastos2026-qs]]
 - [[Baym2026-tr]]
 - [[Boyd2026-op]]
 - [[Bruns2026-yv]]

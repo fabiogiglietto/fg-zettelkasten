@@ -15,7 +15,7 @@ Research on platform policy, moderation and algorithmic governance (e.g. Meta's 
 - [[Annabell2026-ev]]
 - [[Bak-Coleman2025-pm]]
 - [[Bak-Coleman2026-mk]]
-- [[Bastos2025-ya]]
+- [[Bastos2026-qs]]
 - [[Bechmann2026-dr]]
 - [[Bouchaud2026-lr]]
 - [[Bouchaud2026-np]]
