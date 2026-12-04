@@ -1,0 +1,124 @@
+{
+  "abstract": "This study examines how the choice of definition shapes empirical conclusions about who counts as a 'political influencer' on social media. The authors survey the literature to identify six prominent operational definitions rooted in audience size, elite ties, network importance, and message engagement, then apply all six to a single dataset of 597,815 registered U.S. voters on Twitter during the 2020 presidential campaign. They find that definitions capture largely distinct populations of influencers with limited overlap, and that definitional choices cascade down to systematic differences in both influencer characteristics and audience composition.",
+  "key_claims": [
+    "Scholarly conclusions about who shapes political discourse diverge because leading studies operationalize 'political influencer' in fundamentally different ways.",
+    "Existing definitions capture distinctive dimensions of political influence with limited overlap between them.",
+    "Upstream definitional choices are substantive theoretical commitments that determine what any analysis can find, not neutral preliminaries.",
+    "A transparent, multidimensional framework acknowledging audience size, elite ties, network importance, and engagement offers a clearer path for theory and replication than any single definition."
+  ],
+  "methods": [
+    "The authors synthesized the literature by searching Web of Science for 'political influencer*' (110 records), supplemented by Google Scholar and snowball sampling, to identify four dimensions and six operational definitions.",
+    "They applied six operational definitions to a pre-existing panel of registered U.S. voters matched to Twitter accounts by cross-referencing names and locations from voter records with Twitter profiles.",
+    "The candidate pool of 1,127,162 accounts met three lenient inclusion criteria: at least 1,000 followers, at least one political tweet in the Decahose sample, and being followed by at least one of 597,815 active panelists.",
+    "Political content was classified using a classifier trained and validated for the 2020 election, with 88.8% precision and 80% recall.",
+    "Network importance was measured using Pei et al.'s local approximation of network k-core, computed as the total sum of followers' followers, and engagement via the top 10% of users by retweets received.",
+    "Statistical comparisons across definitions used Kruskal-Wallis tests with pairwise effect sizes and post hoc tests reported in supplementary materials."
+  ],
+  "findings": [
+    "The number of accounts captured by different definitions varies by several orders of magnitude, with elite-based and Following Top definitions yielding small selective groups and others identifying much larger populations.",
+    "Small-scale definitions are largely contained within larger definitions (80%-100% overlap) but overlap between definitions of the same scale is below 40% most of the time and never above 65.2%.",
+    "Elite connectivity, network importance, and high-popularity definitions identify users more consistently engaged in political discourse, whereas the Following Micro+ definition identifies a population with relatively low political content prevalence.",
+    "The engagement-based definition shows a bimodal distribution, capturing both politically active influencers and popular accounts whose visibility is driven by largely non-political content.",
+    "Influencers identified by engagement metrics post frequently, while elite-based definitions skew toward lower posting activity; smaller selective definitions concentrate at the upper end for followers, network importance, and engagement.",
+    "Audience composition varies systematically: the median Network Importance influencer's audience averages about 50 years old versus 7 years younger for Engagement, and Republicans are consistently underrepresented across all definitions.",
+    "Engagement and Micro+ definitions exhibit the highest audience diversity across demographic and partisanship measures."
+  ],
+  "contributions": [
+    "Demonstrates empirically that the six prevalent operational definitions of 'political influencer' capture largely distinct populations with limited overlap, applied to a single high-quality dataset.",
+    "Synthesizes the literature into four central dimensions of digital influence (audience size, elite connections, network importance, audience engagement) and six concrete operationalizations.",
+    "Shows that upstream definitional choices cascade downstream to influencer characteristics and audience sociodemographics (age, gender, race, partisanship).",
+    "Lays groundwork for clearer, multidimensional conceptualization of political influence to avoid the illusion of cumulative knowledge across incomparable definitions."
+  ],
+  "limitations": [
+    "The dataset reflects Twitter during the 2020 U.S. election, and platform changes since then (policies, user demographics, algorithms) may alter the dynamics of political influence.",
+    "Computational and data-availability constraints prevented use of methods requiring complete network data, such as full PageRank and k-core decomposition.",
+    "Several dimensions commonly associated with influencers—personalized communication, monetization, authenticity, and autonomy—are not captured by the dataset.",
+    "Findings are platform-specific, and without greater platform transparency it is difficult to know how they generalize to other platforms or to Twitter/X at other times."
+  ],
+  "framing": "The paper situates itself within communication and political science debates on media effects and the two-step flow model of opinion leadership, updating the classic notion of opinion leaders to decentralized digital 'political influencers.' It responds directly to Riedl et al.'s call for definitional investigation of influence and influencers, positioning conceptual clarity as a precondition for cumulative knowledge about online political communication.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 17,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
+}
