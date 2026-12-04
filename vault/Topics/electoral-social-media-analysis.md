@@ -56,6 +56,7 @@ Empirical studies mapping social media dynamics (Facebook/Instagram engagement, 
 - [[Much2026-gu]]
 - [[Nizzoli2020-cf]]
 - [[Oprea2025-lf]]
+- [[Oser2026-tr]]
 - [[Perez-Curiel2026-ld]]
 - [[Philipp2026-tl]]
 - [[Prochaska2025-ef]]

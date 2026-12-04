@@ -2009,9 +2009,9 @@
         "computational-methods-for-social-media-research"
       ],
       "pdf_source": "drive",
-      "content_hash": "4259f426d1ffdcc8d24c206273d299aeae035caf4bc0cf39aa59d00a82b7f8bc",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T12:52:36.317488+00:00",
+      "content_hash": "914f3fcd448223b4cf143ac109aafe4ab88002ae948a0419908df0ddb4b9276c",
+      "podcast_linked": true,
+      "last_processed": "2026-12-04T23:40:08.228559+00:00",
       "assign_fp": "19512e66824f9546741be8309438d21ac150cf748e15bb83afba6632d90f2fdd"
     },
     "bibtex:Simeone2025-vo": {
@@ -5512,10 +5512,26 @@
       "podcast_linked": true,
       "content_hash": "0277dd97e78de02de45b244757d521adcd06871facd4d662c35ebc7ebd001fcb",
       "last_processed": "2026-12-04T09:12:51.758340+00:00"
+    },
+    "bibtex:Oser2026-tr": {
+      "note_path": "Papers/Oser2026-tr.md",
+      "topics": [
+        "conceptual-fragmentation-reviews",
+        "electoral-social-media-analysis"
+      ],
+      "assign_fp": "254899bd11ab3a5e052f199e2ef9ca5fad38e811ea8987dedde6d5b8d892ae33",
+      "doi": "10.1177/20563051261475920",
+      "title": "How definitions shape our understanding of political influencers on social media",
+      "pdf_source": "drive",
+      "content_hash": "441e7128e37450488e12ae5c5018367af055e2d537ce4dfd88daaeb0e2446dc4",
+      "podcast_linked": true,
+      "slack_posted": true,
+      "social_pending": true,
+      "last_processed": "2026-12-04T23:39:48.792864+00:00"
     }
   },
   "last_full_cluster": "2026-11-30T15:19:14.432067+00:00",
-  "papers_since_cluster": 2,
+  "papers_since_cluster": 3,
   "register_signals_hash": "c327b21775e64aa7f8bb3ec53bf5ea949f6bcdd5c3537b9c7ca2311e96eeb776",
   "emergent_fp": "99748d47a64b53d942b127b27a325e9f16e943d17726fc1df41144c47ff4036c",
   "structure_fps": {

@@ -1,6 +1,6 @@
 ---
-title: "Visual identities in troll farms: The Twitter Moderation Research Consortium"
-aliases: ["Visual identities in troll farms: The Twitter Moderation Research Consortium"]
+title: "Visual Identities in Troll Farms: The Twitter Moderation Research Consortium"
+aliases: ["Visual Identities in Troll Farms: The Twitter Moderation Research Consortium"]
 authors: ["Marco Bastos"]
 year: 2025
 doi: 10.1177/20563051251323652
@@ -9,53 +9,56 @@ topics: [coordinated-inauthentic-behavior, computational-methods-for-social-medi
 citation_count: 1
 open_access: false
 source_url: https://doi.org/10.1177/20563051251323652
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Bastos2025-ol.mp3
 pdf_available: true
-discovery_date: 2025-01-15T00:00:00Z
+discovery_date: 2026-12-04T07:27:04.865911Z
 ---
 
-# Visual identities in troll farms: The Twitter Moderation Research Consortium
+# Visual Identities in Troll Farms: The Twitter Moderation Research Consortium
 
-> Bastos, M. (2025). Visual identities in troll farms: The Twitter Moderation Research Consortium. *Social Media + Society*, *11*, 20563051251323652. https://doi.org/10.1177/20563051251323652
+> Bastos, M. (2025). Visual Identities in Troll Farms: The Twitter Moderation Research Consortium. *Social Media + Society*, *11*, 20563051251323652. https://doi.org/10.1177/20563051251323652
 >
 > [View paper](https://doi.org/10.1177/20563051251323652)
 
 ## Summary
 
-This paper probes the Twitter Moderation Research Consortium (TMRC) — a now-deleted database of network propaganda and influence operations containing 115,474 unique accounts, over 100 million tweets, and more than a terabyte of media removed from Twitter between 2017 and 2022 — to ask whether foreign influence operations can be identified from the *visual* presentation of fake user profiles. Bastos trains custom machine-learning classifiers on profile images, coding attributes such as age, gender, race, camera angle, composition, emotion, and sensuality. The central argument is that visual identities are predictive of influence operations: campaigns are segmented into visually distinct cohorts tailored to target subcultures, and sensuality (especially images of young women) is a hallmark of operations replicating the Kremlin-linked IRA playbook. The paper bridges computer vision and propaganda studies through a framework of predefined visual concepts drawn from theories of image composition (power, sensuality, categorization) and social identity theory.
+This paper examines whether foreign influence operations can be identified from the *visual* self-presentation of fake Twitter profiles, rather than the numeric and textual signals typically used to detect bots and sockpuppets. Drawing on the Twitter Moderation Research Consortium (TMRC) — a database of 115,474 accounts, over 100 million tweets, and more than a terabyte of media removed from Twitter between 2017 and 2022 — Bastos trains custom machine-learning models to classify profile images by gender, race, age, camera angle, emotion, and sensuality. The central argument is that visual identities are predictive of influence operations: operations that replicate the Kremlin-linked Internet Research Agency (IRA) playbook lean heavily on sensual images of young women, while other campaigns deploy selfies, K-pop aesthetics, or nationalistic iconography tailored to specific cultural audiences (p. 4).
 
 ## Key Contributions
 
-- Introduces an analytical framework for scalable detection of visual propaganda, bridging computer vision and propaganda studies through predefined visual concepts measured with customized algorithms (p. 2).
-- Provides a large-scale empirical analysis of the TMRC database, spanning 57 influence operations across the Global North and Global South (p. 4).
+- Introduces an analytical framework for scalable detection of visual propaganda, bridging computer vision and propaganda studies through predefined visual concepts.
+- Delivers a large-scale empirical analysis of the TMRC database, spanning 57 influence operations across the Global North and Global South.
 - Demonstrates that visual attributes of profile images can outperform conventional numeric and textual metrics for identifying coordinated inauthentic accounts (p. 12).
-- Documents how disinformation outfits tailor visual self-presentation — sensuality, selfies, K-pop aesthetics, nationalistic iconography — to specific cultural target audiences (p. 12).
+- Documents how disinformation outfits tailor visual self-presentation — sensuality, selfies, K-pop aesthetics, nationalistic iconography — to specific target subcultures (p. 12).
 
 ## Methods
 
-The study analyses the 40,407 profile-image-bearing accounts (of 115,474 total) using three tools: Google's Vision API, Google's Teachable Machine (producing Keras models via transfer learning with MobileNet), and the DeepFace library (p. 2, p. 6). Vision API likelihood ratings across its six values ("unknown" to "very likely") were converted to a discrete numeric scale (NA, –10, –5, 0, 5, 10) to estimate emotions and the incidence of adult/sensual content via its "adult" and "racy" parameters (p. 6). Because sensuality is culturally subjective, the sensuality classifier was trained on a culturally diverse image set using identifiers such as makeup, skin exposure, and emotion (p. 6). Selfies, close-ups, long shots, and amateur versus professional photos were distinguished by compositional cues such as arm's-length framing and lighting. The paper tests two hypotheses: H1 (user-level) — that visual parameters predict influence operations — and H2 (campaign-level) — that visual identities predict campaign source and target (p. 4).
+The study probes the subset of 40,407 profile-image-bearing accounts (from 115,474 total) using custom machine-learning models of visual attributes including age, gender, race, camera angle, composition, emotion, and sensuality (p. 2). The pipeline combines Google's Vision API, Teachable Machine (producing Keras models with transfer learning via MobileNet), and the DeepFace library (p. 6). Vision API likelihood ratings across six values were converted to a discrete numeric scale to estimate emotions and the incidence of adult and "racy" content (p. 6). Because sensuality is subjective, its classifier was trained on a culturally diverse image set using identifiers such as makeup, skin exposure, and emotion (p. 6). Two hypotheses are tested: whether visual parameters predict influence operations at the user level (H1), and whether visual identities predict campaign source and target at the aggregate level (H2) (p. 4). The theoretical framing draws on image-composition theory (power, sensuality, categorization) and social identity theory to interpret strategic self-presentation.
 
 ## Findings
 
-- Google Vision API achieved higher overall accuracy (0.87) than Teachable Machine (0.72); Teachable Machine had higher recall (0.80) but much lower precision (0.35 vs 0.65) (p. 6).
-- Shot frames are segmented by gender: women use more selfies (38%) and big close-ups (22%), while men favor mid-shots (28%) (p. 8).
-- Over three-quarters (77%) of profiles targeting Iranian audiences (TMRC14_MENA_2) consisted of illustrations and cartoons, often flags and icons overlaid with ideological text (p. 8).
-- Sensual images of young women were significantly more likely in IRA operations targeting American audiences, Russian domestic propaganda, and operations targeting Venezuelan audiences (p. 9).
-- An Indonesian domestic operation (TMRC14_APAC_1) favored indoor long/mid-shot photos of unassuming males with K-pop aesthetics, closely resembling the IRA playbook despite a different target population (p. 11).
+- Google Vision API reached higher overall accuracy (0.87) than Teachable Machine (0.72), though Teachable Machine had higher recall (0.80) at the cost of lower precision (0.35) (p. 6).
+- Shot framing is segmented by gender: women used more selfies (38%) and big close-ups (22%), men more mid-shots (28%) (p. 8).
+- Sensual images of young women were significantly more likely in IRA operations targeting American audiences, Russian domestic propaganda, and Venezuelan audiences (p. 9).
+- Over three-quarters of profiles targeting Iranian audiences consisted of illustrations and cartoons — often flags and icons overlaid with ideological text (p. 8).
+- An Indonesian domestic operation (TMRC14_APAC_1) favored indoor long/mid-shot photos of unassuming males with K-pop aesthetics, resembling the IRA playbook (p. 11).
 - The Vision API model accounted for over a quarter of variance when user-reported location was included, but under 10% without it; the Keras model accounted for nearly one-fifth of variance (p. 12).
-- Visual information outperformed numeric/textual metrics typically used to detect bots and sockpuppets (adjusted R² = 0.2421 vs 0.1963, p < 0.0001) (p. 12).
-- H1 was accepted; H2 (campaign-level source prediction) was rejected as not significant (p = 0.136), indicating aggregate visual data must be disaggregated (p. 12).
+- H1 was accepted; H2 (aggregate campaign-source prediction) was rejected as not significant (p = 0.136) (p. 12).
 - At campaign level, sensuality correlated strongly with being female (r = 0.75) and with selfies (r = 0.80) (p. 12).
 
 ## Limitations
 
-- Only 40,407 of 115,474 accounts contained downloadable profile images; 75,067 lacked usable profile photos (p. 4).
-- Teachable Machine suffers from inherent opacity, with performance evaluation relying solely on model output (p. 6).
-- Off-the-shelf computer vision tools are optimized for Global North data, posing a cultural-bias challenge for the Global South–heavy TMRC database (p. 4).
-- Camera-angle classification was difficult owing to the absence of consistent patterns distinguishing low, high, and neutral angles (p. 6).
-- H2 was not significant at the 5% level, implying aggregate visual data must be disaggregated to yield insights (p. 12).
-- The TMRC data has since been deleted following Twitter's acquisition by Elon Musk, limiting replication (p. 12).
+- Only 40,407 of 115,474 accounts contained downloadable profile images; 75,067 lacked usable profile photos.
+- Teachable Machine is inherently opaque, with evaluation relying solely on model output.
+- Off-the-shelf computer vision tools are optimized for Global North data, posing a cultural bias challenge for the Global South–heavy TMRC database.
+- Camera angle classification was difficult due to the absence of consistent patterns distinguishing low, high, and neutral angles.
+- H2's non-significance indicates aggregate visual data must be disaggregated to be predictive.
+- The TMRC data has since been deleted following Twitter's acquisition by Elon Musk, limiting replication.
 
 ## Connections
 
-This paper sits at the intersection of coordinated-inauthentic-behavior research and computational methods for social media, using platform moderation disclosures as its empirical base. Its focus on state-backed influence operations and the IRA playbook connects it to broader work on troll-farm and information-operation detection such as [[Luceri2025-tr]] and [[Freelon2018-ao]], while its methodological emphasis on profile-image classification and non-textual detection signals complements account-based inauthenticity detection approaches like [[Nizzoli2020-cf]]. Among the topic set, no other listed paper directly addresses the visual (computer-vision) analysis of propaganda profile images, making this a comparatively distinctive contribution.
+This paper extends state-sponsored influence-operation research — epitomized by the IRA's 2016 campaign documented in [[Freelon2018-ao]] — into the comparatively understudied visual register, complementing text- and behavior-based detection of coordinated inauthenticity. Its reliance on platform-released takedown datasets and computational classification of fake accounts links it to broader work on coordinated inauthentic behavior detection such as [[Luceri2025-tr]] and [[Nizzoli2020-cf]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Bastos2025-ol.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)

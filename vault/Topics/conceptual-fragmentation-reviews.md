@@ -17,6 +17,7 @@ Systematic or integrative literature reviews that map a rapidly growing but conc
 - [[Guo2026-fi]]
 - [[Hartmann2025-px]]
 - [[Mahl2026-hc]]
+- [[Oser2026-tr]]
 - [[Rothut2026-wt]]
 - [[Schemer2026-mh]]
 - [[Wang2025-zy]]
