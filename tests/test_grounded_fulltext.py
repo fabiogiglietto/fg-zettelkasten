@@ -349,3 +349,30 @@ def test_new_note_text_only_for_a_new_full_text_paper(tmp_path):
     assert _new_note_text(cfg, source, PAPER, {"pdf_source": "abstract_only"}, new) is None
     assert source.calls == 0
     assert _new_note_text(cfg, source, PAPER, {"pdf_source": "drive"}, new) == TEXT
+
+
+def test_quote_matches_text_extracted_without_word_spaces():
+    # pypdf on some journal PDFs (e.g. CCR) drops the spaces between words.
+    text = ("[p. 1]\nCooRTweet\n\n[p. 2]\nInrecentyears,agrowingbodyofresearchhas"
+            "focusedontheanalysisof\ncoordinatedcommunicationnetworksacross"
+            "socialmediaplatforms.")
+    summary = {
+        "key_claims": ["Research on coordination grew."],
+        "evidence": {"key_claims": [{
+            "page": 2,
+            "quote": "a growing body of research has focused on the analysis of "
+                     "coordinated communication networks",
+        }]},
+    }
+    report = grounding.verify(summary, text)
+    assert report["verified"] == 1 and report["ratio"] == 1.0
+
+
+def test_space_free_match_rejects_a_quote_not_in_the_glued_text():
+    text = "[p. 1]\nInrecentyears,agrowingbodyofresearchhasfocusedontheanalysis."
+    summary = {
+        "key_claims": ["x"],
+        "evidence": {"key_claims": [{
+            "page": 1, "quote": "a shrinking body of research has ignored the analysis"}]},
+    }
+    assert grounding.verify(summary, text)["verified"] == 0
