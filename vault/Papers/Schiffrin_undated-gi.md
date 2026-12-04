@@ -58,7 +58,7 @@ The report is a synthesizing policy brief rather than an empirical study. It com
 
 ## Connections
 
-This brief sits at the intersection of platform governance and the harms of generative AI, complementing work on AI-automated deception and platform accountability. Its findings on AI-generated content labeling connect to experimental work on how audiences perceive synthetic media, such as [[Altay2024]]-style skepticism research cited within the paper (noted in the text but not among the linked keys here). None of the papers in the provided topic lists are clear intellectual relatives of this specific policy brief on financial fraud regulation, so the connection to the broader register is thematic—shared concern with platform responsibility and synthetic media—rather than a direct extension of any single listed study.
+This brief sits at the intersection of platform governance and the harms of generative AI, complementing work on AI-automated deception and platform accountability. Its findings on AI-generated content labeling connect to experimental work on how audiences perceive synthetic media, such as Altay2024-style skepticism research cited within the paper (noted in the text but not among the linked keys here). None of the papers in the provided topic lists are clear intellectual relatives of this specific policy brief on financial fraud regulation, so the connection to the broader register is thematic—shared concern with platform responsibility and synthetic media—rather than a direct extension of any single listed study.
 
 ## Podcast
 

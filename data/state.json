@@ -1600,9 +1600,9 @@
         "electoral-social-media-analysis"
       ],
       "pdf_source": "drive",
-      "content_hash": "c7a1c58652b9abd415b1f9f4491c609af9edf48104bd72bea16fed603c6a57c2",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:35:12.071279+00:00",
+      "content_hash": "5e06a5bae41fd79d7f3f004a951a791bbd5909e9476005108f4f6c4b826bd1ad",
+      "podcast_linked": true,
+      "last_processed": "2026-12-04T08:24:55.538370+00:00",
       "assign_fp": "22b2d9b228e5a632269fb9b434503c8ddff4722b1ac1a9ace628176d4b229593"
     },
     "bibtex:Waight2025-al": {
@@ -3281,10 +3281,10 @@
       "doi": "",
       "title": "Toward an integrated and globally equitable understanding of political polarization",
       "pdf_source": "drive",
-      "content_hash": "9881bfaa3b3fb9edca7e29091a07500cfef9c1481d58002c0773c115ab00d46e",
+      "content_hash": "bc4871b1482d4dece3cd9d02feaee25ee46cf3a2616e1240d111f1c236d5d088",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-12-03T13:02:37.860020+00:00"
+      "last_processed": "2026-12-04T08:25:14.606461+00:00"
     },
     "bibtex:Wack2026-bt": {
       "note_path": "Papers/Wack2026-bt.md",
