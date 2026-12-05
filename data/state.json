@@ -1997,9 +1997,9 @@
         "climate-and-misinformation-message-interventions"
       ],
       "pdf_source": "drive",
-      "content_hash": "de1ceceba38b816e160b50f4dbdb9f2f827e9a3155ddb54ac57471fbd6e37323",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:38:07.953214+00:00",
+      "content_hash": "cea8cb1275d868c7a3f4539bfecc05d79db33121fdc82ea01acbaf7358b97700",
+      "podcast_linked": true,
+      "last_processed": "2026-12-05T16:12:45.741076+00:00",
       "assign_fp": "94b39ad92c1fd739a56434817b31bd2c6753522dcfad4e1a568af6ae2ae13036"
     },
     "bibtex:Bastos2025-ol": {
@@ -4502,10 +4502,10 @@
       "doi": "10.1016/j.ssaho.2026.103611",
       "title": "When populism meets artificial intelligence: AI-generated multimedia content and far-right digital campaigning on Instagram and X in the 2024 European elections",
       "pdf_source": "drive",
-      "content_hash": "3ef3d2c94867c5a075d8851458211b5d52b1cd58def4194d198a01e0da2aa4b4",
-      "podcast_linked": false,
+      "content_hash": "3ced8199b4e7b6c81b5e4396a6eaf1c61030259967d9515bad40bf425bb8ec86",
+      "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-12-03T14:23:55.748660+00:00"
+      "last_processed": "2026-12-05T16:13:04.084693+00:00"
     },
     "bibtex:Tuters2026-vo": {
       "note_path": "Papers/Tuters2026-vo.md",
