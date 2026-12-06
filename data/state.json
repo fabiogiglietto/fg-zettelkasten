@@ -3280,10 +3280,10 @@
       "doi": "",
       "title": "Toward an integrated and globally equitable understanding of political polarization",
       "pdf_source": "drive",
-      "content_hash": "bc4871b1482d4dece3cd9d02feaee25ee46cf3a2616e1240d111f1c236d5d088",
-      "podcast_linked": false,
+      "content_hash": "142cf3798659b821c9b076361452a5e107b66da5bc54cdad375f3a2b37adf480",
+      "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-12-04T08:25:14.606461+00:00"
+      "last_processed": "2026-12-06T16:15:33.656539+00:00"
     },
     "bibtex:Wack2026-bt": {
       "note_path": "Papers/Wack2026-bt.md",
@@ -3444,10 +3444,10 @@
       "doi": "10.1177/02673231261473432",
       "title": "Trust beyond algorithms: What drives Italian audiences’ perceptions of search results and news produced with AI",
       "pdf_source": "drive",
-      "content_hash": "f2f8e7892f92132beeb85bfb53e7f05515948814ed05f56d773781735be45605",
-      "podcast_linked": false,
+      "content_hash": "492d1499a70af89a94909f123bc2a76f8974a90d638a1bd93c4bd19943748bc7",
+      "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-12-03T13:33:14.043245+00:00"
+      "last_processed": "2026-12-06T16:15:16.023956+00:00"
     },
     "bibtex:Groebner2026-pc": {
       "note_path": "Papers/Groebner2026-pc.md",
