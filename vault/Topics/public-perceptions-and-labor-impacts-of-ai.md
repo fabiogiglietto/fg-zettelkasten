@@ -10,16 +10,15 @@ Survey- and discourse-based studies of how publics and workers perceive, use, an
 
 ## Papers
 
-- [[Dubey2026-bl]]
+- [[Anicker2024-vp]]
+- [[Cotter2019-js]]
+- [[DiGiuseppe2026-pu]]
 - [[Fattorini2026-bo]]
 - [[Gilardi2026-hw]]
 - [[Gillespie2026-aa]]
 - [[Gottfried2026-ww]]
-- [[Mattis2026-gu]]
-- [[Richter2026-bt]]
 - [[Sbaraini-Fontes2026-cw]]
 - [[Simon2012-pe]]
-- [[Tonneau2025-bv]]
 - [[Unknown2025-qj]]
 - [[UnknownUnknown-db]]
 

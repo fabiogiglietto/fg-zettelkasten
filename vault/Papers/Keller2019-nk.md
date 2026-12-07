@@ -5,7 +5,7 @@ authors: ["Franziska Keller", "David Schoch", "Sebastian Stier", "JungHwan Yang"
 year: 2019
 doi: 10.31235/osf.io/a5gk6
 bibtex_key: Keller2019-nk
-topics: [coordinated-inauthentic-behavior, information-disorder]
+topics: [coordinated-inauthentic-behavior, electoral-integrity-comparative-politics]
 citation_count: 7
 open_access: false
 source_url: https://doi.org/10.31235/osf.io/a5gk6

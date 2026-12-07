@@ -5,7 +5,7 @@ authors: ["Nascimento, Fernanda", "Monteiro, Jose Maria", "Machado, Javam"]
 year: 2026
 doi: 
 bibtex_key: Nascimento2026-se
-topics: [coordinated-inauthentic-behavior, online-radicalization-and-extremism-on-platforms]
+topics: [coordinated-inauthentic-behavior, electoral-integrity-comparative-politics]
 citation_count: 0
 open_access: false
 source_url: https://scholar.google.com/scholar?q=Coordinated%20behavior%20on%20far-right%20WhatsApp%20groups

@@ -5,7 +5,7 @@ authors: ["Jiaru Tang", "Xiaoting Yu", "Patrik Wikström", "Kylie Pappalardo"]
 year: 2026
 doi: 10.1007/s00146-026-03254-9
 bibtex_key: Tang2026-gu
-topics: [generative-ai-in-disinformation, social-media-platform-dynamics]
+topics: [generative-ai-information-manipulation, platform-performance-and-authenticity]
 citation_count: 1
 open_access: false
 source_url: https://doi.org/10.1007/s00146-026-03254-9

@@ -5,7 +5,7 @@ authors: ["Sandra González-Bailón", "David Lazer", "Pablo Barberá", "William 
 year: 2024
 doi: 10.15195/v11.a41
 bibtex_key: Gonzalez-Bailon2024-rq
-topics: [information-disorder, electoral-social-media-analysis]
+topics: [misinformation-exposure-recalibration, electoral-integrity-comparative-politics]
 citation_count: 16
 open_access: false
 source_url: https://doi.org/10.15195/v11.a41

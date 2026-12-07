@@ -5,7 +5,7 @@ authors: ["Roberto Ulloa", "Frank Mangold", "Felix Schmidt", "Judith Gilsbach", 
 year: 2024
 doi: 
 bibtex_key: Ulloa2024-jm
-topics: [computational-methods-for-social-media-research, social-media-platform-dynamics]
+topics: [survey-methodology-validity, computational-methods-digital-trace-research]
 citation_count: 0
 open_access: true
 source_url: http://arxiv.org/abs/2412.00479v1

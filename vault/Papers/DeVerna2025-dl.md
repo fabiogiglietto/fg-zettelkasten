@@ -5,7 +5,7 @@ authors: ["Matthew R. DeVerna", "Kai-Cheng Yang", "Harry Yaojun Yan", "Filippo M
 year: 2025
 doi: 
 bibtex_key: DeVerna2025-dl
-topics: [llms-for-content-analysis, generative-ai-in-disinformation]
+topics: [llm-augmented-research-methods, generative-ai-information-manipulation]
 citation_count: 0
 open_access: true
 source_url: http://arxiv.org/abs/2511.18749v1

@@ -5,7 +5,7 @@ authors: ["Matvei Makeev", "Joshua Alley", "Marco Bastos"]
 year: 2026
 doi: 10.1080/1461670x.2026.2700614
 bibtex_key: Makeev2026-ma
-topics: [information-disorder, digital-media-and-political-communication-theory]
+topics: [electoral-integrity-comparative-politics, political-polarization-partisan-media]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1080/1461670x.2026.2700614

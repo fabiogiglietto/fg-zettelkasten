@@ -5,7 +5,7 @@ authors: ["David Hartmann", "Sonja Mei Wang", "Lena Pohlmann", "Bettina Berendt"
 year: 2025
 doi: 10.1007/s42001-025-00381-z
 bibtex_key: Hartmann2025-px
-topics: [conceptual-fragmentation-reviews, political-polarization-and-partisanship]
+topics: [conceptual-fragmentation-reviews, political-polarization-partisan-media]
 citation_count: 61
 open_access: false
 source_url: https://doi.org/10.1007/s42001-025-00381-z

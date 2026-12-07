@@ -5,7 +5,7 @@ authors: ["Marco Bastos"]
 year: 2025
 doi: 10.1177/20563051251323652
 bibtex_key: Bastos2025-ol
-topics: [coordinated-inauthentic-behavior, computational-methods-for-social-media-research]
+topics: [coordinated-inauthentic-behavior, computational-methods-digital-trace-research]
 citation_count: 1
 open_access: false
 source_url: https://doi.org/10.1177/20563051251323652

@@ -5,7 +5,7 @@ authors: ["Ceren Budak", "Brendan Nyhan", "David M. Rothschild", "Emily Thorson"
 year: 2024
 doi: 10.1038/s41586-024-07417-w
 bibtex_key: Budak2024-ef
-topics: [misinformation-exposure-recalibration, information-disorder]
+topics: [misinformation-exposure-recalibration, platform-governance-data-access]
 citation_count: 128
 open_access: false
 source_url: https://doi.org/10.1038/s41586-024-07417-w

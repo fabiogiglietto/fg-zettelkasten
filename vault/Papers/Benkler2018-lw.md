@@ -5,7 +5,7 @@ authors: ["Yochai Roberts Benkler", "Robert Faris", "Hal Roberts"]
 year: 2018
 doi: 10.1093/oso/9780190923624.001.0001
 bibtex_key: Benkler2018-lw
-topics: [political-polarization-and-partisanship, information-disorder]
+topics: [political-polarization-partisan-media, coordinated-inauthentic-behavior]
 citation_count: 2315
 open_access: true
 source_url: https://doi.org/10.1093/oso/9780190923624.001.0001

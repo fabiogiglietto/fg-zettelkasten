@@ -5,7 +5,7 @@ authors: ["Andrew M. Guess", "Neil Malhotra", "Jennifer Pan", "Pablo Barberá", 
 year: 2023
 doi: 10.1126/science.add8424
 bibtex_key: Guess2023-ai
-topics: [misinformation-exposure-recalibration, social-media-platform-dynamics]
+topics: [misinformation-exposure-recalibration, electoral-integrity-comparative-politics]
 citation_count: 144
 open_access: false
 source_url: https://doi.org/10.1126/science.add8424

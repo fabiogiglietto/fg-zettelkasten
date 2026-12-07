@@ -5,7 +5,7 @@ authors: ["Max Falkenberg", "Matteo Cinelli", "Alessandro Galeazzi", "Christophe
 year: 2026
 doi: 10.1038/s41467-026-76110-5
 bibtex_key: Falkenberg2026-ka
-topics: [political-polarization-and-partisanship, conceptual-fragmentation-reviews]
+topics: [political-polarization-partisan-media, conceptual-fragmentation-reviews]
 citation_count: 1
 open_access: false
 source_url: https://doi.org/10.1038/s41467-026-76110-5

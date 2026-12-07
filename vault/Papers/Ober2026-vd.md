@@ -5,7 +5,7 @@ authors: ["Teresa M. Ober", "Karyssa A. Courey", "Michael Flor"]
 year: 2026
 doi: 10.5281/zenodo.18733520
 bibtex_key: Ober2026-vd
-topics: [llm-augmented-research-methods, llms-for-content-analysis]
+topics: [llm-augmented-research-methods, computational-methods-digital-trace-research]
 citation_count: 1
 open_access: true
 source_url: https://doi.org/10.5281/zenodo.18733520

@@ -5,7 +5,7 @@ authors: ["Phillip Arceneaux", "Joshua Anderson", "Josephine Lukito", "Mansi Sha
 year: 2026
 doi: 10.1080/1062726x.2025.2606676
 bibtex_key: Arceneaux2026-xk
-topics: [coordinated-inauthentic-behavior, electoral-social-media-analysis]
+topics: [coordinated-inauthentic-behavior, electoral-integrity-comparative-politics]
 citation_count: 8
 open_access: false
 source_url: https://doi.org/10.1080/1062726x.2025.2606676

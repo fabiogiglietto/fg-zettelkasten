@@ -5,7 +5,7 @@ authors: ["Laurence Dierickx", "Andreas L. Opdahl", "Fredrik Bjerknes", "Carl-Gu
 year: 2026
 doi: 10.1080/1369118x.2026.2630697
 bibtex_key: Dierickx2026-tw
-topics: [generative-ai-in-disinformation, digital-media-and-political-communication-theory]
+topics: [generative-ai-information-manipulation, llm-augmented-research-methods]
 citation_count: 3
 open_access: false
 source_url: https://doi.org/10.1080/1369118x.2026.2630697

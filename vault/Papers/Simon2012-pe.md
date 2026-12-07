@@ -5,7 +5,7 @@ authors: ["Simon, Felix", "Nielsen, Rasmus Kleis", "Fletcher, Richard"]
 year: 2012
 doi: 
 bibtex_key: Simon2012-pe
-topics: [public-perceptions-and-labor-impacts-of-ai, generative-ai-in-disinformation]
+topics: [public-perceptions-and-labor-impacts-of-ai, hybrid-media-news-engagement]
 citation_count: 0
 open_access: false
 source_url: https://scholar.google.com/scholar?q=Generative%20AI%20and%20News%20Report%202026%3A%20From%20standalone%20tools%20to%20information%20infrastructure

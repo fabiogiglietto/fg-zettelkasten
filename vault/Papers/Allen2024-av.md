@@ -5,7 +5,7 @@ authors: ["Jennifer Nancy Lee Allen", "Duncan J. Watts", "David Gertler Rand"]
 year: 2024
 doi: 10.1126/science.adk3451
 bibtex_key: Allen2024-av
-topics: [misinformation-exposure-recalibration, health-information-online]
+topics: [misinformation-exposure-recalibration, health-misinformation-networks]
 citation_count: 264
 open_access: true
 source_url: https://doi.org/10.1126/science.adk3451

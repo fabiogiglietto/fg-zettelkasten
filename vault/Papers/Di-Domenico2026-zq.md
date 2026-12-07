@@ -5,7 +5,7 @@ authors: ["Giandomenico Di Domenico", "Federico Mangiò", "Denitsa Dineva"]
 year: 2026
 doi: 10.1002/mar.70106
 bibtex_key: Di-Domenico2026-zq
-topics: [information-disorder, social-media-platform-dynamics]
+topics: [political-polarization-partisan-media, hybrid-media-news-engagement]
 citation_count: 2
 open_access: true
 source_url: https://doi.org/10.1002/mar.70106

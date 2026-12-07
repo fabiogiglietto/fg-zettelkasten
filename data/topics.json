@@ -1,69 +1,62 @@
 [
   {
     "slug": "coordinated-inauthentic-behavior",
-    "name": "Coordinated Inauthentic Behavior",
-    "description": "Detection and analysis of coordinated link-sharing, inauthentic networks, and manipulation campaigns on social media platforms, including the CooRnet methodology and its successors; the core, longest-running and still most active strand of the researcher's work.",
+    "name": "Coordinated Inauthentic Behaviour",
+    "description": "Detection and analysis of coordinated link-sharing and inauthentic network activity on social platforms, including the CooRnet/CLSB methodology, the VERA-AI Alert monitoring system, and case studies of information operations (e.g. Nigerian and German election networks, 'Zombie Internet' and gambling-promotion deception). This is the researcher's longest-running and most active methodological signature line.",
     "source_signals": [
-      "_data/publications.yml",
       "_data/projects.yml",
-      "scripts/data/bio-seed.md"
-    ],
-    "is_emergent": false
-  },
-  {
-    "slug": "information-disorder",
-    "name": "Information Disorder",
-    "description": "Study of disinformation, misinformation and 'fake news' circulation within hybrid media systems, including problematic health, political and war-related content; a foundational research interest explicitly listed among the researcher's core expertise areas.",
-    "source_signals": [
-      "_data/publications.yml",
-      "_data/projects.yml",
-      "scripts/config.js"
-    ],
-    "is_emergent": false
-  },
-  {
-    "slug": "platform-governance-and-data-access",
-    "name": "Platform Governance and Data Access",
-    "description": "Research on platform policy, moderation and algorithmic governance (e.g. Meta's political content reduction policy, CrowdTangle shutdown, Digital Services Act), and on the evolving landscape of social media research APIs and data-access tools for independent researchers.",
-    "source_signals": [
       "_data/publications.yml",
       "scripts/data/bio-seed.md"
     ],
     "is_emergent": false
   },
   {
-    "slug": "generative-ai-in-disinformation",
-    "name": "Generative AI and Disinformation",
-    "description": "Investigation of how generative AI is used to produce and spread deceptive content (e.g. synthetic visual persuasion in gambling promotion) and of how AI-based tools (LLMs, embeddings) can assist detection, classification and fact-checking of problematic content online.",
+    "slug": "generative-ai-information-manipulation",
+    "name": "Generative AI & Information Manipulation",
+    "description": "Study of how generative AI and large language models are reshaping persuasion, deception, and research practice itself — from synthetic visual content in coordinated gambling promotion to LLM-assisted content annotation and classification pipelines for studying political discourse.",
     "source_signals": [
       "_data/publications.yml",
-      "_data/projects.yml",
+      "_data/news.yml",
       "_data/teaching.yml"
     ],
     "is_emergent": false
   },
   {
-    "slug": "llms-for-content-analysis",
-    "name": "LLMs for Content Analysis",
-    "description": "Methodological work on integrating and validating large language models within content-analysis and annotation pipelines for political discourse and social complex phenomena, addressing challenges of human-machine agreement and reliability.",
+    "slug": "platform-governance-data-access",
+    "name": "Platform Governance & Research Data Access",
+    "description": "Critical examination of social media platforms' data access regimes, moderation policies and API infrastructures in the post-CrowdTangle, DSA era — including Meta's political content reduction policy, URL Shares Dataset artifacts, and the state of research tools available to scholars and fact-checkers.",
     "source_signals": [
-      "_data/publications.yml"
+      "_data/publications.yml",
+      "scripts/data/bio-seed.md"
     ],
     "is_emergent": false
   },
   {
-    "slug": "political-polarization-and-partisanship",
-    "name": "Political Polarization and Partisanship",
-    "description": "Analysis of partisan media ecosystems, insularity, cross-partisan engagement, affective polarization and partisan community dynamics on social media, often tied to national election case studies (Italy, Brazil, Germany).",
+    "slug": "political-polarization-partisan-media",
+    "name": "Political Polarization & Partisan Media Dynamics",
+    "description": "Theoretical and empirical work on polarization, partisanship and affective engagement around political content on social media, including cross-platform audience fragmentation, partisan community dynamics (e.g. pro-Bolsonaro networks), and conceptual critiques of 'political influencer', 'populism' and 'polarization' as analytic categories.",
     "source_signals": [
-      "_data/publications.yml"
+      "_data/publications.yml",
+      "_data/news.yml"
     ],
     "is_emergent": false
   },
   {
-    "slug": "electoral-social-media-analysis",
-    "name": "Electoral Social Media Analysis",
-    "description": "Empirical studies mapping social media dynamics (Facebook/Instagram engagement, coordinated networks, news circulation) around specific national elections, including Italy (2018, 2022), Germany (2021) and Brazil, forming the empirical backbone of the MINE programme.",
+    "slug": "electoral-integrity-comparative-politics",
+    "name": "Electoral Integrity & Comparative Political Communication",
+    "description": "Comparative, cross-country study of social media's role in elections and civic discourse — the MINE programme's core focus — spanning Italian (2018, 2022), German, Brazilian and Latin American elections, and the upcoming 2026–2028 multi-country postdoctoral project on threats to electoral integrity.",
+    "source_signals": [
+      "_data/projects.yml",
+      "_data/publications.yml",
+      "_data/news.yml",
+      "scripts/data/bio-seed.md"
+    ],
+    "is_emergent": false
+  },
+  {
+    "slug": "health-misinformation-networks",
+    "name": "Health Misinformation & Problematic Content Networks",
+    "description": "Mapping of coordinated networks and media ecosystems circulating problematic or low-quality health information, including COVID-19 fact-checking acceleration, Gates Foundation-funded work in India and Nigeria, and research on health information gatekeeping via Google News Italia.",
     "source_signals": [
       "_data/projects.yml",
       "_data/publications.yml"
@@ -71,39 +64,19 @@
     "is_emergent": false
   },
   {
-    "slug": "social-media-platform-dynamics",
-    "name": "Social Media Platform Dynamics",
-    "description": "Research on how platform algorithms, affordances (reactions, comments, shares) and interface changes shape visibility, engagement and news circulation on Facebook and Instagram, including methodological critiques of platform-provided datasets (e.g. URL Shares Dataset, post-only sampling biases).",
-    "source_signals": [
-      "_data/publications.yml"
-    ],
-    "is_emergent": false
-  },
-  {
-    "slug": "computational-methods-for-social-media-research",
-    "name": "Computational Methods for Social Media Research",
-    "description": "Development and critique of computational and digital-methods tools (CooRnet, embedding models, workflows for actor-list monitoring) used to study large-scale social media data, a methodological throughline across the researcher's career and teaching.",
+    "slug": "computational-methods-digital-trace-research",
+    "name": "Computational Methods for Digital Trace Research",
+    "description": "Methodological contributions to computational social science, including embedding-model evaluation for text clustering, Facebook-ads-based survey recruitment, and teaching/tooling (R and Python tutorials) that underpin the researcher's broader empirical agenda.",
     "source_signals": [
       "_data/publications.yml",
-      "_data/teaching.yml",
-      "scripts/data/bio-seed.md"
+      "_data/teaching.yml"
     ],
     "is_emergent": false
   },
   {
-    "slug": "health-information-online",
-    "name": "Health Information Online",
-    "description": "Study of the circulation, gatekeeping and coordinated spread of health-related information (including COVID-19 and vaccine-related content) across digital platforms and news aggregators in Italy and internationally (India, Nigeria).",
-    "source_signals": [
-      "_data/publications.yml",
-      "_data/projects.yml"
-    ],
-    "is_emergent": false
-  },
-  {
-    "slug": "digital-media-and-political-communication-theory",
-    "name": "Digital Media and Political Communication Theory",
-    "description": "Conceptual and encyclopedic contributions revisiting key notions in digital media research—influence, populism, partisanship, polarization, virality, social TV—situating empirical findings within broader theoretical debates in political communication.",
+    "slug": "hybrid-media-news-engagement",
+    "name": "Hybrid Media Systems & News Engagement",
+    "description": "Analysis of how audiences encounter, interact with and circulate news across hybrid (legacy plus social) media environments — covering insularity and cross-partisan exposure, Facebook reactions, the 'fake news' concept in the hybrid media system, and citizen engagement with institutional campaigns.",
     "source_signals": [
       "_data/publications.yml"
     ],

@@ -5,7 +5,7 @@ authors: ["Andrew Chadwick"]
 year: 2013
 doi: 10.1093/acprof:oso/9780199759477.001.0001
 bibtex_key: Chadwick2013-ns
-topics: [digital-media-and-political-communication-theory, information-disorder]
+topics: [hybrid-media-news-engagement, political-polarization-partisan-media]
 citation_count: 3145
 open_access: false
 source_url: https://doi.org/10.1093/acprof:oso/9780199759477.001.0001

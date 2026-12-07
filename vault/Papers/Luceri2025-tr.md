@@ -5,7 +5,7 @@ authors: ["Luca Luceri", "Tanishq Vijay Salkar", "Ashwin Balasubramanian", "Gabr
 year: 2025
 doi: 10.1609/icwsm.v20i1.42711
 bibtex_key: Luceri2025-tr
-topics: [coordinated-inauthentic-behavior, computational-methods-for-social-media-research]
+topics: [coordinated-inauthentic-behavior, generative-ai-information-manipulation]
 citation_count: 0
 open_access: true
 source_url: https://doi.org/10.1609/icwsm.v20i1.42711

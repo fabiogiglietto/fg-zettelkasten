@@ -5,7 +5,7 @@ authors: ["Hernan Sarmiento", "Ricardo Córdova", "Jorge Ortiz", "Felipe Bravo-M
 year: 2025
 doi: 10.1145/3711912
 bibtex_key: Sarmiento2025-as
-topics: [political-polarization-and-partisanship, computational-methods-for-social-media-research]
+topics: [political-polarization-partisan-media, computational-methods-digital-trace-research]
 citation_count: 3
 open_access: false
 source_url: https://doi.org/10.1145/3711912

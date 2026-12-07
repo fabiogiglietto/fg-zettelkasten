@@ -5,7 +5,7 @@ authors: ["Simon Chauchard", "Kiran Garimella"]
 year: 2026
 doi: 10.1177/19401612261494396
 bibtex_key: Chauchard2026-mq
-topics: [misinformation-exposure-recalibration, electoral-social-media-analysis]
+topics: [misinformation-exposure-recalibration, electoral-integrity-comparative-politics]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1177/19401612261494396

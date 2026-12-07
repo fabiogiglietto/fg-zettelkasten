@@ -4,16 +4,21 @@ slug: coordinated-inauthentic-behavior
 emergent: false
 ---
 
-# Coordinated Inauthentic Behavior
+# Coordinated Inauthentic Behaviour
 
-Detection and analysis of coordinated link-sharing, inauthentic networks, and manipulation campaigns on social media platforms, including the CooRnet methodology and its successors; the core, longest-running and still most active strand of the researcher's work.
+Detection and analysis of coordinated link-sharing and inauthentic network activity on social platforms, including the CooRnet/CLSB methodology, the VERA-AI Alert monitoring system, and case studies of information operations (e.g. Nigerian and German election networks, 'Zombie Internet' and gambling-promotion deception). This is the researcher's longest-running and most active methodological signature line.
 
 ## Papers
 
 - [[Appel2026-qr]]
 - [[Arceneaux2026-xk]]
 - [[Bastos2025-ol]]
+- [[Benkler2018-lw]]
+- [[Bosch2024-hj]]
+- [[Bouchafra2026-ts]]
+- [[Bouchaud2026-np]]
 - [[Copland2025-em]]
+- [[De_Leon2025-qn]]
 - [[Di-Marco2025-aa]]
 - [[Di_Marco2026-xu]]
 - [[Efstratiou2026-ij]]
@@ -27,21 +32,28 @@ Detection and analysis of coordinated link-sharing, inauthentic networks, and ma
 - [[Giglietto2022-0e951ac5]]
 - [[Giglietto2023-fa71a001]]
 - [[Giglietto2026-9b6a992d]]
+- [[Gillespie2022-jx]]
+- [[Goel2025-iq]]
 - [[Graham2025-gp]]
+- [[Groebner2026-pc]]
 - [[Holland_Levin2026-qx]]
+- [[Hurcombe2025-cs]]
 - [[Iannucci2025-eg]]
 - [[Iannucci2026-my]]
+- [[Inacio-da-Silva2026-zf]]
 - [[Jovanovic-Harrington2026-ze]]
 - [[Kansaon2025-id]]
 - [[Keller2019-nk]]
 - [[Kim2026-br]]
+- [[Kim2026-wg]]
 - [[Klinger2023-qu]]
+- [[Knupfer2025-vt]]
+- [[Kristensen2025-ni]]
 - [[Kulichkina2026-zk]]
 - [[Kuznetsova2025-nu]]
 - [[Luceri2025-tr]]
 - [[Mannocci2025-ig]]
 - [[Mannocci2026-kc]]
-- [[Marino2023-9137f448]]
 - [[Minici2024-tf]]
 - [[Nascimento2026-se]]
 - [[Nizzoli2020-cf]]
@@ -56,6 +68,7 @@ Detection and analysis of coordinated link-sharing, inauthentic networks, and ma
 - [[Song2025-yh]]
 - [[Starbird2019-qv]]
 - [[Thiele2025-ol]]
+- [[Waight2025-al]]
 - [[Yang2025-iv]]
 - [[Zhao2025-ny]]
 

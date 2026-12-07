@@ -5,7 +5,7 @@ authors: ["Emilio Ferrara"]
 year: 2026
 doi: 
 bibtex_key: Ferrara2026-io
-topics: [computational-network-structure-analysis, computational-methods-for-social-media-research]
+topics: [computational-network-structure-analysis, computational-methods-digital-trace-research]
 citation_count: 0
 open_access: true
 source_url: http://arxiv.org/abs/2602.22446v1

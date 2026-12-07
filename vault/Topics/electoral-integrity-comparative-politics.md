@@ -1,65 +1,89 @@
 ---
 type: topic
-slug: electoral-social-media-analysis
+slug: electoral-integrity-comparative-politics
 emergent: false
 ---
 
-# Electoral Social Media Analysis
+# Electoral Integrity & Comparative Political Communication
 
-Empirical studies mapping social media dynamics (Facebook/Instagram engagement, coordinated networks, news circulation) around specific national elections, including Italy (2018, 2022), Germany (2021) and Brazil, forming the empirical backbone of the MINE programme.
+Comparative, cross-country study of social media's role in elections and civic discourse — the MINE programme's core focus — spanning Italian (2018, 2022), German, Brazilian and Latin American elections, and the upcoming 2026–2028 multi-country postdoctoral project on threats to electoral integrity.
 
 ## Papers
 
 - [[Achmann-Denkler2026-lx]]
 - [[Allcott2025-jb]]
-- [[Anwar2024-34dba628]]
 - [[Appel2026-qr]]
 - [[Arceneaux2026-xk]]
 - [[Balluff2026-bv]]
+- [[Beacken2026-zb]]
+- [[Bechmann2026-dr]]
+- [[Bennett2018-ys]]
+- [[Bennett2025-xs]]
 - [[Berlinski2023-rj]]
 - [[Bouchafra2026-ts]]
+- [[Bouchaud2026-np]]
 - [[Brady2026-ln]]
+- [[Chadwick2015-ii]]
 - [[Chauchard2026-mq]]
 - [[Darius2026-xl]]
 - [[Eady2023-xg]]
-- [[Eady2025-vm]]
+- [[F2020-6278a4aa]]
+- [[Fenis2027-sv]]
+- [[Fletcher2026-lv]]
+- [[Gaber2022-bk]]
 - [[Gaisbauer2025-by]]
+- [[Gattermann2025-yx]]
 - [[Gauthier2026-iq]]
 - [[Gaw2025-ru]]
 - [[Giglietto2012-32b6b551]]
 - [[Giglietto2019-0bd8b768]]
 - [[Giglietto2019-882f1900]]
 - [[Giglietto2020-9d8acdd7]]
+- [[Giglietto2023-fa71a001]]
 - [[Giglietto2024-cbeb3f70]]
 - [[Giglietto2025-1765bb4f]]
+- [[Giglietto2026-632ef967]]
+- [[Giglietto2026-855a54cb]]
 - [[Gonzalez-Bailon2024-rq]]
 - [[Grinberg2019-ua]]
-- [[Guess2019-ym]]
 - [[Guess2020-rr]]
+- [[Guess2023-ai]]
+- [[Guess2023-ur]]
+- [[Hallin2004-kg]]
+- [[Humprecht2020-gd]]
+- [[Humprecht2025-ml]]
 - [[Iannelli2015-e0818c3e]]
 - [[Inacio-da-Silva2026-zf]]
 - [[Iris2026-pg]]
+- [[Jovanovic-Harrington2026-ze]]
 - [[Jurg2025-ur]]
 - [[Kalsnes2025-zb]]
 - [[Kansaon2025-id]]
+- [[Karlsson2026-hd]]
+- [[Keller2019-nk]]
+- [[Kim2026-br]]
 - [[Kim2026-wg]]
-- [[Knupfer2025-vt]]
+- [[Klinger2023-qu]]
 - [[Larsson2026-ga]]
 - [[Larsson2026-nl]]
-- [[Larsson2026-ro]]
+- [[Lewandowsky2026-ob]]
 - [[Lin2025-xp]]
 - [[Lukito2026-il]]
 - [[Lukito2026-nb]]
-- [[Malhotra2026-vl]]
+- [[Makeev2026-ma]]
 - [[Marino2024-2fbc690f]]
 - [[Marino2026-he]]
 - [[Much2026-gu]]
+- [[Munger2025-cz]]
+- [[Nascimento2026-se]]
+- [[Nenno2025-xa]]
 - [[Nizzoli2020-cf]]
+- [[Ohme2026-nv]]
 - [[Oprea2025-lf]]
-- [[Oser2026-tr]]
 - [[Perez-Curiel2026-ld]]
 - [[Philipp2026-tl]]
-- [[Prochaska2025-ef]]
+- [[Pierri2026-ib]]
+- [[Poliakoff2026-fa]]
 - [[Prochaska2026-pr]]
 - [[Rodarte2026-dk]]
 - [[Rossi2023-847d5a9f]]
@@ -69,13 +93,18 @@ Empirical studies mapping social media dynamics (Facebook/Instagram engagement, 
 - [[Simeone2025-vo]]
 - [[Starbird2025-jj]]
 - [[Tai2026-qk]]
+- [[Tornberg2025-ir]]
+- [[Van_Erkel2026-mk]]
 - [[Ventura2025-sw]]
 - [[Ventura2026-yc]]
+- [[Votta2025-xz]]
+- [[Zhu2026-tn]]
+- [[de-Vreese2026-zx]]
 
 ## All papers (Dataview)
 
 ```dataview
 LIST FROM "Papers"
-WHERE contains(topics, "electoral-social-media-analysis")
+WHERE contains(topics, "electoral-integrity-comparative-politics")
 SORT discovery_date DESC
 ```

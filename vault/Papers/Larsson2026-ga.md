@@ -5,7 +5,7 @@ authors: ["Anders Olof Larsson", "Eli Skogerbø"]
 year: 2026
 doi: 10.1080/19331681.2026.2767282
 bibtex_key: Larsson2026-ga
-topics: [electoral-social-media-analysis, social-media-platform-dynamics]
+topics: [electoral-integrity-comparative-politics, hybrid-media-news-engagement]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1080/19331681.2026.2767282

@@ -5,7 +5,7 @@ authors: ["Angela Lai", "Megan Brown", "James Bisbee", "Richard Bonneau", "Joshu
 year: 2024
 doi: 10.2139/ssrn.4088828
 bibtex_key: Lai2024-to
-topics: [computational-methods-for-social-media-research, political-polarization-and-partisanship]
+topics: [political-polarization-partisan-media, computational-methods-digital-trace-research]
 citation_count: 2
 open_access: false
 source_url: https://doi.org/10.2139/ssrn.4088828

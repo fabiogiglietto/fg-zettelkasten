@@ -6,7 +6,7 @@ year: 2026
 doi: 10.4324/9781003359524-28
 bibtex_key: Bastos2026-qs
 supersedes: Bastos2025-ya
-topics: [platform-governance-and-data-access, platform-critique-anniversary-essays]
+topics: [platform-governance-data-access, platform-critique-anniversary-essays]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.4324/9781003359524-28

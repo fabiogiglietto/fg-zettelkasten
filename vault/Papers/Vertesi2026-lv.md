@@ -5,7 +5,7 @@ authors: ["Janet Vertesi", "danah boyd", "Alex Taylor", "Benjamin Shestakofsky"]
 year: 2026
 doi: 
 bibtex_key: Vertesi2026-lv
-topics: [platform-governance-and-data-access, digital-media-and-political-communication-theory]
+topics: [platform-critique-anniversary-essays, generative-ai-information-manipulation]
 citation_count: 0
 open_access: true
 source_url: http://arxiv.org/abs/2604.16106v2
