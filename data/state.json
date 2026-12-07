@@ -2671,10 +2671,10 @@
         "misinformation-exposure-recalibration"
       ],
       "pdf_source": "drive",
-      "content_hash": "97dd3877f03503d3f8805512052897dbc8c46d01d580f04bb1cbc3b3c924c940",
-      "podcast_linked": false,
+      "content_hash": "47e123f6e880faa4dbbb14a0acbbe6dec648017b59c21098df5e3321f1ea11a4",
+      "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-12-03T14:25:35.795540+00:00",
+      "last_processed": "2026-12-07T20:35:22.162347+00:00",
       "assign_fp": "78411aa5b384329aba5ff73250a65995a25a7bb7d51b906d54bcd8fcd60e5d26"
     },
     "bibtex:de-Vreese2026-zx": {
