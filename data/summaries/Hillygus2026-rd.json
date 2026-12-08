@@ -1,0 +1,22 @@
+{
+  "abstract": "This paper examines how artificial intelligence, particularly generative AI, is transforming survey research as the primary tool for measuring public opinion. It notes that while survey research has historically adapted to technological change, generative AI represents an unusually rapid shift affecting every stage of the survey process. The authors engage with fears that AI-generated synthetic respondents could replace human respondents and render surveys obsolete.",
+  "key_claims": [
+    "Generative AI represents an unusually rapid technological shift that touches every stage of the survey process.",
+    "Fears that AI-generated synthetic respondents could replace human respondents and lead to the extinction of surveys reflect genuine risks.",
+    "Survey research has a track record of adapting to technological change, suggesting a nuanced rather than purely alarmist view is warranted."
+  ],
+  "methods": [
+    "Conceptual and analytical discussion of AI's impact across stages of the survey research process (as indicated by the abstract; full methodological detail not available)."
+  ],
+  "findings": [
+    "AI's capacity to generate human-like language has prompted concerns about the viability of traditional survey research.",
+    "Concerns about AI-generated synthetic respondents reflect genuine risks to the field."
+  ],
+  "contributions": [
+    "Situates the rise of generative AI within the broader history of technological change in public opinion and survey research.",
+    "Articulates both the risks and the context needed to assess AI's effect on the future of survey research."
+  ],
+  "limitations": [],
+  "framing": "The paper is framed within survey methodology and public opinion research, positioning generative AI as the latest in a series of technological disruptions the field has had to accommodate while weighing genuine threats such as synthetic respondents.",
+  "pdf_source": "abstract_only"
+}
