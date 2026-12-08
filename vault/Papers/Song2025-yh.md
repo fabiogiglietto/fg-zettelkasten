@@ -6,8 +6,8 @@ year: 2025
 doi: 10.1007/s42001-025-00401-y
 bibtex_key: Song2025-yh
 topics: [coordinated-inauthentic-behavior, health-misinformation-networks]
-citation_count: 4
-open_access: false
+citation_count: 7
+open_access: true
 source_url: https://doi.org/10.1007/s42001-025-00401-y
 podcast_url: 
 pdf_available: true
@@ -22,38 +22,43 @@ discovery_date: 2025-11-15T00:00:00Z
 
 ## Summary
 
-This study analyzes coordinated link sharing behavior (CLSB) among pro- and anti-vaccine communities on Facebook in the United Kingdom and United States during the COVID-19 pandemic. Drawing on 3,469,719 public Facebook posts, the authors combine transfer-learning stance classification, CooRnet network analysis, fact-checking, and structural topic modeling to compare how competing vaccine narratives were coordinated, how authentic their content was, and how discourse varied cross-nationally (p. 1). Its central argument is that CLSB is an ideologically agnostic tool: while anti-vaccine communities used it to spread problematic and unverifiable content through manipulative strategies, pro-vaccine communities used it to circulate verified, institutionally grounded public-health messaging (p. 16). The paper situates this within debates over asymmetric polarization and the structural drivers of (mis)information across differing political-cultural contexts.
+This paper examines coordinated link sharing behavior (CLSB) among pro- and anti-vaccine communities on Facebook in the United Kingdom and the United States during the COVID-19 pandemic. Drawing on nearly 3.5 million public posts, the authors combine transfer-learning sentiment classification, network analysis, fact-checking, and structural topic modeling to compare how competing vaccine narratives were coordinated, how authentic their content was, and how discourse varied across the two countries. The central argument is that CLSB is an ideologically agnostic tactic: it can circulate both misinformation and credible public-health messaging depending on the actors and content involved (p. 16). The authors find that political culture and institutional structure shape both the substance and the digital form of vaccine discourse (p. 23).
 
 ## Key Contributions
 
-- Systematic cross-national comparison of CLSB across *both* pro- and anti-vaccine communities, an understudied combination.
-- Challenges the prevailing framing of CLSB as solely a vehicle for misinformation by showing it can also circulate verified public-health content (p. 16).
-- Integrates network analysis, fact-checking validation, and structural topic modeling to connect coordination structures with discursive strategies (p. 22).
-- Demonstrates how political culture and institutional structure shape both the substance and digital form of vaccine coordination — UK safety-focus vs. US freedom-focus (p. 23).
-- Offers implications for culturally responsive public-health communication and platform design.
+- Provides a systematic cross-national comparison of CLSB across both pro- and anti-vaccine communities, an understudied combination.
+- Challenges the prevailing view of CLSB as solely a vehicle for misinformation by showing it can also circulate verified public-health content (p. 16).
+- Integrates network analysis, fact-checking validation, and structural topic modeling to connect coordination structures with discursive strategies.
+- Demonstrates how political culture and institutional structure (UK safety-focus vs. US freedom-focus) shape the structure and rhetoric of online vaccine coordination.
+- Offers implications for designing culturally responsive public-health communication strategies and for platform design.
 
 ## Methods
 
-The authors collected English-language public Facebook posts from the UK and US between January 2020 and October 2022 via CrowdTangle, using COVID-19 vaccine keyword and hashtag filtering, yielding 3,469,719 posts (p. 7). Posts were classified as pro- or anti-vaccine using the CT-BERT transfer-learning model, built on 5,000 manually annotated posts with inter-coder reliability of Cohen's κ = 0.86 (p. 7). CLSB was detected with the R package CooRnet, which flags entities sharing identical URLs within exceptionally short time intervals (p. 8). A six-metric framework plus network-level attributes (density, modularity, centrality) assessed the scale and structure of coordination networks (p. 8). Content authenticity was assessed by manually verifying each unique URL with Google's Fact Check Explorer, coding each as Problematic, True, or Unknown (inter-coder agreement 94.6%) (p. 8, p. 14). Thematic content was analyzed with Structural Topic Modeling using publication date and country as covariates, selecting 14-topic models for both communities (p. 15).
+- Collected English-language public Facebook posts from the UK and US between January 2020 and October 2022 via CrowdTangle, using COVID-19 vaccine keyword/hashtag filtering, yielding 3,469,719 posts (p. 7).
+- Classified posts into pro- or anti-vaccine stances using the CT-BERT transfer-learning model, trained on 5,000 manually annotated posts with inter-coder reliability of Cohen's kappa = 0.86 (p. 7).
+- Detected CLSB with the R package CooRnet, which identifies entities sharing identical URLs within exceptionally short time intervals (p. 8).
+- Assessed coordination with a six-metric framework plus network-level attributes (density, modularity, centrality) (p. 8).
+- Coded content authenticity by manually verifying each unique URL with Google's Fact Check Explorer as Problematic, True, or Unknown (p. 8).
+- Analyzed thematic content with Structural Topic Modeling, using publication date and country of origin as covariates and selecting 14-topic models for both communities (p. 15).
 
 ## Findings
 
-- In the UK, anti-vaccine networks involved more entities and components with the highest average degree (21.88) and density (0.01), indicating decentralized but tightly connected coordination; the US anti-vaccine network was the most fragmented (lowest density 0.003, largest diameter 16) (p. 13).
-- In the US, pro-vaccine communities were the most active coordinators (2.65 coordinated shares per entity) with the highest average degree (27.54), forming a cohesive institutional network (p. 13).
-- Anti-vaccine networks shared far more problematic and unverifiable content: only 9.6% of UK-Anti URLs were verified true versus 45.6% in UK-Pro; 12% of US-Anti versus 40.4% of US-Pro were verified, with the "Unknown" category dominating anti-vaccine networks (80% UK, 74% US) (p. 14).
-- Anti-vaccine coordinated discourse was dominated by vaccine safety issues (59.1%), followed by vaccine refusal (27.3%) and criticism of politicians and Big Pharma (13.5%) (p. 15).
+- In the UK, anti-vaccine networks involved more entities, more components, higher average degree (21.88) and density (0.01), indicating decentralized but tightly connected coordination, while the US anti-vaccine network was the most fragmented and dispersed (p. 13).
+- In the US, pro-vaccine communities were the most active coordinators (average 2.65 coordinated shares per entity) with the highest average degree (27.54), forming a cohesive institutional network (p. 13).
+- Anti-vaccine networks shared far more problematic and unverifiable content: only 9.6% of UK-Anti URLs were verified true versus 45.6% for UK-Pro; 12% of US-Anti versus 40.4% of US-Pro were verified (p. 14).
+- Anti-vaccine coordinated discourse was dominated by vaccine safety issues (59.1% of topics), followed by vaccine refusal (27.3%) and criticism of politicians and Big Pharma (13.5%) (p. 15).
 - Pro-vaccine discourse centered on vaccine effectiveness and safety (38.5%), vaccination progress (34.2%), and vaccine efficacy evidence (27.2%), emphasizing data-driven messaging (p. 15).
-- Cross-nationally, UK anti-vaccine discourse emphasized scientific skepticism about trials (shaped by Oxford/AstraZeneca scrutiny), while US discourse emphasized vaccination freedom and government overreach (p. 16).
-- Pro-vaccine content also diverged: UK messaging emphasized centralized rollout and scientific leadership, while US messaging emphasized incentives, volunteerism, and grassroots efforts (p. 16).
+- Cross-nationally, UK anti-vaccine discourse emphasized scientific skepticism about trials, while US discourse emphasized vaccination freedom and government overreach (p. 16).
+- Pro-vaccine content differed by country: UK messaging emphasized centralized rollout and scientific leadership, while US messaging emphasized incentives, volunteerism, and grassroots efforts (p. 16).
 
 ## Limitations
 
-- The dataset captures only public Facebook content in the UK and US, excluding other platforms (e.g., X/Twitter, Telegram) and non-Western contexts (p. 22).
-- The BERT-based supervised classifier may introduce classification noise due to limited training data size (p. 22).
-- Reliance on CrowdTangle, which emphasizes verified high-reach pages, may overlook coordination among smaller grassroots actors (p. 22).
-- Identifying CLSB by link-sharing within short time intervals may capture incidental rather than deliberate coordination (p. 22).
-- The study does not directly measure the effects of CLSB on public opinion and behavior (p. 22).
+- The dataset captures only public Facebook content in the UK and US, excluding other platforms (e.g., X/Twitter, Telegram) and non-Western contexts.
+- The BERT-based supervised classifier may introduce classification noise due to limited training data size.
+- Reliance on CrowdTangle, which emphasizes verified high-reach pages, may overlook coordination among smaller grassroots actors.
+- Identifying CLSB by link-sharing within short time intervals may capture incidental rather than deliberate coordination.
+- The study does not directly measure the effects of CLSB on public opinion and behavior.
 
 ## Connections
 
-This paper builds directly on the CooRnet line of coordinated link sharing research developed in [[Giglietto2020-9d8acdd7]], [[Giglietto2022-0e951ac5]] and [[Giglietto2023-fa71a001]], extending that detection framework to vaccine discourse. Its argument that coordination is ideologically agnostic and that authentic actors also coordinate resonates with [[Nizzoli2020-cf]] and broader coordinated-behavior work such as [[Starbird2019-qv]] and [[Keller2019-nk]]. Within the health-information thread it connects to studies of vaccine and COVID-19 misinformation online, including [[Di-Marco2025-aa]] and [[Di_Marco2026-xu]].
+This paper builds directly on the CooRnet/CLSB detection lineage developed in [[Giglietto2020-9d8acdd7]] and [[Giglietto2019-0bd8b768]], applying that methodology to the health-misinformation domain. Its argument that coordination tactics are ideologically agnostic — serving both credible and problematic content — draws on the asymmetric-polarization framing of [[Benkler2018-lw]] and resonates with [[Allen2024-av]] on the actual distribution of misinformation exposure. On the health-misinformation side it sits alongside work on vaccine and COVID discourse networks such as [[Di-Marco2025-aa]], [[Mannocci2025-ig]], and [[Kristensen2025-ni]].

@@ -19,6 +19,7 @@ Methodological papers deploying LLMs or fine-tuned models to augment scholarly t
 - [[Dierickx2026-tw]]
 - [[Farjam2026-zg]]
 - [[Gomez-Zara2026-as]]
+- [[Hillygus2026-rd]]
 - [[Hinck2026-yj]]
 - [[Jayaram2026-wd]]
 - [[King2026-av]]

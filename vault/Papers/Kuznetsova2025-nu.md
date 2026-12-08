@@ -6,7 +6,7 @@ year: 2025
 doi: 10.1080/19331681.2025.2540822
 bibtex_key: Kuznetsova2025-nu
 topics: [coordinated-inauthentic-behavior, online-radicalization-and-extremism-on-platforms]
-citation_count: 1
+citation_count: 3
 open_access: false
 source_url: https://doi.org/10.1080/19331681.2025.2540822
 podcast_url: 
@@ -22,26 +22,26 @@ discovery_date: 2025-07-15T00:00:00Z
 
 ## Summary
 
-This paper examines how pro-government Telegram channels in Russia and Belarus operate not as independent actors but in apparent coordination to amplify regime-aligned narratives. Drawing on network analysis of message-forwarding patterns, the study identifies distinct clusters of channels that share content in ways suggestive of orchestrated amplification. Its central argument is that authoritarian information ecosystems exploit Telegram's platform affordances — especially message forwarding — to structure and propagate state-aligned content, offering a window into computational propaganda and information control within post-Soviet authoritarian regimes.
+This paper examines how pro-government Telegram channels in Russia and Belarus engage in coordinated information-sharing behavior to amplify regime-aligned narratives. Drawing on network analysis of message-forwarding patterns, Kuznetsova identifies clusters of channels that appear to operate in concert rather than independently. The central argument is that authoritarian information ecosystems exploit Telegram's platform affordances — especially message forwarding — to propagate and amplify state-aligned content. By focusing on Telegram in a post-Soviet authoritarian setting, the study extends the literature on coordinated online behavior and computational propaganda beyond the Western mainstream platforms where it has most often been studied.
 
 ## Key Contributions
 
-- Provides empirical evidence of coordinated pro-government activity on Telegram, a platform far less studied than Western mainstream social media.
-- Extends the research agenda on coordinated inauthentic/coordinated information behavior into explicitly authoritarian contexts.
-- Offers comparative insight into how Russian and Belarusian regime-aligned actors organize and amplify content online.
+- Provides empirical evidence of coordinated pro-government activity on Telegram, a platform that remains less studied than Western mainstream social media.
+- Extends research on coordinated inauthentic (or coordinated information) behavior into explicitly authoritarian contexts.
+- Offers comparative insight into how Russian and Belarusian regime-aligned actors operate online.
 
 ## Methods
 
-- Analysis of pro-government Telegram channels operating across Russia and Belarus.
-- Identification of coordination through patterns of content sharing and message forwarding, using network-analytic techniques to surface clusters of jointly operating channels.
+- Compiles and analyzes a set of pro-government Telegram channels operating in Russia and Belarus.
+- Identifies coordinated behavior through patterns of content sharing and message forwarding, using network-analytic techniques to surface clusters of channels acting in apparent coordination.
 
 ## Findings
 
-- Pro-government channels exhibit identifiable patterns of coordinated activity rather than acting independently.
-- Distinct clusters of channels engage in synchronized information sharing.
-- Coordination serves to amplify regime-aligned narratives, with comparable strategies observable in both the Russian and Belarusian contexts.
-- Telegram's forwarding affordance both enables and structures this coordinated amplification.
+- Pro-government Telegram channels exhibit identifiable patterns of coordinated activity rather than acting independently.
+- Distinct clusters of channels engage in coordinated information sharing.
+- Coordination serves to amplify regime-aligned narratives, revealing deliberate amplification strategies in both Russia and Belarus.
+- Telegram's affordances, particularly message forwarding, enable and structure this coordinated amplification.
 
 ## Connections
 
-This paper contributes to the coordinated-behavior literature by porting network-based detection methods into an authoritarian, non-Western platform setting; its methodological lineage connects to work formalizing coordinated link-sharing and inauthentic amplification such as [[Giglietto2020-9d8acdd7]], [[Giglietto2022-0e951ac5]], and [[Giglietto2023-fa71a001]]. Its focus on protest and regime dynamics in the post-Soviet space resonates with [[Kulichkina2026-zk]], while its network-analytic approach to detecting coordination aligns with broader detection efforts like [[Minici2024-tf]] and [[Luceri2025-tr]].
+This work applies the coordinated-behavior detection paradigm — developed largely around Western platforms by [[Giglietto2020-9d8acdd7]], [[Nizzoli2020-cf]], [[Keller2019-nk]], and [[Starbird2019-qv]] — to an authoritarian, post-Soviet information environment. It connects to Telegram-focused and protest/regime-related studies such as [[Kulichkina2026-zk]] and to broader accounts of state-aligned information control like [[Benkler2018-lw]].

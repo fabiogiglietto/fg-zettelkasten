@@ -127,9 +127,9 @@
         "conceptual-fragmentation-reviews"
       ],
       "pdf_source": "drive",
-      "content_hash": "e986458b0204112456cd40c8917f0f772d7ecf22a4412657e44c8c6bd9fac0f7",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:37:19.648819+00:00",
+      "content_hash": "5c9487ebe3d24125b0f12d76be5d714f277767c3b6a9299cda0af9e25586d5c7",
+      "podcast_linked": true,
+      "last_processed": "2026-12-08T09:31:18.715485+00:00",
       "assign_fp": "b06aa46992535d23455c19ffd242f9ba032a0ea310b8d64e836ff254c2e95009"
     },
     "bibtex:Achmann-Denkler2026-lx": {
@@ -867,9 +867,9 @@
         "coordinated-inauthentic-behavior"
       ],
       "pdf_source": "drive",
-      "content_hash": "1bb84f0b04098f891699a31bbef10049ff6b251c597ad54634712e31a44f80de",
+      "content_hash": "237613365eb7bf50c71286b543bc700da9a09b709f5b37fbf4de771249e0c836",
       "podcast_linked": true,
-      "last_processed": "2026-07-08T14:59:27.173572+00:00",
+      "last_processed": "2026-12-08T09:31:35.643615+00:00",
       "assign_fp": "16a6b264ad532b77341e2bdd1325cb3ac9d5301d2f3573db044893a108a85fc8"
     },
     "bibtex:Cazzamatta2026-lo": {
@@ -1249,9 +1249,9 @@
         "health-misinformation-networks"
       ],
       "pdf_source": "drive",
-      "content_hash": "8182f4999eef60f2eae190e48243a8a6fb51b661b3835f34a9b41813978a12be",
+      "content_hash": "457550f9da4ca370662c3e07f075cf2439cd6da8d87755b4f6f5b12e4a6f7ce5",
       "podcast_linked": false,
-      "last_processed": "2026-12-03T12:15:18.125179+00:00",
+      "last_processed": "2026-12-08T09:31:55.016458+00:00",
       "assign_fp": "3077ebe1277c9194828464ae236fab7005127f246f487357918a5751bf314b14"
     },
     "bibtex:Allen2025-ot": {
@@ -1273,9 +1273,9 @@
         "coordinated-inauthentic-behavior"
       ],
       "pdf_source": "drive",
-      "content_hash": "8e01b3c86bad19916d05d6b2dac36e7511b2f07e3da6bcd0d88eb47e4cab5a74",
+      "content_hash": "9d34c98dd2b35493e1d8c14fdbd7207c971ef97f856eb05aa276aea891bd3f27",
       "podcast_linked": true,
-      "last_processed": "2026-12-03T11:39:32.416662+00:00",
+      "last_processed": "2026-12-08T09:32:12.650689+00:00",
       "assign_fp": "f4feb73df8f1af8d5036bc6644f251db51a813cc111d637f7db446ddd46d71d5"
     },
     "bibtex:Murtfeldt2025-wu": {
@@ -1381,9 +1381,9 @@
         "llm-augmented-research-methods"
       ],
       "pdf_source": "drive",
-      "content_hash": "9000996b3adc471293d39036ff669c59cc71ef8ab97276af41880bbb5a87e29b",
+      "content_hash": "52082fe31f77abaade3cc1ffe34e8abad1d8188020a0f5b4f961381f4c52f1d8",
       "podcast_linked": false,
-      "last_processed": "2026-07-10T14:17:32.324051+00:00",
+      "last_processed": "2026-12-08T09:32:32.502900+00:00",
       "assign_fp": "f14f7aa7877dd1e28c34a190215182118b14d16e2e63e854bf5e853b072b737d"
     },
     "bibtex:Oprea2025-lf": {
@@ -1416,9 +1416,9 @@
         "platform-governance-data-access"
       ],
       "pdf_source": "drive",
-      "content_hash": "14db5152919a931d32d0a8073404d39bcba6b36ce4605e1d876523ea5a0af5b5",
+      "content_hash": "ead76a3051d5775c95e562d2fd160bcdd3745640bfbf912a679620f5e95bf89f",
       "podcast_linked": false,
-      "last_processed": "2026-11-07T14:15:54.378236+00:00",
+      "last_processed": "2026-12-08T09:32:49.725834+00:00",
       "assign_fp": "05b6fb23cd8c626ff673b473ab916a754851ccd8425743b71f6bfd0aed087d88"
     },
     "bibtex:Fan2025-ut": {
@@ -1463,9 +1463,9 @@
         "online-radicalization-and-extremism-on-platforms"
       ],
       "pdf_source": "abstract_only",
-      "content_hash": "bdc67930c1becf7496117a755b80df717b528e4a30fbfbad37d87f7353eea3c1",
+      "content_hash": "49dc88f8cc469dbfa7d6bd7ad8d6cf492acc5ebcbea03a0495eb1ececc4bbe91",
       "podcast_linked": false,
-      "last_processed": "2026-07-10T14:17:32.324072+00:00",
+      "last_processed": "2026-12-08T09:32:59.044182+00:00",
       "assign_fp": "6f8cb0a206b8c873f8970625d52f38ce688a2ceec51083384030378f84e4b586"
     },
     "bibtex:Sadler2025-vu": {
@@ -1583,9 +1583,9 @@
         "platform-governance-data-access"
       ],
       "pdf_source": "drive",
-      "content_hash": "054eb961afa2bd9e6896b8e81a0c6cdeaa1abe04b434f21a7453ae8d3e43e5b2",
+      "content_hash": "dec6ba749a4b0d69f645d6c650ee37515ec5bbb76da69fea9b833429c5c10512",
       "podcast_linked": false,
-      "last_processed": "2026-08-07T09:51:50.952262+00:00",
+      "last_processed": "2026-12-08T09:33:15.708385+00:00",
       "assign_fp": "9e82b1fdaad737130be42c40218ffb2ac89203ca08abf3e80df35b0e38ba6088"
     },
     "bibtex:Ventura2025-sw": {
@@ -1703,9 +1703,9 @@
         "platform-governance-data-access"
       ],
       "pdf_source": "drive",
-      "content_hash": "bac0fb34e310fea459f150138b593fb7366c4e81c22b4eabc95db869c5ac4e14",
+      "content_hash": "6ba23d13751454d39eec51eeaaa4d2de1ddb771058f44c6b2bb7d088da7057a4",
       "podcast_linked": false,
-      "last_processed": "2026-12-03T13:36:21.501433+00:00",
+      "last_processed": "2026-12-08T09:33:35.285884+00:00",
       "assign_fp": "87af2b830b5e3394e93aef8870ee1a1270c3451448d114d0ed0693ecfd28b8bf"
     },
     "bibtex:Di-Marco2025-aa": {
@@ -1920,9 +1920,9 @@
         "electoral-integrity-comparative-politics"
       ],
       "pdf_source": "drive",
-      "content_hash": "d5a9f114caba11dea104bd64fdd4a0920b1a88167f1c62d75cb4c89abbb48cc0",
+      "content_hash": "f4378fb589dc460490a51d2724aeb51b45be178dad27762605d09e6311d7b359",
       "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.267619+00:00",
+      "last_processed": "2026-12-08T09:33:50.119809+00:00",
       "assign_fp": "a698bcba160230cf603f1c0717ad10d1a801e5d7c0f7a414deb0d0d68f47d446"
     },
     "bibtex:Graham2025-gp": {
@@ -2208,9 +2208,9 @@
         "political-polarization-partisan-media"
       ],
       "pdf_source": "drive",
-      "content_hash": "5f1158c90814e179391dbd9f9d4b96936cef440263e30e0c41f3729631849ac8",
+      "content_hash": "dfec9ec73bbd5ded0b52f3055b6bba7ac91913b3937ac9b7fdca71f51ecaa156",
       "podcast_linked": false,
-      "last_processed": "2026-09-08T06:55:05.453184+00:00",
+      "last_processed": "2026-12-08T09:34:07.651692+00:00",
       "assign_fp": "b891576729c9f03b3cffecf3936e75f1aa579448f88baecba8903965329c6d02"
     },
     "bibtex:Bruns2026-yv": {
@@ -2947,10 +2947,10 @@
         "electoral-integrity-comparative-politics"
       ],
       "pdf_source": "drive",
-      "content_hash": "e3acf719a14d5eab23b4f5afe9a22beb85d62bcd1221f87f6fb73befba3da203",
+      "content_hash": "a0d6f5f5db305d3150290bb6d6414a737d9dcf44a2e25d1c8033aa66698a1445",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-12-03T11:25:19.440520+00:00",
+      "last_processed": "2026-12-08T09:31:02.226249+00:00",
       "assign_fp": "6a2bba638266d7c3bfa15794c3e420df23751eff066e74a26e6ba09678a67445"
     },
     "bibtex:Jayaram2026-wd": {
@@ -3031,10 +3031,10 @@
       "doi": "10.1177/20539517251410064",
       "title": "Generative AI, propaganda, and digital authoritarianism: Comparative insights from six democratically weakened countries",
       "pdf_source": "drive",
-      "content_hash": "00ea701ecef353af6a38f037873401fdb4700456c30f8926bd9b9a688f19e24a",
-      "podcast_linked": false,
+      "content_hash": "be623c851ae13018a6775302facd155117a5d35d790a997ee0f7ea3f1346ea9e",
+      "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-12-03T12:54:19.813329+00:00",
+      "last_processed": "2026-12-08T09:30:46.400134+00:00",
       "assign_fp": "e3af5575bf5b60721535e4aaab6c167cd9da72583b551f161f0a8037744c5487"
     },
     "bibtex:Karlsson2026-hd": {
@@ -3540,10 +3540,10 @@
       "doi": "",
       "title": "\"Sticking their heads out above the parapets\": Lived Experiences of Legal Risks in Research",
       "pdf_source": "drive",
-      "content_hash": "60e7da3a3ee3959b4f7a53f2511e87fac1f027178b3b8484368995cbff28c587",
+      "content_hash": "58bc33c3a46cb591d20805061dcf1b5acb9fa7a2c7873ab9131261b62002268d",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-09-08T06:54:33.838530+00:00"
+      "last_processed": "2026-12-08T09:30:30.618102+00:00"
     },
     "bibtex:Pierri2026-ib": {
       "note_path": "Papers/Pierri2026-ib.md",
@@ -5538,10 +5538,27 @@
           "at": "2026-12-04T23:42:00.084975+00:00"
         }
       }
+    },
+    "bibtex:Hillygus2026-rd": {
+      "note_path": "Papers/Hillygus2026-rd.md",
+      "topics": [
+        "survey-methodology-validity",
+        "llm-augmented-research-methods"
+      ],
+      "assign_fp": "2fa48c60737016d96c7bb57c22f8ea79de8066dda24047e028ed6f7ffdc76423",
+      "doi": "10.1038/s41586-026-11396-5",
+      "title": "Artificial intelligence and the future of public opinion research",
+      "pdf_source": "abstract_only",
+      "content_hash": "3031b6d5fc89299adc401d7fe2f5df3b5317ade61f2cc54da9c2045ba705da55",
+      "podcast_linked": false,
+      "slack_posted": false,
+      "slack_pending": true,
+      "social_pending": true,
+      "last_processed": "2026-12-08T09:30:04.150529+00:00"
     }
   },
   "last_full_cluster": "2026-12-07T15:16:27.917949+00:00",
-  "papers_since_cluster": 0,
+  "papers_since_cluster": 1,
   "register_signals_hash": "5baed4e54bb0854ada669eaf3af7d933fbfad24a6c6b92d86d2883270dc8c428",
   "emergent_fp": "bb3b0c5e51cb0757efc0f19957718c2c7a97115588030eb5a641fb52b3cbe9dd",
   "structure_fps": {

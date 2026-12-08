@@ -6,9 +6,9 @@ year: 2026
 doi: 
 bibtex_key: Park2026-tr
 topics: [platform-governance-data-access]
-citation_count: 0
-open_access: false
-source_url: https://strathprints.strath.ac.uk/view/author/1255500.html>;
+citation_count: 1
+open_access: true
+source_url: https://www.usenix.org/conference/usenixsecurity26/presentation/park
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Park2026-tr.mp3
 pdf_available: true
 discovery_date: 2026-08-31T14:32:08.002710Z
@@ -16,43 +16,51 @@ discovery_date: 2026-08-31T14:32:08.002710Z
 
 # "Sticking their heads out above the parapets": Lived Experiences of Legal Risks in Research
 
-> Park, S., & Thomas, D. (2026). "Sticking their heads out above the parapets": Lived Experiences of Legal Risks in Research. *Strathprints: The University of Strathclyde institutional repository (University of Strathclyde)*.
+> Park, S., & Thomas, D. (2026). "Sticking their heads out above the parapets": Lived Experiences of Legal Risks in Research. *USENIX Security Symposium*.
 >
-> [View paper](https://strathprints.strath.ac.uk/view/author/1255500.html>;)
+> [View paper](https://www.usenix.org/conference/usenixsecurity26/presentation/park)
 
 ## Summary
 
-This paper offers the first systematic qualitative study of how researchers experience the legal risks that arise from overbroad computer crime, intellectual property, and related laws — chiefly the US Computer Fraud and Abuse Act (CFAA), UK Computer Misuse Act (CMA), and DMCA. Drawing on interviews with 36 researchers (spanning 130 projects/incidents) and 8 supporting professionals, the authors document pervasive chilling effects, serious emotional and professional harms, and the coping strategies researchers deploy to navigate legal uncertainty. The central argument is that these laws fail to distinguish malicious hacking from good-faith public-interest research, deterring socially valuable work; the paper's empirical documentation is offered explicitly as groundwork for law and policy reform.
+This paper presents the first qualitative, systematic study of how researchers actually experience legal risk arising from overbroad computer crime, intellectual property, and related laws — chiefly the US Computer Fraud and Abuse Act (CFAA), the UK Computer Misuse Act (CMA), and the DMCA. Drawing on interviews with 44 people (36 researchers discussing 130 projects/incidents, plus 8 supporting professionals such as lawyers), the authors argue that these laws fail to distinguish malicious hacking from good-faith public-interest research, producing serious legal risk and measurable chilling effects. The work moves the community's understanding beyond anecdote and "professional folklore" toward empirical evidence intended to ground law and policy reform, while synthesising actionable strategies for researchers navigating legal uncertainty.
 
 ## Key Contributions
 
-- The first qualitative, systematic empirical study of researchers' lived experiences of legal risk, moving beyond anecdote and "professional folklore."
-- A big-picture view of the UK/US legal risk landscape across computer science subfields, including trends over time.
-- Naming and characterising the phenomenon of **stockpiling** undisclosed vulnerabilities as a systemic security consequence of legal fear.
-- Actionable strategies for researchers plus three unilaterally actionable recommendations: think through risks early; consider stakeholder incentives and public communication; build a trusted support network of colleagues and lawyers.
-- Documentation of the value of personal vs. institutional legal representation and the fragile reliance on pro bono support.
-- Empirical evidence to inform reform of computer crime, IP, and related laws.
+- The first qualitative, systematic empirical study of researchers' lived experiences with legal risk, replacing anecdote with structured documentation.
+- A big-picture view of the legal risk landscape across UK and US computer science research, including trends over time and across subfields.
+- Names and characterises "stockpiling" of undisclosed vulnerabilities as a systemic consequence of legal risk with downstream security implications.
+- Synthesises actionable advice and three broad unilaterally actionable recommendations: think through risks early; consider stakeholder incentives and public communication; and build a support network of trusted colleagues and lawyers.
+- Documents the role and value of legal representation — personal versus institutional — and the heavy, unsustainable reliance on pro bono support.
+- Supplies empirical grounding for reform of computer crime, IP, and related laws.
 
 ## Methods
 
-Reflexive thematic analysis (following Mason and Saldaña), coded in NVivo, based on semi-structured interviews (30–120 min, ~54 hours total) conducted Nov 2024–Feb 2026. Two participant groups: 36 researchers with US/UK legal-risk experience and 8 supporting professionals (lawyers who had each helped 20+ researchers), N = 44. Recruitment combined public documents, professional networks, snowball sampling, and community outreach across academia, industry, independent, and government research. Project attributes were systematically documented and corroborated with privately shared emails and threats. Strong confidentiality mitigations were used (IRB/institutional approval, verbal consent, end-to-end encrypted communication, participant-approved anonymised quotes). The authors explicitly did not reach saturation and disclaim quantitative generalisability.
+Qualitative study using reflexive thematic analysis (following Mason and Saldaña), with coding in NVivo. The authors conducted semi-structured interviews (30–120 minutes, ~75 min average, ~54 hours total) between November 2024 and February 2026, by video/audio call or in person. Two participant groups were recruited via public documents, professional networks, snowball sampling, and community outreach: 36 researchers with US/UK research-related legal risk experience (spanning academia, industry, independent, and government work, discussing 130 projects/incidents) and 8 supporting professionals who had each helped at least 20 researchers. Project attributes (position, timing, research area, jurisdiction, type of legal risk, threats, representation) were systematically documented and corroborated via privately shared emails and threat documents. Strong confidentiality mitigations were used — IRB and institutional approval in the US and UK, verbal consent, deletion of consent forms, end-to-end encrypted communication, and anonymised, participant-approved quotes. The study did not reach saturation; the authors stopped to keep findings timely and explicitly disclaim representativeness and quantitative generalisability.
 
 ## Findings
 
-- Research spanned over a dozen types; vulnerability research has the longest history of legal risk, while **social computing research surged since 2020** — four times the projects and twice the legal threats of the next largest category.
-- 23 participants described legal risk as ubiquitous or unavoidable in their fields; many framed their work as a public service.
-- ~30% of projects involved actual legal threats; most did not escalate to prosecution or litigation, and some rested on legally tenuous grounds.
-- Emotional impacts were pronounced (90 expressions of fear, worry, frustration, stress); some reported all-consuming anxiety, weight loss, and sleeplessness. None found *criminal* risk exciting.
-- Chilling effects included abandoning or not publishing work and avoiding whole areas; stockpiling of undisclosed vulnerabilities occurred at scale, with three researchers offered "life-changing money" to buy and silence stockpiles.
-- Severe consequences included job loss, blacklisting, overturned criminal convictions, months of incarceration, and a collaborator likely unable to return home.
-- Researchers retained their own lawyer in only 30 of 130 projects; most access was free, predominantly pro bono (17 of 30), raising sustainability concerns. Personal counsel was experienced overwhelmingly positively; institutional/university support was mixed and more often negative.
-- Jurisdictional differences were smaller than expected — UK researchers often navigate US law; 15% of UK projects involved threats vs. 40% of US projects, partly because the UK CMA lacks a civil cause of action.
-- The second Trump administration and politically motivated ("McCarthy-esque") threats, including Congressional investigations, made social computing risk more unpredictable, exposing the fragility of relying on norms rather than laws.
-- Conference ethics review was widely criticised as immature; IRB/Ethics Committee review was generally seen as reasonable. Terms of Service violations were often a necessary feature of essential social computing research, and bug bounty NDAs could heighten rather than reduce risk.
+- Projects spanned over a dozen research types; vulnerability research has the longest history of legal risk, while social computing surged since 2020 — four times as many projects and twice as many legal threats as the next largest category.
+- Twenty-three participants described legal risk as ubiquitous, unavoidable, or very common in their fields, and researchers commonly framed their work as a public service despite the risks.
+- About 30% of projects involved actual legal threats; most did not escalate to prosecution or litigation, and some rested on legally tenuous grounds.
+- Emotional impacts were pronounced: fear, worry, frustration, and stress were the most common feelings (90 expressions); some reported all-consuming anxiety, weight loss, and sleeplessness. A few found civil risk exciting, but none found criminal risk exciting.
+- Chilling effects included abandoning or not publishing projects and avoiding whole research areas; "stockpiling" of undisclosed vulnerabilities occurred at significant scale, with three researchers approached with "life-changing money" to buy their stockpiles and silence.
+- Severe consequences occurred: job loss and blacklisting, criminal convictions (later overturned), months of incarceration, and a collaborator likely unable to return to their home country.
+- Researchers retained their own lawyer in only 30 of 130 projects; most who did so paid nothing, predominantly through pro bono counsel (17 of 30), raising sustainability concerns.
+- Industry lawyers and employers were generally experienced as protective, whereas academic/university institutional support varied widely and was more often negative than positive — institutional lawyers serve the institution, not the researcher.
+- Jurisdictional differences were smaller than expected: UK researchers often navigate US law; only 15% of UK-based projects involved a threat versus 40% of US-based ones. Most threats were US civil threats, and the UK CMA's lack of a civil cause of action reduces private-party risk.
+- The second Trump administration and politically motivated, "McCarthy-esque" threats (including Congressional investigations) made social computing research risk more unpredictable, highlighting the fragility of relying on norms rather than laws.
+- Conference ethics review was widely criticised as immature and sometimes making unnecessary or unethical demands, whereas institutional IRB/Ethics Committee review was seen as generally reasonable.
+- Terms of Service violations were a recurring and often necessary feature of essential research, especially in social computing; bug bounty and vulnerability disclosure programmes can impose restrictive NDAs, and requesting payment can appear as extortion.
+
+## Limitations
+
+- The study did not reach saturation; data collection was stopped to keep findings timely.
+- The authors explicitly disclaim representativeness and quantitative generalisability.
+- Reliance on self-reported, interview-based accounts (corroborated where documents were available) rather than exhaustive case records.
 
 ## Connections
 
-This paper speaks directly to the platform-governance and data-access literature that documents how ToS restrictions, platform enforcement, and legal uncertainty constrain independent research — a recurring theme in work on the difficulties and legal grey zones of collecting platform data, such as [[Freelon2024-sc]], Davani... (not linked), and studies of the post-API and post-CrowdTangle access landscape like [[Ohme2026-nv]], [[Rieder2025-ju]], and [[Bruns2026-yv]]. The chilling effects it names on social computing research complement empirical accounts of platform data-access barriers such as [[Tonneau2025-bv]] and [[Murtfeldt2025-wu]]. Its focus on the lived, individual experience of legal risk is a distinct contribution rather than a duplication of these more infrastructural or methodological studies.
+This paper sits at the intersection of platform governance and researcher data access, where Terms of Service violations and legal exposure directly constrain empirical work on platforms. It speaks closely to work documenting the obstacles and risks of social-media and platform research, including Davies2026-ns-style concerns, [[Freelon2018-ao]] on computational research blocked by platform terms, and discussions of data-access regimes such as [[Rieder2026-pp]], [[Rieder2025-ju]], and [[Murtfeldt2025-wu]]; it also complements platform-power framings like [[Gillespie2010-as]] and [[van-Dijck2018-up]]. Its focus on legal risk as a chilling force on public-interest research is a distinct, largely empirical contribution within this broader literature.
 
 ## Podcast
 

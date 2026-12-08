@@ -1,14 +1,14 @@
 ---
 title: "Republicans are flagged more often than Democrats for sharing misinformation on X’s Community Notes"
 aliases: ["Republicans are flagged more often than Democrats for sharing misinformation on X’s Community Notes"]
-authors: ["Thomas Renault", "Mohsen Mosleh", "David Gertler Rand"]
+authors: ["Renault, Thomas", "Mosleh, Mohsen", "Rand, David G"]
 year: 2025
-doi: 10.31234/osf.io/vk5yj_v3
+doi: 
 bibtex_key: Renault2025-uh
 topics: [misinformation-exposure-recalibration, platform-governance-data-access]
 citation_count: 0
 open_access: false
-source_url: https://doi.org/10.31234/osf.io/vk5yj_v3
+source_url: https://scholar.google.com/scholar?q=Republicans%20are%20flagged%20more%20often%20than%20Democrats%20for%20sharing%20misinformation%20on%20X%E2%80%99s%20Community%20Notes
 podcast_url: 
 pdf_available: true
 discovery_date: 2025-06-15T00:00:00Z
@@ -16,36 +16,36 @@ discovery_date: 2025-06-15T00:00:00Z
 
 # Republicans are flagged more often than Democrats for sharing misinformation on X’s Community Notes
 
-> Renault, T., Mosleh, M., & Rand, D. G. (2025). Republicans are flagged more often than Democrats for sharing misinformation on X’s Community Notes. *Proc. Natl. Acad. Sci. U. S. A.*, *122*. https://doi.org/10.31234/osf.io/vk5yj_v3
+> Renault, T., Mosleh, M., & Rand, D. G. (2025). Republicans are flagged more often than Democrats for sharing misinformation on X’s Community Notes. *Proc. Natl. Acad. Sci. U. S. A.*, *122*.
 >
-> [View paper](https://doi.org/10.31234/osf.io/vk5yj_v3)
+> [View paper](https://scholar.google.com/scholar?q=Republicans%20are%20flagged%20more%20often%20than%20Democrats%20for%20sharing%20misinformation%20on%20X%E2%80%99s%20Community%20Notes)
 
 ## Summary
 
-This brief report uses X's Community Notes program as a natural test of whether the well-documented partisan asymmetry in online misinformation sharing survives when content is evaluated by a crowdsourced bridging algorithm rather than professional fact-checkers. Analyzing 218,382 Community Notes written between January 2023 and June 2024, the authors find that posts by Republicans are flagged as misleading 2.3 times more often than posts by Democrats among notes rated "helpful" — a status the bridging algorithm awards only when politically diverse users agree. Because that mechanism requires cross-partisan consensus, the finding directly undercuts the argument advanced by Musk and Zuckerberg that professional fact-checking is biased against conservatives and that community-based moderation would eliminate the differential sanctioning of Republicans.
+This brief report uses X's Community Notes program as a natural test of whether partisan asymmetries in misinformation sharing persist when content is judged by a crowdsourced bridging algorithm rather than by professional fact-checkers. Analyzing 218,382 Community Notes written between January 2023 and June 2024, the authors find that among notes rated "helpful," posts by Republicans are flagged as misleading roughly 2.3 times more often than posts by Democrats. Because the bridging algorithm requires cross-partisan agreement before a note is shown, the authors argue this asymmetry cannot be blamed on liberal bias among fact-checkers, on Republican overrepresentation on the platform, or on a partisan imbalance among note contributors. The upshot: replacing professional fact-checking with community-based systems — as Musk and Zuckerberg have justified by invoking anti-conservative bias — will not eliminate the differential sanctioning of Republican users.
 
 ## Key Contributions
 
-- Demonstrates that partisan asymmetry in misinformation sharing persists under a crowdsourced, bridging-algorithm evaluation system, not merely under professional fact-checking.
-- Directly rebuts the political/policy claim that fact-checker bias explains the Republican skew, by removing fact-checkers from the loop.
-- Extends prior domain-quality or URL-based approaches to evaluate specific claims at the tweet level.
-- Introduces a triangulated partisanship-inference method combining two follower-based scores with an LLM-based tiebreaker.
-- Documents topical variation in the asymmetry, with Health misinformation showing the largest Republican skew.
-- Releases replication code and a dehydrated tweet dataset.
+- Shows that the partisan asymmetry in misinformation sharing holds under a crowdsourced, bridging-algorithm evaluation system, not just under professional fact-checking.
+- Directly rebuts the policy claim that fact-checking is biased against Republicans by demonstrating the asymmetry persists once fact-checkers are removed from the loop.
+- Extends prior work that relied on domain-level quality scores or URL-containing posts by evaluating specific claims at the tweet level.
+- Introduces a method for inferring user partisanship that combines two follower-based measures with an LLM-based classifier as a tiebreaker.
+- Documents topical variation in the asymmetry, with Health-related misinformation showing the largest Republican skew.
+- Releases code and a dehydrated tweet dataset for replication.
 
 ## Methods
 
-The authors analyze the full open-source Community Notes dataset (English notes on English tweets, Jan 2023–Jun 2024), yielding 218,382 notes on 162,228 tweets from 39,140 users. User partisanship is inferred by triangulating three approaches — a follower-based partisan score, Bayesian ideal-point estimation, and GPT-4o mini classification of users' recent tweets — retaining users only where at least two methods agree. The bridging algorithm's "helpful" status serves as a proxy for a tweet being genuinely misleading, and logistic regression predicts this status from poster partisanship while controlling for verification, follower count, tweet volume, and topic (classified into Politics, Science, Health, Economy, Other). A separate sample of 474,394 random tweets containing "the" is used to estimate the platform's underlying partisan composition.
+The authors analyzed the full open-source Community Notes dataset, restricting to English-language notes on English tweets from January 2023 to June 2024, yielding 218,382 notes covering 162,228 tweets from 39,140 unique users. User partisanship was inferred by triangulating three methods — Mosleh & Rand's (2022) follower-based partisan score, Barberá's (2015) Bayesian ideal-point estimation, and GPT-4o mini classification of users' 500 most recent tweets — including a user only when at least two methods agreed. The Community Notes bridging algorithm's "helpful" status served as the proxy for whether a flagged tweet was genuinely misleading. A logistic regression predicted helpful status from poster partisanship, controlling for verified status, follower count, tweet volume, and tweet topic (classified via Chuai et al. 2024 into Politics, Science, Health, Economy, Other). As a base-rate check, the authors used X's Pro API to sample 474,394 random English tweets containing the word "the" to estimate the partisan composition of X users.
 
 ## Findings
 
-- 60.05% of proposed notes targeted Republican posts vs. 39.95% Democratic.
-- Notes on Republican tweets reached "helpful" status more often (10.41% vs. 6.78%); being Republican raised the odds of a helpful note by 63.49% in regression.
-- Among 19,569 helpful notes, 69.79% targeted Republicans vs. 30.21% Democrats — a 2.3:1 ratio.
-- The asymmetry is robust to either follower-based partisanship method alone (1.7x and 2.1x).
-- Republican overrepresentation is largest for Health (81.9%), then Politics (73.3%), Science (68.8%), Other (66.9%), and Economy (63.7%).
-- Democrats still post more than Republicans in a random sample, ruling out a base-rate explanation (though the Republican share has grown since Musk's acquisition).
+- 60.05% of proposed Community Notes targeted Republican posts versus 39.95% for Democratic posts.
+- Notes on Republican tweets reached "helpful" status more often (10.41%) than those on Democratic tweets (6.78%); being Republican increased the odds of a note being rated helpful by 63.49% in the regression.
+- Among the 19,569 helpful notes, 69.79% targeted Republican posts and 30.21% targeted Democratic posts — a 2.3:1 ratio.
+- The asymmetry is robust to using either follower-based method alone (1.7x with Mosleh & Rand; 2.1x with Barberá).
+- Republican overrepresentation in flagged misinformation is largest for Health (81.9%), followed by Politics (73.3%), Science (68.8%), Other (66.9%), and Economy (63.7%).
+- In a random sample of tweets, Democrats still post more than Republicans — though the Republican share has grown since Musk's acquisition — ruling out a base-rate explanation.
 
 ## Connections
 
-This paper builds directly on the partisan-asymmetry literature exemplified by [[Mosleh2024-op]] and [[Gonzalez-Bailon2024-rq]], reframing that debate around crowdsourced rather than professional evaluation. Its focus on Community Notes and bridging-based moderation connects it to work on the effectiveness and biases of crowd-based fact-checking such as [[Pierri2025-hm]] and [[Allcott2025-jb]], and to broader studies of platform moderation and misinformation dynamics like [[DeVerna2025-dl]].
+This paper builds directly on [[Mosleh2024-op]], which documents partisan asymmetries in misinformation sharing and account suspensions, and extends that line to a crowdsourced bridging-algorithm setting. It speaks to work evaluating Community Notes as a governance mechanism, including [[Allen2025-ot]], [[Murtfeldt2025-wu]], and [[Bouchaud2026-lr]], and relates to broader debates over the quality and politics of misinformation measurement in [[Gonzalez-Bailon2024-rq]] and [[Budak2024-ef]].
