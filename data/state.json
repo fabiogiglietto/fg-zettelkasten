@@ -5586,8 +5586,25 @@
       "content_hash": "bc513359163da49b5b0428d41370c55f7e2e592b1de595f761e57ca04e7fe3fc",
       "podcast_linked": true,
       "slack_posted": true,
-      "social_pending": true,
-      "last_processed": "2026-12-09T19:26:29.464631+00:00"
+      "last_processed": "2026-12-09T19:26:29.464631+00:00",
+      "social": {
+        "mastodon": {
+          "url": "https://aoir.social/@fabiogiglietto/117758003585058933",
+          "at": "2026-12-09T19:28:57.239153+00:00"
+        },
+        "threads": {
+          "url": "https://www.threads.com/@fabiogiglietto/post/DgvVNg1GHc1",
+          "at": "2026-12-09T19:29:11.368394+00:00"
+        },
+        "linkedin": {
+          "url": "https://www.linkedin.com/feed/update/urn:li:share:7536512291484237825/",
+          "at": "2026-12-09T19:29:12.352956+00:00"
+        },
+        "bluesky": {
+          "url": "https://bsky.app/profile/fabiogiglietto.bsky.social/post/3n4b3wpe36o26",
+          "at": "2026-12-09T19:29:14.221100+00:00"
+        }
+      }
     },
     "bibtex:Colombo2026-hw": {
       "note_path": "Papers/Colombo2026-hw.md",
@@ -5602,8 +5619,25 @@
       "content_hash": "cec0022b49b5dba35c8071148994ff0cddd806840ba955db62f5fd10f847f91a",
       "podcast_linked": true,
       "slack_posted": true,
-      "social_pending": true,
-      "last_processed": "2026-12-09T19:26:54.024982+00:00"
+      "last_processed": "2026-12-09T19:26:54.024982+00:00",
+      "social": {
+        "mastodon": {
+          "url": "https://aoir.social/@fabiogiglietto/117758004749126794",
+          "at": "2026-12-09T19:29:14.988914+00:00"
+        },
+        "threads": {
+          "url": "https://www.threads.com/@fabiogiglietto/post/DgvVPrImC_l",
+          "at": "2026-12-09T19:29:27.783231+00:00"
+        },
+        "linkedin": {
+          "url": "https://www.linkedin.com/feed/update/urn:li:share:7536512359490543617/",
+          "at": "2026-12-09T19:29:28.433067+00:00"
+        },
+        "bluesky": {
+          "url": "https://bsky.app/profile/fabiogiglietto.bsky.social/post/3n4b3x6oxwz2y",
+          "at": "2026-12-09T19:29:30.068451+00:00"
+        }
+      }
     },
     "bibtex:Kokavka2026-eh": {
       "note_path": "Papers/Kokavka2026-eh.md",
@@ -5619,8 +5653,25 @@
       "podcast_linked": false,
       "slack_posted": false,
       "slack_pending": true,
-      "social_pending": true,
-      "last_processed": "2026-12-09T19:27:19.474714+00:00"
+      "last_processed": "2026-12-09T19:27:19.474714+00:00",
+      "social": {
+        "mastodon": {
+          "url": "https://aoir.social/@fabiogiglietto/117758005796464563",
+          "at": "2026-12-09T19:29:30.969450+00:00"
+        },
+        "threads": {
+          "url": "https://www.threads.com/@fabiogiglietto/post/DgvVRnCmEcc",
+          "at": "2026-12-09T19:29:43.306840+00:00"
+        },
+        "linkedin": {
+          "url": "https://www.linkedin.com/feed/update/urn:li:share:7536512425387245569/",
+          "at": "2026-12-09T19:29:44.161700+00:00"
+        },
+        "bluesky": {
+          "url": "https://bsky.app/profile/fabiogiglietto.bsky.social/post/3n4b3xnkvs32m",
+          "at": "2026-12-09T19:29:45.650402+00:00"
+        }
+      }
     }
   },
   "last_full_cluster": "2026-12-07T15:16:27.917949+00:00",
