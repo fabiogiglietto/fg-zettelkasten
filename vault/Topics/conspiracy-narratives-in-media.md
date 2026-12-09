@@ -14,6 +14,7 @@ Studies examining how conspiracy theories and conspiratorial narratives are form
 - [[FitzGerald2025-nv]]
 - [[Gardam2025-er]]
 - [[Grusauskaite2026-po]]
+- [[Heft2026-xm]]
 - [[Hollingshead2026-vx]]
 - [[Kasianenko2026-tn]]
 - [[Marwick2025-ov]]

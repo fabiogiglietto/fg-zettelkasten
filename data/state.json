@@ -5572,10 +5572,59 @@
           "at": "2026-12-08T09:35:47.708771+00:00"
         }
       }
+    },
+    "bibtex:Heft2026-xm": {
+      "note_path": "Papers/Heft2026-xm.md",
+      "topics": [
+        "conspiracy-narratives-in-media",
+        "hybrid-media-news-engagement"
+      ],
+      "assign_fp": "6a012912d1db30a3abac624da524854f9d66f4ecc7bd07b5d133acf72baf3cc2",
+      "doi": "10.1177/19401612261505959",
+      "title": "Conspiracy convergence? Tracing characteristics and dynamics of conspiracy-related reporting in US far-right hyperpartisan and legacy media",
+      "pdf_source": "drive",
+      "content_hash": "bc513359163da49b5b0428d41370c55f7e2e592b1de595f761e57ca04e7fe3fc",
+      "podcast_linked": true,
+      "slack_posted": true,
+      "social_pending": true,
+      "last_processed": "2026-12-09T19:26:29.464631+00:00"
+    },
+    "bibtex:Colombo2026-hw": {
+      "note_path": "Papers/Colombo2026-hw.md",
+      "topics": [
+        "electoral-integrity-comparative-politics",
+        "hybrid-media-news-engagement"
+      ],
+      "assign_fp": "6d41640ce2962d77ef257cda8358671bf9221208ea9aea043c8b1672eab6a575",
+      "doi": "",
+      "title": "Mapping Italy’s most engaged-with actors on social media. An ecosystem perspective and its relevance for political communication",
+      "pdf_source": "drive",
+      "content_hash": "cec0022b49b5dba35c8071148994ff0cddd806840ba955db62f5fd10f847f91a",
+      "podcast_linked": true,
+      "slack_posted": true,
+      "social_pending": true,
+      "last_processed": "2026-12-09T19:26:54.024982+00:00"
+    },
+    "bibtex:Kokavka2026-eh": {
+      "note_path": "Papers/Kokavka2026-eh.md",
+      "topics": [
+        "coordinated-inauthentic-behavior",
+        "misinformation-exposure-recalibration"
+      ],
+      "assign_fp": "bbfc952c80ba6a37e686e70c20a9663e9c8b16ef3e2f2fbdd21a216f0c96d3b6",
+      "doi": "10.37016/mr-2020-217",
+      "title": "Who is falling for foreign influence? Studying how U.S. voters interact with foreign influence accounts on Twitter",
+      "pdf_source": "drive",
+      "content_hash": "7f4753e66ba8964fa4922141ccd38fc0e93a5aa8e0bb7975a5fc162c80a0a492",
+      "podcast_linked": false,
+      "slack_posted": false,
+      "slack_pending": true,
+      "social_pending": true,
+      "last_processed": "2026-12-09T19:27:19.474714+00:00"
     }
   },
   "last_full_cluster": "2026-12-07T15:16:27.917949+00:00",
-  "papers_since_cluster": 1,
+  "papers_since_cluster": 4,
   "register_signals_hash": "5baed4e54bb0854ada669eaf3af7d933fbfad24a6c6b92d86d2883270dc8c428",
   "emergent_fp": "bb3b0c5e51cb0757efc0f19957718c2c7a97115588030eb5a641fb52b3cbe9dd",
   "structure_fps": {

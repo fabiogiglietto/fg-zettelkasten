@@ -43,6 +43,7 @@ Papers that use empirical, large-scale, or naturalistic data to challenge alarmi
 - [[Hourigan2026-oc]]
 - [[Humprecht2020-gd]]
 - [[Humprecht2025-ml]]
+- [[Kokavka2026-eh]]
 - [[Lazer2018-mm]]
 - [[Lewandowsky2012-vn]]
 - [[Lieu2025-nl]]

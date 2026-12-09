@@ -48,6 +48,7 @@ Detection and analysis of coordinated link-sharing and inauthentic network activ
 - [[Kim2026-wg]]
 - [[Klinger2023-qu]]
 - [[Knupfer2025-vt]]
+- [[Kokavka2026-eh]]
 - [[Kristensen2025-ni]]
 - [[Kulichkina2026-zk]]
 - [[Kuznetsova2025-nu]]

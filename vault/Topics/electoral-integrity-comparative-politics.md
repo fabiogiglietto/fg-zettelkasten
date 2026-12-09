@@ -25,6 +25,7 @@ Comparative, cross-country study of social media's role in elections and civic d
 - [[Brady2026-ln]]
 - [[Chadwick2015-ii]]
 - [[Chauchard2026-mq]]
+- [[Colombo2026-hw]]
 - [[Darius2026-xl]]
 - [[Eady2023-xg]]
 - [[F2020-6278a4aa]]
