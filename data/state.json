@@ -151,9 +151,9 @@
         "electoral-integrity-comparative-politics"
       ],
       "pdf_source": "drive",
-      "content_hash": "1505266fdeba919c55cd62de73dc5bde890c7d405117779dc1517a59a558876b",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:25:56.485987+00:00",
+      "content_hash": "84a31636b8cd2bf3968eca227e05ba9543864f80b623e4a0cdc3bae0fa301847",
+      "podcast_linked": true,
+      "last_processed": "2026-12-09T22:10:14.518346+00:00",
       "assign_fp": "e9c2174c824916bc2d4e58c1877322354041666df55ae03d9ada9e83169adcda"
     },
     "bibtex:Gerbaudo2026-fo": {
@@ -5649,11 +5649,10 @@
       "doi": "10.37016/mr-2020-217",
       "title": "Who is falling for foreign influence? Studying how U.S. voters interact with foreign influence accounts on Twitter",
       "pdf_source": "drive",
-      "content_hash": "7f4753e66ba8964fa4922141ccd38fc0e93a5aa8e0bb7975a5fc162c80a0a492",
-      "podcast_linked": false,
-      "slack_posted": false,
-      "slack_pending": true,
-      "last_processed": "2026-12-09T19:27:19.474714+00:00",
+      "content_hash": "db6f73f424ad15384a559edc7420c6e2a3943c49d788963f5e2b926eeaecf939",
+      "podcast_linked": true,
+      "slack_posted": true,
+      "last_processed": "2026-12-09T22:10:01.821921+00:00",
       "social": {
         "mastodon": {
           "url": "https://aoir.social/@fabiogiglietto/117758005796464563",
