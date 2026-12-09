@@ -1,0 +1,130 @@
+{
+  "abstract": "The paper maps the social media ecosystem of the most engaged-with accounts on Facebook and Instagram in Italy, aiming to situate explicitly political actors within a broader attention environment rather than studying them in isolation. Using a bottom-up approach, the authors identify the 1,000 most-reacted-to accounts on each platform from over 170,000 public accounts between January 2022 and June 2024, and classify them through a theoretically informed yet empirically adaptive codebook. Findings reveal distinct platform dynamics: Instagram hosts more individual actors, influencers and lifestyle content, while Facebook features more collective pages and explicitly political actors. Explicitly political actors remain a minority on both platforms, while politically relevant characteristics emerge among actors whose primary identity is not political.",
+  "key_claims": [
+    "The ecosystem of the most engaged-with actors on Facebook and Instagram in Italy is heterogeneous and strongly platform-specific.",
+    "Explicitly political actors make up only a small share of the most engaged-with accounts, showing the limits of defining the politically relevant digital environment a priori through actors identified as political.",
+    "Politically relevant characteristics can emerge among actors whose primary identity is not political, so restricting the relevant environment to explicitly political actors risks overlooking prominent non-political actors.",
+    "Engagement is used to map the attention environment within which influence may operate, and should not be equated with demonstrated influence."
+  ],
+  "methods": [
+    "The authors collected the 10,000 most-reacted-to posts per day on Facebook and Instagram over a 30-month period using CrowdTangle, filtering by Italian language.",
+    "They aggregated reactions at the account level over the full period and retained the 1,000 accounts with the highest cumulative engagement on each platform.",
+    "The dataset comprised over 4 million posts per platform published by 72,000 unique Facebook accounts and 100,726 Instagram accounts.",
+    "Accounts were manually classified along multiple dimensions using a codebook combining established categories with inductively emerging ones, such as Uplifting Companion Content."
+  ],
+  "findings": [
+    "Facebook is dominated by collective pages (about 80%), while Instagram has a notably higher share of single-user pages (41%), mostly influencers.",
+    "Instagram pages receive more interaction per follower than Facebook pages, with an average engagement ratio of 3.3 versus 1.8.",
+    "The third most represented individual category differs by platform: politicians on Facebook (17%) and sportspeople on Instagram (12.5%).",
+    "Explicitly political pages are more prevalent on Facebook (88 pages, about 9%) than on Instagram (29 pages, about 3%).",
+    "Influencers are far more numerous on Instagram (139, about 14%) than Facebook (49), but explicitly political influencers are a small niche on both.",
+    "Uplifting companion content pages account for 25% of collective pages on Facebook, a category not present in existing taxonomies.",
+    "News and information actors form a similar share on both platforms (about 10% on Facebook, 8% on Instagram) but differ in composition of traditional, hybrid and native forms."
+  ],
+  "contributions": [
+    "Introduces a bottom-up, engagement-based method for mapping the social media actor ecosystem without pre-defining which actors count as politically relevant.",
+    "Provides an original, theoretically informed yet empirically adaptive codebook, including novel categories such as Uplifting Companion Content, for classifying highly engaged accounts.",
+    "Offers an empirical comparison of actor distribution across Facebook and Instagram in the Italian context spanning the 2022 general and 2024 European elections.",
+    "Demonstrates the value of an ecosystem perspective that situates explicitly political actors within a broader attention environment that includes non-political actors."
+  ],
+  "limitations": [
+    {
+      "text": "The analysis is restricted to the 1,000 highest-engagement accounts per platform, potentially missing politically relevant actors below that threshold.",
+      "page": 27,
+      "quote": "it is restricted to the 1,000 accounts with the highest accumulated engagement on each platform"
+    },
+    {
+      "text": "Classification operates at the account level and does not systematically analyse individual posts, so it cannot establish the prevalence or distribution of politically relevant content.",
+      "page": 27,
+      "quote": "our classification operates primarily at the account level and does not include a systematic analysis of individual posts"
+    },
+    {
+      "text": "Findings do not demonstrate influence in the sense of effects on users' attitudes or behaviours.",
+      "page": 26,
+      "quote": "Our findings should not be interpreted as demonstrating influence in the sense of effects on users' attitudes or behaviours"
+    },
+    {
+      "text": "The research design cannot determine whether platform differences stem from specific affordances or algorithmic mechanisms.",
+      "page": 18,
+      "quote": "not allow us to determine whether this difference is produced by specific platform affordances or algorithmic mechanisms"
+    }
+  ],
+  "framing": "The paper positions itself within research on hybrid media systems, media ecosystems and political communication, drawing on concepts such as Blumler and Kavanagh's centrifugal diversification, the news-finds-me perception, and typologies of digital-native actors like influencers and news aggregators. It argues for an ecosystem-level perspective that treats engagement as a mapping of the attention environment rather than a direct measure of influence, addressing the gap left by single-category and single-case studies.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 26,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 26,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 15,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}

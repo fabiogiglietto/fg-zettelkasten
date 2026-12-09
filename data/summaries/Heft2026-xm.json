@@ -1,0 +1,150 @@
+{
+  "abstract": "This article compares when, in which topic contexts, and how two U.S. far-right hyperpartisan conspiracy theories — the 'New World Order' (NWO) and the 'Great Replacement/White Genocide' — are covered in far-right hyperpartisan online media versus legacy media between 2011 and 2021. Analyzing roughly 22,500 English-language articles from five hyperpartisan outlets and four legacy newspapers, the authors use computational topic modeling, named entity recognition, and LLM-based classification together with statistical trend analysis. They find that conspiracy-related reporting is concentrated in hyperpartisan media but increased in legacy media after 2015, that specific topics and strategic moments drive convergence in attention, yet that legacy media's neutral journalistic reporting style remains largely intact.",
+  "key_claims": [
+    "Conspiracy-related reporting flourishes in far-right hyperpartisan online media but has also grown in legacy media over time.",
+    "Specific topic contexts and strategic moments drive convergence of attention between far-right and legacy media.",
+    "Legacy media's journalistic function stays largely intact, maintaining a neutral lens while hyperpartisan media fuel conspiracy narration.",
+    "Conspiracy theories can move from fringe to mainstream not via direct endorsement but through co-orientation, elite cueing, and topical overlap.",
+    "Even detached reporting by reputable news outlets can lend salience, legitimacy, and momentum to conspiratorial narratives."
+  ],
+  "methods": [
+    "The study analyzes about 22,500 English-language articles from five U.S. far-right hyperpartisan outlets and four legacy newspapers covering 2011 to 2021.",
+    "Hyperpartisan sources were Breitbart, InfoWars, The Blaze, The Daily Caller, and Gateway Pundit; legacy sources were The New York Times, The Wall Street Journal, The Washington Post, and USA Today.",
+    "Data collection used a validated 237-term English and German dictionary built from theory-driven keywords and expanded computationally via word embeddings and local graph diffusion.",
+    "A fine-tuned DistilBERT classifier, trained on 2,167 manually annotated documents, was used to identify conspiracy-related documents.",
+    "A graph-based multiscale topic modeling framework with Markov stability analysis produced topic resolutions of k=68, k=21, and k=9.",
+    "Convergence was measured using odds ratios of topic prevalence across periods T1 and T2, with Fisher's exact test and Benjamini–Yekutieli correction.",
+    "Reporting function was classified as conspiracy narration versus neutral/counter-narration using human coding (237 articles) that validated a zero-shot Mistral-Small-2503 LLM classifier."
+  ],
+  "findings": [
+    "Legacy media produced almost no conspiracy-related coverage before 2015, while hyperpartisan media already featured such content frequently.",
+    "Conspiracy-related reporting rose substantially after 2015 in both media types, drastically in hyperpartisan media (notably Breitbart and InfoWars) but also in all legacy outlets.",
+    "Conspiracy content clusters around prominent figures (George Soros, Donald Trump, Alex Jones), election campaigns, partisan-aligned topics like immigration, and crises such as Covid-19.",
+    "Four topics shifted attention from hyperpartisan toward legacy media after 2015, including U.S. elections/Trump discourse, foreign politics, culture wars/global order, and media-related issues.",
+    "Two topics shifted toward hyperpartisan media: EU politics and immigration, and George Soros.",
+    "Hyperpartisan media predominantly narrate the conspiracy theories and became even more conspiratorial over time, while legacy media overwhelmingly use neutral reporting or counter-narration and did not change their style.",
+    "Legacy media covered conspiracy topics when prominent political figures were involved and refrained from citing far-right personnel like Alex Jones or Ron Paul.",
+    "Donald Trump appears among the most frequently mentioned actors across all topics, serving as a bridge between hyperpartisan and legacy media coverage."
+  ],
+  "contributions": [
+    "Illustrates how journalistic institutions with divergent normative roles interact within a networked media ecology.",
+    "Demonstrates that conspiracy theories can move from fringe to mainstream through co-orientation, elite cueing, and topical overlap rather than direct endorsement.",
+    "Highlights reporting style as a key differentiator in how conspiracy content is introduced, circulated, and legitimized across media types.",
+    "Provides detailed empirical insight into the contextual conditions under which conspiracy-related content reaches broader audiences, with implications for the role of different media logics in normalization."
+  ],
+  "limitations": [
+    {
+      "text": "The study examines only the supply side of two particular conspiracy theories, not overall coverage or audience reception.",
+      "page": 18,
+      "quote": "We focused on the supply-side of conspiracy-related reporting in the context of two particular conspiracy theories and not on the media's overall coverage or the audience perspective"
+    },
+    {
+      "text": "Findings reflect U.S. media logics and require comparative study to generalize to other media systems.",
+      "page": 18,
+      "quote": "our findings rep-resent U.S. media logics; and further comparative studies are needed to generalize the findings"
+    },
+    {
+      "text": "The reliance on automated classification and focus on inter-media dynamics limits in-depth analysis, including the share of conspiracy content relative to each outlet's full coverage.",
+      "page": 18,
+      "quote": "This includes an assessment of the share of conspiracy-related reporting in relation to that media's full coverage"
+    }
+  ],
+  "framing": "The paper situates itself within scholarship on digital journalism, conspiracy theory diffusion, and media polarization, drawing on concepts of networked news ecologies and media convergence. It positions hyperpartisan media and legacy media as operating under distinct logics and functions, and examines the dynamic interplay between fringe and mainstream mediated discourse in the polarized U.S. media environment.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 20,
+    "verified": 20,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}

@@ -1,0 +1,170 @@
+{
+  "abstract": "The paper examines how registered U.S. voters on Twitter (now X) interacted with covert state-sponsored information operation (InfoOps) accounts between 2017 and 2021. Using a panel of 664,744 registered U.S. voters linked to voter records, the authors analyze who was targeted by, followed, and received content from foreign influence accounts, and through what pathways. They find that engagement was highly concentrated, that older unverified users who follow many accounts were most likely to follow InfoOps, and that foreign content reached voters mostly through peers rather than elite actors.",
+  "key_claims": [
+    "A small share of U.S. voters directly followed foreign influence accounts, but the bulk of InfoOps content reached a tiny fraction of the electorate.",
+    "Age was a consistent and significant predictor of interacting with InfoOps, even after controlling for other characteristics.",
+    "Voters received foreign influence content primarily through peers, not through politicians, media, or journalists.",
+    "InfoOps accounts discussing U.S.-centric topics were more likely to be followed by voters.",
+    "Platform interventions substantially reduced active voter followership of InfoOps during the 2020 election."
+  ],
+  "methods": [
+    "The study linked a large panel of registered U.S. voters to Twitter profiles using public voter records matched by names and locations.",
+    "Analysis focused on 664,744 panelists who were minimally active during the 2020 election, with following data from three time points.",
+    "The voter panel was integrated with a dataset of state-sponsored InfoOps accounts identified by Twitter, including metadata, content, and country attributions.",
+    "Separate logistic regression models were fitted to distinguish voters mentioned by or following InfoOps from a comparison group, using sociodemographic, profile, and activity covariates.",
+    "A 10% random sample of Twitter content (Decahose) combined with following networks estimated available InfoOps content from voters' networks.",
+    "To compare messaging tactics, the authors used nearest-neighbor matching on follower, friend, and tweet counts, then applied BERTopic to identify topics in followed versus non-followed accounts."
+  ],
+  "findings": [
+    "Engagement with InfoOps content was extremely concentrated: 1% of voters received 73.2% of political InfoOps content.",
+    "Followed InfoOps accounts frequently obscured their origins, with many listing no location and over a quarter posing as U.S.-based.",
+    "InfoOps targeted high-profile verified accounts with large audiences, but were actually followed by older, unverified users who follow many accounts.",
+    "Followers of InfoOps were more likely to be female and significantly older than non-followers (mean age 48.9 versus 41.4 years).",
+    "Republicans followed InfoOps at a lower rate while the apparent Independent difference became non-significant after controls.",
+    "The vulnerability pattern held consistently across China, Iran, and Russia campaigns.",
+    "InfoOps mentioned politicians and other InfoOps heavily, but 95.9% of content reaching voters was relayed by other peer panelists.",
+    "Even voters directly following InfoOps received most content through relays rather than directly.",
+    "Followed accounts emphasized U.S. domestic issues and lifestyle content, while non-followed accounts focused on foreign affairs."
+  ],
+  "contributions": [
+    {
+      "text": "Provides a large longitudinal analysis distinguishing registered U.S. voters from general users to reveal structural sociodemographic vulnerabilities to foreign influence.",
+      "page": 2,
+      "quote": "our larger, longitudinal sample shows the breadth of reach of foreign information operations among registered U.S. voters"
+    },
+    {
+      "text": "Directly compares, within the same sample, the characteristics of InfoOps targets and the voters who actually followed them."
+    },
+    {
+      "text": "Documents the disconnect between InfoOps' top-down elite-targeting strategy and the peer-driven pathways through which content actually reaches voters."
+    },
+    {
+      "text": "Demonstrates the effectiveness of proactive platform moderation while highlighting peer-to-peer transmission that platform interventions miss, motivating community-oriented inoculation strategies."
+    }
+  ],
+  "limitations": [
+    {
+      "text": "Reliable labels for both InfoOps accounts and the voters who interact with them are often missing, and official platform confirmation of state-sponsored origins is rarely available.",
+      "page": 3,
+      "quote": "Reliable labels for both InfoOps accounts and the voters who interact with them are often missing"
+    },
+    {
+      "text": "The measure of available network content should not be equated with actual exposure, since feed ranking and other channels affect what is seen.",
+      "page": 3,
+      "quote": "Our measure of available content from one's network should not be equated with exposure because feed ranking affects what is seen"
+    },
+    {
+      "text": "Detection methods lack access to platform-only information like geolocation or IP addresses, reducing accuracy.",
+      "page": 3,
+      "quote": "Detection methods lack access to critical platform -only information such as geolocation or IP addresses, reducing accuracy"
+    },
+    {
+      "text": "Account suspensions censor parts of the sample and foreign campaigns remain rare, making meaningful voter samples costly.",
+      "page": 3,
+      "quote": "Account suspensions, while necessary, censo r parts of the sample"
+    },
+    {
+      "text": "The historical data reflects a specific era of platform governance that cannot perfectly map onto X's current environment.",
+      "page": 3,
+      "quote": "our historical data reflects a specific era of platform governance that cannot perfectly map onto X's current environment"
+    }
+  ],
+  "framing": "The paper positions itself within the misinformation and foreign influence operations literature, engaging prior survey-based studies of voter interaction with InfoOps (Bail et al., 2020; Eady et al., 2023) and aligning with findings that older adults are a primary vector for low-quality information. It contributes a computational, voter-record-linked perspective to debates about who is susceptible to disinformation and how platform interventions versus peer-level diffusion shape reach.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 20,
+    "verified": 20,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}
