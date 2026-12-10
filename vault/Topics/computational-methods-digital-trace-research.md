@@ -31,6 +31,7 @@ Methodological contributions to computational social science, including embeddin
 - [[Ferrara2026-io]]
 - [[Freelon2018-ao]]
 - [[Freelon2024-sc]]
+- [[Giglietto2012-f05d4d74]]
 - [[Giglietto2022-b30e8b4e]]
 - [[Giglietto2024-cbeb3f70]]
 - [[Gomez-Zara2026-as]]

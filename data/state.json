@@ -5670,6 +5670,20 @@
           "at": "2026-12-09T19:29:45.650402+00:00"
         }
       }
+    },
+    "bibtex:Giglietto2012-f05d4d74": {
+      "note_path": "Papers/Giglietto2012-f05d4d74.md",
+      "topics": [
+        "computational-methods-digital-trace-research"
+      ],
+      "assign_fp": "a3a479d4c0aac59ba8915afae99c6ed6bd636d1bb544905a168c4724412d3866",
+      "kind": "own",
+      "doi": "10.4256/mio.2012.003",
+      "title": "Ethics and Interdisciplinarity in Computational Social Science",
+      "pdf_source": "abstract_only",
+      "content_hash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "podcast_linked": false,
+      "last_processed": "2026-12-10T22:01:53.547137+00:00"
     }
   },
   "last_full_cluster": "2026-12-07T15:16:27.917949+00:00",
