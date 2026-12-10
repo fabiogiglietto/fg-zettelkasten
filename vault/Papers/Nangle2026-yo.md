@@ -6,10 +6,10 @@ year: 2026
 doi: 10.1177/14614448261428632
 bibtex_key: Nangle2026-yo
 topics: [online-radicalization-and-extremism-on-platforms, generative-ai-information-manipulation]
-citation_count: 0
+citation_count: 1
 open_access: false
 source_url: https://doi.org/10.1177/14614448261428632
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Nangle2026-yo.mp3
 pdf_available: true
 discovery_date: 2026-04-04T11:48:54.878928Z
 ---
@@ -22,37 +22,45 @@ discovery_date: 2026-04-04T11:48:54.878928Z
 
 ## Summary
 
-This article analyses how far-right and adjacent communication on Instagram Reels uses positively valenced affect — humour, nostalgia, pride — to soften, aestheticise and mainstream extremist worldviews. Drawing on research on mainstreaming, memetic communication, multimodality and affect theory, the authors conceptualise far-right Instagram as an "affective–discursive ecology" in which feeling, ideology and platform logics intertwine through everyday participation (p. 5). Through algorithmic ethnography and multimodal discourse analysis of 2603 Reels, they identify three overlapping affective modalities and show how algorithmic clustering politicises ostensibly neutral or oppositional content through contextual adjacency. The central argument is that effective counter-responses must address the emotional, aesthetic and infrastructural conditions of far-right circulation, not just explicit ideological text (p. 20).
+This article examines how far-right and adjacent communication on Instagram Reels deploys positively valenced affect — humour, nostalgia, pride — to normalise and mainstream extremist worldviews. Drawing on algorithmic ethnography and multimodal discourse analysis of 2603 Reels, the authors conceptualise far-right Instagram as an "affective–discursive ecology" in which ideology, emotion and platform logics co-constitute one another through everyday participation (p. 5). They identify three overlapping affective modalities and argue that algorithmic clustering politicises ostensibly neutral content by placing it in contextual adjacency to overtly far-right material (p. 11). The central contention is that far-right narratives gain traction less through overt ideological solicitation than through affective circulation and algorithmic proximity, complicating linear models of radicalisation (p. 20).
 
 ## Key Contributions
 
-- Introduces and develops the concept of **affective–discursive ecologies** to describe how ideology, emotion and platform logics co-constitute far-right Instagram (p. 5).
-- Provides an empirical typology of three overlapping affective–discursive modalities in far-right short-form video: humorous/ironic/meta-reflexive, wholesome/nostalgic, and inspirational/glorifying/aspirational (p. 10).
-- Operationalises and deepens Rothut et al.'s (2024) account of susceptibility in mainstreaming, mapping the three modalities onto factors 7–9 of their model (p. 19).
-- Extends Ahmed's (2004) theory of affective economies by showing how emotions acquire political force through multimodal cues and algorithmic clustering within curated feeds (p. 19).
-- Demonstrates how algorithmic proximity politicises neutral or oppositional content, complicating linear models of radicalisation and informing moderation, governance and digital literacy (p. 20).
+- Introduces and develops the concept of **affective–discursive ecologies** to describe how ideology, emotion and platform logics co-constitute far-right Instagram.
+- Provides an empirical typology of **three overlapping affective–discursive modalities** in far-right short-form video (p. 10).
+- Operationalises and deepens Rothut et al.'s (2024) account of susceptibility in mainstreaming, mapping modalities to factors 7–9 of their model.
+- Extends Ahmed's (2004) theory of affective economies by showing how emotions acquire political force through multimodal cues and algorithmic clustering within curated feeds.
+- Demonstrates how algorithmic proximity politicises neutral or oppositional content, informing moderation, governance and digital literacy.
 
 ## Methods
 
-The study employs multimodal discourse analysis combined with iconographic and iconological methods to examine how ideological and affective cues are encoded across visual, sonic and textual layers in Reels (p. 6). Data were collected via algorithmic ethnography: two researcher-created Instagram profiles interacted (viewing and saving) with curated content over time, approximating algorithmically mediated exposure and generating a recursive, self-reinforcing recommendation loop (p. 7). A total of 2603 Reels were collected between February and November 2025, archived and coded in NVivo until thematic saturation (p. 8). Accounts and Reels were classified as far-right aligned through triangulated indicators — explicit ideological markers, recognisable far-right/conspiratorial narratives, and thematic convergence — with inclusion requiring a minimum engagement threshold (>400 likes or >100 comments) (p. 7). Each Reel was coded at three levels (visual, sonic, textual) using a combined deductive–inductive codebook with four code families, with a secondary coder reviewing a subset (p. 8).
+- **Multimodal discourse analysis** combined with iconographic and iconological methods to examine ideological and affective cues across visual, sonic and textual layers (p. 6).
+- Data collected via **algorithmic ethnography** using two researcher-created Instagram profiles that interacted with curated content to approximate algorithmically mediated exposure (p. 7).
+- A total of **2603 Reels** collected between February and November 2025, archived and coded in NVivo until thematic saturation (p. 8).
+- Accounts and Reels classified as far-right aligned through triangulated indicators — explicit ideological markers, far-right narratives, thematic convergence — with a minimum engagement threshold (p. 7).
+- Each Reel coded at **three levels** (visual, sonic, textual) using a combined deductive–inductive codebook with four code families, with a secondary coder reviewing a subset (p. 8).
 
 ## Findings
 
-- Humour and irony reframe exclusionary messages as playful and shareable, allowing uncommitted users to disavow seriousness while still amplifying extremist narratives (p. 11).
-- World War II and Nazi-themed content circulated across a spectrum of tones, with humorous and ostensibly neutral material appearing adjacent to overt propaganda, making extremist narratives ambiently familiar (p. 12).
-- Wholesome and nostalgic aestheticisation softens messaging through tranquil imagery and sentimental music, including humanising portrayals of Adolf Hitler using coded euphemisms such as "the Austrian painter" or "Uncle H" (p. 14).
-- Inspirational and glorifying aestheticisation mobilises through martial, triumphant affect and idealised gendered bodies, framing ideological commitment as heroic civilisational defence (p. 16).
-- The three modalities interlock rather than forming a sequential pipeline: humour opens participation, nostalgia creates attachment, and glorifying aesthetics channel attachment into purpose (p. 19).
-- Recommendation systems fold benign or progressive content — often from minority or queer creators — into far-right viewing circuits because far-right users engage through ridicule and outrage (p. 11).
+- Humour and irony reframe exclusionary messages as playful and shareable, letting uncommitted users disavow seriousness while still amplifying extremist narratives (p. 11).
+- WWII and Nazi-themed content circulated across a spectrum of tones, with humorous and ostensibly neutral material appearing adjacent to overt propaganda, making extremist narratives ambiently familiar (p. 12).
+- Wholesome and nostalgic aestheticisation softens messaging through tranquil imagery and sentimental music, including humanising portrayals of Hitler using coded euphemisms (p. 14).
+- Inspirational and glorifying aestheticisation mobilises through martial, triumphant affect and idealised gendered bodies, framing commitment as heroic civilisational defence (p. 16).
+- The three modalities **interlock rather than forming a sequential pipeline**: humour opens participation, nostalgia creates attachment, and glorifying aesthetics channel attachment into purpose (p. 19).
+- Recommendation systems fold benign or progressive content, often from minority or queer creators, into far-right viewing circuits because far-right users engage through ridicule and outrage (p. 11).
 
 ## Limitations
 
-- The qualitative scope and focus on content rather than reception limit claims about producer intent or audience uptake (p. 20).
-- The purpose-driven algorithmic ethnography design, with researcher accounts primarily engaging far-right content, likely intensified ideological density relative to typical user experience and constrains interpretations of recommendation dynamics (RQ2) (p. 20).
-- Content-driven classification may conflate strategic ideological signalling with opportunistic engagement-seeking practices such as "approval farming," trend participation or ironic provocation (p. 20).
-- Algorithmic ethnography does not grant insight into the technical workings of recommendation systems; interpretations of algorithmic dynamics are inferential, based on observed exposure patterns (p. 8).
-- Research-persona accounts operated within Western Europe, so initial hashtag results and recommendations may reflect regionally specific visibility patterns; saturation is provisional in a dynamic environment (p. 8).
+- Qualitative scope and focus on content rather than reception limit claims about producer intent or audience uptake.
+- The purpose-driven design, with researcher accounts primarily engaging far-right content, likely intensified ideological density and constrains interpretations of recommendation dynamics (RQ2).
+- Content-driven classification may conflate strategic ideological signalling with opportunistic engagement-seeking ("approval farming," ironic provocation).
+- Algorithmic ethnography does not reveal the technical workings of recommendation systems; interpretations of algorithmic dynamics are inferential.
+- Research-persona accounts operated within Western Europe, so results may reflect regionally specific visibility patterns; saturation is provisional.
 
 ## Connections
 
-This paper sits within a growing body of work on far-right digital cultures and platform mainstreaming; its attention to softened, aestheticised and memetic extremism on short-form video connects closely to [[Askanius2026-de]], [[Rothut2026-or]] and [[Rothut2026-wt]], which examine comparable mainstreaming and susceptibility dynamics. Its concern with recommendation-driven exposure and algorithmic proximity relates to platform-amplification debates addressed in [[Marwick2025-vx]] and [[Tuters2026-vo]]. By treating algorithmic clustering and affective circulation as the engine of normalisation, it complements rather than relies on the audience-reception and curation-focused approaches elsewhere in these topics.
+This paper sits within a cluster of recent work on far-right digital cultures and platform-mediated mainstreaming; it builds directly on Rothut et al.'s model, closely related to [[Rothut2026-or]] and [[Rothut2026-wt]]. Its attention to affect, memetic softening and extremist aesthetics connects it to [[Askanius2026-de]] and [[Marwick2025-vx]], while its focus on algorithmic circulation and recommendation dynamics resonates with [[Kakavand2026-kt]] and [[Topinka2026-hb]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Nangle2026-yo.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)

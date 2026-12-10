@@ -306,9 +306,9 @@
         "climate-and-misinformation-message-interventions"
       ],
       "pdf_source": "drive",
-      "content_hash": "a5cced38e189d0951049c682a9815da7461158d69e59598abcbb8cca83959df7",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T12:56:08.246915+00:00",
+      "content_hash": "5efda32d32e48f99f29e4e71dac13c68188e4d2c1fc0eafe2f19d683a135212c",
+      "podcast_linked": true,
+      "last_processed": "2026-12-10T23:54:28.957135+00:00",
       "assign_fp": "5a0db222fbe678c37acbf348461893b3ef4dfe650b80c4f63db5d277023344a3"
     },
     "bibtex:Nangle2026-yo": {
@@ -318,9 +318,9 @@
         "generative-ai-information-manipulation"
       ],
       "pdf_source": "drive",
-      "content_hash": "23c9daed28740fd6b258660303f3beeb5fb85f6dc8a553c776bccfeff13ecdf1",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:25:04.602029+00:00",
+      "content_hash": "6cf3a2d663e8edb3e35b98063ba569dffbec6078a23c0a93ec6710797ac9cd11",
+      "podcast_linked": true,
+      "last_processed": "2026-12-10T23:54:47.542777+00:00",
       "assign_fp": "0658b453eac0c45e61f3656ecfad7666571f5581360713bd57af9068ad5de59d"
     },
     "bibtex:Vincent_undated-re": {

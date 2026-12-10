@@ -9,48 +9,52 @@ topics: [conceptual-fragmentation-reviews, climate-and-misinformation-message-in
 citation_count: 2
 open_access: false
 source_url: https://doi.org/10.1093/anncom/wlag011
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Bravo2026-ue.mp3
 pdf_available: true
 discovery_date: 2026-04-07T09:56:47.779699Z
 ---
 
 # Visualizing climate change in the media: a systematic literature review, challenges, and future research
 
-> Bravo, I., Walter, S., Prasse, K., & Keuper, M. (2026). Visualizing climate change in the media: a systematic literature review, challenges, and future research. *Annals of the International Communication Association*. https://doi.org/10.1093/anncom/wlag011
+> Bravo, I., Walter, S., Prasse, K., & Keuper, M. (2026). Visualizing climate change in the media: a systematic literature review, challenges, and future research. *Annals of the International Communication Association*, *50*, 291–306. https://doi.org/10.1093/anncom/wlag011
 >
 > [View paper](https://doi.org/10.1093/anncom/wlag011)
 
 ## Summary
 
-This paper offers a combined systematic and scoping literature review of how research published between 2005 and 2024 has studied climate change visualizations in traditional and digital media. Working from a final corpus of 124 journal publications, the authors use quantitative content analysis to map the field's theoretical frameworks, methodologies, media types, visual data formats, and geographic scope (p. 1). Their central argument is that, despite the recognized communicative power of climate imagery, no prior review had integrated traditional and digital media within a single systematic framework — and that the existing literature is skewed toward traditional media, Western/Global North contexts, framing theory, and qualitative content analysis (p. 1). They position computational methods and Global South, social-media research as the main untapped frontiers.
+This paper presents a combined systematic and scoping literature review of research published between 2005 and 2024 on how climate change is visualized in traditional and digital media (p. 3). Drawing on a final sample of 124 journal publications analyzed through quantitative content analysis, the authors map the field's theoretical frameworks, methodologies, media types, and geographic scope (p. 1). They argue that no prior review has integrated traditional and digital media under a single systematic framework, and they use their findings to chart a research agenda that would expand the field beyond its current concentrations in traditional media, Western/Global North contexts, framing theory, and qualitative methods.
 
 ## Key Contributions
 
-- Provides the first integrated systematic and scoping review mapping climate change visualization research across both traditional and digital media (p. 1).
-- Catalogues the dominant topics, theoretical frameworks, methodologies, media types, visual data formats, and geographic trends across 2005–2024.
-- Identifies key research gaps: the marginal use of computational methods, the neglect of social media and video, and the strong Western-centric bias (p. 9).
-- Proposes future directions that combine computational scale with qualitative depth and greater inclusion of Global South perspectives (p. 9).
+- Provides the first integrated systematic and scoping review mapping climate change visualization research across both traditional and digital media.
+- Identifies the dominant topics, theoretical frameworks, methodologies, media types, and geographic trends in the field from 2005 to 2024.
+- Highlights key research gaps: the underuse of computational methods, the neglect of social media and video, and a Western-centric bias.
+- Proposes future directions combining computational scale with qualitative depth and greater inclusion of Global South perspectives (p. 9).
 
 ## Methods
 
-The study integrates systematic and scoping review logic with quantitative content analysis (p. 3). Publications were retrieved from Scopus and Web of Science using Boolean searches combining keywords for visuals, climate change, and media, restricted to English-language social-science and computer-science journals (p. 4). The initial search returned 845 publications, reduced via duplicate removal and manual screening to 118, with four highly cited articles added, yielding a final sample of 124 (p. 4). Two coders applied a two-dimensional codebook capturing formal attributes (year, authorship, country) and content categories (study type, theory, design, method, media type, visual data, geographic scope), with intercoder reliability assessed via Krippendorff's alpha (robust agreement of 0.9 on selection; 0.75–1.0 across content categories) (p. 4).
+The study integrates systematic and scoping review approaches with quantitative content analysis of research on climate change imagery published 2005–2024 (p. 3). Publications were identified through Scopus and Web of Science using Boolean keyword searches for visuals, climate change, and media in English-language works. An initial return of 845 publications was reduced via duplicate removal and manual screening to a final sample of 124 journal articles (p. 4). Two coders applied a codebook capturing formal attributes and content categories, with intercoder reliability assessed using Krippendorff's alpha (p. 4).
 
 ## Findings
 
-- More than half of the sampled publications (N=63, 51%) appeared in the last five years, with a sharp rise from 2022 onward; social media studies peaked at 20 publications in 2024 (p. 5).
-- Empirical studies dominate (73.3%), far outweighing methodological (8.2%) and theoretical (3.6%) work (p. 6).
-- Framing theory is the most-used theoretical approach (25.7%), followed by risk perception (13.9%), visual narratives (13.5%), and emotional response theories (6.5%) (p. 6).
-- Qualitative methods predominate, with manual content analysis the single most common technique, while computational automated image classification is marginal (N=5, 2.8%) (p. 7).
-- Images are by far the most studied visual data (59.7%), while videos receive comparatively little attention (11.0%) (p. 7).
-- Traditional media dominate (59.4%) over social media (27.5%); studies combining both media types are nearly absent (4.92%) (p. 8).
-- The geographic scope is strongly biased toward the English-speaking Global North, led by the US (17.4%), UK (13.8%), and Germany (9.6%), with the Global South largely overlooked (p. 8).
+- More than half of the sampled publications appeared in the last five years, with a sharp rise from 2022 onward (p. 5).
+- Empirical studies dominate the field far more than theoretical or methodological studies (p. 6).
+- Framing theory is the most used theoretical approach, followed by risk perception, visual narratives, and emotional response theories (p. 6).
+- Qualitative methods predominate, with content analysis most common, while computational methods such as automated image classification remain marginal (p. 7).
+- Most research focuses on traditional media rather than social media, and studies combining both are nearly absent (p. 8).
+- Images are by far the most studied visual data type, while videos receive comparatively little attention (p. 7).
+- The geographic scope is strongly biased toward English-speaking Global North countries, led by the US, UK, and Germany (p. 8).
 
 ## Limitations
 
-- The sample is restricted to English-language publications, which may introduce language bias by excluding relevant non-English studies (p. 10).
-- The review excludes disciplines beyond social and computer science, such as remote sensing and environmental sciences (p. 10).
-- Reliance on Scopus and Web of Science may omit studies in less widely indexed journals or grey literature (p. 10).
+- The sample is restricted to English-language publications, risking language bias through the exclusion of relevant non-English studies.
+- The review excludes disciplines beyond social and computer science, such as remote sensing and environmental sciences.
+- Reliance on Scopus and Web of Science may omit studies in less widely indexed journals or grey literature.
 
 ## Connections
 
-This review sits within the conceptual-fragmentation literature, diagnosing a field splintered across theoretical lenses and methodological camps and calling for synthesis — a concern shared with other mapping and review efforts under that topic. Its emphasis on untapped computational and large-scale methods, and its attention to the under-studied Global South and social-media visual discourse, connect it to broader conversations about scaling climate communication research; among the listed papers, none address climate-imagery visualization directly, so the intellectual overlap is methodological and thematic rather than a direct extension of any single work.
+As a conceptual-mapping review, this paper shares a stocktaking agenda with other field reviews such as [[Mahl2026-hc]] and [[Rothut2026-wt]]. Its call for computational, large-scale analysis of visual content on social media connects to broader work on digital climate discourse and misinformation, including [[Falkenberg2026-ka]] and [[Kotz2026-lk]], though its specific focus on visual media rather than text or intervention design sets it apart from the message-intervention literature in this register.
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Bravo2026-ue.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)
