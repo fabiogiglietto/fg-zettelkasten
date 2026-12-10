@@ -5551,8 +5551,7 @@
       "pdf_source": "abstract_only",
       "content_hash": "3031b6d5fc89299adc401d7fe2f5df3b5317ade61f2cc54da9c2045ba705da55",
       "podcast_linked": false,
-      "slack_posted": false,
-      "slack_pending": true,
+      "slack_posted": true,
       "last_processed": "2026-12-08T09:30:04.150529+00:00",
       "social": {
         "mastodon": {
