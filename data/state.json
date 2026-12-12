@@ -457,9 +457,9 @@
         "online-radicalization-and-extremism-on-platforms"
       ],
       "pdf_source": "drive",
-      "content_hash": "771e37e83b5bb0868b2f44ee77c8fab16bf132cb8f243918d188da601da3fd56",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:17:12.970399+00:00",
+      "content_hash": "fb718a4c249d64c22e54ba71034f538414990163440e60db69c3236cde6df38b",
+      "podcast_linked": true,
+      "last_processed": "2026-12-12T00:15:02.739700+00:00",
       "assign_fp": "d03021c33cce8be565e911c33f806f20baa112c03f5f6d97c546c1f261fdbc66"
     },
     "bibtex:Schiffrin_undated-gi": {
@@ -541,9 +541,9 @@
         "electoral-integrity-comparative-politics"
       ],
       "pdf_source": "drive",
-      "content_hash": "b7da72d372b74f78cba2b135bd8bd6167196befda695a7858697db452bd6a296",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:14:46.750262+00:00",
+      "content_hash": "7329b6dc60f0738c36d8210bf890e31b505ea70080dc81417a8d1d8a35e9fc24",
+      "podcast_linked": true,
+      "last_processed": "2026-12-12T00:15:23.220281+00:00",
       "assign_fp": "36f73f78d8ea91070b1b1a7ec60f9a77f4ca4908ffae94aaeaaef2f69fa8ffce"
     },
     "bibtex:Ferrara2026-io": {
