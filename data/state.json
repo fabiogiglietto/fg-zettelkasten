@@ -689,9 +689,9 @@
         "electoral-integrity-comparative-politics"
       ],
       "pdf_source": "drive",
-      "content_hash": "f80e34e2c62560e9635a7dfdf73cb269d9738f5e6c85eb83f7c923b0bba868f2",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:28:27.287318+00:00",
+      "content_hash": "20fadd054d84d6e5b7bd2bf7f79db4775d92f2989304003fcdfac0e097fd03d0",
+      "podcast_linked": true,
+      "last_processed": "2026-12-12T23:03:35.232516+00:00",
       "assign_fp": "b2f7604ab6191b74dc21ef0346a5bb3da8bdbbd07820732f9db0f40dae2fbb50"
     },
     "bibtex:Choi2026-bz": {
@@ -701,9 +701,9 @@
         "climate-and-misinformation-message-interventions"
       ],
       "pdf_source": "drive",
-      "content_hash": "42a3f57912bd5bd54ad79acc2b61425adc44866ce047419acbd963b400268c74",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T12:59:00.097883+00:00",
+      "content_hash": "1ad630e5daf7be69dfdaa9614a0755caf80cce9d75e059d150d05ccb8defc645",
+      "podcast_linked": true,
+      "last_processed": "2026-12-12T23:03:53.286016+00:00",
       "assign_fp": "4d5655a0728e63e4cfc54eafd1a9e6d44a1626f796c86b02d521b5f85212553f"
     },
     "bibtex:Inacio-da-Silva2026-zf": {

@@ -9,7 +9,7 @@ topics: [misinformation-exposure-recalibration, climate-and-misinformation-messa
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1177/10776990251413726
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Choi2026-bz.mp3
 pdf_available: true
 discovery_date: 2026-02-16T20:52:21.543674Z
 ---
@@ -22,36 +22,44 @@ discovery_date: 2026-02-16T20:52:21.543674Z
 
 ## Summary
 
-This paper asks what happens psychologically when people try—and struggle—to authenticate highly realistic (deep)fake news, and whether that struggle makes them more or less vulnerable to later disinformation. Choi reframes the act of judging "is this real or AI-made?" as a *categorization task* that induces **categorization disfluency** (a metacognitive feeling of difficulty), and argues this difficulty lowers people's **self-confidence in truth discernment**. Using a two-wave online experiment with U.S. adults, the study finds that engaging in authentication reliably reduced self-confidence, and that this reduction carried over to lower perceived credibility and reduced viral sharing intentions toward a subsequent, unrelated fake news story—but only when the two exposures shared the same modality (text or video). The paper positions recalibrated self-confidence as an underexamined, scalable countermeasure to the harmful overconfidence that typically fuels susceptibility.
+This paper asks whether the *difficulty* of authenticating (deep)fake news during an initial exposure can reduce susceptibility to a later, unrelated piece of fake news. Drawing on the framework of categorization disfluency, Choi argues that the cognitively effortful act of judging whether news is real or AI-produced lowers people's self-confidence in their own truth-discernment ability (p. 6). This dampened self-confidence then carries over to reduce the perceived credibility of, and viral behavioral intention toward, a subsequent fake news item — but only when the modality (text or video) of the first and second exposures matches (p. 8). The paper reframes self-confidence recalibration as an underutilized, potentially scalable antidote to the overconfidence that fuels disinformation spread (p. 3).
 
 ## Key Contributions
 
-- Imports the **categorization disfluency** framework into communication/misinformation research on (deep)fake news authentication.
-- Extends disfluency research by showing it affects judgments toward *oneself* (self-confidence), not only toward target objects.
+- Introduces the categorization disfluency framework into communication research on fake news authentication.
+- Extends categorization disfluency theory by showing that disfluency can shape judgments about *oneself* (self-confidence), not only about the target object being evaluated.
 - Provides one of the first empirical demonstrations of **modality-congruent carryover effects** between successive fake news exposures.
-- Positions recalibration of self-confidence as a scalable anti-disinformation mechanism, suggesting **source-verification nudges** for platforms rather than direct content labeling.
-- Uses a **two-wave longitudinal experiment** that embeds a genuine subsequent exposure, moving beyond immediate short-term effect designs. (p. 18)
+- Positions recalibration of self-confidence as a scalable mechanism for reducing disinformation susceptibility, suggesting source-verification nudges for platforms.
+- Employs a two-wave longitudinal design embedding a subsequent (deep)fake news exposure, moving beyond immediate short-term effect designs.
 
 ## Methods
 
-A two-wave online experiment used a 2 (news authentication: yes vs. no) × 2 (modality congruence: same vs. cross) between-subjects design, recruiting U.S. adults via Prolific. (p. 9) A G*Power 3.1 power analysis indicated 356 participants were needed; 560 were recruited, 540 completed Wave 1, and 446 completed Wave 2, with waves one week apart. (p. 9) Stimuli were celebrity fake news on Instagram Stories—Timothée Chalamet at Wave 1, Lucas Hedges at Wave 2—in text and video formats, with deepfake videos built using Midjourney, ElevenLabs, and D-ID. (p. 10) In the authentication condition participants categorized each item as real (human-produced) or fake (AI-produced); the control condition skipped this task. Self-confidence (Wave 1), fake news credibility and viral behavioral intention (Wave 2) were measured on 7-point scales, and hypotheses were tested with the PROCESS macro for SPSS (v4.2), 5,000 bootstrap samples and 95% CIs, using models 4, 6, 14, and 91. (p. 13)
+- A two-wave online experiment with a 2 (news authentication: yes vs. no) × 2 (modality congruence: same vs. cross) between-subjects design, recruiting U.S. adults via Prolific (p. 9).
+- G*Power 3.1 indicated 356 participants were needed; 560 were recruited, 540 completed Wave 1 and 446 completed Wave 2, with waves one week apart (p. 9).
+- Stimuli featured celebrity fake news (Timothée Chalamet at Wave 1, Lucas Hedges at Wave 2) in text and video formats shown via Instagram Stories; deepfake videos were created using Midjourney, ElevenLabs, and D-ID (p. 10).
+- Authentication-condition participants categorized whether the news was real (human-produced) or fake (AI-produced); the control condition did not perform this task.
+- Hypotheses were tested with the PROCESS macro for SPSS (v4.2), 5,000 bootstrapped samples and 95% CIs, using models 4, 6, 14, and 91 (p. 13).
 
 ## Findings
 
-- Engaging in news authentication significantly lowered self-confidence in truth discernment, supporting H1 (b = −0.40, p = .0001). (p. 13)
-- The indirect effect of authentication on subsequent fake news credibility via self-confidence was *not* significant when modality was ignored, so H2 was not supported. (p. 13)
-- The serial mediation to viral behavioral intention via self-confidence and credibility was also not significant overall, so H3 was not supported. (p. 13)
-- The indirect effects on credibility and viral behavioral intention were significant **only in the same-modality condition**, partially supporting H4 and H5. (p. 13)
-- Participants identified the authentication source with a mean accuracy of 69.23%, indicating the task was challenging but not impossible—consistent with the 60–70% range in prior fake news detection work. (p. 13)
+- Engaging in news authentication significantly lowered self-confidence in truth discernment, supporting H1 (p. 13).
+- The indirect effect of authentication on subsequent fake news credibility via self-confidence was not significant without considering modality, so H2 was not supported (p. 13).
+- The serial mediation to viral behavioral intention (via self-confidence and credibility) was likewise not significant overall, so H3 was not supported (p. 13).
+- The indirect effects on credibility and viral behavioral intention were significant **only in the same-modality condition**, partially supporting H4 and H5 (p. 13).
+- Participants identified the authentication source with mean accuracy of 69.23%, indicating the task was challenging but not impossible (p. 13).
 
 ## Limitations
 
-- Stimuli used only celebrity fake news across both waves and did not counterbalance presentation order, raising potential order effects. (p. 18)
-- Participants saw a single message at each wave rather than multiple messages. (p. 18)
-- Categorization disfluency was treated as a theoretical rationale rather than directly measured (e.g., via classification time). (p. 19)
-- Only highly sophisticated deepfakes were used, omitting comparison with easy-to-categorize or less sophisticated fakes. (p. 19)
-- Only self-confidence was examined as a mediator, though mechanisms such as negative affect may also operate. (p. 19)
+- Stimuli used only celebrity fake news across both waves and did not counterbalance presentation order, raising potential order effects.
+- Participants saw a single message at each wave rather than multiple messages.
+- Categorization disfluency was treated as a theoretical rationale rather than directly measured (e.g., via classification time).
+- Only highly sophisticated deepfakes were used, with no comparison against easy-to-categorize or less sophisticated fakes.
+- Only self-confidence was examined as a mediator, though other mechanisms such as negative affect may also operate.
 
 ## Connections
 
-This work sits within the strand of misinformation research concerned with recalibrating belief and detection rather than simply correcting individual claims, resonating with the "inoculation"/metacognitive tradition represented by [[van-der-Linden2026-jt]] and [[Lewandowsky2026-ob]]. Its focus on self-confidence, overconfidence, and susceptibility connects to [[Lyons2026-ca]], whose work on the confidence–susceptibility link it builds on directly. Its emphasis on sharing and viral behavior as downstream outcomes links to broader questions about who actually spreads falsehood online, a theme addressed by [[Mosleh2024-op]] and [[Budak2024-ef]].
+This work sits alongside experimental interventions that try to recalibrate how people respond after encountering misinformation, such as [[van-der-Linden2026-jt]] on inoculation and [[Costello2024-bg]] on dialogue-based correction, but it differs by exploiting the *difficulty* of authentication rather than supplying corrective content. Its emphasis on overconfidence and discernment accuracy connects to [[Pennycook2021-jq]] on attention and sharing of false headlines, while its deepfake-specific, multimodal framing distinguishes it from the largely text-focused misinformation literature represented by [[Vosoughi2018-at]] and [[Allcott2017-yz]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Choi2026-bz.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)
