@@ -831,9 +831,9 @@
         "electoral-integrity-comparative-politics"
       ],
       "pdf_source": "drive",
-      "content_hash": "d5584362d55f4a2fc16089238765714c60f5b316f27bf57f6d7a7ba679c1eace",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:19:39.769776+00:00",
+      "content_hash": "626d5715f6bebaea3840214272cd7443a4645ea53ddaaf5d7884fcb3093c88a4",
+      "podcast_linked": true,
+      "last_processed": "2026-12-13T22:40:45.409693+00:00",
       "assign_fp": "989c305be48c2295ac676ac30a2076eee169a39e0662e6bbff15672a1dca487c"
     },
     "bibtex:Elfes2026-jb": {
@@ -1153,9 +1153,9 @@
         "misinformation-exposure-recalibration"
       ],
       "pdf_source": "drive",
-      "content_hash": "e7899a39d78be3012945b1e61ae31b5dff18ab1b17dedfd59b716b204c702dc7",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:05:30.289257+00:00",
+      "content_hash": "037baab0dc93215811f05407c835f7b7ae9535c99e0e51d6759e4e1c10f3c54b",
+      "podcast_linked": true,
+      "last_processed": "2026-12-13T22:41:05.039390+00:00",
       "assign_fp": "06a94972c48fc6725fa7a8176bd2739306d2c2c0ff469ab36cb659fab7f754b4"
     },
     "bibtex:Lin2025-xp": {

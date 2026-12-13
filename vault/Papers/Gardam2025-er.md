@@ -6,10 +6,10 @@ year: 2025
 doi: 10.1016/j.dcm.2025.100946
 bibtex_key: Gardam2025-er
 topics: [conspiracy-narratives-in-media, misinformation-exposure-recalibration]
-citation_count: 3
+citation_count: 6
 open_access: false
 source_url: https://doi.org/10.1016/j.dcm.2025.100946
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Gardam2025-er.mp3
 pdf_available: true
 discovery_date: 2025-12-15T00:00:00Z
 ---
@@ -22,40 +22,44 @@ discovery_date: 2025-12-15T00:00:00Z
 
 ## Summary
 
-This paper develops a visual-first, mixed-methods methodology for analysing problematic climate change content on the visually-oriented platform Instagram, working from a corpus of 7,878 posts tagged #climatechangehoax collected between December 2012 and February 2023. Combining unsupervised machine learning (the Image Machine), co-hashtag analysis, and multimodal critical discourse analysis (MCDA), the authors identify a dominant visual cluster of sky images and show how it structurally and discursively aligns climate denial with the chemtrails conspiracy theory (p. 1). Their central argument is that across image, caption text, emoji, hashtags, and @-tagging, posts privilege embodied perception — "Look to the skies" — over scientific authority, reconfiguring ordinary visual cues (clouds, condensation trails) as evidence of elite deception (p. 1). The paper positions conspiracists as operating within an alternative post-truth epistemology that rejects the sociopolitical dynamics generating climate data rather than merely the data itself (p. 8).
+This paper develops a visual-first, mixed-methods methodology for studying problematic climate content on the image-oriented platform Instagram. Working from a corpus of 7,878 posts tagged #climatechangehoax (December 2012–February 2023), the authors combine unsupervised machine learning, co-hashtag analysis, and multimodal critical discourse analysis (MCDA) to show how the dominant visual signature in the dataset—photographs of skies—aligns climate denial with the chemtrails conspiracy theory (p. 1). Their central argument is that across image, caption, emoji, hashtags, and @-tagging, these posts work together to privilege embodied perception ("Look to the skies") over scientific authority, reconfiguring ordinary visual cues as evidence of elite deception (p. 1). They frame conspiracists as operating within an alternative post-truth epistemology that rejects the sociopolitical dynamics generating climate data rather than simply the data itself (p. 8).
 
 ## Key Contributions
 
-- Introduces a novel visual-first, human-in-the-loop methodology combining unsupervised machine learning (Image Machine), co-hashtag analysis, and MCDA to study multimodal conspiracy discourse at scale.
-- Demonstrates the critical interdiscursive overlap of climate denial, chemtrails, and COVID-19 conspiracy discourses through multimodal reading (p. 7).
-- Extends prior work (Vécsey, 2025) by analysing the *articulation* of modalities — emoji, video dialogue, and @-tagging — rather than treating visual and textual narratives as separate sources, and by including video content (p. 7).
-- Treats the hashtag both as a sampling parameter and as a discursive modality that articulates meaning within the post's assemblage (p. 3).
-- Conceptualises "embodied witnessing" as a phenomenological rhetorical claim through which conspiracists privilege their own senses over elite authority (p. 8).
+- Introduces a novel visual-first, human-in-the-loop methodology combining the unsupervised Image Machine, co-hashtag analysis, and MCDA to study multimodal conspiracy discourse at scale.
+- Demonstrates the interdiscursive overlap of climate denial with chemtrails and COVID-19 conspiracy discourses through close multimodal reading.
+- Extends prior work by analysing the articulation of modalities—emoji, video dialogue, and @-tagging—rather than treating visual and textual narratives separately, and by including video content.
+- Treats the hashtag both as a sampling parameter and as a discursive modality within the post's assemblage.
+- Conceptualises "embodied witnessing" as a phenomenological rhetorical claim through which conspiracists privilege their own senses over elite authority.
 
 ## Methods
 
-The authors scraped a comprehensive set of 7,878 Instagram posts containing #climatechangehoax from its first appearance (29 December 2012) to 2 February 2023 using a Python-based web scraping approach (p. 3). They then applied the Image Machine, an open-source unsupervised machine learning tool that embeds images (including video stills) as numerical vectors and clusters them by visual similarity into a nested hierarchy from general "root" tiers to specific terminal clusters (p. 4). Hashtag co-occurrence analysis complemented visual clustering, treating hashtags as "graphologically realised discourse markers" that reference topical communities ("spherules") (p. 4). Finally, representative centroid posts from the dominant cluster were read through MCDA to interpret the articulation of image, caption, emoji, hashtags, and @-tagging (p. 4).
+The authors scraped a comprehensive set of 7,878 Instagram posts containing #climatechangehoax using a Python-based web scraping approach (p. 3). Images were embedded as vectors and clustered by visual similarity into a nested hierarchy using the Image Machine, an open-source unsupervised tool (p. 4). Hashtag co-occurrence analysis complemented the visual clustering, treating hashtags as discursive markers that reveal topical communities (p. 4). Representative centroid posts from the dominant cluster were then examined through MCDA to interpret the interplay of image, caption, emoji, hashtags, and @-tagging (p. 4).
 
 ## Findings
 
-- The top (unclustered) node was visually heterogeneous; at the primary tier the largest and most consistent visual signature was a "Skies" cluster of 820 sky-dominant images, which became the basis for analysis (p. 4).
-- The combination of sky images and conspiratorial hashtags, account names, and captions led the authors to relabel it the "Chemtrails" cluster (p. 4).
-- Four chemtrails-related hashtags (#geoengineering, #chemtrails, #weathermodification, #haarp) appeared more frequently than #climatechange or #sky, with #geoengineering and #chemtrails surpassing the corpus-defining hashtag in salience (pp. 4, 6).
-- Nearly half of the cluster's posts came from accounts whose usernames referenced chemtrails discourse; account names also alluded to Flat Earth, climate hoax, and truth-seeking themes (p. 4).
-- Caption text used imperatives and performed personal witnessing (noting time, date, location) and entreated viewers to use their own senses as proof, e.g. "Please look up at the sky everyone!!!" (p. 5).
-- The medical mask emoji was the most frequently used emoji in the corpus — far above its global ranking (186th in 2019, 156th in 2021) — linking chemtrails discourse to COVID-19 conspiracy narratives (p. 6).
-- Posts framed discourse as a fight against a nefarious "other" using third-person pronouns ("They're spraying"), hyperbole, and in-group conspiracy hashtags like #NewWorldOrder (p. 5).
-- Exact replica images were rare across the dataset, suggesting little automated propagation within the corpus (p. 6).
+- The largest and most consistent primary-tier visual cluster comprised 820 sky-dominant images and became the basis for analysis (p. 4).
+- Four chemtrails-related hashtags appeared more frequently in the cluster than #climatechange or #sky, with #geoengineering and #chemtrails surpassing the corpus-defining hashtag in salience (p. 4).
+- Nearly half the cluster's posts came from accounts whose usernames referenced chemtrails discourse; account names also alluded to Flat Earth, climate hoax, and truth-seeking themes (p. 4).
+- Caption text used imperatives and performed personal witnessing (noting time, date, location), entreating viewers to use their own senses as proof (p. 5).
+- The medical mask emoji was the most frequent emoji in the corpus—far above its global ranking—linking chemtrails discourse to COVID-19 conspiracy narratives (p. 6).
+- Exact replica images were rare, suggesting little automated propagation within the corpus (p. 6).
+- Posts framed the discourse as a fight against a nefarious "other" using third-person pronouns, hyperbole, and in-group conspiracy hashtags (p. 5).
+- Despite the corpus being defined by a climate denial hashtag, broader conspiratorial discourse dominated and overtook climate denial discourse (p. 8).
 
 ## Limitations
 
-- The dataset is not representative of all Instagram posts, being deliberately selected via a climate change hoax hashtag (p. 8).
-- Source intent and identity are not known or knowable; only the discourse itself is available for analysis (p. 8).
-- The study is confined to a single platform, Instagram, and would benefit from cross-platform replication (p. 8).
-- Significant conspiratorial discourse occurs in private accounts or spaces inaccessible to researchers, so public posts capture only part of the story (p. 8).
-- The Image Machine clusters may reflect the logics of "Instagram-ness," and video stills may not adequately represent full video content (p. 8).
-- Highlighting specific conspiracy theories risks making them appear more significant than they are (p. 8).
+- The dataset is not representative of all Instagram posts, being deliberately selected via a climate hoax hashtag.
+- Source intent and identity are not knowable; only the discourse itself is available for analysis.
+- The study is confined to a single platform and would benefit from cross-platform replication.
+- Much conspiratorial discourse occurs in private accounts or spaces inaccessible to researchers, so public posts capture only part of the story.
+- Image Machine clusters may reflect the logics of "Instagram-ness," and video stills may not adequately represent full video content.
+- Highlighting specific conspiracy theories risks making them appear more significant than they are.
 
 ## Connections
 
-This paper sits at the intersection of conspiracy-narrative discourse analysis and computational methods for social-media research, pairing a qualitative multimodal reading with large-scale image clustering. It connects most directly to work on the discursive and cultural logics of conspiracy communities such as [[Grusauskaite2026-po]], [[Marwick2025-ov]], and [[Tuters2026-vo]], and to computational approaches to visual and misinformation content on platforms like [[Kasianenko2026-tn]]; its reliance on hashtag-defined corpora and co-hashtag networks also resonates with hashtag-publics scholarship such as [[Bruns2019-nr]] and [[Bruns2025-fz]].
+This paper's social-constructivist, discourse-analytic reading of conspiracy theories as alternative sensemaking systems resonates with work treating conspiracism as a cultural and communicative formation rather than mere factual error, such as [[Grusauskaite2026-po]] and [[Marwick2026-qd]]. Its attention to multimodal and visual framing on a specific platform connects to platform- and narrative-focused analyses of conspiracy discourse like [[Tuters2026-vo]] and [[Rogers2026-zz]], while its focus on climate denial discourse links to issue-specific misinformation studies including [[Kasianenko2026-tn]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Gardam2025-er.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)
