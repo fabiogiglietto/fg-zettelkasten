@@ -5684,10 +5684,27 @@
       "content_hash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
       "podcast_linked": false,
       "last_processed": "2026-12-10T22:01:53.547137+00:00"
+    },
+    "bibtex:Kunst2026-ka": {
+      "note_path": "Papers/Kunst2026-ka.md",
+      "topics": [
+        "electoral-integrity-comparative-politics",
+        "coordinated-inauthentic-behavior"
+      ],
+      "assign_fp": "2545bb38c9645c35516e0a0dcad42a3e0c3ef37d511fac66e6df25eb9528b9be",
+      "doi": "",
+      "title": "AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities",
+      "pdf_source": "drive",
+      "content_hash": "260448aea53d68733aac46118f619ab3adb6f5a6cd42a1d347600e0f252d5699",
+      "podcast_linked": false,
+      "slack_posted": false,
+      "slack_pending": true,
+      "social_pending": true,
+      "last_processed": "2026-12-15T10:16:21.684625+00:00"
     }
   },
   "last_full_cluster": "2026-12-07T15:16:27.917949+00:00",
-  "papers_since_cluster": 4,
+  "papers_since_cluster": 5,
   "register_signals_hash": "5baed4e54bb0854ada669eaf3af7d933fbfad24a6c6b92d86d2883270dc8c428",
   "emergent_fp": "bb3b0c5e51cb0757efc0f19957718c2c7a97115588030eb5a641fb52b3cbe9dd",
   "structure_fps": {

@@ -65,6 +65,7 @@ Comparative, cross-country study of social media's role in elections and civic d
 - [[Kim2026-br]]
 - [[Kim2026-wg]]
 - [[Klinger2023-qu]]
+- [[Kunst2026-ka]]
 - [[Larsson2026-ga]]
 - [[Larsson2026-nl]]
 - [[Lewandowsky2026-ob]]
