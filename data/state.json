@@ -5695,11 +5695,10 @@
       "doi": "",
       "title": "AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities",
       "pdf_source": "drive",
-      "content_hash": "260448aea53d68733aac46118f619ab3adb6f5a6cd42a1d347600e0f252d5699",
-      "podcast_linked": false,
-      "slack_posted": false,
-      "slack_pending": true,
-      "last_processed": "2026-12-15T10:16:21.684625+00:00",
+      "content_hash": "7bae7a361e77ed8f28cac3e1ec8ddf47deaf0c9aeafb25130d69d22e6f317fe9",
+      "podcast_linked": true,
+      "slack_posted": true,
+      "last_processed": "2026-12-16T02:55:50.132649+00:00",
       "social": {
         "mastodon": {
           "url": "https://aoir.social/@fabiogiglietto/117789809447708178",

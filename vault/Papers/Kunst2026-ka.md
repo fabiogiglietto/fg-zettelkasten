@@ -9,7 +9,7 @@ topics: [electoral-integrity-comparative-politics, coordinated-inauthentic-behav
 citation_count: 0
 open_access: true
 source_url: http://arxiv.org/abs/2612.12012v1
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Kunst2026-ka.mp3
 pdf_available: true
 discovery_date: 2026-12-14T21:47:58.532813Z
 ---
@@ -22,31 +22,31 @@ discovery_date: 2026-12-14T21:47:58.532813Z
 
 ## Summary
 
-This paper reports a three-round Delphi study that elicits quantified expert forecasts about "AI swarms" — coordinated networks of AI agents that maintain persistent identities, adapt to human responses in real time, and operate across platforms with little human oversight. The authors frame such swarms as combining the scale and cheapness of botnets with the heterogeneity and adaptiveness of human operators, noting that each required capability has been demonstrated even though mature swarms have not yet been observed (p. 3). Sixty-three experts across eight fields proposed threats, countermeasures, and democratic opportunities, which were consolidated into 105 statements; 47 experts rated them and 44 re-rated those without consensus. The central finding is a sharp dissociation: the panel judged most threats likely within two years, but found no countermeasure both effective and feasible, and attributed the feasibility gap to political and incentive obstacles rather than technical ones (p. 2). Experts expect AI swarms primarily to degrade the information environment and erode trust rather than to decide elections (p. 27).
+This paper reports a three-round Delphi study eliciting expert forecasts on "AI swarms" — coordinated networks of AI agents that maintain persistent identities, adapt to human responses, and operate across platforms — and their consequences for democracy. The authors frame AI swarms as combining the scale of botnets with the adaptiveness and heterogeneity of human operators, noting that the required capabilities have each been demonstrated even though mature swarms have not yet been observed (p. 3). Sixty-three experts across eight fields proposed statements, which were consolidated into 105 items, then rated and re-rated by a shrinking panel. The central finding is that the panel judged most threats likely within two years but found no countermeasure both effective and feasible, attributing the feasibility gap to political and incentive obstacles rather than technical ones (p. 2). Experts expect AI swarms primarily to degrade the information environment and erode trust in institutions rather than to decide elections (p. 27).
 
 ## Key Contributions
 
-- Provides what the authors describe as the first systematic, quantified expert elicitation specifically on AI swarms and democracy, distinguishing threats experts judge likely from those they judge severe, where prior position papers only pooled opinion without quantifying disagreement (p. 6).
+- Provides the first systematic, quantified expert elicitation specifically on AI swarms and democracy, distinguishing threats experts judge likely from those they judge severe (p. 6).
 - Offers actionable guidance sorting threats and countermeasures into "act on now," "prepare for," and "research must settle" categories (p. 24).
-- Reconciles competing scholarly positions by showing that alarmist and skeptical views concern different outcomes — swaying elections versus flooding the information environment (p. 27).
-- Identifies that the central barrier to effective countermeasures is governance and incentives rather than technology (p. 28).
-- Proposes resolution criteria for the six threats rated most likely so forecasts can later be checked against evidence by November 2028 (p. 31).
+- Reconciles competing scholarly positions by showing that alarmist and skeptical views concern different outcomes (p. 27).
+- Identifies governance and incentives, rather than technology, as the central barrier to effective countermeasures (p. 28).
+- Proposes resolution criteria for the six threats rated most likely so the forecasts can be checked against future evidence (p. 31).
 
 ## Methods
 
-A three-round Delphi study combined one generative round with two rating rounds, run on a purpose-built self-hosted web platform (p. 32). Of 208 experts invited across eight target fields, 63 completed Round 1, 47 Round 2, and 44 Round 3 (p. 7). Round 1 produced 602 free-text proposals, consolidated by two coders through a content analysis (with model-assisted reconciliation, decided case-by-case by the principal investigator) into 41 threat, 39 countermeasure, and 25 opportunity statements (p. 8). Inter-coder reliability ranged from Cohen's κ of 0.82 to 0.96 across sections (p. 8). Each statement was rated on two five-point scales, with consensus defined as an interquartile range of at most one scale point; items without consensus were returned for re-rating in Round 3 (p. 9). Comments on countermeasures were separately coded to classify the obstacles to feasibility that panelists named (Cohen's κ = 0.84) (p. 17).
+A three-round Delphi study combined one generative round with two rating rounds on a purpose-built self-hosted web platform (p. 32). Of 208 experts invited across eight target fields, 63 completed Round 1, 47 completed Round 2, and 44 completed Round 3 (p. 7). Round 1 produced 602 free-text proposals, which two coders consolidated through content analysis into 41 threat, 39 countermeasure, and 25 opportunity statements (p. 8). Each statement was rated on two five-point scales; consensus was defined as an interquartile range of at most one scale point, and non-consensus items were returned for re-rating in Round 3 (p. 9). Inter-coder reliability was high, with Cohen's κ from 0.82 to 0.96 across sections (p. 8), and comments naming feasibility obstacles were separately coded (κ = 0.84) (p. 17).
 
 ## Findings
 
 - Twenty-nine of 41 threats (71%) received a median likelihood rating of "likely" or "very likely," and 16 threats were rated high on both likelihood and severity (p. 10).
 - Likelihood did not covary with severity across threats (Spearman's ρ = −0.01) (p. 11).
 - Spreading false political narratives at scale was rated most likely, while swaying vote choice at scale was rated most severe but least likely (p. 13).
-- No countermeasure was rated high on both effectiveness and feasibility, and mean ratings fell slightly below the scale midpoint on both scales (p. 15).
+- No countermeasure was rated high on both effectiveness and feasibility; mean ratings fell slightly below the scale midpoint on both scales (p. 15).
 - Four of the five countermeasures with high median effectiveness had low median feasibility, such as platform liability and proof of personhood (p. 17).
-- Of coded comments naming an obstacle, political and incentive obstacles (jurisdiction, incentives, law) accounted for 48%, while only 9% cited technical limits (p. 18).
-- Democratic opportunities were rated more feasible than beneficial, with mean benefit not differing from the scale midpoint; the highest-ranked were informational services with a clear source of truth (p. 18).
-- After Round 3 the panel reached consensus on 201 of 210 items (96%), and ratings were never polarized in either round (p. 19).
-- Ratings did not differ detectably between fields of expertise, though comparisons could only detect large differences (about 0.6 points) (p. 24).
+- Among coded comments naming an obstacle, political and incentive obstacles accounted for 48%, while only 9% cited technical limits (p. 18).
+- The panel rated democratic opportunities as more feasible than beneficial, with mean benefit not differing from the scale midpoint (p. 18).
+- After Round 3 the panel reached consensus on 201 of 210 items (96%), and ratings were never polarized (p. 19).
+- Ratings did not differ detectably between fields of expertise, though comparisons could detect only large differences (p. 24).
 
 ## Limitations
 
@@ -56,8 +56,12 @@ A three-round Delphi study combined one generative round with two rating rounds,
 - Some panelists questioned whether AI swarms are distinct from AI-enabled manipulation in general, so results are best read as forecasts about coordinated AI agents at scale (p. 31).
 - Convergence between rounds may partly reflect conformity, as four of five rating changes moved toward the previous median (p. 29).
 - Ratings are ordinal judgments on verbal scales rather than calibrated probabilities, and "at scale" was left undefined (p. 31).
-- Expertise-class comparisons had power to detect only large differences (about 0.6 points) (p. 24).
+- Expertise-class comparisons had power to detect only large differences, about 0.6 points on the five-point scale (p. 24).
 
 ## Connections
 
-This paper sits at the intersection of coordinated inauthentic behavior and electoral integrity, extending the literature on behavioral detection of coordinated networks — its most promising countermeasure — represented here by work such as [[Luceri2025-tr]], [[Mannocci2025-ig]], and [[Kristensen2025-ni]]. Its skeptical reading of AI-enabled persuasion and its claim that the chief harm lies in degraded deliberation rather than changed vote outcomes resonate with debates over the measured effects of influence operations and generative-AI manipulation found in [[Lewandowsky2026-ob]], [[Simeone2025-vo]], and [[Nenno2025-xa]]. The forward-looking concern with agentic and AI-driven campaigns connects to emerging work on AI-generated or AI-coordinated political content such as [[Achmann-Denkler2026-lx]] and [[Kuznetsova2025-nu]].
+This paper extends the literature on coordinated inauthentic behavior from human-operated and botnet-driven campaigns toward adaptive AI agents; its concern with degraded information environments connects to work on bot and coordination detection such as [[Luceri2025-tr]], [[Mannocci2025-ig]], and [[Minici2024-tf]]. Its emphasis on AI-enabled manipulation and the trust-erosion framing shares ground with [[Lewandowsky2026-ob]] and with studies of generative AI in political communication like [[Achmann-Denkler2026-lx]]. Several co-authors overlap with [[Schroeder2026-im]], another paper under the same topics.
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Kunst2026-ka.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)
