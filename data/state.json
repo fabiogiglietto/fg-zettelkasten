@@ -1357,9 +1357,9 @@
         "political-polarization-partisan-media"
       ],
       "pdf_source": "drive",
-      "content_hash": "4ccdef2afdca646b5c08dcf208df34272296f3c00f9c44dd639c05c268b3062f",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:26:55.959892+00:00",
+      "content_hash": "502fe7cd224abcfb4baa5ad75906f9037978492f3a1075f2760ddc39340af6d3",
+      "podcast_linked": true,
+      "last_processed": "2026-12-16T17:53:13.809641+00:00",
       "assign_fp": "7d8ee3ba1512e7dbd3b7adde038f9f03c550e79a2c3b505746ecacfdf82cf1f9"
     },
     "bibtex:Donovan2025-ws": {

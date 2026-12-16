@@ -9,7 +9,7 @@ topics: [misinformation-exposure-recalibration, political-polarization-partisan-
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.31235/osf.io/frcv5_v2
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Oswald2025-km.mp3
 pdf_available: true
 discovery_date: 2025-10-15T00:00:00Z
 ---
@@ -22,39 +22,42 @@ discovery_date: 2025-10-15T00:00:00Z
 
 ## Summary
 
-This conceptual article argues that social media exhibits a persistent **production–consumption gap**: a small minority of highly active "power users" produce the majority of online political content, while the majority of users "lurk" and consume passively, remaining largely silent (p. 1). Because visible online content is only the "tip of the iceberg," citizens, journalists, politicians, and researchers alike are prone to drawing incorrect inferences about the submerged mass of public opinion. The authors trace the substantive and methodological consequences of this gap, show how biased analyses amplify distortions when communicated publicly (and when LLMs are trained on social media text), and propose a "perception-and-learning" mechanism as an alternative to echo-chamber and exposure-based theories of polarization (p. 2). They close with recommendations for study design and intervention research.
+This conceptual paper argues that political content on social media is produced by a small, atypical minority of highly active "power users," while the majority consume passively and stay silent — a pattern the authors name the **production–consumption gap** and liken to an iceberg whose visible tip is mistaken for the whole mass (p. 1). Because what is visible online is unrepresentative of the submerged, silent majority, both ordinary citizens and professional researchers draw distorted inferences about public opinion (p. 1). The authors trace three consequences — distorted citizen perceptions, skewed scholarly understandings, and amplification when biased analyses are published or used to train large language models — and advance a "perception-and-learning" account of polarization as an alternative to echo-chamber and exposure theories.
 
 ## Key Contributions
 
-- Synthesizes the production–consumption gap into a unifying "tip of the iceberg" framework spanning substantive and methodological consequences.
-- Distinguishes two methodological challenges — misleading inferences about public opinion (the empirical estimand) and limited generalizability of intervention effects (the theoretical estimand) — following Lundberg et al., with concrete recommendations summarized in a table (p. 5).
-- Advocates user-centered data collection combining surveys with donated digital trace and web-tracking data to capture consumers as well as producers (p. 5).
-- Proposes a "perception-and-learning" mechanism for polarization, understood as alignment between personal and perceived public opinion via social learning rather than content exposure (p. 9).
-- Suggests metacognitive and supply-side interventions: base-rate/view-count cues, contextual annotations marking "fringe" content, content moderation of high-impact accounts, and algorithmic visibility interventions (p. 11).
+- Synthesizes the production–consumption gap into a unifying "tip of the iceberg" framework that spans both substantive and methodological consequences.
+- Distinguishes two methodological challenges: misleading inferences about public opinion (an empirical estimand) and limited generalizability of intervention effects (a theoretical estimand), with concrete recommendations compiled in a summary table.
+- Advocates user-centered data collection that combines surveys with donated digital trace data and web-tracking to capture consumers as well as producers (p. 5).
+- Proposes a "perception-and-learning" mechanism for polarization grounded in alignment between personal and perceived public opinion through social learning.
+- Suggests metacognitive and supply-side interventions — base-rate cues, contextual annotations, moderation of high-impact accounts, and algorithmic changes — to counteract distortions.
 
 ## Methods
 
-This is a conceptual/theoretical argument article that synthesizes existing literature rather than reporting a new empirical study (p. 2). The authors illustrate the gap with secondary survey data from the German Longitudinal Election Study (N = 10,143), with replication materials on OSF (p. 2). They draw on cited empirical work across platforms (Twitter, YouTube) and surveys from the U.S. and Germany (p. 1), and propose user-centered data-collection methods — combining surveys with donated digital trace data and web-tracking — to reach the silent majority (p. 5).
+This is a conceptual/theoretical argument that synthesizes existing literature rather than reporting a new empirical study (p. 2). The authors illustrate the production–consumption gap with secondary data from the German Longitudinal Election Study (N = 10,143), with replication materials on OSF (p. 2), and draw on cited empirical work across platforms (Twitter, YouTube) and U.S. and German surveys to document the gap (p. 1). Their argument is framed within survey methodology (the total error framework and estimands following Lundberg et al.) and psychological theories of social norms, pluralistic ignorance, metacognitive myopia, and the feature-positive effect.
 
 ## Findings
 
-- In the German 2021 election data, 50.8% reported no political social media use and only 9.5% actively produced content, while 28.4% consumed passively and 11.3% liked/shared/commented (p. 2).
-- In the U.S., most users say they "never" (37%) or "rarely" (34%) share their political views online; on YouTube, just 2% of commenters produce 50% of comments under political videos (p. 1).
-- Content producers are systematically different — more ideologically extreme, more politically interested, and predominantly male — so the gap could have a polarizing influence on discourse (p. 2).
-- Users overperceive moral outrage and emotionality in posts, inflating beliefs about intergroup hostility; metaphors of a "prism" and "funhouse mirror" capture this distortion (p. 8).
-- Pluralistic ignorance can be extreme: 80–90% of Americans underestimate support for climate change mitigation policies (p. 8).
-- Those who frequently post on a platform are more likely to comply with studies on that platform, creating differential compliance and attrition and risking collider bias (p. 6).
-- Correlational evidence links social media use and polarization consistently, but causal evidence via content exposure is mixed; the reverse path — extreme users being more active — fits the iceberg phenomenon, making hyper-visibility of extreme views the proposed core problem (p. 9).
-- A U.S. mega-study found that presenting corrective survey data about outpartisan support for undemocratic practices reduced such support (p. 11).
+- In the German 2021 election data, 50.8% reported no political social media use and only 9.5% actively produced content, while 28.4% consumed passively and 11.3% liked/shared/commented.
+- In the U.S., most users say they never (37%) or rarely (34%) share their political views online (p. 1).
+- Users overperceive moral outrage and emotionality in posts, inflating beliefs about intergroup hostility (p. 8).
+- Pluralistic ignorance can be severe: 80–90% of Americans underestimate support for climate change mitigation policies (p. 8).
+- Frequent posters are more likely to comply with studies run on their platform, producing differential compliance and attrition (p. 6).
+- Correlational evidence links social media use to polarization, but causal evidence for polarization via content exposure is mixed; the reverse path — extreme users being more active — fits the iceberg phenomenon (p. 9).
+- A U.S. mega-study found that presenting corrective survey data about outpartisan support for undemocratic practices reduced such support.
 
 ## Limitations
 
-- The iceberg metaphor oversimplifies a more fine-grained engagement hierarchy that varies across platforms and affordances (p. 3).
-- Information about exposure to online content is largely missing from both social media data and survey data (p. 4).
-- There is no one-size-fits-all sampling approach; user-centered data collection is costly and not always feasible under budget constraints (p. 5).
-- The proposed perception-and-learning mechanism is plausible and consistent with psychological literature but requires further empirical examination (p. 12).
-- Metacognitive myopia research suggests distorted mental representations are difficult to fix even when people are aware of the distortion (p. 11).
+- The iceberg metaphor oversimplifies a finer-grained engagement hierarchy that varies across platforms and affordances.
+- Information about exposure to online content is largely missing from both social media data and survey data.
+- There is no one-size-fits-all sampling approach; user-centered data collection is costly and not always feasible on constrained budgets.
+- The perception-and-learning mechanism is presented as plausible and consistent with psychological literature but requires further empirical testing.
+- Metacognitive myopia research suggests distorted mental representations are hard to correct even when people are aware of the distortion.
 
 ## Connections
 
-This paper reframes debates about social media and polarization that the echo-chamber and exposure literatures animate, arguing against pure self-selection accounts in a way that connects to [[Bail2018-fk]]'s finding that cross-cutting exposure can backfire and to [[Bakshy2015-rn]]'s and [[Gonzalez-Bailon2023-uy]]'s content- and network-centered analyses of what users encounter. Its critique of using vocal producers as a proxy for public opinion speaks to misinformation-exposure work showing that harmful content concentrates among a small minority of users, such as [[Grinberg2019-ua]], [[Guess2019-ym]], and [[Allen2024-av]], and to the methodological cautions of [[Guess2023-ai]] and [[Guess2023-ur]] on generalizing from platform experiments.
+This paper reframes the polarization debate by arguing that the hyper-visibility of extreme views, rather than selective exposure, drives distortion — a direct engagement with echo-chamber and curated-feed research such as [[Bakshy2015-rn]], [[Gonzalez-Bailon2023-uy]], [[Guess2023-ai]], and [[Nyhan2023-gb]]. Its skepticism toward social media content as a proxy for public opinion complements work on the limited reach and reality of misinformation exposure, including [[Allen2020-nj]], [[Grinberg2019-ua]], and [[Budak2024-ef]]. The corrective-information intervention it cites also connects to affective-polarization and misperception research like [[Iyengar2019-jj]] and [[Bail2018-fk]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Oswald2025-km.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)
