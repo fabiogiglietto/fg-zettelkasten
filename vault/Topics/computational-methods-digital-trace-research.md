@@ -41,6 +41,7 @@ Methodological contributions to computational social science, including embeddin
 - [[Lai2024-to]]
 - [[Le-Mens2025-qz]]
 - [[Manovich2026-ih]]
+- [[Matias2026-xi]]
 - [[Meher2025-qb]]
 - [[Minici2024-tf]]
 - [[Murtfeldt2025-wu]]

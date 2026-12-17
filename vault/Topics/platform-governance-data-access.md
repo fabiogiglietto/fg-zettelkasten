@@ -59,6 +59,7 @@ Critical examination of social media platforms' data access regimes, moderation 
 - [[Lompe2026-vm]]
 - [[Lukito2026-nb]]
 - [[Mahl2026-hc]]
+- [[Matias2026-xi]]
 - [[McNally2025-dn]]
 - [[Miller2026-cp]]
 - [[Moran2025-qn]]

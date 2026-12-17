@@ -2208,9 +2208,9 @@
         "political-polarization-partisan-media"
       ],
       "pdf_source": "drive",
-      "content_hash": "dfec9ec73bbd5ded0b52f3055b6bba7ac91913b3937ac9b7fdca71f51ecaa156",
+      "content_hash": "5f1158c90814e179391dbd9f9d4b96936cef440263e30e0c41f3729631849ac8",
       "podcast_linked": false,
-      "last_processed": "2026-12-08T09:34:07.651692+00:00",
+      "last_processed": "2026-12-17T06:38:52.506462+00:00",
       "assign_fp": "b891576729c9f03b3cffecf3936e75f1aa579448f88baecba8903965329c6d02"
     },
     "bibtex:Bruns2026-yv": {
@@ -5549,10 +5549,10 @@
       "doi": "10.1038/s41586-026-11396-5",
       "title": "Artificial intelligence and the future of public opinion research",
       "pdf_source": "abstract_only",
-      "content_hash": "3031b6d5fc89299adc401d7fe2f5df3b5317ade61f2cc54da9c2045ba705da55",
-      "podcast_linked": false,
+      "content_hash": "fa996431136b776b2dcfd976a20e53fc582fc24056790c1cedfdb2c044717822",
+      "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-12-08T09:30:04.150529+00:00",
+      "last_processed": "2026-12-17T06:38:33.844308+00:00",
       "social": {
         "mastodon": {
           "url": "https://aoir.social/@fabiogiglietto/117750007810857142",
@@ -5717,10 +5717,26 @@
           "at": "2026-12-15T10:18:05.093830+00:00"
         }
       }
+    },
+    "bibtex:Matias2026-xi": {
+      "note_path": "Papers/Matias2026-xi.md",
+      "topics": [
+        "platform-governance-data-access",
+        "computational-methods-digital-trace-research"
+      ],
+      "assign_fp": "40a398f0a98c808bef08d11a8aa50585568ff10855e200452c4940b385964de9",
+      "doi": "10.1038/d41586-026-04047-2",
+      "title": "Why science needs a new deal with technology companies",
+      "pdf_source": "drive",
+      "content_hash": "c3748731eb501d9cef5c7e2168f1b3effd581c2a6c97152e021dcbe01e5c3755",
+      "podcast_linked": true,
+      "slack_posted": true,
+      "social_pending": true,
+      "last_processed": "2026-12-17T06:38:24.702037+00:00"
     }
   },
   "last_full_cluster": "2026-12-07T15:16:27.917949+00:00",
-  "papers_since_cluster": 5,
+  "papers_since_cluster": 6,
   "register_signals_hash": "5baed4e54bb0854ada669eaf3af7d933fbfad24a6c6b92d86d2883270dc8c428",
   "emergent_fp": "bb3b0c5e51cb0757efc0f19957718c2c7a97115588030eb5a641fb52b3cbe9dd",
   "structure_fps": {
