@@ -5750,6 +5750,13 @@
           "at": "2026-12-17T06:40:37.511138+00:00"
         }
       }
+    },
+    "bibtex:Marino2026-14665e93": {
+      "note_path": "Papers/Marino2026-14665e93.md",
+      "topics": [],
+      "superseded_by": "bibtex:Marino2026-he",
+      "slack_posted": true,
+      "last_processed": "2026-12-17T12:26:41.875711+00:00"
     }
   },
   "last_full_cluster": "2026-12-07T15:16:27.917949+00:00",
@@ -5798,6 +5805,13 @@
       "same_work": true,
       "confidence": "high",
       "reason": "same DOI deposit (10.1080/1369118x.2020.1755558)",
+      "source": "doi",
+      "model": ""
+    },
+    "bibtex:Marino2026-14665e93|bibtex:Marino2026-he": {
+      "same_work": true,
+      "confidence": "high",
+      "reason": "same DOI deposit (10.1080/1369118x.2026.2696929)",
       "source": "doi",
       "model": ""
     }

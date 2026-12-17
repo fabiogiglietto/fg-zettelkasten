@@ -12,6 +12,7 @@ source_url: https://doi.org/10.1080/1369118x.2026.2696929
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Marino2026-he.mp3
 pdf_available: true
 discovery_date: 2026-07-22T09:04:51.944484Z
+supersedes: Marino2026-14665e93
 ---
 
 # Measuring partisan community dynamics: a longitudinal analysis of affective engagement in pro-Bolsonaro Facebook networks
