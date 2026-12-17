@@ -1547,9 +1547,9 @@
         "computational-methods-digital-trace-research"
       ],
       "pdf_source": "drive",
-      "content_hash": "3dc6f534c0059e35bb058991fd1f179e99a564a8a7316c995f298a9b16d4edb9",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:00:53.192162+00:00",
+      "content_hash": "3c76da3038c3eccbd2f911811706b4afc9e96d9cd182a68eee5268fe4f755bb3",
+      "podcast_linked": true,
+      "last_processed": "2026-12-17T14:08:24.280532+00:00",
       "assign_fp": "0098ee26cb2478ca3246578c40e2c5b9b6dba314652bd02d1573547b794d5246"
     },
     "bibtex:Rieder2025-ju": {
@@ -1727,9 +1727,9 @@
         "misinformation-exposure-recalibration"
       ],
       "pdf_source": "abstract_only",
-      "content_hash": "9cea2f8ef879958d25d0ba6b17470292749f606e836b43f899f0cb6c660f93da",
-      "podcast_linked": false,
-      "last_processed": "2026-07-10T14:17:32.324138+00:00",
+      "content_hash": "3dce8f017ad78ee495966a73f2c32630bdde178fdd107b9c83d7622c7efaaf1e",
+      "podcast_linked": true,
+      "last_processed": "2026-12-17T14:08:36.806589+00:00",
       "assign_fp": "0ac2dc174949b0a771a11e090ed3638880b57428f2fd96655800bf9abd03dd27"
     },
     "bibtex:Gattermann2025-yx": {
@@ -5756,7 +5756,9 @@
       "topics": [],
       "superseded_by": "bibtex:Marino2026-he",
       "slack_posted": true,
-      "last_processed": "2026-12-17T12:26:41.875711+00:00"
+      "last_processed": "2026-12-17T12:26:41.875711+00:00",
+      "podcast_linked": true,
+      "content_hash": "6366542548a6695d2e09b4bcf6f7ede62ba864b13744ea7da61dc4f0664d789d"
     }
   },
   "last_full_cluster": "2026-12-07T15:16:27.917949+00:00",

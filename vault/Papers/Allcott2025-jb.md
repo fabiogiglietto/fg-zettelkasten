@@ -9,44 +9,53 @@ topics: [electoral-integrity-comparative-politics, misinformation-exposure-recal
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.2139/ssrn.5259653
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Allcott2025-jb.mp3
 pdf_available: false
 discovery_date: 2025-05-15T00:00:00Z
 ---
 
 # The effects of political advertising on Facebook and Instagram before the 2020 US election
 
-> Allcott, H., Gentzkow, M., Levy, R., Crespo-Tenorio, A., Dumas, N., Mason, W., Moehler, D., Barbera, P., Brown, T., Cisneros, J. C., Dimmery, D., Freelon, D., González-Bailón, S., Guess, A., Kim, Y. M., Lazer, D., Malhotra, N. A., Nair-Desai, S., Nyhan, B., de Queiroz, A. C. P., Pan, J., Settle, J., Thorson, E., Tromble, R., Velasco, C., Wittenbrink, B., Wojcieszak, M., Yang, S., Zahedian, S., Franco, A., de Jonge, C. K., Stroud, T., & Tucker, J. A. (2025). The effects of political advertising on Facebook and Instagram before the 2020 US election. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.5259653
+> Allcott, H., Gentzkow, M., Levy, R., Crespo-Tenorio, A., Dumas, N., Mason, W., Moehler, D., Barbera, P., Brown, T., Cisneros, J. C., Dimmery, D., Freelon, D., González-Bailón, S., Guess, A., Kim, Y. M., Lazer, D., Malhotra, N. A., Nair-Desai, S., Nyhan, B., de Queiroz, A. C. P., Pan, J., Settle, J., Thorson, E., Tromble, R., Velasco, C., Wittenbrink, B., Wojcieszak, M., Yang, S., Zahedian, S., Franco, A., de Jonge, C. K., Stroud, T., & Tucker, J. A. (2025). The effects of political advertising on Facebook and Instagram before the 2020 US election. https://doi.org/10.2139/ssrn.5259653
 >
 > [View paper](https://doi.org/10.2139/ssrn.5259653)
 
 ## Summary
 
-This paper reports a large-scale randomized field experiment examining the causal effects of political advertising on Facebook and Instagram in the six weeks leading up to the 2020 US presidential election. Conducted as part of a collaborative research effort with Meta, the study randomly assigned subsets of 36,906 Facebook and 25,925 Instagram users to have political ads removed from their feeds. The intervention produced no detectable effects across a broad range of political attitudes, knowledge, and behaviors — though the authors are careful to note that the design was statistically underpowered to rule out small effects on turnout and vote choice specifically. The paper contributes rare experimental causal evidence to debates that have long relied on observational or smaller-scale data, and it complicates strong claims about the persuasive power of digital political advertising.
+This paper reports a large-scale, platform-collaborative randomized experiment examining the causal effects of political advertising on Facebook and Instagram in the six weeks before the 2020 US presidential election. Working with Meta, the researchers randomly assigned subsets of 36,906 Facebook users and 25,925 Instagram users to have political ads removed from their feeds and then measured a battery of political outcomes. The intervention produced no detectable effects on political knowledge, polarization, perceptions, or self-reported behavior, though the authors are careful to note that the design was statistically underpowered to rule out small effects on turnout and vote choice specifically. Alongside the experiment, the study documents descriptive patterns in presidential ad targeting, finding that most ads were aimed at co-partisans and that fundraising appeals were the dominant content category.
 
 ## Key Contributions
 
-- Delivers large-scale experimental causal evidence on the effects of social media political advertising during a major US election.
-- Documents descriptive patterns in presidential ad targeting — showing ads went largely to co-partisans — and in ad content, where fundraising appeals dominated.
-- Informs platform-regulation and persuasion debates by demonstrating null effects on attitudinal outcomes.
+- Provides large-scale experimental causal evidence on the effects of social media political advertising during a major US election, in contrast to a prior literature leaning on observational or smaller-scale data.
+- Documents descriptive patterns in how presidential campaigns targeted ads, and which content — especially fundraising — dominated.
+- Contributes to platform-regulation and digital-persuasion debates by showing null effects on attitudinal outcomes.
 - Establishes a methodological template of platform-collaborative randomized ad removal for studying advertising effects in situ.
 
 ## Methods
 
 - Randomized controlled experiment with 36,906 Facebook users and 25,925 Instagram users.
-- Treatment condition removed political ads from participants' news feeds for six weeks before the 2020 election.
-- Descriptive analysis of presidential ad targeting patterns and content categories.
-- Outcome measures spanned political knowledge, affective and issue polarization, political perceptions, turnout, and vote choice.
+- Treatment condition removed political ads from participants' feeds for six weeks prior to the 2020 US presidential election.
+- Descriptive analysis of presidential ad targeting patterns and ad content categories.
+- Outcome measures spanned political knowledge, polarization, perceptions, turnout, and vote choice.
 
 ## Findings
 
 - Presidential ads were predominantly targeted at co-partisan supporters rather than persuadable voters.
-- Fundraising appeals were the single most common type of political ad.
+- Fundraising appeals constituted the most common type of political ad.
 - No detectable effects of ad removal on political knowledge.
 - No detectable effects on affective or issue polarization.
 - No detectable effects on political perceptions.
 - Effects on turnout and vote choice could not be ruled out due to limited statistical power.
 
+## Limitations
+
+- The study was statistically underpowered to detect small effects on turnout and vote choice.
+- The intervention tested removal of ads over a six-week window on two platforms, so findings may not generalize to longer exposure, other platforms, or other electoral contexts.
+
 ## Connections
 
-This work sits within the broader study of digital media and elections, sharing an analytical focus on advertising and platform data with [[Gonzalez-Bailon2024-rq]], which likewise examines exposure dynamics on Facebook. Its concern with how political actors deploy and target platform advertising connects to [[Votta2025-xz]] and [[Nenno2025-xa]] on political ad targeting and content. Most other papers under this topic address non-US or non-experimental contexts and are only loosely related.
+This paper belongs to the collaborative Meta–academic research program on the 2020 US election, sharing authors and methods with [[Gonzalez-Bailon2024-rq]] and [[Guess2023-ai]] and [[Guess2023-ur]], which similarly use platform-partnered experiments to estimate the causal effects of social media exposure. Its null attitudinal findings speak to broader debates about the limited persuasive reach of online political content also engaged by [[Allen2024-av]] and the minimal-effects strand of digital advertising research.
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Allcott2025-jb.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)
