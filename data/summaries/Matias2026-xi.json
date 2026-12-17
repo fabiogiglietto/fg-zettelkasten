@@ -1,0 +1,90 @@
+{
+  "abstract": "This Comment argues that scientific research on digital technologies—from social media to AI—has been systematically constrained by the technology companies that control the data, methods, and resources needed for independent study. The authors note that much consequential evidence about technology harms has come from whistle-blowers and court documents rather than independent science, and that corporate research partnerships often fail to deliver verifiable results. They propose a six-step decision framework to help researchers evaluate corporate partnerships while protecting scientific independence, and call for structural reforms such as public funding and legally mandated data access.",
+  "key_claims": [
+    "Much of the most consequential evidence about technology's risks has come from the companies themselves via whistle-blowers and court documents rather than independent science, because companies limit external scholarly enquiry.",
+    "Scientific evidence-gathering about technology faces structural problems that require structural solutions like public funding or legally mandated data access.",
+    "As AI companies forge research partnerships, scientists urgently need commonly agreed ground rules to protect scientific independence.",
+    "Society needs a new deal for independent and trustworthy research on technology's effects, requiring coordination across governments, civil society and industry."
+  ],
+  "methods": [
+    "The authors draw on a 2026 survey of 57 technology research investigators, labs and organizations from more than a dozen countries conducted by the Coalition for Independent Technology Research.",
+    "They conducted an analysis of 187 studies involving technology platforms published in leading journals between 2004 and 2025.",
+    "They propose a six-step framework of questions as a decision rule for evaluating corporate partnerships and data-access initiatives, based on nearly two decades of experience in computational social science."
+  ],
+  "findings": [
+    "In the survey, 83% of respondents reported facing one or more barriers to accessing data, including lack of transparency, funding restrictions and legal threats.",
+    "Three-quarters of findings in the 187 studies analysed could not be replicated, largely because research depended on exclusive company data or restricted methods.",
+    "Companies with announced research partnerships have a poor record of delivering, exemplified by Twitter/X stalling its Healthy Conversations project and terminating its academic API.",
+    "Court documents revealed Meta internally discussed a 'whisper strategy' to turn academics against a prominent critic of social-media platforms."
+  ],
+  "contributions": [
+    "A six-step decision framework (questions about company history, internal resources/safeguards, scope of enquiry, diversity of methods, control of dissemination, and post-publication openness) to help researchers evaluate corporate partnerships.",
+    "Empirical documentation of barriers to independent technology research via survey data and a replication analysis of 187 platform studies.",
+    "A call for structural reforms—public funding and legally mandated data-access regimes—to sustain independent and trustworthy technology research."
+  ],
+  "limitations": [
+    "The decision rules alone cannot resolve the structural dilemma facing independent science when technology firms hold increasing shares of research resources and wealth."
+  ],
+  "framing": "The paper is positioned within computational social science and science-policy scholarship, drawing analogies to how other industries (such as tobacco) have constrained independent research. It frames corporate control over data and methods as a threat to scientific norms of communal knowledge production and organized scepticism, especially urgent as AI firms replicate social-media companies' patterns.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 11,
+    "verified": 11,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}
