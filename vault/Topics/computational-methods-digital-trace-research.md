@@ -17,6 +17,7 @@ Methodological contributions to computational social science, including embeddin
 - [[Arminio2025-tw]]
 - [[Bail2018-fk]]
 - [[Bailard2024-pj]]
+- [[Bak-Coleman2026-mq]]
 - [[Balluff2026-if]]
 - [[Bastos2025-ol]]
 - [[Bouchaud2026-lr]]

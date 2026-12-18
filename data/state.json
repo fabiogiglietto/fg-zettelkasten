@@ -1655,9 +1655,9 @@
         "generative-ai-information-manipulation"
       ],
       "pdf_source": "drive",
-      "content_hash": "4265ef31fbe9281205c9323fabaaabaee2a8cb115f8914fcf946eb807c74eb1a",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:20:54.014480+00:00",
+      "content_hash": "7e4fa88886fe0ba63469ce0badf42927c2378bcc28f82ec4f6829e11d8d1682b",
+      "podcast_linked": true,
+      "last_processed": "2026-12-18T07:45:33.237063+00:00",
       "assign_fp": "6856850ef720b192a3ccd461be6dc67f5557b5375d54fa861f0e0b000b7a7a70"
     },
     "bibtex:Gerard2025-br": {
@@ -5759,10 +5759,26 @@
       "last_processed": "2026-12-17T12:26:41.875711+00:00",
       "podcast_linked": true,
       "content_hash": "6366542548a6695d2e09b4bcf6f7ede62ba864b13744ea7da61dc4f0664d789d"
+    },
+    "bibtex:Bak-Coleman2026-mq": {
+      "note_path": "Papers/Bak-Coleman2026-mq.md",
+      "topics": [
+        "computational-methods-digital-trace-research",
+        "misinformation-exposure-recalibration"
+      ],
+      "assign_fp": "d40130dbb64843778d1ec55600c9777eaaf0e5a34085b1c842af49c0922bdc4f",
+      "doi": "10.1038/s41467-026-79963-y",
+      "title": "Moving towards informative and actionable social media research by combining observational and experimental approaches",
+      "pdf_source": "drive",
+      "content_hash": "42565be2f28cf4fdb788203ed0b22f3615719a1f7da57a203acce7780e13e3a1",
+      "podcast_linked": true,
+      "slack_posted": true,
+      "social_pending": true,
+      "last_processed": "2026-12-18T07:45:10.065919+00:00"
     }
   },
   "last_full_cluster": "2026-12-07T15:16:27.917949+00:00",
-  "papers_since_cluster": 6,
+  "papers_since_cluster": 7,
   "register_signals_hash": "5baed4e54bb0854ada669eaf3af7d933fbfad24a6c6b92d86d2883270dc8c428",
   "emergent_fp": "bb3b0c5e51cb0757efc0f19957718c2c7a97115588030eb5a641fb52b3cbe9dd",
   "structure_fps": {

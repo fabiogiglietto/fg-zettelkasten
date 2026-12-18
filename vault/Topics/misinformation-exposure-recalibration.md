@@ -16,6 +16,7 @@ Papers that use empirical, large-scale, or naturalistic data to challenge alarmi
 - [[Allen2020-nj]]
 - [[Allen2021-ai]]
 - [[Allen2024-av]]
+- [[Bak-Coleman2026-mq]]
 - [[Bergeron-Boutin2026-yh]]
 - [[Berlinski2023-rj]]
 - [[Bollenbacher2026-vz]]
