@@ -1643,9 +1643,9 @@
         "hybrid-media-news-engagement"
       ],
       "pdf_source": "drive",
-      "content_hash": "d7cd56497d83b0f4d29d2bf72dd8eb6873cca215123c235e18bdec3bf45281b3",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:04:31.444091+00:00",
+      "content_hash": "ef89ba47ce7882a4658d81256e01ae79a1ca463ed3aae2e4a3306a247d6077ab",
+      "podcast_linked": true,
+      "last_processed": "2026-12-18T13:43:20.793979+00:00",
       "assign_fp": "63506e11b8392f4e5871f81517f1c1eaff3ea25b85efe05142efd5dafff2689a"
     },
     "bibtex:Luceri2025-tr": {
