@@ -1,0 +1,125 @@
+{
+  "abstract": "This perspective argues that conflicting findings in research on social media's societal effects arise because social media are complex socio-technical systems characterized by coupled networks, feedback loops, and emergent collective phenomena that cannot be inferred from individual-level effects. The authors critique the prevailing assumption that randomized controlled trials (RCTs) are necessary and sufficient to establish causal societal effects, showing how features such as collective versus individual estimands, hysteresis, feedback loops, and spillover (SUTVA violations) undermine clean causal inference. They propose an epistemically pluralistic path forward that triangulates observational, experimental, and theoretical/mechanistic approaches, drawing on practices from climate science, public health, and conservation biology to generate actionable, mechanistic insights.",
+  "key_claims": [
+    "Conflicting results across social media studies stem from the complexity of socio-technical systems, where emergent societal outcomes cannot be inferred from individual-level effects.",
+    "The common belief that RCTs are necessary and sufficient to establish causality about social media's societal impacts is a misunderstanding.",
+    "Collective phenomena like polarization cannot be derived by simply summing individual effects, so individual-level RCTs change the estimand away from the societal one.",
+    "Causality is a product of the assumptions made about observed associations, not an intrinsic property of any method, so both RCTs and observational studies depend on the validity of their assumptions.",
+    "Progress requires embracing epistemic pluralism by triangulating observational, experimental, and theoretical approaches rather than treating any method as a gold standard.",
+    "Research should shift from estimating net linear effects toward identifying mechanisms and realistic, actionable interventions on specific platform features."
+  ],
+  "methods": [
+    "The paper is a conceptual perspective that critically reviews observational, quasi-experimental, and RCT approaches to studying social media's effects.",
+    "The authors reappraise prominent RCTs, including Meta-academic collaborations on algorithmic feeds and a Facebook deactivation study, in light of complex-systems properties.",
+    "They organize their critique around four properties of complex systems illustrated in a figure: nonlinear collective outcomes, hysteresis, feedback loops, and spillover/SUTVA violations.",
+    "They draw analogies from climate science, conservation biology, and public health, and propose methods such as graph cluster randomization, convergent cross mapping, and agent-based/contagion modeling."
+  ],
+  "findings": [
+    "A Facebook voting experiment showed individual direct effects of 60,000 extra votes but social contagion effects adding 280,000 votes, making the societal estimand over five times larger than the individual one.",
+    "In Meta experiments, feed interventions changed exposure to content, but downstream effects on attitudes and polarization were generally smaller, less consistent, and more ambiguous.",
+    "An X browser add-on experiment that re-ranked content showed stronger effects on affective polarization, likely because it acted on content directly and suffered less from SUTVA violations.",
+    "A field experiment on X found effects only for participants who had not previously used the algorithm and switched to it, illustrating hysteresis and asymmetry.",
+    "A contagion model fit to 2020 US election data predicted that Community Notes would minimally reduce exposure because dissemination occurs before labeling, a prediction later confirmed observationally.",
+    "Observational research found a 23% increase in incivility among US politicians, attributed partly to learning from positive feedback for uncivil tweets."
+  ],
+  "contributions": [
+    "Reframes the debate over social media's societal effects around complex-systems properties rather than isolated linear effects.",
+    "Systematically identifies four inferential challenges for RCTs on social media: collective-versus-individual estimands, hysteresis, feedback loops, and spillover/SUTVA violations.",
+    "Challenges the notion that RCTs are a gold standard and that observational studies only yield correlation, arguing both depend on assumptions.",
+    "Proposes a triangulation framework combining observational, experimental, and theoretical/mechanistic approaches, importing tools like graph cluster randomization and convergent cross mapping.",
+    "Highlights actionable research directions, including interventions on content creators, platform design, and cross-platform spillover, and links to regulatory mechanisms like the EU Digital Services Act."
+  ],
+  "limitations": [
+    "The paper notes that group-level (graph cluster) randomization designs raise bias-variance tradeoffs and reduced statistical power as the unit of analysis becomes a group.",
+    "Large-scale, long-running collective-level experiments are acknowledged to be expensive and difficult to coordinate.",
+    "The authors note comparing experiments with observational survey data requires standardization of outcome measures that is currently lacking.",
+    "Research remains heavily biased toward studies from and about the US, limiting cultural generalizability."
+  ],
+  "framing": "The paper situates itself within computational social science and causal inference debates, invoking the 'credibility revolution' in econometrics and the 'fundamental problem of causal inference,' while drawing on complex-systems theory (emergence, 'More is Different'). It positions social media research alongside climate science, public health, and conservation biology as fields that advanced by combining experiments, observation, and mechanistic theory rather than relying on RCTs alone.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": false
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 15,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "findings",
+        "index": 2
+      }
+    ],
+    "ratio": 0.938
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}
