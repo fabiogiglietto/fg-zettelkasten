@@ -1679,9 +1679,9 @@
         "political-polarization-partisan-media"
       ],
       "pdf_source": "drive",
-      "content_hash": "d369b390be26a6db5c09fa4e23d90e69c012eae0cf43b2e316c922a507684035",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:12:57.334745+00:00",
+      "content_hash": "41c042ca2e21cbe04a68daf25e77a08e5a073aa8b26cb9cc5af7f09ef51768eb",
+      "podcast_linked": true,
+      "last_processed": "2026-12-19T13:05:41.340184+00:00",
       "assign_fp": "0df9d48edfe3c304c7f635ad0bdb019c42d9f5519d204a550059bbfa7f94ed0f"
     },
     "bibtex:Yang2025-iv": {
@@ -1691,9 +1691,9 @@
         "computational-methods-digital-trace-research"
       ],
       "pdf_source": "drive",
-      "content_hash": "a23209aa11937b878056c7f32f0eba80aca30a6fc5958ea1524bd7a435260f41",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:39:09.808116+00:00",
+      "content_hash": "78974ebd13cdf10569c9d934231dbd822eb4d506939cd40649406fbee1f49240",
+      "podcast_linked": true,
+      "last_processed": "2026-12-19T13:05:18.564946+00:00",
       "assign_fp": "7c87c2f6aae2c11f57074b320d8d5307bdd4ca8ab8b87306eaa9d65b5e973194"
     },
     "bibtex:Votta2025-xz": {
