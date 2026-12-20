@@ -5806,8 +5806,25 @@
       "content_hash": "047e43804e7892171c98dfc4aa18864926e1efefd6d4a0113b0e7ea659b5404c",
       "podcast_linked": true,
       "slack_posted": true,
-      "social_pending": true,
-      "last_processed": "2026-12-20T15:12:59.349487+00:00"
+      "last_processed": "2026-12-20T15:12:59.349487+00:00",
+      "social": {
+        "mastodon": {
+          "url": "https://aoir.social/@fabiogiglietto/117819289619241748",
+          "at": "2026-12-20T15:14:47.894171+00:00"
+        },
+        "threads": {
+          "url": "https://www.threads.com/@fabiogiglietto/post/DhLM3qDmwkk",
+          "at": "2026-12-20T15:15:02.252275+00:00"
+        },
+        "linkedin": {
+          "url": "https://www.linkedin.com/feed/update/urn:li:share:7540434600557355008/",
+          "at": "2026-12-20T15:15:03.837973+00:00"
+        },
+        "bluesky": {
+          "url": "https://bsky.app/profile/fabiogiglietto.bsky.social/post/3n54cufg72a2w",
+          "at": "2026-12-20T15:15:05.988783+00:00"
+        }
+      }
     }
   },
   "last_full_cluster": "2026-12-07T15:16:27.917949+00:00",
