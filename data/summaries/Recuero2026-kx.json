@@ -1,0 +1,111 @@
+{
+  "abstract": "This study examines how disinformation persists after being debunked by journalists and fact-checkers, conceptualizing it as an adaptive system of narratives rather than isolated false claims. Drawing on Critical Discourse Analysis, the authors analyze 812 fact-checked stories from the 2018 and 2022 Brazilian presidential elections to show how disinformation narratives are constructed, recontextualized, and sustained over time. They find that disinformation displays strong resilience by using intertextuality to connect self-contained micronarratives to overarching ideological macronarratives, carrying forward recurring characters and themes across electoral cycles. The authors argue that mitigation must move beyond reactive content moderation to address the discursive and ideological structures sustaining disinformation.",
+  "key_claims": [
+    "Disinformation should be understood as an adaptive system of narratives operating as a discursive practice, not as isolated false claims.",
+    "Intertextuality is the central mechanism enabling disinformation narratives to adapt, persist, and preserve ideological coherence across time.",
+    "Disinformation narratives connect self-contained micronarratives to overarching ideological macronarratives through repetition and intertextual links.",
+    "Effective mitigation must address discursive and ideological structures rather than relying on reactive content moderation of individual pieces.",
+    "Fact-checking addresses only the surface of disinformation while underlying macronarratives remain undisturbed."
+  ],
+  "methods": [
+    "The authors apply Critical Discourse Analysis to a dataset of 812 debunked false claims from the 2018 and 2022 Brazilian presidential elections.",
+    "The dataset was collected in 2024 from three Brazilian fact-checking agencies: Lupa, Comprova, and Boatos.org, covering the campaign periods of both elections.",
+    "Each fact-checked item was coded as a micronarrative, examining characters, themes, framings, and intertextuality to reconstruct broader macronarratives.",
+    "Coding followed processes of nomination, predication, and legitimation/delegitimation, classifying characters as villains or heroes based on moral evaluation."
+  ],
+  "findings": [
+    "Disinformation content and situational context were largely incidental, while character roles, relationships, and moral alignments remained consistent across 2018 and 2022.",
+    "Lula consistently occupied the primary villain role, framed as corrupt and anti-religious in 2018 and as a mafia-like criminal in 2022.",
+    "Bolsonaro maintained a hero/victim arc, shifting from victim of a stabbing in 2018 to victim of alleged electoral fraud and persecution in 2022.",
+    "The electoral fraud macronarrative grew substantially, appearing in 115 micronarratives in 2018 and 246 in 2022, expanding from isolated claims to systemic allegations.",
+    "Military intervention stories increased from 15 to 54 between cycles, framing the Armed Forces as guardians able to intervene under Article 142.",
+    "Debunked claims remained active nodes in macronarratives, resurfacing in new forms rather than disappearing after correction."
+  ],
+  "contributions": [
+    "Advances a discursive approach conceptualizing disinformation as an adaptive system of narratives rather than isolated false claims.",
+    "Empirically demonstrates how intertextuality operates as a mechanism of resilience enabling ideological storylines to persist across electoral cycles.",
+    "Integrates Critical Discourse Analysis with disinformation studies to show how narratives reproduce ideological positions and power relations in platformed environments.",
+    "Highlights the limitations of mitigation strategies focused on individual content pieces, offering insights for policymakers, journalists, and platform governance."
+  ],
+  "limitations": [
+    "The analysis relies on fact-checked disinformation, which captures only claims selected for verification based on virality, engagement, and circulation metrics, meaning only widely circulated or recurring claims tend to be repeatedly debunked."
+  ],
+  "framing": "The paper positions itself within Critical Discourse Analysis and disinformation studies, challenging linear 'transmission' and 'information pollution' metaphors of diffusion. It frames disinformation as meaningful, evolving cultural narratives with emotional and moral resonance, embedded in broader ideological struggles over meaning, legitimacy, and authority rather than correctable 'atoms of content'.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 28,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      },
+      {
+        "page": 25,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 15,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
+}
