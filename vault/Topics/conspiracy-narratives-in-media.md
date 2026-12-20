@@ -20,6 +20,7 @@ Studies examining how conspiracy theories and conspiratorial narratives are form
 - [[Marwick2025-ov]]
 - [[Marwick2026-qd]]
 - [[Ramos2026-qo]]
+- [[Recuero2026-kx]]
 - [[Rohrbach2026-rc]]
 - [[Rothut2026-or]]
 - [[Sadler2025-vu]]

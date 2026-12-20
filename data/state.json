@@ -1765,9 +1765,9 @@
         "platform-governance-data-access"
       ],
       "pdf_source": "drive",
-      "content_hash": "b624ef55d3294b085f0a5ef532ef4e9a17f815cd1d6634495fa22bd7c4a092bb",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:22:40.958752+00:00",
+      "content_hash": "bcb4b5d1839f0a3f6f3d0131e1753ebeb001212a1188e3542534ad2a5fc282e3",
+      "podcast_linked": true,
+      "last_processed": "2026-12-20T15:13:17.365362+00:00",
       "assign_fp": "f0a7fd148082405b7bf367867538594400e8490ff0899887a317889553f901c2"
     },
     "bibtex:Bruns2025-fz": {
@@ -5792,10 +5792,26 @@
           "at": "2026-12-18T07:47:21.182596+00:00"
         }
       }
+    },
+    "bibtex:Recuero2026-kx": {
+      "note_path": "Papers/Recuero2026-kx.md",
+      "topics": [
+        "electoral-integrity-comparative-politics",
+        "conspiracy-narratives-in-media"
+      ],
+      "assign_fp": "1ff8c1c00ebf8faa0e1740a5e78aeeccaf861ad7628a1516c1b52627ea100305",
+      "doi": "",
+      "title": "Resilience through adaptation: The evolving storyline of disinformation narratives",
+      "pdf_source": "drive",
+      "content_hash": "047e43804e7892171c98dfc4aa18864926e1efefd6d4a0113b0e7ea659b5404c",
+      "podcast_linked": true,
+      "slack_posted": true,
+      "social_pending": true,
+      "last_processed": "2026-12-20T15:12:59.349487+00:00"
     }
   },
   "last_full_cluster": "2026-12-07T15:16:27.917949+00:00",
-  "papers_since_cluster": 7,
+  "papers_since_cluster": 8,
   "register_signals_hash": "5baed4e54bb0854ada669eaf3af7d933fbfad24a6c6b92d86d2883270dc8c428",
   "emergent_fp": "bb3b0c5e51cb0757efc0f19957718c2c7a97115588030eb5a641fb52b3cbe9dd",
   "structure_fps": {

@@ -6,10 +6,10 @@ year: 2025
 doi: 10.1145/3706598.3713662
 bibtex_key: Moran2025-qn
 topics: [platform-governance-data-access]
-citation_count: 21
+citation_count: 23
 open_access: false
 source_url: https://doi.org/10.1145/3706598.3713662
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Moran2025-qn.mp3
 pdf_available: true
 discovery_date: 2025-04-15T00:00:00Z
 ---
@@ -22,37 +22,40 @@ discovery_date: 2025-04-15T00:00:00Z
 
 ## Summary
 
-This CHI 2025 paper examines how Trust & Safety (T&S) professionals have experienced and are navigating the recent upheaval in their industry: the 2021–2023 wave of tech-industry layoffs, growing public misperception of their work, and the increasing politicization of content moderation (p. 1). Drawing on 20 in-depth interviews with T&S workers at US-based technology companies, the authors document economic contraction, burnout, partisan backlash, and the emergence of a "T&S as a service" model built around consulting and outsourced vendor arrangements. They argue that, despite these pressures and the practical hurdles of moderation, content moderation remains a central and indispensable pillar of online safety, and they outline concrete roles for CHI researchers in supporting the field through empirical documentation, tooling, and transparency work (p. 2, p. 11).
+This paper investigates how Trust & Safety (T&S) professionals have experienced and interpreted a period of acute upheaval in professional online safety work — the tech-industry layoffs of 2021–2023 and the intensifying politicization of content moderation. Drawing on 20 in-depth interviews with T&S workers at US-based technology companies, the authors document economic contraction, burnout, public misperception, and partisan backlash, while identifying emergent adaptations such as the "T&S as a service" model and ongoing professionalization of the field (p. 1). Against its provocative title, the paper argues that content moderation is not ending but remains a central, indispensable pillar of online safety, and sketches roles CHI researchers can play in supporting the field through documentation, tooling, and transparency.
 
 ## Key Contributions
 
-- Provides empirical, interview-based documentation of how T&S professionals lived through recent layoffs, burnout, and political backlash during a period of industry upheaval.
-- Identifies and characterizes the emergence of a "T&S as a service" model, as laid-off professionals move into consulting and outsourced vendor/BPO roles (p. 7).
-- Articulates the gap between professional and public understandings of content moderation and how it fuels politicization and personal risk to professionals (p. 7).
-- Outlines concrete roles for CHI research: developing tooling, empirically documenting the value of T&S work, and serving as an external accountability mechanism as platforms reduce transparency (p. 11).
+- Empirical, interview-based documentation of how T&S professionals lived through recent layoffs, burnout, and political backlash during a period of industry upheaval.
+- Identifies and characterizes the emergence of a "T&S as a service" model built on consulting and outsourced vendor roles (p. 7).
+- Articulates the gap between professional and public understandings of content moderation, and how that gap fuels politicization and personal risk to professionals (p. 7).
+- Outlines concrete roles for CHI research: tooling development, empirical documentation of T&S value, and serving as an accountability mechanism as platforms reduce transparency.
 
 ## Methods
 
-The study is based on an interpretive, inductive analysis of 20 in-depth, semi-structured interviews with T&S professionals at US-based technology companies, framed around two research questions on job precarity and on content moderation as a route to online safety (p. 4). Participants were recruited through the researchers' professional networks and LinkedIn, and had to self-identify as T&S workers who had been laid off or changed companies since 2020 (p. 4). Interviews followed four sections — background, job market, content moderation, and Election 2024 — averaged 45 minutes, and yielded 219 pages of transcripts (p. 5). Analysis used a grounded-theory approach: open coding of six transcripts produced 108 codes, and collaborative axial coding in Miro produced a codebook of 11 themes and 45 subcodes applied across all 20 transcripts (p. 5). To protect the privacy of participants in a small industry, the team anonymized and pseudonymized transcripts, redacted company and role names, and let participants request further redactions (p. 5).
+The study rests on an interpretive, inductive analysis of 20 semi-structured interviews with T&S professionals at US-based technology companies (p. 4). Participants were recruited through the researchers' professional networks and LinkedIn, and had to self-identify as T&S workers who had been laid off or changed companies since 2020 (p. 4). Interviews were structured around four sections — background, job market, content moderation, and Election 2024 — averaged 45 minutes, and produced 219 pages of transcripts (p. 5). Analysis followed a grounded-theory approach: open coding of six transcripts yielded 108 codes, followed by collaborative axial coding in Miro to produce a codebook of 11 themes and 45 subcodes applied across all twenty transcripts (p. 5). Transcripts were anonymized, pseudonymized, and redacted, with participants able to request further redactions to protect privacy (p. 5).
 
 ## Findings
 
-- Most interviewees (17 of 20) had changed jobs because of layoffs; all had navigated the 2020-present job market, which they described in overwhelmingly negative terms, while a few saw early signs of recovery in 2024 (p. 5).
-- Professional and personal burnout was prominent, often tied to exposure to extreme content and a lack of organizational support, with some lasting mental-health effects and one participant noting experts frame it as dissociative disorder rather than PTSD (p. 6).
-- Interviewees described a fundamental mismatch between the breadth of their work and a public perception narrowly fixated on content moderation (p. 7).
-- Negative and inaccurate public perceptions produced tangible harms, including death threats and defensive personal-safety measures such as using DeleteMe and concealing conference attendance (p. 7).
-- Major platforms have reduced their appetite for election-misinformation interventions amid a "lose-lose" political climate, pulling back tools like APIs and CrowdTangle (p. 8).
-- Interviewees viewed EU regulation positively as setting a baseline for T&S work, but worried the baseline could become a ceiling, producing a "race to the bottom" of box-checking compliance (p. 9).
-- Participants largely saw AI as a potentially productive tool — including reducing human exposure to extreme content — rather than primarily a threat (p. 9).
-- Content moderation faces practical hurdles: ambiguity of borderline content, precedent-setting (especially for high-profile users), interdependencies with product teams, and the speed and scale of global platforms (p. 10).
-- Professionals forcefully reject the "cost center" framing, arguing T&S is a "profit enabler" essential to user trust, advertiser confidence, and platform viability — citing post-buyout X as a cautionary example — while conceding its return on investment is hard to quantify (p. 10).
+- 17 of 20 interviewees had changed jobs due to layoffs, and all reported overwhelmingly negative perceptions of the job market since 2020 (p. 5).
+- Professional and personal burnout was prominent, often linked to exposure to extreme content and inadequate support, with some describing lasting mental health effects (p. 6).
+- Negative and inaccurate public perceptions produced tangible harms, including death threats and personal safety measures taken by professionals (p. 7).
+- Major platforms have reduced their appetite for election misinformation interventions amid a "lose-lose" political climate (p. 8).
+- Interviewees saw EU regulation as a positive baseline for T&S work but feared it could become a ceiling, enabling a "race to the bottom" (p. 9).
+- AI was viewed largely as a productive tool — including for reducing human exposure to extreme content — rather than primarily a threat (p. 9).
+- T&S professionals view content moderation as a central, indispensable pillar of online safety and reject the "cost center" framing, positioning it instead as a profit enabler essential to platform viability (p. 10).
+- Content moderation faces persistent practical hurdles: policy ambiguity, precedent-setting, interdependencies with product teams, and the speed and scale of global platforms (p. 10).
 
 ## Limitations
 
-- The study focuses on professionals working primarily in the US or for US-based T&S teams, whose views are shaped by distinctly American conceptions of free speech (p. 12).
-- As an interview study of 20 participants, it likely does not capture the full range of industry perspectives and experiences (p. 12).
-- The authors suggest future survey-based research and research in other cultural contexts, including decolonial perspectives, to broaden understanding (p. 12).
+- The sample focuses on professionals in or working for US-based T&S teams, whose views are shaped by specific cultural conceptions of free speech.
+- As an interview study of 20 participants, the findings likely do not capture the full range of industry perspectives and experiences.
+- The authors call for future survey-based research and work in other cultural contexts, including decolonial perspectives, to broaden understanding.
 
 ## Connections
 
-This paper sits within the platform-governance strand concerned with how moderation and online safety are organized, resourced, and contested. It connects to broader work on platform governance and the political economy of moderation such as [[Gillespie2010-as]], [[Gillespie2022-jx]] and [[van-Dijck2018-up]], and to studies of platform workers and institutional actors in the moderation ecosystem like [[Petre2019-zh]]. Its concern with the retreat of platforms from election-integrity work and research access resonates with debates over data access and platform transparency raised across this topic.
+This paper sits within CHI/CSCW scholarship on content moderation and platform governance, extending foundational accounts of moderation as constitutive of platforms [[Gillespie2010-as]], [[Gillespie2022-jx]] and the political economy of platform power [[van-Dijck2018-up]]. Its attention to the labor and precarity of online-safety workers resonates with research on platform intermediaries and brokered work [[Petre2019-zh]], while its concern with reduced transparency and the researcher's accountability role connects to broader debates on platform data access and governance under the register topic.
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Moran2025-qn.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)

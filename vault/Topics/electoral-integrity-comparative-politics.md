@@ -87,6 +87,7 @@ Comparative, cross-country study of social media's role in elections and civic d
 - [[Pierri2026-ib]]
 - [[Poliakoff2026-fa]]
 - [[Prochaska2026-pr]]
+- [[Recuero2026-kx]]
 - [[Rodarte2026-dk]]
 - [[Rossi2023-847d5a9f]]
 - [[Rossini2026-jn]]
