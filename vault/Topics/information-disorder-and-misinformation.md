@@ -39,6 +39,7 @@ Core research agenda on the circulation of false and misleading information with
 - [[Gaber2022-bk]]
 - [[Ghezzi2023-8bebc91f]]
 - [[Giglietto2019-e9be81c1]]
+- [[Giglietto2020-37b1a5a0]]
 - [[Giglietto2026-855a54cb]]
 - [[Goel2025-iq]]
 - [[Graham2025-gp]]
