@@ -5,7 +5,7 @@ authors: ["Arnav Arora", "Srishti Yadav", "Maria Antoniak", "Serge Belongie", "I
 year: 2025
 doi: 
 bibtex_key: Arora2025-tx
-topics: [generative-ai-information-manipulation, hybrid-media-news-engagement]
+topics: [computational-methods-and-tools, information-disorder-and-misinformation]
 citation_count: 0
 open_access: true
 source_url: http://arxiv.org/abs/2503.20960v3

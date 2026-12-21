@@ -6,7 +6,7 @@ year: 2024
 doi: 10.31219/osf.io/2j9ed
 bibtex_key: Giglietto2024-cbeb3f70
 kind: own
-topics: [computational-methods-digital-trace-research, electoral-integrity-comparative-politics]
+topics: [computational-methods-and-tools, election-campaigns-and-political-communication]
 citation_count: 0
 open_access: true
 source_url: https://doi.org/10.31219/osf.io/2j9ed

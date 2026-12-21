@@ -5,7 +5,7 @@ authors: ["Kevin Munger"]
 year: 2024
 doi: 10.1080/10584609.2024.2446351
 bibtex_key: Munger2025-cz
-topics: [platform-governance-data-access, electoral-integrity-comparative-politics]
+topics: [platform-governance-and-data-access, election-campaigns-and-political-communication]
 citation_count: 9
 open_access: true
 source_url: https://doi.org/10.1080/10584609.2024.2446351

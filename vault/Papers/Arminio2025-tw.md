@@ -5,7 +5,7 @@ authors: ["Luigi Arminio", "Matteo Magnani", "Matías Piqueras", "Luca Rossi", "
 year: 2025
 doi: 10.1177/08944393251376703
 bibtex_key: Arminio2025-tw
-topics: [computational-methods-digital-trace-research, llm-augmented-research-methods]
+topics: [computational-methods-and-tools, climate-and-misinformation-message-interventions]
 citation_count: 12
 open_access: true
 source_url: https://doi.org/10.1177/08944393251376703

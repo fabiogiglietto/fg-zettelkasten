@@ -5,7 +5,7 @@ authors: ["Andrew M. Guess", "Neil Malhotra", "Jennifer Pan", "Pablo Barberá", 
 year: 2023
 doi: 10.1126/science.abp9364
 bibtex_key: Guess2023-ur
-topics: [electoral-integrity-comparative-politics, misinformation-exposure-recalibration]
+topics: [algorithmic-curation-and-platform-policy, election-campaigns-and-political-communication]
 citation_count: 325
 open_access: false
 source_url: https://doi.org/10.1126/science.abp9364

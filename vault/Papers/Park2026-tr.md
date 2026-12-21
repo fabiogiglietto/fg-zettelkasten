@@ -5,7 +5,7 @@ authors: ["Sunoo Park", "Daniel Thomas"]
 year: 2026
 doi: 
 bibtex_key: Park2026-tr
-topics: [platform-governance-data-access]
+topics: [platform-governance-and-data-access]
 citation_count: 1
 open_access: true
 source_url: https://www.usenix.org/conference/usenixsecurity26/presentation/park

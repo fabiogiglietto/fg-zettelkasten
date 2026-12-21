@@ -5,7 +5,7 @@ authors: ["Renault, Thomas", "Mosleh, Mohsen", "Rand, David G"]
 year: 2025
 doi: 
 bibtex_key: Renault2025-uh
-topics: [misinformation-exposure-recalibration, platform-governance-data-access]
+topics: [misinformation-exposure-recalibration, platform-governance-and-data-access]
 citation_count: 0
 open_access: false
 source_url: https://scholar.google.com/scholar?q=Republicans%20are%20flagged%20more%20often%20than%20Democrats%20for%20sharing%20misinformation%20on%20X%E2%80%99s%20Community%20Notes

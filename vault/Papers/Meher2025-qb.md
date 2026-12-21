@@ -5,7 +5,7 @@ authors: ["Shreyas Meher", "Patrick T. Brandt"]
 year: 2025
 doi: 10.1177/20531680251356282
 bibtex_key: Meher2025-qb
-topics: [llm-augmented-research-methods, computational-methods-digital-trace-research]
+topics: [llm-augmented-research-methods, computational-methods-and-tools]
 citation_count: 3
 open_access: false
 source_url: https://doi.org/10.1177/20531680251356282

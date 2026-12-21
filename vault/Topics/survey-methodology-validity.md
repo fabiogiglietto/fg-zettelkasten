@@ -15,7 +15,7 @@ Papers examining the methodological foundations of online survey research, inclu
 - [[Hillygus2026-rd]]
 - [[Hinck2026-yj]]
 - [[Iannelli2018-ebd918b7]]
-- [[Luhring2025-od]]
+- [[Schemer2026-mh]]
 - [[Stagnaro2025-pz]]
 - [[Ulloa2024-jm]]
 - [[UnknownUnknown-db]]

@@ -5,7 +5,7 @@ authors: ["Maria Lompe"]
 year: 2026
 doi: 10.1007/s10606-026-09557-1
 bibtex_key: Lompe2026-vm
-topics: [computational-network-structure-analysis, platform-governance-data-access]
+topics: [coordinated-inauthentic-behavior, computational-network-structure-analysis]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1007/s10606-026-09557-1

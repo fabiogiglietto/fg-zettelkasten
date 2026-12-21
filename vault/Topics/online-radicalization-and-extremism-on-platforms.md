@@ -12,20 +12,26 @@ Empirical and review studies of how extremist actors (far-right, jihadist) explo
 
 - [[Askanius2026-de]]
 - [[Bailard2024-pj]]
+- [[Beacken2026-zb]]
+- [[Bennett2025-xs]]
 - [[Bosch2024-hj]]
 - [[Cabbuag2024-me]]
 - [[Crichton2026-kn]]
-- [[De_Leon2025-qn]]
 - [[Groebner2026-pc]]
+- [[Jovanovic-Harrington2026-ze]]
 - [[Kakavand2026-kt]]
 - [[Karo2026-dn]]
+- [[Klinger2023-qu]]
 - [[Kulichkina2026-zk]]
 - [[Kuznetsova2025-nu]]
 - [[Marwick2025-vx]]
 - [[Nangle2026-yo]]
+- [[Nascimento2026-se]]
+- [[Poliakoff2026-fa]]
 - [[Rieder2026-pp]]
 - [[Rothut2026-or]]
 - [[Rothut2026-wt]]
+- [[Starbird2019-qv]]
 
 ## All papers (Dataview)
 

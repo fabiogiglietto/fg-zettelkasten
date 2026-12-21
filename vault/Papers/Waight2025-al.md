@@ -5,7 +5,7 @@ authors: ["Hannah Waight", "Solomon Messing", "Anton Shirikov", "Margaret E. Rob
 year: 2025
 doi: 10.1177/00491241251340080
 bibtex_key: Waight2025-al
-topics: [coordinated-inauthentic-behavior, generative-ai-information-manipulation]
+topics: [computational-methods-and-tools, information-disorder-and-misinformation]
 citation_count: 2
 open_access: false
 source_url: https://doi.org/10.1177/00491241251340080

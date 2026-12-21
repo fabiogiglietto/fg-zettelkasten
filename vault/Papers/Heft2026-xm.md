@@ -5,7 +5,7 @@ authors: ["Annett Heft", "Juni Schindler", "Kilian Buehling", "Curd Knüpfer"]
 year: 2026
 doi: 10.1177/19401612261505959
 bibtex_key: Heft2026-xm
-topics: [conspiracy-narratives-in-media, hybrid-media-news-engagement]
+topics: [conspiracy-narratives-in-media, political-polarization-and-partisanship]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1177/19401612261505959

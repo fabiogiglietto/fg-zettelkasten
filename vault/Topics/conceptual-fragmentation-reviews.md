@@ -11,22 +11,21 @@ Systematic or integrative literature reviews that map a rapidly growing but conc
 ## Papers
 
 - [[Annabell2026-ev]]
-- [[Bak-Coleman2026-mk]]
 - [[Bravo2026-ue]]
 - [[Falkenberg2026-ka]]
 - [[Freelon2020-yp]]
 - [[Frischlich2025-vn]]
 - [[Gagrcin2024-dl]]
-- [[Giglietto2019-e9be81c1]]
 - [[Guo2026-fi]]
 - [[Hartmann2025-px]]
-- [[Hegarty2026-qr]]
 - [[Mahl2026-hc]]
+- [[Nenno2025-xa]]
+- [[Nguyen2026-vm]]
 - [[Oser2026-tr]]
 - [[Rothut2026-wt]]
 - [[Spampatti2026-kx]]
-- [[Suk2026-ai]]
 - [[Wang2025-zy]]
+- [[Wedel2026-ix]]
 - [[van-Eck2026-xg]]
 
 ## All papers (Dataview)

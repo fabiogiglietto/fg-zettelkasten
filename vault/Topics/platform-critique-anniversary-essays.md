@@ -10,12 +10,12 @@ Reflective anniversary/position essays diagnosing the current state of social me
 
 ## Papers
 
+- [[Bak-Coleman2026-mk]]
 - [[Bastos2026-qs]]
 - [[Baym2026-tr]]
 - [[Boyd2026-op]]
 - [[Bruns2019-nr]]
 - [[Bruns2026-yv]]
-- [[De2026-ld]]
 - [[Dodds2026-df]]
 - [[Gillespie2010-as]]
 - [[Hegarty2026-qr]]
@@ -24,13 +24,13 @@ Reflective anniversary/position essays diagnosing the current state of social me
 - [[Hepp2026-oi]]
 - [[Marwick2026-ss]]
 - [[Petre2019-zh]]
-- [[So2026-up]]
 - [[Stanusch2026-ec]]
 - [[Swartz2026-zb]]
-- [[Topinka2026-hb]]
+- [[Tonneau2025-bv]]
 - [[Tornberg2026-im]]
 - [[Tornberg2026-lc]]
 - [[Vertesi2026-lv]]
+- [[Wang2026-ub]]
 - [[van-Dijck2018-up]]
 
 ## All papers (Dataview)

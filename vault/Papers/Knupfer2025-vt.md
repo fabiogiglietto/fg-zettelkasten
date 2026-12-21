@@ -5,7 +5,7 @@ authors: ["Curd B. Knüpfer", "Yunkang Yang", "Mike Cowburn"]
 year: 2026
 doi: 10.1080/10584609.2025.2604708
 bibtex_key: Knupfer2025-vt
-topics: [political-polarization-partisan-media, coordinated-inauthentic-behavior]
+topics: [political-polarization-and-partisanship, algorithmic-curation-and-platform-policy]
 citation_count: 8
 open_access: false
 source_url: https://doi.org/10.1080/10584609.2025.2604708

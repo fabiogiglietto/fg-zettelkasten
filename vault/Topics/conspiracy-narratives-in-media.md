@@ -11,20 +11,25 @@ Studies examining how conspiracy theories and conspiratorial narratives are form
 ## Papers
 
 - [[Adam2026-tz]]
+- [[Balluff2026-ev]]
+- [[Dubey2026-bl]]
 - [[FitzGerald2025-nv]]
 - [[Gardam2025-er]]
+- [[Giglietto2017-4375de2f]]
 - [[Grusauskaite2026-po]]
+- [[Hartley2006-oi]]
 - [[Heft2026-xm]]
 - [[Hollingshead2026-vx]]
 - [[Kasianenko2026-tn]]
 - [[Marwick2025-ov]]
 - [[Marwick2026-qd]]
 - [[Ramos2026-qo]]
-- [[Recuero2026-kx]]
 - [[Rohrbach2026-rc]]
 - [[Rothut2026-or]]
 - [[Sadler2025-vu]]
+- [[Suau_Martinez2026-lv]]
 - [[Tuters2026-vo]]
+- [[Zhu2026-tn]]
 
 ## All papers (Dataview)
 

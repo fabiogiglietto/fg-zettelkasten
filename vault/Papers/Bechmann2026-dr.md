@@ -5,7 +5,7 @@ authors: ["Anja Bechmann"]
 year: 2026
 doi: 10.1080/10584609.2026.2679475
 bibtex_key: Bechmann2026-dr
-topics: [platform-governance-data-access, electoral-integrity-comparative-politics]
+topics: [platform-governance-and-data-access, algorithmic-curation-and-platform-policy]
 citation_count: 2
 open_access: false
 source_url: https://doi.org/10.1080/10584609.2026.2679475

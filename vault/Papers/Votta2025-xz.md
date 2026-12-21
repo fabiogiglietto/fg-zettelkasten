@@ -5,7 +5,7 @@ authors: ["Fabio A. Votta", "Tom Dobber", "Benjamin Guinaudeau", "Natali Helberg
 year: 2024
 doi: 10.1080/10584609.2024.2439317
 bibtex_key: Votta2025-xz
-topics: [electoral-integrity-comparative-politics, platform-governance-data-access]
+topics: [algorithmic-curation-and-platform-policy, election-campaigns-and-political-communication]
 citation_count: 14
 open_access: true
 source_url: https://doi.org/10.1080/10584609.2024.2439317

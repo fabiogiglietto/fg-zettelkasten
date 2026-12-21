@@ -5,7 +5,7 @@ authors: ["Ivor Gaber", "Caroline Fisher"]
 year: 2022
 doi: 10.1177/1940161221994100
 bibtex_key: Gaber2022-bk
-topics: [electoral-integrity-comparative-politics, political-polarization-partisan-media]
+topics: [information-disorder-and-misinformation, election-campaigns-and-political-communication]
 citation_count: 53
 open_access: false
 source_url: https://doi.org/10.1177/1940161221994100

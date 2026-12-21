@@ -5,7 +5,7 @@ authors: ["Marcus Bösch", "Tom Divon"]
 year: 2024
 doi: 10.1177/14614448241251804
 bibtex_key: Bosch2024-hj
-topics: [coordinated-inauthentic-behavior, online-radicalization-and-extremism-on-platforms]
+topics: [information-disorder-and-misinformation, online-radicalization-and-extremism-on-platforms]
 citation_count: 51
 open_access: false
 source_url: https://doi.org/10.1177/14614448241251804

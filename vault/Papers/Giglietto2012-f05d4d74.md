@@ -6,7 +6,7 @@ year: 2012
 doi: 10.4256/mio.2012.003
 bibtex_key: Giglietto2012-f05d4d74
 kind: own
-topics: [computational-methods-digital-trace-research]
+topics: [computational-methods-and-tools]
 citation_count: 36
 open_access: true
 source_url: https://doi.org/10.4256/mio.2012.003

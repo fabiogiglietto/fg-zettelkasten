@@ -5,7 +5,7 @@ authors: ["Joseph B. Bak-Coleman", "Stephan Lewandowsky", "Philipp Lorenz-Spreen
 year: 2026
 doi: 10.1038/s41467-026-79963-y
 bibtex_key: Bak-Coleman2026-mq
-topics: [computational-methods-digital-trace-research, misinformation-exposure-recalibration]
+topics: [computational-methods-and-tools, platform-governance-and-data-access]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1038/s41467-026-79963-y

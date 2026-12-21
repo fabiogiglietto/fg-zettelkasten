@@ -5,7 +5,7 @@ authors: ["Young Mie Kim", "Ross Dahlke", "Hyebin Song", "Richard James Heinrich
 year: 2026
 doi: 10.1073/pnas.2519944123
 bibtex_key: Kim2026-wg
-topics: [electoral-integrity-comparative-politics, coordinated-inauthentic-behavior]
+topics: [election-campaigns-and-political-communication, coordinated-inauthentic-behavior]
 citation_count: 3
 open_access: true
 source_url: https://doi.org/10.1073/pnas.2519944123

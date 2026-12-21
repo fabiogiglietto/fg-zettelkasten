@@ -5,7 +5,7 @@ authors: ["Jonas R. Kunst", "Daniel T. Schroeder", "Mohammed K. A. Abdulzahra", 
 year: 2026
 doi: 
 bibtex_key: Kunst2026-ka
-topics: [electoral-integrity-comparative-politics, coordinated-inauthentic-behavior]
+topics: [generative-ai-and-synthetic-disinformation, coordinated-inauthentic-behavior]
 citation_count: 0
 open_access: true
 source_url: http://arxiv.org/abs/2612.12012v1

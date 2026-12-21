@@ -5,7 +5,7 @@ authors: ["Magello Rainer B. Fenis", "Mariam Jayne M. Agonos", "Petronilo D. Fig
 year: 2027
 doi: 10.1111/aspp.70113
 bibtex_key: Fenis2027-sv
-topics: [coordinated-inauthentic-behavior, electoral-integrity-comparative-politics]
+topics: [coordinated-inauthentic-behavior, election-campaigns-and-political-communication]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1111/aspp.70113

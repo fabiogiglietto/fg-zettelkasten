@@ -1,27 +1,24 @@
 ---
 type: topic
-slug: computational-methods-digital-trace-research
+slug: computational-methods-and-tools
 emergent: false
 ---
 
-# Computational Methods for Digital Trace Research
+# Computational Methods & Research Tools
 
-Methodological contributions to computational social science, including embedding-model evaluation for text clustering, Facebook-ads-based survey recruitment, and teaching/tooling (R and Python tutorials) that underpin the researcher's broader empirical agenda.
+Development and critical evaluation of computational methods and software for social media research, including LLM-assisted content annotation, embedding model comparisons, and R packages (CooRnet, CooRTweet) for network and text analysis.
 
 ## Papers
 
-- [[Achmann-Denkler2026-lx]]
 - [[Alizadeh2026-es]]
 - [[Allen2025-ot]]
 - [[Altoe2026-wu]]
 - [[Arminio2025-tw]]
-- [[Bail2018-fk]]
-- [[Bailard2024-pj]]
+- [[Arora2025-tx]]
 - [[Bak-Coleman2026-mq]]
 - [[Balluff2026-if]]
 - [[Bastos2025-ol]]
-- [[Bouchaud2026-lr]]
-- [[Brady2026-ln]]
+- [[Brown2025-jk]]
 - [[Bruns2025-fz]]
 - [[Bruns2026-pn]]
 - [[Cullen2026-cb]]
@@ -33,17 +30,24 @@ Methodological contributions to computational social science, including embeddin
 - [[Freelon2018-ao]]
 - [[Freelon2024-sc]]
 - [[Giglietto2012-f05d4d74]]
-- [[Giglietto2022-b30e8b4e]]
 - [[Giglietto2024-cbeb3f70]]
+- [[Giglietto2025-ed60bc90]]
 - [[Gomez-Zara2026-as]]
 - [[Iannelli2018-ebd918b7]]
+- [[Iannucci2025-eg]]
 - [[Iannucci2026-my]]
-- [[Jayaram2026-wd]]
+- [[Kim2026-br]]
+- [[Kristensen2025-ni]]
 - [[Lai2024-to]]
-- [[Le-Mens2025-qz]]
+- [[Larsson2026-nl]]
+- [[Luceri2025-tr]]
+- [[Luhring2025-od]]
+- [[Mannocci2026-kc]]
 - [[Manovich2026-ih]]
+- [[Matias2025-px]]
 - [[Matias2026-xi]]
 - [[Meher2025-qb]]
+- [[Miller2026-cp]]
 - [[Minici2024-tf]]
 - [[Murtfeldt2025-wu]]
 - [[Ober2026-vd]]
@@ -54,12 +58,12 @@ Methodological contributions to computational social science, including embeddin
 - [[Rodriguez_Farres2025-sg]]
 - [[Sarmiento2025-as]]
 - [[Scalco2026-bd]]
-- [[Schemer2026-mh]]
 - [[Stagnaro2025-pz]]
 - [[Tan2024-vl]]
-- [[Triedman2025-uy]]
 - [[Ulloa2024-jm]]
 - [[Volpe2026-um]]
+- [[Waight2025-al]]
+- [[Xue2025-bp]]
 - [[Yang2023-cg]]
 - [[Yang2025-iv]]
 - [[Yang2026-tq]]
@@ -69,6 +73,6 @@ Methodological contributions to computational social science, including embeddin
 
 ```dataview
 LIST FROM "Papers"
-WHERE contains(topics, "computational-methods-digital-trace-research")
+WHERE contains(topics, "computational-methods-and-tools")
 SORT discovery_date DESC
 ```

@@ -5,7 +5,7 @@ authors: ["Edda Humprecht", "Frank Esser", "Peter Van Aelst"]
 year: 2020
 doi: 10.1177/1940161219900126
 bibtex_key: Humprecht2020-gd
-topics: [electoral-integrity-comparative-politics, misinformation-exposure-recalibration]
+topics: [information-disorder-and-misinformation, political-polarization-and-partisanship]
 citation_count: 375
 open_access: false
 source_url: https://doi.org/10.1177/1940161219900126

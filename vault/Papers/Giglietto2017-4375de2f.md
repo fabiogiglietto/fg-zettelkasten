@@ -6,7 +6,7 @@ year: 2017
 doi: 10.1177/2056305116686992
 bibtex_key: Giglietto2017-4375de2f
 kind: own
-topics: [political-polarization-partisan-media, hybrid-media-news-engagement]
+topics: [political-polarization-and-partisanship, conspiracy-narratives-in-media]
 citation_count: 131
 open_access: true
 source_url: https://doi.org/10.1177/2056305116686992

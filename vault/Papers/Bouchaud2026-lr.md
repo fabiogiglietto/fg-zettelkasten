@@ -5,7 +5,7 @@ authors: ["Paul Bouchaud", "Pedro Ramaciotti"]
 year: 2026
 doi: 
 bibtex_key: Bouchaud2026-lr
-topics: [platform-governance-data-access, computational-methods-digital-trace-research]
+topics: [algorithmic-curation-and-platform-policy, platform-governance-and-data-access]
 citation_count: 0
 open_access: true
 source_url: http://arxiv.org/abs/2602.02624v2

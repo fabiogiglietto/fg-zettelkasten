@@ -5,7 +5,7 @@ authors: ["Lorenzo Mosca", "Fred Paxton"]
 year: 2026
 doi: 10.1177/02673231261458935
 bibtex_key: Mosca2026-yh
-topics: [political-polarization-partisan-media, hybrid-media-news-engagement]
+topics: [information-disorder-and-misinformation, political-polarization-and-partisanship]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1177/02673231261458935
