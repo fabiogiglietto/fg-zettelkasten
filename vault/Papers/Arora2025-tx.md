@@ -9,7 +9,7 @@ topics: [computational-methods-and-tools, information-disorder-and-misinformatio
 citation_count: 0
 open_access: true
 source_url: http://arxiv.org/abs/2503.20960v3
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Arora2025-tx.mp3
 pdf_available: true
 discovery_date: 2025-03-15T00:00:00Z
 ---
@@ -22,38 +22,42 @@ discovery_date: 2025-03-15T00:00:00Z
 
 ## Summary
 
-This paper introduces a method for conducting multi-modal, multi-label framing analysis of news at scale using open-weight large language and vision-language models. Grounded in framing theory—primarily Entman's definition and De Vreese's distinction between generic and issue-specific frames—the authors argue that prior computational framing work is impoverished by its exclusive focus on text and single-label prediction, which overlooks the editorial information carried by accompanying photographs (p. 1). They extract frames separately from article text and images and compare how framing differs across modalities, topics, and political leanings, demonstrating that visual and textual frames diverge in meaningful ways. The authors release a dataset of roughly 500k U.S. news articles annotated with generic and issue-specific frames for both text and images.
+This paper introduces a method for large-scale, multi-modal, multi-label framing analysis of news, applying large language models (LLMs) and vision-language models (VLMs) to analyze both the text and the accompanying images of news articles. Grounded in framing theory, the authors argue that editorial framing is conveyed through images as well as text, and that computational work ignoring images discards valuable signal (p. 1). They release a dataset of roughly 500k U.S. news articles annotated for generic and issue-specific frames in both modalities, and show that textual and visual framing differ in meaningful, systematic ways across modalities, topics, and political leanings (p. 8).
 
 ## Key Contributions
 
 - The first computational study of multimodal framing in news using LLMs and VLMs (p. 2).
-- A large-scale dataset of about 500k U.S.-based news articles, automatically labeled with generic and issue-specific frames for both text and images, validated by human annotation (p. 2).
-- A multi-label (rather than multi-class) framing approach that is closer to the setup qualitative scholars use (p. 4).
-- Both corpus-level analysis and a fine-grained immigration case study showing framing differences across modalities, topics, and political leanings.
+- A large-scale dataset of ~500k U.S. news articles labeled with generic and issue-specific frames for both text and images, validated against human annotation.
+- A multi-label (rather than single-label/multi-class) framing approach that moves closer to qualitative framing scholarship (p. 4).
+- Corpus-level and fine-grained analyses — including an immigration case study — revealing framing differences across modalities, topics, and political leanings.
 
 ## Methods
 
-The authors crawled about 500k U.S. news articles with images from 28 agencies spanning the political spectrum (rated via AllSides) over a 12-month period (May 2023–April 2024), using the newsplease library and Common Crawl archives (p. 3). They used Mistral-7B for text annotations and the multi-modal Pixtral-12B for image annotations, running high-throughput inference with vLLM to process the full dataset in a few days (p. 4). Generic framing drew on the 15 frames of the Media Frames Corpus in a multi-label setting (p. 4). Prompts were iteratively engineered using Entman and Gamson definitions and benchmarked on a validation set, correcting biases such as Pixtral's tendency to associate professional attire with the economic frame (p. 4). Text extraction was evaluated against the MFC benchmark (top 3 most frequent annotator frames as labels), while image frames had no existing benchmark, so two authors manually annotated 600 images, measuring agreement with Krippendorff's alpha and mean Jaccard Index (pp. 4–5). A "Fightin' Words" lexical analysis identified bigrams most associated with image versus text frames (p. 6).
+The authors crawled ~500k U.S. news articles with images from 28 agencies across the political spectrum over a 12-month period, using the newsplease library and Common Crawl (p. 3). Text was annotated with Mistral-7B and images with the multi-modal Pixtral-12B, served via vLLM for high-throughput inference (p. 4). Generic framing drew on the 15 frames of the Media Frames Corpus (MFC), applied in a multi-label rather than single-label setting (p. 4). Prompts were iteratively engineered from Entman and Gamson definitions and benchmarked on a validation set, correcting biases such as Pixtral associating professional attire with economic framing (p. 4). Text extraction was evaluated against the MFC benchmark (using the top-3 most frequent annotator frames as gold labels), and 600 images were manually annotated by two authors, with agreement assessed via Krippendorff's alpha and mean Jaccard Index (pp. 4–5). A "Fightin' Words" lexical analysis identified bigrams most associated with image versus text frames (p. 6).
 
 ## Findings
 
-- On the MFC benchmark, 95.7% of articles had at least one overlapping frame between model and human labels, with a micro-averaged F1 of 0.5 (precision 0.42, recall 0.62) (p. 4).
-- Image inter-annotator agreement was Krippendorff's alpha 0.393 and mean Jaccard Index 0.614; model predictions matched at least one human frame 84.2% of the time (p. 5).
-- Texts express more frames than images, averaging 3.6 predicted frames per text versus 1.3 per image (p. 5).
-- Economic and policy frames appear more frequently in text, while capacity & resources and culture are more prevalent in images (p. 5).
-- A PMI matrix shows frequent text–image alignment (a visible diagonal) but many intuitive deviations, e.g., quality-of-life images accompanying economically framed text (p. 6).
-- For immigration, text favors crime, external regulation, and economic framing, while images use capacity & resources and public opinion framing (p. 7).
-- Right-leaning publishers emphasize security & defense in immigration coverage and frame immigrants as an economic burden or national security threat, while left and center emphasize humanitarian crisis (p. 8).
-- Bigrams associated with image frames tend to be concrete and single-meaning compared to text frames (p. 7).
+- On the MFC benchmark, 95.7% of articles shared at least one frame between model and human labels, with a micro-averaged F1 of 0.5 (p. 4).
+- Image annotation agreement was Krippendorff's alpha 0.393 and mean Jaccard Index 0.614; model predictions matched at least one human frame 84.2% of the time (p. 5).
+- Text expresses more frames than images on average — 3.6 predicted frames per text versus 1.3 per image (p. 5).
+- Economic and policy frames appear more often in text, while capacity & resources and culture frames are more prevalent in images (p. 5).
+- Text and image frames often align (a diagonal in the PMI matrix) but with many intuitive deviations (p. 6).
+- For immigration, text emphasizes crime, external regulation, and economic framing, while images emphasize capacity & resources and public opinion framing (p. 7).
+- Right-leaning publishers emphasize security & defense and frame immigrants as an economic burden or national security threat, while left- and center-leaning outlets emphasize humanitarian crisis (p. 8).
+- Bigrams associated with image frames tend to be more concrete and single-meaning than those tied to text frames (p. 7).
 
 ## Limitations
 
-- The method assumes both text and image contribute meaningfully to framing, but one modality may dominate; evaluating modality dominance when signals conflict remains an open problem (p. 8).
-- It assumes equal salience across all predicted frames within an article; salience-ordering experiments produced noisy outputs with no suitable evaluation dataset (p. 8).
-- Interpretability of automated predictions is limited and does not fully replicate qualitative human analysis (p. 8).
-- Generalizability to other media contexts or platforms needs further investigation, and static models cannot track dynamic news (p. 8).
-- Models are sensitive to prompting, over-rely on surface-level visual features, and may encode societal biases (pp. 8–9).
+- The method assumes both modalities contribute meaningfully, but one may dominate; evaluating modality dominance remains an open problem.
+- It assumes equal salience across predicted frames; salience-ordering experiments were noisy with no suitable evaluation dataset.
+- Interpretability of automated predictions is limited and does not fully replicate qualitative human analysis.
+- Generalizability to other media contexts or platforms is unverified, and models are static while news is dynamic.
+- Models are sensitive to prompting, over-rely on surface-level visual features, and may encode societal biases.
 
 ## Connections
 
-This paper sits at the intersection of framing theory and computational social science, building directly on Entman's and De Vreese's conceptions of framing and the Media Frames Corpus tradition. It is methodologically kin to other work applying large language models to classify political and social-media content at scale, such as [[Le-Mens2025-qz]] on using LLMs to measure concepts in text; its concern with media bias and partisan narrative construction also connects to the broader literature on polarization and selective exposure represented by [[Iyengar2019-jj]].
+This paper sits at the intersection of computational methods and misinformation/information-disorder research, extending LLM- and VLM-based content analysis to the understudied visual dimension of news framing. Its focus on how partisan outlets frame contested issues like immigration connects it to broader work on media polarization and misinformation in the news ecosystem, though none of the listed papers share its specific multi-modal framing methodology.
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Arora2025-tx.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)

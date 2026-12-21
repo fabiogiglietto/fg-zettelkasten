@@ -1819,9 +1819,9 @@
         "information-disorder-and-misinformation"
       ],
       "pdf_source": "drive",
-      "content_hash": "87e44b8281a1c39f523cecaed8c518cab3c0da92cefa68fd22684ef0045a6d08",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T12:51:37.490657+00:00",
+      "content_hash": "05c111f14c1de7be0f300d2d5c99867e5871d606bd5f4ff5df525ef9451c89c4",
+      "podcast_linked": true,
+      "last_processed": "2026-12-21T16:44:08.892240+00:00",
       "assign_fp": "fc78cba197ed888a1344012a7aa820225f3f561fc74ea47726022603498686f5"
     },
     "bibtex:Brown2025-jk": {
