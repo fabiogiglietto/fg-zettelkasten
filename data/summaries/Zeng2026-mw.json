@@ -1,0 +1,25 @@
+{
+  "abstract": "This paper introduces TempGT-LLM (Temporal Graph-Text LLM), a behavioral language modeling framework for detecting coordinated inauthentic behavior (CIB) on social platforms. The framework targets the challenge that CIB evades conventional detectors through diverse adversarial tactics and that ground-truth labels are scarce. It leverages campaign-specific, unnatural and systematic misalignment in narrative-structural co-evolution as temporal-dynamics-aware discriminative features.",
+  "key_claims": [
+    "Coordinated inauthentic behavior can be detected by identifying unnatural, systematic misalignment between narrative evolution and structural (network) evolution within campaigns.",
+    "This narrative-structural co-evolution misalignment serves as a temporal-dynamics-aware discriminative signal for distinguishing coordinated from authentic behavior.",
+    "A behavioral language modeling approach combining temporal graph and text representations can address the limitations posed by adversarial tactics and label scarcity."
+  ],
+  "methods": [
+    "Proposes TempGT-LLM, a Temporal Graph-Text LLM behavioral language modeling framework.",
+    "Models narrative-structural co-evolution over time as discriminative features.",
+    "Adopts a positive-guided approach (abstract truncated before full detail is given)."
+  ],
+  "findings": [],
+  "contributions": [
+    "Introduces the TempGT-LLM framework for CIB detection.",
+    "Frames campaign-specific narrative-structural co-evolution misalignment as a usable discriminative feature.",
+    "Addresses label scarcity and adversarial evasion limitations of conventional supervised CIB detectors."
+  ],
+  "limitations": [
+    "Supervised detection methods are limited by the scarcity of ground-truth labels for CIB (motivating problem noted by the authors).",
+    "Conventional detectors are evaded by diverse adversarial tactics (motivating problem noted by the authors)."
+  ],
+  "framing": "The paper positions itself within research on coordinated inauthentic behavior detection on social media, bridging temporal graph modeling, narrative/text analysis, and large language models to overcome adversarial evasion and label scarcity faced by supervised detectors.",
+  "pdf_source": "abstract_only"
+}
