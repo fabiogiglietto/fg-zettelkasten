@@ -1867,9 +1867,9 @@
         "election-campaigns-and-political-communication"
       ],
       "pdf_source": "drive",
-      "content_hash": "65bf3d9fd5e4ee6ff8560f891d541632316fce9e6bbb51a481e87107f9747ab7",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:06:29.161012+00:00",
+      "content_hash": "98dc5977e1e74273b4a8735fdc66040a19c3711db9a247d1443aab5a148d5d0a",
+      "podcast_linked": true,
+      "last_processed": "2026-12-22T14:59:03.512499+00:00",
       "assign_fp": "de1005d95cdf8d4113b7bdbd0178bbca3cf5859c350baa48e7549151a7de03e7"
     },
     "bibtex:Pante2025-pq": {
@@ -1879,9 +1879,9 @@
         "computational-methods-and-tools"
       ],
       "pdf_source": "drive",
-      "content_hash": "a546db8afb8da44c77f6637236c6cc017b3fcb4871dfa5f9b05af7fa7342b8db",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:27:34.783647+00:00",
+      "content_hash": "3fbbf2b19298ce8088e864d3fc5c67b14d22dff3415c1d5c2a5ac5eaf5df1e18",
+      "podcast_linked": true,
+      "last_processed": "2026-12-22T14:59:19.313530+00:00",
       "assign_fp": "9bf64664d5c2704fd9dc9530d6157bb5315cff1e6831e2c4c060681c4ef7bbcf"
     },
     "bibtex:Hurcombe2025-cs": {
