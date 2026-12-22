@@ -64,6 +64,7 @@ Detection and analysis of coordinated link sharing and inauthentic network activ
 - [[Starbird2019-qv]]
 - [[Thiele2025-ol]]
 - [[Yang2025-iv]]
+- [[Zeng2026-mw]]
 - [[Zhao2025-ny]]
 
 ## All papers (Dataview)

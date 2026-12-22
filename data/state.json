@@ -5845,10 +5845,27 @@
       "content_hash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
       "podcast_linked": false,
       "last_processed": "2026-12-21T14:21:20.252509+00:00"
+    },
+    "bibtex:Zeng2026-mw": {
+      "note_path": "Papers/Zeng2026-mw.md",
+      "topics": [
+        "coordinated-inauthentic-behavior",
+        "computational-methods-and-tools"
+      ],
+      "assign_fp": "df388d998f8ad7d4e2be24d4ce2c40278f21008c0e2843591e014f16312696c9",
+      "doi": "10.1109/tcss.2026.3758239",
+      "title": "Detecting coordinated inauthentic behavior via behavioral language modeling of narrative-structural co-evolution",
+      "pdf_source": "abstract_only",
+      "content_hash": "66f829d3bad5d20fe1cdc4eff56d3bd32e6acebc75998103669725d458954d26",
+      "podcast_linked": false,
+      "slack_posted": false,
+      "slack_pending": true,
+      "social_pending": true,
+      "last_processed": "2026-12-22T12:25:50.282220+00:00"
     }
   },
   "last_full_cluster": "2026-12-21T12:00:40.486337+00:00",
-  "papers_since_cluster": 0,
+  "papers_since_cluster": 1,
   "register_signals_hash": "6503d52523dec8e5d9f3af8219eec90a7e3c149ba20fcc61ba58ed17db83ea5c",
   "emergent_fp": "69fb8ff40ef635c2da533b2f363d30adb3163c69dc54678cce741923f6af33f6",
   "structure_fps": {
