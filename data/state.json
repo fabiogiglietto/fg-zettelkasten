@@ -1939,9 +1939,9 @@
         "information-disorder-and-misinformation"
       ],
       "pdf_source": "drive",
-      "content_hash": "cc9d26c30f78f08cf0c24e1fc990385b9f7cef8ea7c06e2f0c4927493db2caa2",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:08:47.273570+00:00",
+      "content_hash": "b883493deea0216d26430aef7404b51e9286cdeb07ea5378bab3ab43b81735d9",
+      "podcast_linked": true,
+      "last_processed": "2026-12-23T10:23:19.108966+00:00",
       "assign_fp": "9936e42e6443689a67bc18b169efa88432bcdc6e2278d6fe8b2d0af867f9ecf7"
     },
     "bibtex:McNally2025-dn": {
@@ -1963,9 +1963,9 @@
         "political-polarization-and-partisanship"
       ],
       "pdf_source": "drive",
-      "content_hash": "21bb3fa32314a739f3b1a108420584138bbe51049d061ec510ab774078673b4e",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:32:25.641869+00:00",
+      "content_hash": "49926c6d9cda746d13e17ef0415bdf75b8a4cde61f912be9f43bf6370b863a2e",
+      "podcast_linked": true,
+      "last_processed": "2026-12-23T10:23:03.300735+00:00",
       "assign_fp": "50efcdaba71bc0fb72a20c86e7a8aa4e7222da8ce41334a0455abcf2f90083f3"
     },
     "bibtex:Tornberg2025-ir": {
