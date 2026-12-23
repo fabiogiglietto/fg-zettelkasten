@@ -40,7 +40,27 @@ def load_config(path: str = "config.yml") -> dict:
     if not cfg_path.is_absolute():
         cfg_path = ROOT / cfg_path
     with open(cfg_path) as fh:
-        return yaml.safe_load(fh)
+        cfg = yaml.safe_load(fh)
+    _require_own_config(cfg)
+    contact = os.environ.get("CONTACT_EMAIL")
+    if contact:
+        openalex = cfg.setdefault("supersede", {}).setdefault("openalex", {})
+        openalex["mailto"] = openalex.get("mailto") or contact
+    return cfg
+
+
+def _require_own_config(cfg: dict) -> None:
+    """Stop a copy of the repo that still carries the original's config.yml.
+
+    Only GitHub Actions says which repo is running; local runs are not checked.
+    """
+    running = os.environ.get("GITHUB_REPOSITORY")
+    named = (cfg.get("skill") or {}).get("repo")
+    if running and named and running.lower() != named.lower():
+        raise SystemExit(
+            f"config.yml describes {named}, but this is {running}. "
+            "Edit it for your own kasten first (see README)."
+        )
 
 
 # --- helpers --------------------------------------------------------------
@@ -1129,7 +1149,7 @@ def cmd_update(cfg: dict, args) -> int:
 
     # Duplicate safety net (multi-user archive): a brand-new id may refer to a
     # paper already in the vault under a different id — e.g. a team-mate's Slack
-    # submission of a paper Fabio already curates. team-toread replies "already
+    # submission of a paper the owner already curates. team-toread replies "already
     # in the archive" at ingest time, but races/older notes can slip through, so
     # we also skip here by normalized DOI/title. Changed papers keep their id and
     # are never deduped.
@@ -1364,7 +1384,7 @@ def cmd_update(cfg: dict, args) -> int:
                 time.sleep(0.5)  # incoming-webhook rate limit is ~1/s
 
     # --- Own publications -------------------------------------------------
-    # Fabio's own papers (from fabiogiglietto.github.io), processed as a
+    # The owner's own papers (inputs.own_publications_url), processed as a
     # second source: vault notes only, never a Slack digest (they are not a
     # reading list). Eligible papers are recent or well-cited; a per-run cap
     # keeps the first backfill from being a cost spike.
@@ -2187,7 +2207,7 @@ def cmd_export_site(cfg: dict, args) -> int:
     topics = topics_client.load_topics(_abs(cfg["paths"]["topics_file"]))
     state = state_mod.load_state(_abs(cfg["paths"]["state_file"]))
 
-    site_title = cfg.get("vault", {}).get("site_title", "fg-zettelkasten")
+    site_title = cfg.get("vault", {}).get("site_title", "Zettelkasten")
     skill = cfg.get("skill") or {}
     stats = site_export.export_site(vault_dir, content_dir, subdirs, topics,
                                     state, site_title=site_title,

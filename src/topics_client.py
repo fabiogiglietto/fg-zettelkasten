@@ -1,5 +1,5 @@
 """Build the topic register — the Luhmann *Schlagwortregister* — from the user's
-research agenda published on fabiogiglietto.github.io.
+research agenda published on their website (`inputs.github_io_base`).
 
 Signals are fetched live from the published repo, never the local working copy.
 """

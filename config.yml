@@ -1,5 +1,10 @@
 # fg-zettelkasten configuration
 # CLI arguments override these values.
+#
+# This file describes one kasten. For your own, replace every URL, name and id
+# below (README, "Running your own kasten"). On GitHub Actions the pipeline
+# stops until `skill.repo` names the repository it runs in, so an unedited copy
+# cannot run as this one. Private values are repo secrets, never here.
 
 inputs:
   # toread enriched JSON Feed — GitHub Contents API, served fresh. The raw
@@ -250,8 +255,9 @@ supersede:
     # upstream bibtex key, so its note is upgraded in place (new DOI + venue,
     # old DOI kept as `preprint_doi`) rather than replaced.
     enabled: true
-    # OpenAlex's polite pool — no API key, just a contact address.
-    mailto: "fabio.giglietto@gmail.com"
+    # OpenAlex's polite pool — no API key, just a contact address. Left empty
+    # here: the CONTACT_EMAIL environment variable (a repo secret) fills it in.
+    mailto: ""
     # Per-run cap; the scan is ordered oldest-check-first so it rotates through
     # the backlog rather than re-asking about the same few notes.
     max_lookups_per_run: 15
@@ -265,8 +271,8 @@ retractions:
   # or a correction only flags the note. Every active DOI is checked each run —
   # a few batched requests, no key.
   enabled: true
-  # Crossref polite pool; falls back to supersede.openalex.mailto when unset.
-  mailto: "fabio.giglietto@gmail.com"
+  # Crossref polite pool; falls back to supersede.openalex.mailto (CONTACT_EMAIL).
+  mailto: ""
   # Tell #toread when a paper it was sent is retracted (needs slack.enabled and
   # the SLACK_WEBHOOK_URL secret).
   slack_notice: true

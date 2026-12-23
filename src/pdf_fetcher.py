@@ -1,8 +1,7 @@
 """Download a PDF from a public URL and extract its text.
 
 Used for the author's own publications: their green open-access PDF lives at a
-public URL (resolved from ORA by fabiogiglietto.github.io's own-publications
-feed) rather than in the Paperpile Drive folder that `drive_client` reads.
+public URL (resolved by the website's own-publications feed) rather than in the Paperpile Drive folder that `drive_client` reads.
 """
 from __future__ import annotations
 
