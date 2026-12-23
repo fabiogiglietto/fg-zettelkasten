@@ -1903,9 +1903,9 @@
         "election-campaigns-and-political-communication"
       ],
       "pdf_source": "drive",
-      "content_hash": "3870fc52d04ddb1c96f8e94eac43c88d8b1a748d2ebcb040fe43fc71131ea7ad",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T14:22:57.116183+00:00",
+      "content_hash": "c086218105790ef93fcb6725d08e70e57a71886ee0ad58a10935b5f346d8f060",
+      "podcast_linked": true,
+      "last_processed": "2026-12-23T14:46:43.542595+00:00",
       "assign_fp": "added4300232ad589512b481cbf1e7910aa6322ce02f01dae831e9d37e92e3ea"
     },
     "bibtex:Green2025-ap": {
@@ -2035,9 +2035,9 @@
         "survey-methodology-validity"
       ],
       "pdf_source": "drive",
-      "content_hash": "c64ad0a2a4c62203956e04b07c359d7db538ee7c42e6595634827448c9c5998b",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:00:00.065640+00:00",
+      "content_hash": "bb86cf5342d7371c8c1a7f3f34d606a23a2298f202cd6430b795a75c33697b5a",
+      "podcast_linked": true,
+      "last_processed": "2026-12-23T14:47:02.257141+00:00",
       "assign_fp": "12e420692fa40efc23feb9eb310a9da18971ccd1ec62c74c70902a95902f3244"
     },
     "bibtex:Luhring2025-od": {
