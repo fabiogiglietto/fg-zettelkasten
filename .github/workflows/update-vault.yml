@@ -108,6 +108,8 @@ jobs:
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
           OPS_SLACK_CHANNEL: ${{ vars.OPS_SLACK_CHANNEL }}
           RESUMMARIZE_KEYS: ${{ inputs.resummarize }}
+          # Contact address for the OpenAlex and Crossref polite pools.
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
         run: |
           # The OIDC assertion is single use: Anthropic burns its `jti` on the
           # first token exchange and rejects a replay with `jti_reused`. Each
@@ -171,7 +173,7 @@ jobs:
 
       # Summarize leg only: kick research-radio so it builds the podcast from
       # the summary just committed. The update leg ends the chain — no dispatch.
-      - name: Trigger research-radio
+      - name: Trigger the podcast repo
         # Skipped outright where there is no podcast leg. The MINE fork has
         # none — research-radio never sources the Slack-inbox folder, so a
         # team paper never gets an episode — and its dispatch token has no
@@ -187,11 +189,19 @@ jobs:
         if: >-
           github.event.action == 'pipeline-summarize'
           && vars.PODCAST_CHAIN_ENABLED != 'false'
+          && vars.PIPELINE_DISPATCH_REPO != ''
         uses: peter-evans/repository-dispatch@v4
         with:
           token: ${{ secrets.PIPELINE_DISPATCH_TOKEN }}
-          repository: fabiogiglietto/research-radio
+          repository: ${{ vars.PIPELINE_DISPATCH_REPO }}
           event-type: pipeline-tick
+
+      - name: Warn when no podcast repo is configured
+        if: >-
+          github.event.action == 'pipeline-summarize'
+          && vars.PODCAST_CHAIN_ENABLED != 'false'
+          && vars.PIPELINE_DISPATCH_REPO == ''
+        run: echo "::warning::PIPELINE_DISPATCH_REPO is not set, so no podcast repo is notified."
 
       # Publish the vault as a public website (Quartz -> GitHub Pages).
       # Built fresh from the working tree just committed above; the generated

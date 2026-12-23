@@ -156,7 +156,7 @@ def structure_fingerprint(
 
 # --- Duplicate detection ---------------------------------------------------
 # In a multi-user archive two different bibtex ids can refer to the same paper
-# (e.g. a team-mate's Slack submission of a paper Fabio already curates). These
+# (e.g. a team-mate's Slack submission of a paper the owner already curates). These
 # normalizers + index let `update` skip a new id whose DOI or title already has
 # a note. The same normalization is mirrored upstream in team-toread's
 # slack_ingest so the in-Slack "already in the archive" reply and this

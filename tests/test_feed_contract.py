@@ -38,7 +38,7 @@ def test_vendored_schema_is_valid_json_schema():
 def test_valid_feed_passes(monkeypatch):
     monkeypatch.setattr(
         "src.feed_contract._load_schema",
-        lambda timeout=10: json.loads(Path(VENDORED_SCHEMA).read_text()),
+        lambda *a, **k: json.loads(Path(VENDORED_SCHEMA).read_text()),
     )
     validate_toread_feed(_valid_feed())  # must not raise
 
@@ -47,7 +47,7 @@ def test_nullable_fields_pass(monkeypatch):
     """date_published/content_text are null in practice for unenriched items."""
     monkeypatch.setattr(
         "src.feed_contract._load_schema",
-        lambda timeout=10: json.loads(Path(VENDORED_SCHEMA).read_text()),
+        lambda *a, **k: json.loads(Path(VENDORED_SCHEMA).read_text()),
     )
     feed = _valid_feed()
     feed["items"][0]["date_published"] = None
@@ -59,7 +59,7 @@ def test_team_attribution_fields_pass(monkeypatch):
     """The MINE chain adds submitted_by/_id — optional in the shared schema."""
     monkeypatch.setattr(
         "src.feed_contract._load_schema",
-        lambda timeout=10: json.loads(Path(VENDORED_SCHEMA).read_text()),
+        lambda *a, **k: json.loads(Path(VENDORED_SCHEMA).read_text()),
     )
     feed = _valid_feed()
     feed["items"][0]["_slack_suggestion"] = {
@@ -74,7 +74,7 @@ def test_team_attribution_fields_pass(monkeypatch):
 def test_broken_feed_raises(monkeypatch):
     monkeypatch.setattr(
         "src.feed_contract._load_schema",
-        lambda timeout=10: json.loads(Path(VENDORED_SCHEMA).read_text()),
+        lambda *a, **k: json.loads(Path(VENDORED_SCHEMA).read_text()),
     )
     feed = _valid_feed()
     feed["items"][0].pop("id")
@@ -87,7 +87,7 @@ def test_broken_feed_raises(monkeypatch):
 def test_bad_id_format_raises(monkeypatch):
     monkeypatch.setattr(
         "src.feed_contract._load_schema",
-        lambda timeout=10: json.loads(Path(VENDORED_SCHEMA).read_text()),
+        lambda *a, **k: json.loads(Path(VENDORED_SCHEMA).read_text()),
     )
     feed = _valid_feed()
     feed["items"][0]["id"] = "doi:10.1/xyz"  # join key must be bibtex:<key>
@@ -99,7 +99,7 @@ def test_classic_flag_passes(monkeypatch):
     """toread's `_classic` flag (Paperpile Classics folder) is additive."""
     monkeypatch.setattr(
         "src.feed_contract._load_schema",
-        lambda timeout=10: json.loads(Path(VENDORED_SCHEMA).read_text()),
+        lambda *a, **k: json.loads(Path(VENDORED_SCHEMA).read_text()),
     )
     feed = _valid_feed()
     feed["items"][0]["_classic"] = True

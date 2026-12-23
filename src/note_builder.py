@@ -116,6 +116,18 @@ def render_citation_block(paper) -> str:
     return "\n".join(lines)
 
 
+_GITHUB_RELEASE = re.compile(r"^https://github\.com/([^/]+)/([^/]+)/releases/")
+
+
+def _podcast_credit(audio_url: str) -> str:
+    """The show, linked to its GitHub Pages site when the audio reveals it."""
+    match = _GITHUB_RELEASE.match(audio_url)
+    if not match:
+        return "podcast"
+    owner, repo = match.groups()
+    return f"[{repo}](https://{owner.lower()}.github.io/{repo}/)"
+
+
 def render_podcast_block(episode: Optional[dict], kind: Optional[str] = None) -> str:
     """The `## Podcast` section for a paper note, or "" when no episode exists.
 
@@ -134,10 +146,7 @@ def render_podcast_block(episode: Optional[dict], kind: Optional[str] = None) ->
             platforms.append(f"[Spotify]({episode['spotify_url']})")
         if episode.get("apple_url"):
             platforms.append(f"[Apple Podcasts]({episode['apple_url']})")
-    lead = (
-        "A [research-radio](https://fabiogiglietto.github.io/research-radio/) "
-        "episode discusses this paper:"
-    )
+    lead = f"A {_podcast_credit(episode['audio_url'])} episode discusses this paper:"
     if not platforms:
         # MP3 alone — keep the plain "Listen" form.
         body = f"{lead} [Listen]({episode['audio_url']})"

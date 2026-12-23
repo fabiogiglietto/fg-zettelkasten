@@ -43,6 +43,27 @@ cp .env.example .env        # then fill in the keys
 service-account JSON with read access to Paperpile's Drive folder — the same
 account research-radio uses) and `GOOGLE_DRIVE_FOLDER_ID`.
 
+### Running your own kasten
+
+This repository is both reusable code and a live kasten. What belongs to the
+kasten is in `config.yml`, `vault/`, `data/`, `quartz/quartz.config.ts` (site
+title and address) and `.claude/skills/zettel-paper/`; the rest is code.
+
+In a copy, empty `vault/` and `data/`, then:
+
+1. Replace the URLs, names and ids in `config.yml` and `quartz/quartz.config.ts`.
+   On GitHub Actions the pipeline stops with an error until `skill.repo` in
+   `config.yml` names your repository.
+2. Set these under Settings → Secrets and variables → Actions:
+
+| Setting | Kind | Without it |
+|---------|------|------------|
+| `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`, `ANTHROPIC_SERVICE_ACCOUNT_ID` | variables | no Claude access; the run fails |
+| `GOOGLE_CREDENTIALS_JSON`, `GOOGLE_DRIVE_FOLDER_ID` | secrets | no Drive PDFs |
+| `CONTACT_EMAIL` | secret | OpenAlex and Crossref are queried without a contact address |
+| `PIPELINE_DISPATCH_REPO` | variable | no podcast repo is notified; the run shows a warning |
+| `PIPELINE_DISPATCH_TOKEN` | secret | only needed with the variable above |
+
 ### Claude credentials: CI only
 
 The Anthropic API is reached through **Workload Identity Federation**, not an
@@ -215,3 +236,9 @@ Scaffold. Data-fetching modules are implemented; LLM-driven steps
 `themes.*`, `note_builder.build_paper_note` / `build_structure_note`, the
 `claude_client` SDK calls, and the `main.py` command bodies) are stubbed with
 `NotImplementedError` and pointers to the implementation plan.
+
+## License
+
+The code is released under the [MIT License](LICENSE). It does not cover the
+notes and summaries in `vault/` and `data/`, which describe and quote other
+people's papers. Quartz, in `quartz/`, has its own [license](quartz/LICENSE.txt).

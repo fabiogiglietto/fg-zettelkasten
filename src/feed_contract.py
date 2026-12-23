@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 from pathlib import Path
 
 import jsonschema
@@ -22,9 +23,9 @@ import requests
 
 logger = logging.getLogger(__name__)
 
-SCHEMA_URL = (
-    "https://raw.githubusercontent.com/fabiogiglietto/toread/main/"
-    "schema/feed.schema.json"
+# Owner and repo of a feed served from GitHub (Contents API or raw CDN).
+_GITHUB_FEED = re.compile(
+    r"^https://(?:api\.github\.com/repos|raw\.githubusercontent\.com)/([^/]+/[^/]+)/"
 )
 VENDORED_SCHEMA = Path(__file__).resolve().parent.parent / "schema" / "feed.schema.json"
 
@@ -33,10 +34,21 @@ class FeedContractError(ValueError):
     """The fetched feed violates the published contract."""
 
 
-def _load_schema(timeout: int = 10) -> dict:
+def schema_url(feed_url: str) -> str:
+    """Where the feed's producer publishes its schema, or "" when unknown."""
+    match = _GITHUB_FEED.match(feed_url)
+    if not match:
+        return ""
+    return (f"https://raw.githubusercontent.com/{match[1]}/main/"
+            "schema/feed.schema.json")
+
+
+def _load_schema(url: str = "", timeout: int = 10) -> dict:
     """Published schema first (always current), vendored copy as fallback."""
+    if not url:
+        return json.loads(VENDORED_SCHEMA.read_text(encoding="utf-8"))
     try:
-        resp = requests.get(SCHEMA_URL, timeout=timeout)
+        resp = requests.get(url, timeout=timeout)
         resp.raise_for_status()
         return resp.json()
     except Exception as exc:
@@ -47,9 +59,11 @@ def _load_schema(timeout: int = 10) -> dict:
             return json.load(f)
 
 
-def validate_toread_feed(feed_data: dict, max_errors: int = 10) -> None:
+def validate_toread_feed(
+    feed_data: dict, feed_url: str = "", max_errors: int = 10
+) -> None:
     """Raise FeedContractError if the feed violates the contract."""
-    validator = jsonschema.Draft202012Validator(_load_schema())
+    validator = jsonschema.Draft202012Validator(_load_schema(schema_url(feed_url)))
     errors = sorted(validator.iter_errors(feed_data), key=lambda e: e.json_path)
     if errors:
         details = "; ".join(

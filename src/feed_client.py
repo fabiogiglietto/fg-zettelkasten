@@ -189,7 +189,7 @@ def fetch_feed(url: str, timeout: int = 30) -> list[Paper]:
     resp = get_with_retries(url, headers=github_raw_headers(), timeout=timeout)
     data = resp.json()
     # Contract gate: abort before any vault/state mutation on drift.
-    validate_toread_feed(data)
+    validate_toread_feed(data, url)
     return [_item_to_paper(it) for it in data.get("items", [])]
 
 
@@ -197,7 +197,7 @@ def fetch_own_publications(url: str, timeout: int = 30) -> list[Paper]:
     """Fetch the own-publications JSON Feed -> `Paper` objects (is_own=True).
 
     Same JSON Feed 1.1 shape as the toread feed (so `_item_to_paper` is reused),
-    published by fabiogiglietto.github.io. `url` is a raw.githubusercontent.com
+    published by the owner's website. `url` is a raw.githubusercontent.com
     URL — the ~5-min CDN cache is harmless here, own papers change rarely.
     """
     resp = get_with_retries(url, timeout=timeout)

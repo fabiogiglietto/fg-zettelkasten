@@ -203,7 +203,7 @@ def skill_section(skill: dict, site_title: str) -> list[str]:
     skill and the download that a fork actually ships.
     """
     name = skill.get("name", "zettel-paper")
-    repo = skill.get("repo", "fabiogiglietto/fg-zettelkasten")
+    repo = skill["repo"]
     bundle = skill.get("bundle", "zettel-paper-skill.zip")
     repo_url = f"https://github.com/{repo}"
     fulltext = (
@@ -274,7 +274,7 @@ def build_index(
     structures_dir: str,
     recent_papers: list[tuple[str, dict]],
     papers_dir: str,
-    site_title: str = "fg-zettelkasten",
+    site_title: str = "Zettelkasten",
     skill: dict | None = None,
 ) -> str:
     """Render `content/index.md`: a homepage listing recent papers, Topics and Structures.
@@ -369,7 +369,7 @@ def export_site(
     subdirs: list[str],
     topics: list[dict],
     state: dict,
-    site_title: str = "fg-zettelkasten",
+    site_title: str = "Zettelkasten",
     skill: dict | None = None,
 ) -> dict:
     """Populate `content_dir` from the vault and write the homepage.
