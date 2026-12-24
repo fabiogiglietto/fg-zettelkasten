@@ -5858,8 +5858,7 @@
       "pdf_source": "abstract_only",
       "content_hash": "66f829d3bad5d20fe1cdc4eff56d3bd32e6acebc75998103669725d458954d26",
       "podcast_linked": false,
-      "slack_posted": false,
-      "slack_pending": true,
+      "slack_posted": true,
       "last_processed": "2026-12-22T12:25:50.282220+00:00",
       "social": {
         "mastodon": {
