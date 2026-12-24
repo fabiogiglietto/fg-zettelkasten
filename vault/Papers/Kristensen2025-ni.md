@@ -9,7 +9,7 @@ topics: [political-polarization-and-partisanship, computational-methods-and-tool
 citation_count: 0
 open_access: false
 source_url: https://scholar.google.com/scholar?q=Platform%20polarization.%20Do%20alternative%20platforms%20drive%20discursive%20polarization%3F
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Kristensen2025-ni.mp3
 pdf_available: true
 discovery_date: 2025-01-01T00:00:00Z
 ---
@@ -22,35 +22,43 @@ discovery_date: 2025-01-01T00:00:00Z
 
 ## Summary
 
-This paper asks whether alternative platforms (Telegram, Gab, Vkontakte, 4Chan) drive more polarizing discourse than mainstream platforms (Facebook, Twitter/X, Reddit) when the *same* content is shared on both. Studying Germany from 2019 to 2022, Kristensen operationalizes "discursive polarization" at the micro level by comparing accompanying post text for identical URLs shared across platform types, treating divergences in framing of the same content as explicit instances of polarization (p. 4). Drawing on the concepts of discursive polarization (Brüggemann and Meyer) and destructive polarization (Esau et al.), the study distinguishes ideological, affective, and factual belief polarization, and finds that affective and factual belief polarization are predominantly driven by alternative platforms — with factual belief polarization surging at the onset of the COVID-19 pandemic (p. 2). It argues that alignment with problematic external sources, rather than dismissal of mainstream sources, is the stronger driver, and that platform-driven polarization correlates only weakly with user engagement.
+This paper asks whether alternative platforms — those characterized by low content moderation and high anonymity — drive *discursive* polarization relative to mainstream platforms. Studying German political discourse between 2019 and 2022, Kristensen compares posts that share the *same URL* across mainstream (Facebook, Twitter/X, Reddit) and alternative (Telegram, Gab, Vkontakte, 4Chan) platforms, treating differences in how the same link is discussed as explicit instances of discursive polarization (p. 4). Using an LLM-assisted, strictly comparative classification scheme, it distinguishes three forms of polarization — ideological, affective, and factual belief — and finds that affective and especially factual belief polarization are predominantly driven by alternative platforms, with factual belief polarization surging during the COVID-19 pandemic (p. 2). The analysis further argues that alignment with problematic or hyper-partisan external sources, rather than dismissal of mainstream ones, is the stronger driver, and that platform-driven polarization is only weakly tied to user engagement.
 
 ## Key Contributions
 
-- Directly compares discourse surrounding the *same URL* across multiple alternative and mainstream platforms, addressing a gap in cross-platform information-flow research.
-- Introduces **factual belief polarization** (contesting the validity of facts, conspiratorial narratives) alongside ideological and affective polarization within a discursive-polarization framework (p. 5).
-- Demonstrates a novel **strictly comparative LLM-assisted classification** method, grounded in judgment research suggesting comparative evaluations are less biased than nominal or numerical scales (p. 10).
-- Shows that platform-driven polarization can become entrenched after a major event rather than remaining stable or fleeting.
-- Finds that alignment with external problematic sources, not dismissal of mainstream sources, drives polarization (p. 18).
+- Directly compares discourse around the *same URL* across multiple alternative and mainstream platforms, advancing cross-platform polarization research.
+- Introduces **factual belief polarization** as a distinct category alongside ideological and affective polarization within a discursive polarization framework.
+- Demonstrates a novel, strictly comparative LLM-assisted classification method designed to reduce the bias of nominal or numerical rating scales (p. 10).
+- Shows that polarization driven by alternative platforms can become *entrenched* after major events (e.g. the pandemic) rather than remaining stable or transient.
+- Reveals that alignment with external problematic sources, not dismissal of mainstream sources, drives polarization.
 
 ## Methods
 
-Approximately 50 million posts were collected across seven platforms from ~138,000 public accounts that had shared German alternative news, covering 2019–2022 (p. 9). A systematic random sample of 20,000 URLs appearing on at least three platforms yielded ~1.3 million posts; pairs of posts sharing the same URL were then compared by a fine-tuned OpenAI GPT-4o-mini model under a strictly comparative prompt that classified each pair as showing ideological, affective, or factual belief polarization, or no significant difference (p. 10). About 2.5 million post pairs were compared. A multilevel (mixed-effects) OLS regression used platform as the grouping variable, the 15 pairwise polarization outcomes as predictors, and source type as a control to test engagement effects (p. 12). Reliability was assessed via machine–machine (Krippendorff's alpha 0.91) and machine–human (alpha 0.80) agreement (p. 13).
+- Collected ~50 million posts across seven platforms from ~138,000 public accounts that had shared German alternative news, covering 2019–2022 (p. 9).
+- Drew a systematic random sample of 20,000 URLs appearing on at least three platforms, yielding ~1.3 million posts for comparison (p. 9).
+- Fine-tuned an OpenAI GPT-4o-mini model to perform strictly *comparative* classification of post pairs sharing the same URL, flagging ideological, affective, or factual belief polarization across ~2.5 million pairs; the comparative design draws on judgment research showing comparative evaluations are less biased than nominal or numerical scales (p. 10).
+- Used a multilevel (mixed-effects) OLS regression with platform as the grouping variable, polarization outcomes as predictors, and source type as a control to test engagement effects (p. 12).
+- Assessed reliability via machine–machine (Krippendorff's α = 0.91) and machine–human (α = 0.80) agreement (p. 13).
 
 ## Findings
 
-- Affective (H2B) and factual belief (H2C) polarization were confirmed as driven by alternative platforms; ideological polarization (H2A) was only partially supported, being slightly higher on mainstream platforms, possibly due to more references to established institutions and policies (p. 14).
-- The most common outcome across all platforms and comparisons was **no significant polarization** (p. 15).
-- Factual belief polarization driven by alternative platforms surged sharply from April 2020 with pandemic lockdowns, while mainstream-only platforms showed only a slight increase — confirming H1 (p. 15).
-- Gab and Vkontakte were most associated with affective polarization; Telegram and Vkontakte with factual belief polarization; 4Chan drove the least (likely because it is not used for news/URL sharing) (p. 15).
-- Problematic content drove factual belief polarization more strongly than mainstream news, so H3 (no variation across source types) was rejected; alignment with problematic sources mattered more than dismissal of mainstream ones (p. 18).
-- Factual belief polarization driven by alternative platforms was only a weak predictor of user engagement (partly confirming H4); links to mainstream media were the single strongest predictor of engagement (p. 18).
+- Affective (H2B) and factual belief (H2C) polarization were confirmed as driven by alternative platforms, while ideological polarization (H2A) was slightly higher on mainstream platforms (p. 14).
+- Across all platforms, the most common outcome was *no* significant polarization (p. 15).
+- Factual belief polarization on alternative platforms surged sharply from April 2020, coinciding with pandemic lockdowns, confirming H1 (p. 15).
+- Problematic content drove factual belief polarization more strongly than mainstream news, so H3 (no variation across source types) was rejected (p. 18).
+- Factual belief polarization from alternative platforms was only a weak predictor of user engagement (partially confirming H4); mainstream media links were the strongest engagement predictor (p. 18).
+- Gab and Vkontakte were more associated with affective polarization; Telegram and Vkontakte with factual belief polarization; 4Chan drove the least (p. 15).
 
 ## Limitations
 
-- LLM-assisted classification is inexact; human–machine reliability (0.80) was lower than machine–machine and based on a small sample, casting doubt on generalizability (p. 21).
-- Telegram dominates the overall results, limiting balanced platform representation (though Vkontakte and Gab aligned closely with it) (p. 21).
-- Findings should not be read as a causal claim that alternative platforms themselves directly cause polarization; complex socio-technical processes lie beyond the study's scope (p. 21).
+- LLM-assisted classification is inexact, and the lower machine–human agreement (α = 0.80), based on a small sample, casts doubt on generalizability (p. 21).
+- Telegram dominates the overall results, limiting balanced platform representation (p. 21).
+- Results should not be read as evidence that alternative platforms *causally* produce polarization (p. 21).
 
 ## Connections
 
-This paper sits within a growing body of work on alternative/fringe platforms and destructive polarization; it builds directly on the discursive-polarization and destructive-polarization frameworks that also animate [[Esau2025-tf]], and on classic affective-polarization scholarship exemplified by [[Iyengar2019-jj]]. Its concern with how alternative platforms and migration/deplatforming reshape discourse connects to work on far-right and alternative-media ecosystems such as [[Heft2021-ky]], while its cross-platform URL-sharing design and engagement modelling link it to platform-affordance and cross-platform information-flow research including [[Gillespie2022-jx]].
+This paper sits within the research on alternative and hyper-partisan media ecosystems and their relation to polarization, connecting to work like [[Heft2021-ky]] on alternative news infrastructures and [[Esau2025-tf]], whose notion of destructive polarization it explicitly builds on. Its cross-platform, same-URL comparative design speaks to studies of cross-platform information flows such as [[Freelon2024-sc]] and [[Bruns2025-fz]], while its LLM-assisted comparative classification method relates to the computational-methods strand represented by [[Balluff2026-if]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Kristensen2025-ni.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)
