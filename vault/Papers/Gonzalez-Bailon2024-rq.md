@@ -6,10 +6,10 @@ year: 2024
 doi: 10.15195/v11.a41
 bibtex_key: Gonzalez-Bailon2024-rq
 topics: [misinformation-exposure-recalibration, election-campaigns-and-political-communication]
-citation_count: 16
+citation_count: 17
 open_access: false
 source_url: https://doi.org/10.15195/v11.a41
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Gonzalez-Bailon2024-rq.mp3
 pdf_available: true
 discovery_date: 2024-12-15T00:00:00Z
 ---
@@ -22,39 +22,43 @@ discovery_date: 2024-12-15T00:00:00Z
 
 ## Summary
 
-This paper offers an unusually comprehensive, platform-internal view of how (mis)information diffused on Facebook during the U.S. 2020 presidential election period (July 1, 2020 to February 1, 2021). Drawing on the diffusion trees of roughly 1.02 billion re-shared posts by U.S.-based adults, the authors — a Meta/academic collaboration — reconstruct the structure and reach of information spread and distinguish fact-checker-labeled misinformation from non-misinformation. Their central argument is that how misinformation spreads is not an intrinsic property of the content but a product of platform affordances and shifting content moderation regimes. They find misinformation spread more slowly, through narrow and deep peer-to-peer re-sharing chains sustained by a tiny minority of users, whereas non-misinformation spread mainly through one-to-many broadcasting via Pages. Crucially, periods of aggressive "break the glass" moderation coincided with sharp drops in the spread and reach of misinformation (p. 1).
+This paper offers a large-scale descriptive analysis of how information and misinformation diffused on Facebook during the U.S. 2020 presidential election period (July 1, 2020 to February 1, 2021). Reconstructing the diffusion trees of roughly 1 billion re-shared posts from U.S.-based adult accounts, the authors distinguish fact-checker-flagged misinformation from other content to show that the two follow distinct spreading mechanisms (p. 1). Misinformation spread more slowly through deep, narrow peer-to-peer chains sustained by a small committed minority, whereas non-misinformation spread mainly via one-to-many broadcasting from Pages. The central argument is that diffusion dynamics are contingent on platform affordances and shifting moderation policies rather than intrinsic properties of the content itself (p. 19).
 
 ## Key Contributions
 
-- First analysis to measure both diffusion structure *and* actual exposure (views) for the full set of posts — text, URLs, images, and videos — on a major platform, rather than inferring diffusion from retweet-to-root matching as in prior Twitter work (p. 4).
-- Shows empirically that misinformation and non-misinformation follow distinct diffusion mechanisms tied to platform affordances rather than intrinsic content properties.
-- Documents how shifting moderation regimes, including ad hoc "break the glass" measures, coincided with measurable changes in misinformation spread and reach during the election (p. 1).
-- Identifies an enforcement gap: because the "repeat offender" policy targeted Pages and Groups rather than users, a committed minority sustained peer-to-peer misinformation spread (p. 1).
-- Challenges prior Twitter-based findings (notably Vosoughi et al. 2018) by showing Facebook misinformation spread *more slowly* and received fewer views, though still reaching millions (p. 18).
+- First analysis to measure both diffusion structure and actual exposure (views) for the full set of posts — text, URLs, images, and videos — on a major platform.
+- Shows empirically that misinformation and non-misinformation follow distinct diffusion mechanisms tied to platform affordances rather than content properties.
+- Documents how shifting moderation regimes, including ad hoc "break the glass" measures, coincided with measurable changes in misinformation spread and reach during the election.
+- Identifies an enforcement gap targeting Pages and Groups that let a small minority of users sustain peer-to-peer misinformation spread.
+- Challenges prior Twitter-based findings by showing misinformation on Facebook spread more slowly and received fewer views, though still reaching millions.
 
 ## Methods
 
-The authors reconstructed diffusion as network trees, where an edge is created when a user clicks the re-share button on a prior post, and characterized trees by size, breadth, depth, and a structural virality index (p. 7). The full dataset covered ~1.02 billion posts re-shared at least once; for privacy, tree-level data were only available for posts shared ≥100 times — the "large trees" subset of 12.1 million posts (1.2 percent), which accounted for 54.5 percent of all views (p. 7). Misinformation was identified using third-party fact-checker ratings of "false" content, yielding ~114,000 misinformation trees (p. 10). An alternative "untrustworthy source" operationalization approximated Meta's repeat-offender policy. Analysis used CCDFs, OLS regressions with daily fixed effects, size-matched comparisons, and Kolmogorov–Smirnov tests across four moderation intervention periods, defined via a publicly reconstructed timeline of Facebook's "break the glass" measures with cut points at October 9, December 10, and January 1 (pp. 11, 15).
+The authors reconstructed diffusion trees for every post re-shared at least once by U.S.-based adult accounts in the window, totaling about 1.02 billion posts (p. 7). For privacy, tree-level data were only available for posts shared at least 100 times — the "large trees" subset of 12.1 million posts (1.2 percent), which nonetheless accounted for 54.5 percent of all views (p. 7). Trees were characterized by size, breadth, depth, and a structural virality index, with edges defined by a user clicking re-share (p. 7). Misinformation was identified via third-party fact-checker ratings of "false" content, labeling roughly 114,000 trees (p. 10). Comparisons used CCDFs, OLS with daily fixed effects, size-matched analyses, and Kolmogorov-Smirnov tests across four moderation intervention periods (p. 15), defined from a publicly reconstructed timeline of Facebook's "break the glass" measures with cut points on October 9, December 10, and January 1 (p. 11).
 
 ## Findings
 
-- Virality was rare: most diffusion chains activated few users close to the source, with most trees having breadth under 100 and depth under 5 (p. 11).
-- Large trees declined substantially over the window — about 30 percent overall, 70 percent for political trees, and 90 percent for misinformation trees between July and December (p. 11).
-- Most misinformation was posted by users, not Pages or Groups: users initiated 89 percent of the ~114,000 "false"-rated trees, but only ~16,000 of these also received the "untrustworthy" label (pp. 10–11).
-- Even after matching on tree size, misinformation trees were on average deeper and more structurally viral, and grew more slowly than non-misinformation — contrary to prior claims (p. 14).
-- Page-posted content reached larger audiences: 24.4 percent of Page posts reached 100K views versus 8.2 percent of user trees, though rare user trees could outmatch Pages in the upper tail (p. 15).
-- Views of large misinformation trees declined to near zero by the week before the election, spiked the day after the election, and surged again as "break the glass" measures were rolled back in December (p. 17).
-- Roughly 1 percent of users generated most misinformation re-shares and views, giving a committed minority disproportionate influence; larger misinformation trees were generated by older, more conservative users (pp. 14, 17).
+- Virality was rare: most chains activated few users near the source, with most trees under 100 in breadth and under 5 in depth (p. 11).
+- The number of large trees fell sharply over the window — about 30 percent overall, 70 percent for political trees, and 90 percent for misinformation trees between July and December (p. 11).
+- Users, not Pages or Groups, initiated 89 percent of the ~114,000 "false"-rated trees, though only 16,000 also received the "untrustworthy" label.
+- Even after matching on tree size, misinformation trees were deeper, more structurally viral, and grew more slowly than non-misinformation — contrary to prior claims (p. 14).
+- Page content reached larger audiences: 24.4 percent of Page posts reached 100K views versus 8.2 percent of user trees, though rare user trees outperformed Pages in the upper tail (p. 15).
+- Views of large misinformation trees declined to near zero by the week before the election, spiked the day after, and surged again as "break the glass" measures were rolled back in December (p. 17).
+- Roughly 1 percent of users generated most misinformation re-shares and views (p. 17); larger misinformation trees came from older, more conservative users (p. 14).
 
 ## Limitations
 
-- No access to the underlying social network, so spreaders cannot be located within it and Page/Group audience overlap cannot be analyzed.
-- Only fact-checker-labeled misinformation could be identified, so prevalence is underestimated and findings may not generalize to unlabeled content or other periods.
-- Content moderation and "break the glass" details could only be gathered from the public domain, limiting granularity.
-- Diffusion trees capture re-sharing accurately but may misrepresent true causal pathways of influence.
-- Observed patterns are an aggregate of following distributions, posting activity, algorithmic ranking, and moderation that cannot be causally disentangled; the analysis is descriptive, not causal.
-- Findings reflect a particular moment in Facebook's evolution and may not be robust across platforms and time.
+- No access to the underlying social network, so the minority of spreaders cannot be located within it and Page/Group audience overlap cannot be analyzed.
+- Only fact-checker-labeled misinformation could be identified, underestimating unlabeled misinformation and limiting generalizability.
+- Moderation and "break the glass" policy details came only from the public domain, limiting granularity.
+- Diffusion trees capture re-sharing but may misrepresent true causal pathways of influence.
+- Observed patterns aggregate following distributions, posting activity, algorithmic ranking, and moderation that cannot be causally disentangled; the analysis is descriptive, not causal.
+- Findings reflect a particular moment in Facebook's evolution and may not generalize across platforms or time.
 
 ## Connections
 
-This paper is a cornerstone empirical study of misinformation diffusion and belongs with the broader supersharer and exposure literature it builds on, including [[Grinberg2019-ua]], [[Guess2019-ym]], and [[Vosoughi2018-at]], whose Twitter-based virality findings it directly challenges; its structural-virality framing also draws on [[Allcott2017-yz]] and [[Lazer2018-mm]]. Within these topics it connects to other large-platform election and moderation studies such as [[Eady2023-xg]], [[Allcott2025-jb]], and [[Guess2020-rr]], and complements platform-governance and content-moderation work like [[Bak-Coleman2025-pm]] and [[Starbird2025-jj]].
+This paper directly challenges the Twitter-based diffusion claims of [[Vosoughi2018-at]], arguing that misinformation's spread depends on platform affordances rather than intrinsic content properties. It complements work quantifying the limited reach and concentration of misinformation among a small, often older and more conservative minority, such as [[Grinberg2019-ua]], [[Guess2019-ym]], and [[Allen2020-nj]], and sits alongside platform-level exposure and moderation studies including [[Guess2023-ai]], [[Guess2023-ur]], [[Nyhan2023-gb]], and [[Eady2023-xg]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Gonzalez-Bailon2024-rq.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)

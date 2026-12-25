@@ -2107,9 +2107,9 @@
         "election-campaigns-and-political-communication"
       ],
       "pdf_source": "drive",
-      "content_hash": "a8a8a5790581081cc3fd13c9a33627b2c6a3dacfceaf2ba14403a399418633ec",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:07:55.806171+00:00",
+      "content_hash": "4fd1b61e89fafbe8d59d945a4fae18eac18866fdd0e7c0b13ffe10473720042a",
+      "podcast_linked": true,
+      "last_processed": "2026-12-25T14:39:48.462631+00:00",
       "assign_fp": "be0c3ad4083f0ca5ce3c630ef38916d2b42c7e069b6a04782a44085373cf53c9"
     },
     "bibtex:Mosleh2024-op": {
@@ -2119,9 +2119,9 @@
         "misinformation-exposure-recalibration"
       ],
       "pdf_source": "drive",
-      "content_hash": "a7997fd6743ecac779c5a7581f370c3574fc4819331e0271e18c8653ccd89bf5",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:24:07.303205+00:00",
+      "content_hash": "211120550b63ff51a7ff7b6aa02e410cab50f9485bb1f7786e57cb4f1413d5e4",
+      "podcast_linked": true,
+      "last_processed": "2026-12-25T14:40:05.350921+00:00",
       "assign_fp": "2b1da47ae2af2c8e04ca68b52bafee03a6266cfba4953ff21c8632de15e127bb"
     },
     "bibtex:Ulloa2024-jm": {

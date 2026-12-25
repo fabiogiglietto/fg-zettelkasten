@@ -9,7 +9,7 @@ topics: [political-polarization-and-partisanship, misinformation-exposure-recali
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.31234/osf.io/9csy3_v5
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Mosleh2024-op.mp3
 pdf_available: true
 discovery_date: 2024-12-15T00:00:00Z
 ---
@@ -22,40 +22,41 @@ discovery_date: 2024-12-15T00:00:00Z
 
 ## Summary
 
-This working paper challenges the common practice of treating Twitter/X as a stand-in for "social media" by examining how news engagement varies across seven platforms with very different user bases and architectures: Twitter/X, BlueSky, TruthSocial, Gab, GETTR, Mastodon, and LinkedIn (p. 1). Analyzing nearly 11 million posts containing links to rated news domains shared in January 2024, the authors document that platforms with more conservative user bases host lower-quality news on average. Crucially, they find no consistent "right wing advantage": the relationship between a news domain's political lean and the engagement it receives is strongly heterogeneous across platforms, consistent with an "echo platform" view. By contrast, the relationship between news quality and engagement is remarkably consistent — lower-quality news attracts more engagement on every platform studied, even one without algorithmic ranking, suggesting user preferences rather than algorithms underlie the pattern (p. 1).
+This working paper offers a rare cross-platform view of how user engagement relates to the political orientation and quality of news shared on social media. Analyzing nearly 11 million posts containing links to rated news domains shared across seven platforms — Twitter/X, BlueSky, TruthSocial, Gab, GETTR, Mastodon, and LinkedIn — in January 2024, the authors challenge two common assumptions. First, they argue there is no consistent "right wing advantage" in engagement; rather, the relationship between a domain's political lean and the engagement it receives is heterogeneous across platforms, following an "echo platform" pattern in which content aligned with a platform's dominant political lean does best (p. 1). Second, they show that lower-quality news reliably attracts more engagement per post on every platform studied, even though high-quality news is far more prevalent overall (p. 1).
 
 ## Key Contributions
 
-- Offers a rare cross-platform analysis of news-sharing engagement spanning seven platforms rather than a single one, underscoring that social media is not a monolith (p. 7).
-- Shows the "right wing advantage" is not universal but depends on the platform's user base, supporting an "echo platform" perspective (p. 7).
-- Demonstrates that the "falsehood spreads farther" phenomenon generalizes to domain-level quality, to likes as well as shares, and to actual views (impressions) on Twitter/X (p. 7).
-- Reconciles conflicting prior findings by showing high-quality news is far more prevalent in total yet low-quality news attracts relatively more engagement per post (p. 8).
+- Provides a cross-platform analysis of news-sharing engagement across seven social media platforms rather than generalizing from Twitter/X alone.
+- Shows that the "right wing advantage" is not universal but depends on a platform's user base, supporting an "echo platform" perspective.
+- Demonstrates that the "falsehood spreads farther" phenomenon generalizes to domain-level quality, to likes as well as shares, and to actual views on Twitter/X.
+- Reconciles conflicting prior findings by showing high-quality news is more prevalent in total yet low-quality news attracts relatively more engagement per post.
+- Highlights the fragmentation of the modern social media landscape and the risk of generalizing from any single platform.
 
 ## Methods
 
-- The authors collected all posts linking to rated news domains across the seven platforms during January 2024, yielding 10,966,502 posts; an exploratory Telegram sample was also analyzed (p. 8).
-- Data were gathered via each platform's advanced search feature or API; for Mastodon a list of 345 public servers (≥1000 users) was used (p. 8).
-- News quality was operationalized as domain trustworthiness using a "wisdom of experts" list of 11,520 domains aggregating ratings from fact-checkers, journalists, and academics; political lean was estimated with GPT-4o on a −5 to 5 scale and validated against other lean measures (p. 8).
-- Analysis meta-analyzed separate per-platform linear regressions predicting log-transformed engagement from domain political lean or quality, with user (or channel) fixed effects absorbing all baseline per-user variation in engagement (p. 4).
+The authors collected all posts containing links to rated news domains shared on the seven platforms during January 2024, using platform search features and APIs; for Mastodon, a list of 345 public servers was used. News quality was measured via domain trustworthiness ratings aggregated from fact-checkers, journalists, and academics across 11,520 domains. Each domain's political lean was estimated using GPT4o, prompted to rate domains on a −5 to 5 scale and validated against other measures. The analysis meta-analyzes separate per-platform linear regressions predicting log-transformed engagement from domain political lean or quality, with user fixed effects to absorb baseline variation in engagement across users.
 
 ## Findings
 
-- There is a strong platform-level negative correlation between average news quality and conservative lean of news shared (r(5) = −0.929, p = 0.002) (p. 3).
-- High-quality news is substantially more prevalent than low-quality news overall across platforms (p. 3).
-- There is no significant overall relationship between political lean and engagement, driven by significant cross-platform heterogeneity (Q(6) = 153.648, p < .0001) (p. 4).
-- The lean–engagement association on a platform is predicted by the average political lean of content shared there (r(5) = .78, p = .037): politically non-normative news gets less engagement (p. 4).
-- Across all seven platforms, posts linking to lower-quality news receive significantly more engagement (b = −0.011, p < 0.001), with no qualitatively significant heterogeneity (p. 5).
-- Pooled across platforms, low-quality links receive roughly 10% more engagement than high-quality links (p. 6).
-- On Twitter/X, lower-quality links also receive more views/impressions (p. 6).
-- The pattern holds strongly on Mastodon, which ranks posts chronologically, indicating it is not purely algorithmic (p. 7).
-- The effect is driven more by underperformance of popular high-quality outlets (NYT, WSJ, Washington Post, USA Today, Reuters) than by overperformance of low-quality sites (p. 6).
+- At the platform level, average news quality is strongly negatively correlated with the conservative lean of news shared (p. 3).
+- High-quality news is substantially more prevalent than low-quality news overall across platforms.
+- There is no significant overall relationship between political lean and engagement, owing to strong cross-platform heterogeneity.
+- The association between political lean and engagement is predicted by the average political lean of content shared on each platform (p. 4).
+- Across all seven platforms, posts linking to lower-quality news receive significantly more engagement — roughly 10% more than links to high-quality sites (p. 6).
+- On Twitter/X, lower-quality links also receive more views (impressions).
+- The low-quality engagement pattern holds strongly even on Mastodon, which ranks posts chronologically, suggesting it is not purely algorithmic and may reflect user preferences (p. 1).
+- The pattern is driven more by the underperformance of popular high-quality outlets than by overperformance of low-quality sites.
 
 ## Limitations
 
-- The analysis covers only posts from January 2024, and findings may shift as platforms and preferences evolve (p. 8).
-- Major platforms where news is heavily shared — especially Facebook — could not be included because complete individual-level sharing data was unavailable from the Meta Content Library (p. 8).
-- How the findings generalize to platforms not studied remains open for future work (p. 8).
+- The analysis covers only posts made during January 2024; findings may shift as platforms and preferences evolve.
+- Major platforms where news is shared, especially Facebook, could not be included because individual-level sharing data was unavailable from the Meta Content Library.
+- How the findings generalize to platforms not included remains open for future work.
 
 ## Connections
 
-This paper sits at the intersection of the misinformation-sharing and echo-chamber literatures, extending the "falsehood spreads farther" and "right wing advantage" debates with a cross-platform lens. It connects to work on alternative and fragmenting platform ecosystems such as [[Efstratiou2025-gs]], [[Rodriguez_Farres2025-sg]], and [[Prochaska2025-ef]], and to research on partisan asymmetries in low-quality news exposure and sharing like [[Gonzalez-Bailon2024-rq]] and [[Budak2024-ef]].
+This paper's domain-level quality result extends the "falsehood spreads farther" literature [[Vosoughi2018-at]] and connects to work estimating the prevalence and reach of low-quality news [[Allen2020-nj]], [[Grinberg2019-ua]], [[Guess2019-ym]]. Its "echo platform" framing and skepticism of a universal right-wing or algorithmic advantage speak to debates on echo chambers, exposure, and algorithmic curation [[Bakshy2015-rn]], [[Barbera2015-fw]], [[Guess2023-ai]], [[Gonzalez-Bailon2023-uy]], [[Nyhan2023-gb]], and to studies of partisan news engagement such as [[Osmundsen2021-et]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Mosleh2024-op.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)
