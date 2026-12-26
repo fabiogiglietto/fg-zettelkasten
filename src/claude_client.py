@@ -95,6 +95,17 @@ def json_obj(value) -> dict:
     return {}
 
 
+# Models whose safety classifiers can decline a request and that support the
+# server-side fallback: the API re-runs a declined request on the model Anthropic
+# recommends, so a false positive on one paper does not stop the whole run.
+# Haiku has no such fallback, and older models do not need it.
+_FALLBACK_MODELS = frozenset({
+    "claude-opus-5-5", "claude-opus-5-6",
+    "claude-sonnet-5-5", "claude-sonnet-5-6",
+})
+_FALLBACK_BETA = "server-side-fallback-2026-07-01"
+
+
 class ClaudeClient:
     def __init__(
         self,
@@ -103,6 +114,7 @@ class ClaudeClient:
         api_key: Optional[str] = None,
         assign_model: Optional[str] = None,
         note_model: Optional[str] = None,
+        effort: Optional[dict[str, str]] = None,
     ):
         import anthropic  # lazy import: keep the package importable pre-`pip install`
 
@@ -114,6 +126,8 @@ class ClaudeClient:
         # Paper-note bodies (the Connections paragraph lives there) get their
         # own knob so they can run on a stronger model than the other prose.
         self.note_model = note_model or reasoning_model
+        # {model id: effort level}; a model not listed is sent no effort.
+        self.effort = dict(effort or {})
         # An explicit api_key still wins (tests, callers that inject one), but
         # the default path constructs zero-arg so the SDK can resolve either an
         # API key or a federated identity token. Passing api_key= unconditionally
@@ -135,23 +149,49 @@ class ClaudeClient:
         model: str,
         system: str,
         prompt: str,
-        max_tokens: int = 4096,
+        max_tokens: int = 16000,
     ) -> str:
-        """Single-turn completion returning the text response."""
+        """Single-turn completion returning the text response.
+
+        `max_tokens` covers the model's thinking as well as its answer, so it
+        needs headroom well beyond the expected reply. A declined or cut-off
+        response raises: callers persist what they get (summaries, notes), and
+        a partial one must never be saved as if it were complete.
+        """
         # No prompt-cache breakpoint on the system prompt: every per-stage
-        # system prompt here is 170-425 tokens, far below the cache minimum
-        # (4096 for Opus/Haiku, 2048 for Sonnet 5), so a `cache_control` marker
+        # system prompt here is 170-425 tokens, below the cache minimum
+        # (512 tokens on the current models), so a `cache_control` marker
         # would silently never cache. The volatile per-paper content (PDF text,
         # summary) is unique per call and uncacheable too. Add a breakpoint back
         # only if a system prompt ever grows past the model's minimum.
         system_block = {"type": "text", "text": system}
 
-        response = self._client.messages.create(
+        options: dict = {}
+        if model in self.effort:
+            options["output_config"] = {"effort": self.effort[model]}
+        if model in _FALLBACK_MODELS:
+            options["fallbacks"] = "default"
+            options["betas"] = [_FALLBACK_BETA]
+
+        # Streamed because the SDK refuses a non-streaming request whose
+        # max_tokens could take longer than its HTTP timeout.
+        with self._client.beta.messages.stream(
             model=model,
             max_tokens=max_tokens,
             system=[system_block],
             messages=[{"role": "user", "content": prompt}],
-        )
+            **options,
+        ) as stream:
+            response = stream.get_final_message()
+
+        if response.stop_reason == "refusal":
+            details = getattr(response, "stop_details", None)
+            category = getattr(details, "category", None) or "no category given"
+            raise RuntimeError(f"{model} declined the request ({category})")
+        if response.stop_reason == "max_tokens":
+            raise RuntimeError(
+                f"{model} response cut off at max_tokens={max_tokens}"
+            )
         return "".join(
             block.text for block in response.content if block.type == "text"
         )

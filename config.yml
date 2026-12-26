@@ -30,17 +30,24 @@ claude:
   # Per-paper full-PDF summary pass — the bulk of the cost. Deliberately kept
   # on Opus: the summary is the flagship artifact every downstream stage
   # (podcast script, notes, structure notes) builds on.
-  summary_model: "claude-opus-4-8"
+  summary_model: "claude-opus-5-6"
   # Generative prose: register synthesis, emergent clustering and hub-note
   # narratives.
-  reasoning_model: "claude-sonnet-5"
+  reasoning_model: "claude-sonnet-5-6"
   # Paper-note bodies — deliberately the best model: the Connections
   # paragraph is the kasten's intellectual glue and worth Opus rates.
   # Falls back to reasoning_model when unset.
-  note_model: "claude-opus-4-8"
+  note_model: "claude-opus-5-6"
   # Mechanical per-paper topic classification (themes.assign_paper).
   # Falls back to reasoning_model when unset.
-  assign_model: "claude-haiku-4-5"
+  assign_model: "claude-haiku-5-5"
+  # How much each model thinks (low | medium | high | xhigh | max), by model id.
+  # Thinking is billed as output. A model not listed here is sent no effort
+  # setting — required for older ones, e.g. Haiku 4.5 rejects it.
+  effort:
+    claude-opus-5-6: medium
+    claude-sonnet-5-6: medium
+    claude-haiku-5-5: low
   # PDF text is capped before being sent to Claude (references stripped first;
   # a longer paper keeps its head and its last quarter — see src/fulltext.py).
   # ~250k chars is ~65k tokens: the whole body of nearly every paper.

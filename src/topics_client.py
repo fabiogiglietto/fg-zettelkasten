@@ -83,9 +83,9 @@ def synthesize_register(
             model=claude.reasoning_model,
             system=_SYNTHESIS_SYSTEM,
             prompt=prompt,
-            # Sonnet 5 runs adaptive thinking by default and thinking tokens count
-            # against max_tokens — 16000 leaves headroom so the JSON never truncates.
-            max_tokens=16000,
+            # Thinking tokens count against max_tokens — leave headroom so the
+            # JSON never truncates.
+            max_tokens=32000,
         )
     )
 

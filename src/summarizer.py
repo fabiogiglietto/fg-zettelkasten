@@ -193,7 +193,7 @@ def summarize_paper(
                 model=model,
                 system=system,
                 prompt=prompt + extra,
-                max_tokens=8192,
+                max_tokens=32000,
             )
         )
         # The caller persists this to data/summaries/ and reads it from cache

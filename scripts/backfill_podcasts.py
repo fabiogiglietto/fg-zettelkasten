@@ -24,12 +24,6 @@ import yaml
 from src import episodes_client, note_builder
 
 _FRONTMATTER = re.compile(r"\A---\n(.*?)\n---\n", re.DOTALL)
-# An existing "## Podcast" section: the heading through the end of the note or
-# the next level-2 heading (whichever comes first). Podcast is rendered last by
-# build_paper_note, so in practice it runs to EOF.
-_PODCAST_SECTION = re.compile(
-    r"\n## Podcast\n.*?(?=\n## |\Z)", re.DOTALL
-)
 
 
 def _meta_of(text: str, fallback: str) -> tuple[str, str | None]:
@@ -57,16 +51,13 @@ def main() -> int:
         episode = episodes.get(f"bibtex:{key}") or episodes.get(key)
         block = note_builder.render_podcast_block(episode, kind)
 
-        existing = _PODCAST_SECTION.search(text)
-        if existing:
-            replacement = f"\n{block.rstrip()}\n" if block else ""
-            new_text = text[: existing.start()] + replacement + text[existing.end():]
+        new_text = note_builder.replace_podcast_section(text, block)
+        if "\n## Podcast\n" in text:
             if new_text == text:
                 unchanged += 1
                 continue
             updated += 1
         elif block:
-            new_text = f"{text.rstrip()}\n\n{block}"
             appended += 1
         else:
             skipped += 1

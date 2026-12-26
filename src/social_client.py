@@ -344,7 +344,7 @@ def social_description(
             model=model,
             system=_DESCRIPTION_SYSTEM,
             prompt="\n\n".join(lines),
-            max_tokens=600,
+            max_tokens=4096,
         )
     except Exception as exc:  # noqa: BLE001 - the fallback is always usable
         print(f"  social: description call failed for {paper.bibtex_key} ({exc})")

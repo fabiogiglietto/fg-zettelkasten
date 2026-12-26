@@ -392,7 +392,7 @@ def build_paper_note(
         model=model,
         system=_PAPER_BODY_SYSTEM,
         prompt=prompt,
-        max_tokens=4096,
+        max_tokens=32000,
     ).strip()
 
     note = f"{fm}\n\n# {paper.title}\n\n{render_citation_block(paper)}\n\n{body}\n"
@@ -452,9 +452,9 @@ def build_structure_note(topic: dict, papers: list, summaries: dict, claude, mod
         model=model,
         system=_STRUCTURE_SYSTEM,
         prompt=prompt,
-        # Sonnet 5 runs adaptive thinking by default and thinking tokens count
-        # against max_tokens — 16000 leaves headroom so the body never truncates.
-        max_tokens=16000,
+        # Thinking tokens count against max_tokens — leave headroom so the body
+        # never truncates.
+        max_tokens=32000,
     ).strip()
 
     return f"{fm}\n\n# {topic['name']}\n\n{body}\n"
@@ -647,6 +647,38 @@ def set_frontmatter_field(text: str, key: str, value: Any) -> str:
     else:
         lines.append(rendered)
     return f"---\n" + "\n".join(lines) + "\n---\n" + text[match.end():]
+
+
+# The "## Podcast" section, heading through the next level-2 heading or EOF.
+# `build_paper_note` renders it last, so in practice it runs to the end.
+_PODCAST_SECTION_RE = re.compile(r"\n## Podcast\n.*?(?=\n## |\Z)", re.DOTALL)
+
+
+def replace_podcast_section(text: str, block: str) -> str:
+    """Swap a note's `## Podcast` section for `block` (`render_podcast_block`).
+
+    Appends the section when the note has none, and drops it when `block` is
+    empty. The rest of the note is untouched.
+    """
+    existing = _PODCAST_SECTION_RE.search(text)
+    if existing:
+        replacement = f"\n{block.rstrip()}\n" if block else ""
+        return text[: existing.start()] + replacement + text[existing.end():]
+    return f"{text.rstrip()}\n\n{block}" if block else text
+
+
+def apply_podcast(text: str, episode: Optional[dict], kind: Optional[str] = None) -> str:
+    """Point an existing paper note at its podcast episode, or at none.
+
+    Sets the same two things `build_paper_note` does — `podcast_url` in the
+    frontmatter and the `## Podcast` section — without a Claude call. That is
+    cheaper, and it keeps the body: the first version was written from the
+    full text, while a re-render would only see the summary.
+    """
+    text = set_frontmatter_field(
+        text, "podcast_url", (episode or {}).get("audio_url") or ""
+    )
+    return replace_podcast_section(text, render_podcast_block(episode, kind))
 
 
 def replace_citation_block(text: str, block: str) -> str:

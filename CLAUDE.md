@@ -142,7 +142,9 @@ python -m src.main social-post [--dry-run] [--key KEY]  # announce new notes on 
   `grounding.min_ratio` the summary is re-asked once, then flagged to the ops
   channel — the note is still built. Every new summary goes through
   `main._summarize`. A *new* note is written from the full text as well as the
-  summary; a re-render of an existing note uses the summary only. Notes cite
+  summary; a re-render of an existing note uses the summary only. A new podcast
+  episode is not a re-render: `main.link_podcast` edits the link in place, with
+  no Claude call. Notes cite
   verified pages as `(p. N)`: N is the page of the PDF file (the first page is
   1), not the journal pagination — the skill must not carry it into a
   scholarly citation unread.
