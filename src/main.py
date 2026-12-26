@@ -124,6 +124,7 @@ def _claude(cfg: dict):
         reasoning_model=cc["reasoning_model"],
         assign_model=cc.get("assign_model"),
         note_model=cc.get("note_model"),
+        effort=cc.get("effort"),
     )
 
 
@@ -404,6 +405,34 @@ def mark_processed(entry: dict, abstract: str | None, podcast: bool) -> None:
     entry["podcast_linked"] = podcast
     entry["content_hash"] = state_mod_content_hash(abstract, podcast)
     entry["last_processed"] = _now()
+
+
+def link_podcast(
+    entry: dict, note_path: Path, abstract: str | None, episode: dict | None,
+    kind: str | None,
+) -> bool:
+    """Settle a changed paper whose podcast episode is all that changed.
+
+    `content_hash` covers the abstract and whether an episode exists. When the
+    abstract still matches what was last processed, the note's body is current
+    and only its podcast link is not, so the link is edited in place
+    (`note_builder.apply_podcast`) with no Claude call. Returns False when the
+    note needs a full render instead: the abstract changed, or there is no
+    usable note on disk.
+    """
+    from . import note_builder
+
+    known = state_mod_content_hash(abstract, bool(entry.get("podcast_linked")))
+    if entry.get("content_hash") != known or not note_path.exists():
+        return False
+    text = note_path.read_text(encoding="utf-8")
+    if not text.startswith("---\n"):
+        return False
+    note_path.write_text(
+        note_builder.apply_podcast(text, episode, kind), encoding="utf-8"
+    )
+    mark_processed(entry, abstract, episode is not None)
+    return True
 
 
 def digest_queued(paper, digest_scope: str) -> bool:
@@ -1273,6 +1302,12 @@ def cmd_update(cfg: dict, args) -> int:
     new_set = {id(p) for p in new_papers}
     for paper in touched:
         entry = state["papers"][paper.id]
+        if id(paper) not in new_set and link_podcast(
+            entry, Path(vault) / papers_dir / f"{paper.bibtex_key}.md",
+            paper.abstract, episodes.get(paper.id), entry.get("kind"),
+        ):
+            print(f"  podcast link updated: {paper.bibtex_key}")
+            continue
         summary = summaries.get(paper.bibtex_key) or summarizer.load_summary(
             summaries_dir, paper.bibtex_key
         )
@@ -1473,6 +1508,12 @@ def cmd_update(cfg: dict, args) -> int:
     own_new_set = {id(p) for p in own_new}
     for paper in own_touched:
         entry = state["papers"][paper.id]
+        if id(paper) not in own_new_set and link_podcast(
+            entry, Path(vault) / papers_dir / f"{paper.bibtex_key}.md",
+            paper.abstract, episodes.get(paper.id), "own",
+        ):
+            print(f"  podcast link updated: {paper.bibtex_key}")
+            continue
         summary = summaries.get(paper.bibtex_key) or summarizer.load_summary(
             summaries_dir, paper.bibtex_key
         )

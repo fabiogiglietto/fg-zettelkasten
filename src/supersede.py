@@ -777,7 +777,7 @@ def _ask_claude(a: Record, b: Record, claude, model: str) -> Verdict:
                 model=model,
                 system=_ADJUDICATE_SYSTEM,
                 prompt=prompt,
-                max_tokens=1024,
+                max_tokens=16000,
             )
         )
     except Exception as exc:  # noqa: BLE001 - never abort a run over one pair

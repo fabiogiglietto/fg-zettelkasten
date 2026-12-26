@@ -65,7 +65,7 @@ def assign_paper(paper, summary: dict, topics: list[dict], claude, model: str) -
         model=model,
         system=_ASSIGN_SYSTEM,
         prompt=prompt,
-        max_tokens=1024,
+        max_tokens=4096,
     )
     # Claude is asked for {"topics": [...]} but sometimes answers with the bare
     # array; accept either rather than crash a whole recluster on the shape.
@@ -122,7 +122,7 @@ def find_emergent(
             model=model,
             system=_EMERGENT_SYSTEM.format(min_papers=min_papers),
             prompt=prompt,
-            max_tokens=4096,
+            max_tokens=32000,
         )
     )
 
