@@ -360,14 +360,15 @@ def test_structures_pass_can_be_limited_to_the_topics_a_retraction_left(
     }
     papers_by_key = {k: SimpleNamespace(bibtex_key=k) for k in ("P1", "P2")}
     built = []
-    monkeypatch.setattr(note_builder, "build_structure_note",
-                        lambda topic, *a, **k: built.append(topic["slug"]) or "new")
+    monkeypatch.setattr(note_builder, "structure_request",
+                        lambda topic, *a, **k: {"prompt": topic["slug"]})
+    claude = SimpleNamespace(
+        reasoning_model="m", complete=lambda prompt: built.append(prompt) or "new")
     cfg = {"vault": {"path": str(tmp_path / "vault"), "structures_dir": "Structures"},
            "processing": {"incremental_recluster": True}}
 
     main._generate_structure_notes(
-        cfg, register, state, papers_by_key, {}, SimpleNamespace(reasoning_model="m"),
-        only={"a"},
+        cfg, register, state, papers_by_key, {}, claude, only={"a"},
     )
     assert built == ["a"]
     assert state["structure_fps"]["b"] == "stale"

@@ -417,17 +417,8 @@ Aim for several tight paragraphs under a few thematic headings. Output only the 
 Markdown body — no frontmatter, no title heading."""
 
 
-def build_structure_note(topic: dict, papers: list, summaries: dict, claude, model: str) -> str:
-    """Render a Structures/<slug>.md hub note — a Claude-written narrative across
-    the papers in a topic. Regenerated only on bootstrap/recluster."""
-    fm = render_frontmatter(
-        {
-            "type": "structure",
-            "slug": topic["slug"],
-            "topic": _yaml_quote(topic["name"]),
-        }
-    )
-
+def structure_request(topic: dict, papers: list, summaries: dict, model: str) -> dict:
+    """The `ClaudeClient.complete` arguments that write one hub note's body."""
     blocks = []
     for paper in papers:
         digest_summary = summaries.get(paper.bibtex_key, {})
@@ -448,16 +439,27 @@ def build_structure_note(topic: dict, papers: list, summaries: dict, claude, mod
         + "\n\n".join(blocks)
     )
 
-    body = claude.complete(
-        model=model,
-        system=_STRUCTURE_SYSTEM,
-        prompt=prompt,
+    return {
+        "model": model,
+        "system": _STRUCTURE_SYSTEM,
+        "prompt": prompt,
         # Thinking tokens count against max_tokens — leave headroom so the body
         # never truncates.
-        max_tokens=32000,
-    ).strip()
+        "max_tokens": 32000,
+    }
 
-    return f"{fm}\n\n# {topic['name']}\n\n{body}\n"
+
+def render_structure_note(topic: dict, body: str) -> str:
+    """Render a Structures/<slug>.md hub note — a Claude-written narrative across
+    the papers in a topic. Regenerated only on bootstrap/recluster."""
+    fm = render_frontmatter(
+        {
+            "type": "structure",
+            "slug": topic["slug"],
+            "topic": _yaml_quote(topic["name"]),
+        }
+    )
+    return f"{fm}\n\n# {topic['name']}\n\n{body.strip()}\n"
 
 
 def write_note(vault_dir: str, subdir: str, filename: str, content: str) -> Path:

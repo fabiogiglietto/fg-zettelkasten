@@ -40,10 +40,13 @@ permissions:
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
 
-# Avoid overlapping runs (dispatch + cron)
+# Avoid overlapping runs (dispatch + cron). `queue: max` lets every run wait its
+# turn; by default only one may, and a newer one cancels it — more likely now
+# that the Monday recluster can wait an hour or more for a Claude batch.
 concurrency:
   group: update-vault
   cancel-in-progress: false
+  queue: max
 
 jobs:
   update:

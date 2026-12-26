@@ -151,6 +151,13 @@ python -m src.main social-post [--dry-run] [--key KEY]  # announce new notes on 
   Existing summaries are never upgraded in place: `resummarize KEY…` rebuilds
   them.
 - Derived notes (Topics/, Structures/) are regenerated, never appended to.
+- Recluster cost: `topics.refresh_every_days` keeps the topic register for four
+  weeks (date in `data/topics.meta.json`), because a new one renames topics and
+  makes every assignment and Structure stale; the reclusters in between redo
+  only what changed. `processing.structure_batch` writes the recluster's
+  Structures as one half-price Message Batch (`ClaudeClient.complete_batch`),
+  waiting inside the run; whatever the batch does not deliver in time, or Claude
+  declines, goes through the normal call. Both are off when unset.
 - Inputs are fetched live from published URLs, never local sibling working copies.
 - Run as a module: `python -m src.main`. `src/` modules use relative imports.
 - Website: `quartz/` vendors Quartz v4 (Node 22+) to publish the vault to GitHub
