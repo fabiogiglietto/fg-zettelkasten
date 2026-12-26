@@ -162,4 +162,3 @@ python -m src.main social-post [--dry-run] [--key KEY]  # announce new notes on 
 
 - Python, standard library + the deps in `requirements.txt`. Keep it tidy.
 - Match the existing module docstring + type-hint style when adding code.
-\nuse fable subagents when you need more intelligence
