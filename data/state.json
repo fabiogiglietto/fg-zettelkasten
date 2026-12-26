@@ -2191,9 +2191,9 @@
         "llm-augmented-research-methods"
       ],
       "pdf_source": "drive",
-      "content_hash": "65b7b658a9f3a940477600541302bf68450520a6ceed238791b0cf6e973dc17c",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:34:13.586765+00:00",
+      "content_hash": "1411e8915b8a22744994e7bcb9bdc3731f626b5ad772728a56dccfd3e3cfcd6d",
+      "podcast_linked": true,
+      "last_processed": "2026-12-26T10:53:05.571761+00:00",
       "assign_fp": "f87608d6d896f2f3358afa70e2b78161e8bd3a6b7f3bb31fc928b747958b7809"
     },
     "bibtex:Lai2024-to": {

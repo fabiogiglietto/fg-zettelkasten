@@ -9,7 +9,7 @@ topics: [computational-methods-and-tools, llm-augmented-research-methods]
 citation_count: 0
 open_access: true
 source_url: http://arxiv.org/abs/2402.13446v3
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Tan2024-vl.mp3
 pdf_available: true
 discovery_date: 2024-02-15T00:00:00Z
 ---
@@ -57,3 +57,7 @@ The survey builds a conceptual framework around two core models: an annotator mo
 ## Connections
 
 This survey is a methodological anchor for work applying LLMs to automated labeling, closely tied to studies that benchmark or operationalize LLM annotation against human coders in content-analysis settings, such as [[Le-Mens2025-qz]] on LLM text classification and [[Fan2025-ut]]. Its concerns with LLM bias, reliability, and validation also connect to broader efforts using LLMs or synthetic agents in computational social media research like [[Gomez-Zara2026-as]]. Most of the other papers under these topics address substantive social-media phenomena rather than annotation methodology, so the intellectual overlap there is thinner.
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Tan2024-vl.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)
