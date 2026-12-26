@@ -2167,9 +2167,9 @@
         "online-radicalization-and-extremism-on-platforms"
       ],
       "pdf_source": "drive",
-      "content_hash": "9d8c5d80cedd49f511438dc847a313ef5561b154c07ee839680e5f612edb1b34",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T12:55:20.949104+00:00",
+      "content_hash": "9ae3e80ff0bd6616f0459db57e558cbc5200ea83a5db3d3a147dc57f4c7501b3",
+      "podcast_linked": true,
+      "last_processed": "2026-12-26T10:06:44.918042+00:00",
       "assign_fp": "46ca60a23e15b31c6e2f7e0c9593068106b24bfec371a4bb0a9953c7389dcf13"
     },
     "bibtex:Budak2024-ef": {
@@ -2179,9 +2179,9 @@
         "information-disorder-and-misinformation"
       ],
       "pdf_source": "drive",
-      "content_hash": "89b07d26383fa35b43f5aaf16172f6a2795a7ebda6b62a8601e2f14a9b9380e3",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T12:58:08.411348+00:00",
+      "content_hash": "c9a7e1f02950757881fe13c054eacbfc4a8c5d89af321914b9fb1d01f68c926f",
+      "podcast_linked": true,
+      "last_processed": "2026-12-26T10:06:44.918330+00:00",
       "assign_fp": "37cbd80805757eae046d3835b435bec27d00ffa61ae2713ad7cc5a29e374d363"
     },
     "bibtex:Tan2024-vl": {
@@ -2203,9 +2203,9 @@
         "political-polarization-and-partisanship"
       ],
       "pdf_source": "drive",
-      "content_hash": "3a8ffa58c4a11c6df779e23d741bbf1723598f081ed5d66cbe3544054a310cce",
-      "podcast_linked": false,
-      "last_processed": "2026-12-03T13:18:50.941589+00:00",
+      "content_hash": "e33cd25d87dc97cbc547d6baefbb6a70a6bf67aff4420e364bfa7bc0087cff71",
+      "podcast_linked": true,
+      "last_processed": "2026-12-26T10:06:44.918593+00:00",
       "assign_fp": "53e29c2eef1a61a6f8e22420f26e90fec56cd585415ac094f3ba29ecd7140da9"
     },
     "bibtex:Bakshy2015-rn": {

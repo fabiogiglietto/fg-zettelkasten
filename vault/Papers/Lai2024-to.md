@@ -9,7 +9,7 @@ topics: [computational-methods-and-tools, political-polarization-and-partisanshi
 citation_count: 2
 open_access: false
 source_url: https://doi.org/10.2139/ssrn.4088828
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Lai2024-to.mp3
 pdf_available: true
 discovery_date: 2024-02-15T00:00:00Z
 ---
@@ -57,3 +57,7 @@ The authors situate their approach within ideal point estimation, which rests on
 ## Connections
 
 This paper extends the ideal point estimation tradition — from legislators and donors to social media users and news domains — to individual pieces of video media, and its echo-chamber and engagement applications connect to broader debates about platform exposure and selective consumption, as studied in [[Bakshy2015-rn]] and [[Nyhan2023-gb]]. Its cross-platform, link-based measurement strategy and focus on YouTube's political information environment make it a methodological companion to work on online audience ideology such as [[Gonzalez-Bailon2023-uy]]. Among the social-media methods papers listed, it shares concerns with [[Brown2025-jk]] on scalable measurement of political content.
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Lai2024-to.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)

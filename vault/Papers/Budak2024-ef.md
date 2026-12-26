@@ -9,7 +9,7 @@ topics: [misinformation-exposure-recalibration, information-disorder-and-misinfo
 citation_count: 128
 open_access: false
 source_url: https://doi.org/10.1038/s41586-024-07417-w
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Budak2024-ef.mp3
 pdf_available: true
 discovery_date: 2024-06-15T00:00:00Z
 ---
@@ -60,3 +60,7 @@ The paper is a narrative review and synthesis of behavioural science research, c
 ## Connections
 
 This paper is a cornerstone of the "recalibration" strand that argues misinformation exposure is rarer and more concentrated than public discourse assumes, closely aligned with work quantifying fake-news prevalence relative to full media diets [[Allen2020-nj]] and documenting the concentration of exposure and sharing among a small fringe [[Grinberg2019-ua]], [[Guess2019-ym]], [[Guess2021-ym]]. Its claims about engagement versus exposure, Russian IRA reach, and demand-driven rather than algorithm-driven consumption connect to [[Allen2021-ai]], [[Eady2023-xg]], and to the Facebook feed-algorithm experiments [[Guess2023-ai]], [[Nyhan2023-gb]], [[Guess2023-ur]]; it stands in direct tension with virality-centred accounts such as [[Vosoughi2018-at]] and with demand-side sharing accounts like [[Pennycook2021-jq]] and [[Osmundsen2021-et]]. More broadly it sits within debates on information disorder and media effects represented by [[Tsfati2020-uo]], [[Allcott2017-yz]] and [[Lewandowsky2012-vn]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Budak2024-ef.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)

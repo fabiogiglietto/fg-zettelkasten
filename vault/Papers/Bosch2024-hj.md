@@ -9,7 +9,7 @@ topics: [information-disorder-and-misinformation, online-radicalization-and-extr
 citation_count: 51
 open_access: false
 source_url: https://doi.org/10.1177/14614448241251804
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Bosch2024-hj.mp3
 pdf_available: true
 discovery_date: 2024-09-15T00:00:00Z
 ---
@@ -57,3 +57,7 @@ The authors used an exploratory, user-centric **walkthrough method**, creating a
 ## Connections
 
 This paper extends computational propaganda and information-disorder scholarship to an auditory, memetic register, connecting to broader platform-mediated disinformation work such as [[Kuznetsova2025-nu]] and [[Kuznetsova2026-hw]] on the Russo-Ukrainian information environment, and to studies of coordinated and automated influence operations like [[Starbird2025-jj]], [[Starbird2019-qv]], and [[Graham2025-gp]]. Its emphasis on memetic imitation, remix culture, and platform vernacular as vectors of radicalized or state-aligned messaging resonates with platform-radicalization research such as [[Askanius2026-de]] and [[Frischlich2025-vn]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Bosch2024-hj.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)
