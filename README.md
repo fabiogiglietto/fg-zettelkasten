@@ -78,6 +78,10 @@ gh workflow run update-vault.yml                   # update
 gh workflow run update-vault.yml -f recluster=true # refresh-topics + update --recluster
 ```
 
+`refresh-topics` keeps the current topics until they are
+`topics.refresh_every_days` old (config.yml). To get new ones sooner, set it to 0
+for one run.
+
 Locally, run only the steps that make no Claude call: the tests,
 `export-site`, `fix-links`, `dedupe-vault` and `check-published` (report mode),
 `suggest-classics`, `retract --no-structures` and
@@ -233,7 +237,7 @@ generated `quartz/content/` and `quartz/public/` are not committed.
 
 Scaffold. Data-fetching modules are implemented; LLM-driven steps
 (`topics_client.synthesize_register`, `summarizer.summarize_paper`,
-`themes.*`, `note_builder.build_paper_note` / `build_structure_note`, the
+`themes.*`, `note_builder.build_paper_note` / `structure_request`, the
 `claude_client` SDK calls, and the `main.py` command bodies) are stubbed with
 `NotImplementedError` and pointers to the implementation plan.
 

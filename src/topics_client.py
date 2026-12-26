@@ -6,6 +6,7 @@ Signals are fetched live from the published repo, never the local working copy.
 from __future__ import annotations
 
 import json
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 import requests
@@ -125,3 +126,32 @@ def save_topics(topics: list[dict], path: str) -> None:
     p = Path(path)
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(topics, indent=2, ensure_ascii=False))
+
+
+def _meta_path(topics_path: str) -> Path:
+    """`topics.json` -> `topics.meta.json`: when the register was synthesized.
+
+    A file of its own because `topics.json` is a bare list and `state.json` is
+    read by other repos."""
+    return Path(topics_path).with_suffix(".meta.json")
+
+
+def mark_synthesized(topics_path: str) -> None:
+    """Record today (UTC) as the day the register was last synthesized."""
+    today = datetime.now(timezone.utc).date().isoformat()
+    _meta_path(topics_path).write_text(
+        json.dumps({"synthesized_on": today}, indent=2) + "\n"
+    )
+
+
+def days_since_synthesis(topics_path: str) -> int | None:
+    """Whole days since the register was synthesized; None when not recorded.
+
+    Counted in dates, not hours: GitHub starts the Monday cron up to half a day
+    late, and four Mondays must always add up to 28."""
+    try:
+        meta = json.loads(_meta_path(topics_path).read_text())
+        then = date.fromisoformat(meta["synthesized_on"])
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+    return (datetime.now(timezone.utc).date() - then).days

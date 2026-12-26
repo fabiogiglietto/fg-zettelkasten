@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import time
 from typing import Optional
 
 
@@ -105,6 +106,28 @@ _FALLBACK_MODELS = frozenset({
 })
 _FALLBACK_BETA = "server-side-fallback-2026-07-01"
 
+# Message batches (`complete_batch`): how often to ask for the status, how many
+# failed status calls in a row mean "give up", and how long a cancelled batch
+# may take to wind down before its results are abandoned.
+_BATCH_POLL_SECONDS = 60
+_BATCH_MAX_POLL_ERRORS = 5
+_BATCH_CANCEL_SECONDS = 600
+
+
+def _response_text(model: str, response, max_tokens: int) -> str:
+    """The reply's text; raises when it was declined or cut off."""
+    if response.stop_reason == "refusal":
+        details = getattr(response, "stop_details", None)
+        category = getattr(details, "category", None) or "no category given"
+        raise RuntimeError(f"{model} declined the request ({category})")
+    if response.stop_reason == "max_tokens":
+        raise RuntimeError(
+            f"{model} response cut off at max_tokens={max_tokens}"
+        )
+    return "".join(
+        block.text for block in response.content if block.type == "text"
+    )
+
 
 class ClaudeClient:
     def __init__(
@@ -164,37 +187,111 @@ class ClaudeClient:
         # would silently never cache. The volatile per-paper content (PDF text,
         # summary) is unique per call and uncacheable too. Add a breakpoint back
         # only if a system prompt ever grows past the model's minimum.
-        system_block = {"type": "text", "text": system}
-
+        params = self._params(model, system, prompt, max_tokens)
         options: dict = {}
-        if model in self.effort:
-            options["output_config"] = {"effort": self.effort[model]}
         if model in _FALLBACK_MODELS:
             options["fallbacks"] = "default"
             options["betas"] = [_FALLBACK_BETA]
 
         # Streamed because the SDK refuses a non-streaming request whose
         # max_tokens could take longer than its HTTP timeout.
-        with self._client.beta.messages.stream(
-            model=model,
-            max_tokens=max_tokens,
-            system=[system_block],
-            messages=[{"role": "user", "content": prompt}],
-            **options,
-        ) as stream:
+        with self._client.beta.messages.stream(**params, **options) as stream:
             response = stream.get_final_message()
+        return _response_text(model, response, max_tokens)
 
-        if response.stop_reason == "refusal":
-            details = getattr(response, "stop_details", None)
-            category = getattr(details, "category", None) or "no category given"
-            raise RuntimeError(f"{model} declined the request ({category})")
-        if response.stop_reason == "max_tokens":
-            raise RuntimeError(
-                f"{model} response cut off at max_tokens={max_tokens}"
-            )
-        return "".join(
-            block.text for block in response.content if block.type == "text"
-        )
+    def _params(self, model: str, system: str, prompt: str, max_tokens: int) -> dict:
+        """The request fields a normal call and a batch entry share."""
+        params: dict = {
+            "model": model,
+            "max_tokens": max_tokens,
+            "system": [{"type": "text", "text": system}],
+            "messages": [{"role": "user", "content": prompt}],
+        }
+        if model in self.effort:
+            params["output_config"] = {"effort": self.effort[model]}
+        return params
+
+    def complete_batch(
+        self, requests: dict[str, dict], max_wait_minutes: float
+    ) -> dict[str, str]:
+        """Run several `complete` calls as one Message Batch, at half the price.
+
+        `requests` maps a caller's key to `complete`'s keyword arguments (all
+        four). Blocks until the batch ends; after `max_wait_minutes` it cancels
+        what is left and keeps what finished. Returns {key: text} for the
+        usable replies only and never raises on an API failure: a missing key —
+        declined, cut off, errored, unfinished, or the batch never started — is
+        the caller's to redo with `complete`, which also has the
+        declined-request fallback that batches reject.
+        """
+        # Batch ids allow only [A-Za-z0-9_-]{1,64}; keys are the caller's.
+        keys = {f"r{i}": key for i, key in enumerate(requests)}
+        batches = self._client.messages.batches
+        try:
+            batch = batches.create(requests=[
+                {"custom_id": cid, "params": self._params(**requests[key])}
+                for cid, key in keys.items()
+            ])
+        except Exception as exc:  # noqa: BLE001 - the caller has a fallback
+            print(f"  batch: could not be sent ({exc})", flush=True)
+            return {}
+        print(f"  batch: {batch.id} sent with {len(keys)} request(s)", flush=True)
+
+        if not self._batch_ended(batch.id, max_wait_minutes * 60):
+            print(f"  batch: {batch.id} not finished — cancelling the rest",
+                  flush=True)
+            try:
+                batches.cancel(batch.id)
+            except Exception as exc:  # noqa: BLE001 - it may just have ended
+                print(f"  batch: cancel failed ({exc})", flush=True)
+            if not self._batch_ended(batch.id, _BATCH_CANCEL_SECONDS):
+                print(f"  batch: {batch.id} abandoned", flush=True)
+                return {}
+
+        done: dict[str, str] = {}
+        try:
+            for entry in batches.results(batch.id):
+                key = keys[entry.custom_id]
+                if entry.result.type != "succeeded":
+                    error = getattr(entry.result, "error", "")
+                    print(f"  batch: {key} {entry.result.type} {error}".rstrip(),
+                          flush=True)
+                    continue
+                try:
+                    text = _response_text(
+                        requests[key]["model"], entry.result.message,
+                        requests[key]["max_tokens"],
+                    )
+                except RuntimeError as exc:
+                    print(f"  batch: {key}: {exc}", flush=True)
+                    continue
+                if text.strip():
+                    done[key] = text
+        except Exception as exc:  # noqa: BLE001 - keep what was read so far
+            print(f"  batch: results could not be read in full ({exc})", flush=True)
+        print(f"  batch: {len(done)} of {len(keys)} usable", flush=True)
+        return done
+
+    def _batch_ended(self, batch_id: str, wait_seconds: float) -> bool:
+        """Poll until the batch ends; False on timeout or repeated errors."""
+        deadline = time.monotonic() + wait_seconds
+        errors = 0
+        while True:
+            try:
+                status = self._client.messages.batches.retrieve(
+                    batch_id).processing_status
+                if status == "ended":
+                    return True
+                errors = 0
+            except Exception as exc:  # noqa: BLE001 - one blip must not lose the batch
+                errors += 1
+                print(f"  batch: status check failed ({exc})", flush=True)
+                if errors >= _BATCH_MAX_POLL_ERRORS:
+                    return False
+            left = deadline - time.monotonic()
+            if left <= 0:
+                return False
+            time.sleep(min(_BATCH_POLL_SECONDS, left))
 
     def complete_json(self, **kwargs):
         """`complete` followed by a tolerant JSON parse of the response."""

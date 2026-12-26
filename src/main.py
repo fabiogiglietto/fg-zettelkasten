@@ -765,7 +765,7 @@ def _topic_members(slug: str, state: dict, papers_by_key: dict) -> list:
 
 def _generate_structure_notes(
     cfg, register, state, papers_by_key, summaries, claude, force: bool = False,
-    only: set[str] | None = None,
+    only: set[str] | None = None, batch: bool = False,
 ):
     """Render one Structures/<slug>.md hub note per non-empty topic.
 
@@ -775,7 +775,12 @@ def _generate_structure_notes(
 
     `only` restricts the pass to those slugs and leaves every other Structure,
     its fingerprint and the stale-note pruning alone — a retraction between
-    reclusters must not re-bill topics that merely gained papers since."""
+    reclusters must not re-bill topics that merely gained papers since.
+
+    `batch` lets the pass use one half-price Message Batch, if
+    `processing.structure_batch` is enabled. It can wait an hour or more, so
+    only the recluster asks for it. Notes the batch does not deliver are written
+    with normal calls."""
     from . import note_builder, themes, state as state_mod
 
     incremental = cfg.get("processing", {}).get("incremental_recluster", False)
@@ -783,7 +788,8 @@ def _generate_structure_notes(
     structures_dir = cfg["vault"]["structures_dir"]
     fps = state.setdefault("structure_fps", {})
     written: set[str] = set()
-    generated = skipped = 0
+    skipped = 0
+    pending: list[tuple[dict, str, dict]] = []  # topic, fingerprint, request
     for topic in register:
         if only is not None and topic["slug"] not in only:
             continue
@@ -803,13 +809,30 @@ def _generate_structure_notes(
             written.add(topic["slug"])  # keep — _prune_stale_notes must not delete it
             skipped += 1
             continue
-        note = note_builder.build_structure_note(
-            topic, members, summaries, claude, claude.reasoning_model
+        pending.append((topic, fp, note_builder.structure_request(
+            topic, members, summaries, claude.reasoning_model
+        )))
+
+    batch_cfg = cfg.get("processing", {}).get("structure_batch") or {}
+    bodies: dict[str, str] = {}
+    if batch and pending and batch_cfg.get("enabled", False):
+        bodies = claude.complete_batch(
+            {topic["slug"]: request for topic, _, request in pending},
+            max_wait_minutes=batch_cfg.get("max_wait_minutes", 90),
         )
-        note_builder.write_note(vault, structures_dir, topic["slug"], note)
-        fps[topic["slug"]] = fp
-        written.add(topic["slug"])
-        generated += 1
+        if len(bodies) < len(pending):
+            print(f"  structure notes: {len(pending) - len(bodies)} not delivered "
+                  "by the batch — writing them with normal calls", flush=True)
+    for topic, fp, request in pending:
+        slug = topic["slug"]
+        body = bodies[slug] if slug in bodies else claude.complete(**request)
+        note_builder.write_note(
+            vault, structures_dir, slug,
+            note_builder.render_structure_note(topic, body),
+        )
+        fps[slug] = fp
+        written.add(slug)
+    generated = len(pending)
     if only is not None:
         print(f"  structure notes: {generated} generated, {skipped} skipped "
               f"(limited to {', '.join(sorted(only))})")
@@ -833,6 +856,18 @@ def cmd_refresh_topics(cfg: dict, args) -> int:
     state_file = _abs(cfg["paths"]["state_file"])
     state = state_mod.load_state(state_file)
 
+    existing = topics_client.load_topics(topics_file)
+    every = cfg.get("topics", {}).get("refresh_every_days", 0)
+    age = topics_client.days_since_synthesis(topics_file)
+    if existing and every and age is not None and 0 <= age < every:
+        # A re-synthesis re-words and renames topics, which makes every
+        # assignment and structure note stale — so it runs on its own, slower
+        # clock, and the reclusters in between only redo what really changed.
+        print(f"refresh-topics: register is {age} day(s) old, next synthesis "
+              f"after {every} — kept ({len(existing)} topics, no Claude call)")
+        _regenerate_topic_notes(cfg, existing, state)
+        return 0
+
     signals = topics_client.fetch_signals(
         cfg["inputs"]["github_io_base"], cfg["inputs"]["github_io_signals"]
     )
@@ -840,7 +875,6 @@ def cmd_refresh_topics(cfg: dict, args) -> int:
         raise RuntimeError("no research-agenda signals could be fetched")
     sig_hash = state_mod.signals_hash(signals)
 
-    existing = topics_client.load_topics(topics_file)
     skip_unchanged = cfg.get("topics", {}).get("skip_unchanged_signals", False)
     if (skip_unchanged and existing
             and state.get("register_signals_hash") == sig_hash):
@@ -857,6 +891,7 @@ def cmd_refresh_topics(cfg: dict, args) -> int:
         # bootstrap/recluster) are carried over so existing assignments survive.
         register = register + [t for t in existing if t.get("is_emergent")]
         topics_client.save_topics(register, topics_file)
+        topics_client.mark_synthesized(topics_file)
         state["register_signals_hash"] = sig_hash
         state_mod.save_state(state, state_file)
         print(f"refresh-topics: {len(register)} topics written to the register")
@@ -955,6 +990,7 @@ def cmd_bootstrap(cfg: dict, args) -> int:
                 entry["topics"].append(topic["slug"])
 
     topics_client.save_topics(register, _abs(cfg["paths"]["topics_file"]))
+    topics_client.mark_synthesized(_abs(cfg["paths"]["topics_file"]))
     print(f"  {len(unassigned)} unassigned, {len(emergent)} emergent topic(s)")
 
     # 3. render paper notes, then regenerate Topics/ and Structures/.
@@ -1715,7 +1751,8 @@ def _recluster(cfg: dict, claude, drive, force: bool = False) -> None:
     _regenerate_topic_notes(cfg, register, state)
     papers_by_key = {p.bibtex_key: p for p in papers}
     _generate_structure_notes(
-        cfg, register, state, papers_by_key, summaries, claude, force=force
+        cfg, register, state, papers_by_key, summaries, claude, force=force,
+        batch=True,
     )
 
     state["last_full_cluster"] = _now()

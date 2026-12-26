@@ -70,6 +70,13 @@ topics:
   # byte-identical to the last synthesized run (keeps topic wording stable,
   # which the incremental-recluster fingerprints depend on).
   skip_unchanged_signals: true
+  # refresh-topics: synthesize a new register at most once every this many days
+  # (28 = every fourth Monday). A new register renames topics and so forces every
+  # assignment and structure note to be redone; the github.io news file changes
+  # almost daily, so without this it happened every week. In exchange a new
+  # website theme can take that long to become a topic. 0 or unset = no limit.
+  # The date of the last synthesis is kept in data/topics.meta.json.
+  refresh_every_days: 28
 
 processing:
   # A full recluster is triggered when papers added since the last cluster
@@ -107,6 +114,13 @@ processing:
   # fingerprints are unchanged since the last run. `recluster --full`
   # overrides for a one-off complete pass.
   incremental_recluster: true
+  # Write the recluster's structure notes through the Message Batches API, at
+  # half the price. The run waits for the batch (usually under an hour); after
+  # `max_wait_minutes` the rest is cancelled, and any note the batch did not
+  # deliver is written with a normal call. Unset = normal calls only.
+  structure_batch:
+    enabled: true
+    max_wait_minutes: 90
 
 vault:
   path: "vault"
