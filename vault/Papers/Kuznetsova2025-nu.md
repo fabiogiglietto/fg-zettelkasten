@@ -5,7 +5,7 @@ authors: ["Daria Kuznetsova"]
 year: 2025
 doi: 10.1080/19331681.2025.2540822
 bibtex_key: Kuznetsova2025-nu
-topics: [coordinated-inauthentic-behavior, online-radicalization-and-extremism-on-platforms]
+topics: [coordinated-behaviour, deceptive-information-operations]
 citation_count: 3
 open_access: false
 source_url: https://doi.org/10.1080/19331681.2025.2540822

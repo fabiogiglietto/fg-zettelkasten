@@ -1,0 +1,47 @@
+---
+type: structure
+slug: algorithmic-platform-governance
+topic: "Algorithms and Platform Governance"
+---
+
+# Algorithms and Platform Governance
+
+## From neutral platforms to active curators
+
+The starting point is a rhetorical one. [[Gillespie2010-as]] shows how "platform" lets intermediaries present themselves as level, neutral surfaces while making consequential curatorial choices, and [[van-Dijck2018-up]] extends this to a whole social order in which privately built architectures carry values into public institutions. Later work follows the self-presentation as it adapts. Meta's Newsroom locates problems in outside, "inauthentic" actors ([[Hurcombe2025-cs]]), platforms narrate policy reversals as continuity ([[De2026-ld]]), and accusations of "gaming the system" moralise boundaries that also serve platform revenue ([[Petre2019-zh]]). Users are not passive in this: their "algorithmic imaginaries" shape behaviour that feeds back into ranking ([[Bucher2017-qh]]).
+
+The object being governed has also moved. [[Gerbaudo2026-fo]] argues that TikTok-style recommendation replaces networked publics with statistically clustered ones, and [[Helmond2026-ll]] reads the retirement of the Like button as a turn from the social graph to AI inference. Search is undergoing a parallel shift. Generative summaries are contested as a new form of epistemic authority ([[Weinbrand2026-sf]]), and their guardrails against conspiracy theories are uneven, particularly for newer narratives ([[Kasianenko2026-tn]]).
+
+## How much does ranking change people?
+
+The central empirical dispute is whether large changes in exposure produce changes in attitudes. The Meta 2020 experiments found that chronological feeds sharply altered time spent and content mix without detectably moving polarisation or knowledge ([[Guess2023-ur]]). Removing reshares ([[Guess2023-ai]]), political ads ([[Allcott2025-jb]]) or most untrustworthy-source content ([[Bergeron-Boutin2026-yh]]) likewise yielded largely null attitudinal effects, though reshare removal may have reduced news knowledge. [[Budak2024-ef]] generalises the lesson: problematic exposure is low on average, concentrated in a motivated fringe, and driven more by demand than by algorithms.
+
+Other studies complicate this without simply overturning it. On X, turning the algorithmic feed *on* shifted opinions rightward, partly by leading users to follow accounts they kept after it was turned off ([[Gauthier2026-iq]]). Switch-off designs may therefore miss effects already sedimented in the network. On Bluesky, engagement ranking amplified moralised and toxic content and distorted perceived norms, while a redesigned feed mitigated some of this ([[Brady2026-ln]]). Even cross-cutting exposure is no sure remedy, since it can backfire ([[Bail2018-fk]]).
+
+Audits show that "amplification" needs decomposing. YouTube produces rabbit holes and a mild conservative drift but no evidence of partisan radicalisation pathways ([[Brown2026-br]]). Pre-X Twitter's apparent right-wing boost was largely accounted for by agitating content, Musk's interactions and verification status ([[Efstratiou2025-gs]]). X's recommender also encodes users' left–right positions without being designed to do so ([[Bouchaud2026-lr]]). User dispositions matter too: in Google Discover, internal political efficacy conditions whether people click on politics and how source diversity evolves ([[Wan2026-ai]]).
+
+The methodological papers explain why these results resist aggregation. [[Munger2025-cz]] argues that platforms change faster than experiments can generalise. [[Bak-Coleman2026-mq]] stresses feedback, spillover and hysteresis, and [[Bechmann2026-dr]] proposes studying population-level "platform collective behaviour". Null individual effects are thus weak evidence of systemic harmlessness, but they are not evidence of harm either.
+
+## Governing reach
+
+[[Gillespie2022-jx]] supplies the key concept: reduction, or demotion without removal, which is consequential yet nearly invisible to users and transparency regimes. Much of this cluster tries to recover it from traces. Misinformation on Facebook spread through deep peer-to-peer chains and fell during intensified enforcement ([[Gonzalez-Bailon2024-rq]]), consistent with an earlier post-2016 decline relative to Twitter ([[Allcott2019-gn]]). Longitudinal work finds that ranking changes leave lagged marks on hard-news engagement ([[McNally2025-dn]]). It also finds that partisan penalties and quality rewards in view counts move with governance episodes ([[Giglietto2026-632ef967]]).
+
+Meta's political content reduction is the sharpest case. Among Italian parliamentarians, reach collapsed earlier than the announced rollout and recovered only partially after reversal, while extremist accounts offset losses by posting more ([[Giglietto2025-1765bb4f]]). [[Rogers2026-zz]] finds borderline content increasingly outperformed by mainstream sources, yet its successful remainder is overwhelmingly right-wing. Meta's shifting definitions and metrics make this harder to see. Ad delivery is a further hidden layer, pricing identical political ads unequally across parties and audiences ([[Votta2025-xz]]). Measurement itself can mislead: a sharing threshold in Meta's URL dataset imprints platform-wide ranking changes onto apparent national trends ([[Giglietto2022-b30e8b4e]]).
+
+## Moderation, retreat and leakage
+
+[[Donovan2025-ws]] narrates the rise of moderation against misinformation-at-scale and its subsequent rollback, felt professionally as layoffs and politicisation ([[Moran2025-qn]]). Meta's exit from fact-checking was framed around censorship, yet removal followed verification in only about 30% of cases, and fact-checkers cannot themselves remove content ([[Cazzamatta2026-lo]]). User reports are a poor substitute because they often signal disagreement ([[Holt2026-zq]]).
+
+Community Notes divides the literature. It still flags Republicans more often than Democrats ([[Renault2025-uh]]), undercutting the claim that asymmetry reflects fact-checker bias. Its consensus requirement, however, undermoderates polarising and electoral content ([[Bouchaud2026-np]]). AI note writers expand coverage while leaving display decisions to human raters ([[Miller2026-cp]]), which does not by itself remove that constraint. [[Goldberg2026-eb]] is more hopeful about bridging and AI-assisted deliberation, and [[Esau2025-tf]] argues that removal-centred approaches should be complemented by fostering reciprocity and listening.
+
+Coverage is also uneven. Human moderators are scarce or absent for many languages ([[Tonneau2025-bv]]), climate misinformation receives more discourse than rules ([[Kuznetsova2026-hw]]), and YouTube's source labels and removal notices are inconsistent or opaque ([[Jurg2025-ur]]). Content circulates around enforcement through Andrew Tate remixes and Shorts ([[Rieder2026-pp]]), jihadist evasion tactics on TikTok ([[Karo2026-dn]]) and affectively softened far-right Reels ([[Nangle2026-yo]]). Repeated measurement also places TikTok highest for mis/disinformation prevalence ([[Vincent_undated-re]]). These studies bear on short-video amplification, but mostly through observation and interpretation, not causal identification of the ranking system.
+
+Stronger interventions reshape publics. Targeted deplatforming dismantled a mobilising network's structure ([[Simeone2025-vo]]), whereas Brazil's ban on X sorted users along partisan lines with lasting effects ([[Ventura2026-yc]]). Fragmentation also arises from the interplay of design, moderation and discourse on Reddit ([[Dehghan2026-sy]]), and Twitter's decline shows that cloning a platform's form does not restore its public value ([[Bruns2026-yv]]).
+
+## The DSA: systemic risk and the right to observe
+
+The DSA recasts these problems as systemic risks. [[Crosset2026-mq]] reads this as anticipatory "flow optimisation" through audits and reporting, distinct from takedown-deadline or anti-moderation regimes. [[Lewandowsky2026-ob]] defends it as accountability rather than censorship, and [[Mahl2026-hc]] records expert support for platform-level governance over individual-level fixes. Its reach extends to interface design, where [[Ahuja2025-ku]] translates the ban on dark patterns into concrete design factors.
+
+Assessment depends on access. The history runs from open APIs through closure and paywalls to regulated access ([[Bruns2019-nr]], [[Freelon2024-sc]], [[Giglietto2026-855a54cb]]). Article 40 is welcomed as a legal break with corporate discretion ([[Ohme2026-nv]]) that is worth defending despite resistance ([[de-Vreese2026-zx]]), with serious practical and resource barriers ([[Pierri2026-ib]]). The unresolved questions concern what counts as data ([[Annabell2026-ev]]), its quality ([[Peters2026-mo]]) and platform influence over research ([[Heiss2026-qv]]). TikTok's API returns incomplete results ([[Entrena-Serrano2025-gw]]). CrowdTangle's history and today's clean rooms show how access infrastructure determines which questions and researchers are viable ([[Cullen2026-cb]], [[Bruns2026-pn]]). A survey of APIs and tools also belongs here ([[Giglietto2025-ed60bc90]]), though only its title and metadata were available.
+
+The thread running through the topic is an observability gap. Platforms can change reach faster and more quietly than researchers can measure it. Whether the DSA closes that gap depends less on the formal right of access than on whether the data can reveal demotion, policy timing and cumulative exposure.

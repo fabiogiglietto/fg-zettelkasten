@@ -5,7 +5,7 @@ authors: ["Angela Lai", "Megan Brown", "James Bisbee", "Richard Bonneau", "Joshu
 year: 2024
 doi: 10.2139/ssrn.4088828
 bibtex_key: Lai2024-to
-topics: [computational-methods-and-tools, political-polarization-and-partisanship]
+topics: [llm-computational-methods, political-polarisation]
 citation_count: 2
 open_access: false
 source_url: https://doi.org/10.2139/ssrn.4088828

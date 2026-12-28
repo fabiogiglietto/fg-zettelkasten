@@ -5,7 +5,7 @@ authors: ["Edda Humprecht", "Sebastián Valenzuela", "Frank Esser", "Edson C. Ta
 year: 2025
 doi: 10.1177/19401612251327530
 bibtex_key: Humprecht2025-ml
-topics: [information-disorder-and-misinformation, election-campaigns-and-political-communication]
+topics: [information-disorder, electoral-integrity]
 citation_count: 11
 open_access: true
 source_url: https://doi.org/10.1177/19401612251327530

@@ -1,38 +1,40 @@
 ---
 type: topic
-slug: generative-ai-and-synthetic-disinformation
+slug: generative-ai-manipulation
 emergent: false
 ---
 
-# Generative AI & Synthetic Disinformation
+# Generative AI and Manipulation
 
-Emerging focus on how generative AI is used to produce persuasive or deceptive content (e.g., synthetic visuals in gambling promotion) and on forecasts of AI-driven coordinated networks ('AI swarms') threatening the information ecosystem.
+Use of generative AI and autonomous agents to produce synthetic persuasion, run AI swarms and degrade the information environment, together with possible countermeasures. It links recent empirical work with current teaching on generative AI and media.
 
 ## Papers
 
 - [[Beacken2026-zb]]
 - [[Chauchard2026-mq]]
+- [[Choi2026-bz]]
+- [[Costello2024-bg]]
 - [[Crichton2026-kn]]
+- [[DiGiuseppe2026-pu]]
 - [[Dierickx2026-tw]]
 - [[Emilio2026-ik]]
 - [[Giglietto2026-9b6a992d]]
-- [[Gilardi2026-hw]]
+- [[Goldberg2026-eb]]
 - [[Hackenburg2025-dj]]
 - [[Hackenburg2026-ud]]
 - [[Hameleers2026-mc]]
-- [[Hollingshead2026-vx]]
+- [[Kotz2026-lk]]
 - [[Kunst2026-ka]]
 - [[Lin2025-xp]]
-- [[Ng2026-og]]
+- [[Luceri2025-tr]]
 - [[Orlando2025-ul]]
 - [[Perez-Curiel2026-ld]]
+- [[Rauchfleisch2026-fa]]
 - [[Schiffrin_undated-gi]]
 - [[Schroeder2026-im]]
 - [[So2026-up]]
-- [[Swartz2026-zb]]
 - [[Tang2026-gu]]
 - [[Topinka2026-hb]]
-- [[Tornberg2026-im]]
 - [[Triedman2025-uy]]
 - [[Wack2026-bt]]
 - [[Waight2026-ts]]
@@ -41,6 +43,6 @@ Emerging focus on how generative AI is used to produce persuasive or deceptive c
 
 ```dataview
 LIST FROM "Papers"
-WHERE contains(topics, "generative-ai-and-synthetic-disinformation")
+WHERE contains(topics, "generative-ai-manipulation")
 SORT discovery_date DESC
 ```

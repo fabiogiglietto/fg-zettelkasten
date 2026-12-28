@@ -1,83 +1,53 @@
 [
   {
-    "slug": "coordinated-inauthentic-behavior",
-    "name": "Coordinated Inauthentic Behavior",
-    "description": "Detection and analysis of coordinated link sharing and inauthentic network activity across platforms, including the CLSB methodology, CooRnet/VERA-AI Alert tooling, and ongoing monitoring of deceptive information operations. This is the researcher's signature methodological contribution and remains the most active current line of work.",
+    "slug": "coordinated-behaviour",
+    "name": "Coordinated Inauthentic Behaviour",
+    "description": "Detection, monitoring and theory of coordinated sharing and inauthentic networks, from CooRnet and link-sharing analysis to the VERA-AI Alert system and newer temporal and multimodal detection methods. This is the core methodological line of the research programme.",
     "source_signals": [
       "_data/publications.yml",
       "_data/projects.yml",
-      "scripts/data/bio-seed.md"
+      "_data/news.yml",
+      "scripts/data/bio-seed.md",
+      "scripts/config.js"
     ],
     "is_emergent": false
   },
   {
-    "slug": "computational-methods-and-tools",
-    "name": "Computational Methods & Research Tools",
-    "description": "Development and critical evaluation of computational methods and software for social media research, including LLM-assisted content annotation, embedding model comparisons, and R packages (CooRnet, CooRTweet) for network and text analysis.",
+    "slug": "deceptive-information-operations",
+    "name": "Deceptive Information Operations",
+    "description": "Anatomy and tactical evolution of manipulative campaigns, including strategic information operations, spam and gambling promotion networks, and 'zombie internet' content. It covers how actors iterate their tactics and adapt to platform mitigation.",
+    "source_signals": [
+      "_data/publications.yml"
+    ],
+    "is_emergent": false
+  },
+  {
+    "slug": "generative-ai-manipulation",
+    "name": "Generative AI and Manipulation",
+    "description": "Use of generative AI and autonomous agents to produce synthetic persuasion, run AI swarms and degrade the information environment, together with possible countermeasures. It links recent empirical work with current teaching on generative AI and media.",
     "source_signals": [
       "_data/publications.yml",
-      "scripts/data/bio-seed.md",
+      "_data/news.yml",
       "_data/teaching.yml"
     ],
     "is_emergent": false
   },
   {
-    "slug": "information-disorder-and-misinformation",
-    "name": "Information Disorder & Misinformation",
-    "description": "Core research agenda on the circulation of false and misleading information within hybrid media systems, encompassing disinformation narratives, fake news taxonomies, and the EU-funded PROMPT monitoring effort.",
+    "slug": "information-disorder",
+    "name": "Disinformation and Verification",
+    "description": "Circulation of false and problematic information, disinformation narratives, low-quality sources and the tools that support fact-checkers and journalists. It is the broad frame connecting MINE, vera.ai and PROMPT.",
     "source_signals": [
-      "_data/publications.yml",
       "_data/projects.yml",
+      "_data/publications.yml",
       "scripts/config.js",
-      "_data/news.yml"
-    ],
-    "is_emergent": false
-  },
-  {
-    "slug": "platform-governance-and-data-access",
-    "name": "Platform Governance & Research Data Access",
-    "description": "Work on the regulatory and infrastructural conditions for studying platforms, including Digital Services Act compliance, the researcher's role as JRC/ECAT independent expert, and the impact of API/data-access changes (e.g., CrowdTangle shutdown) on the research ecosystem.",
-    "source_signals": [
-      "_data/publications.yml",
-      "scripts/data/bio-seed.md",
-      "_data/news.yml"
-    ],
-    "is_emergent": false
-  },
-  {
-    "slug": "algorithmic-curation-and-platform-policy",
-    "name": "Algorithmic Curation & Platform Policy",
-    "description": "Studies of how platform algorithms and policy changes (e.g., Meta's political content reduction policy, feed ranking) shape visibility of political and news content, with direct policy impact including citation in European Parliament inquiries.",
-    "source_signals": [
-      "_data/publications.yml",
       "scripts/data/bio-seed.md"
     ],
     "is_emergent": false
   },
   {
-    "slug": "election-campaigns-and-political-communication",
-    "name": "Election Campaigns & Political Communication",
-    "description": "Comparative mapping of social media dynamics around national elections (Italy, Germany, Brazil), the founding MINE programme, and studies of partisan news circulation, political advertising, and campaign engagement.",
-    "source_signals": [
-      "_data/projects.yml",
-      "_data/publications.yml",
-      "_data/news.yml"
-    ],
-    "is_emergent": false
-  },
-  {
-    "slug": "political-polarization-and-partisanship",
-    "name": "Political Polarization & Partisanship",
-    "description": "Theoretical and empirical work on partisan community dynamics, media insularity, cross-partisan engagement, and the interplay of social and traditional media in amplifying polarization.",
-    "source_signals": [
-      "_data/publications.yml"
-    ],
-    "is_emergent": false
-  },
-  {
-    "slug": "health-misinformation",
-    "name": "Health Misinformation & Problematic Content",
-    "description": "Research on coordinated circulation of problematic health information, including COVID-19 fact-checking acceleration and Gates Foundation-funded mapping of health misinformation networks in India and Nigeria.",
+    "slug": "health-disinformation",
+    "name": "Health Disinformation",
+    "description": "Spread and impact of problematic health information, including COVID-19 and cross-national cases such as India and Nigeria. The planned second phase of MINE-FACTS returns this theme to the active agenda, looking beyond 'fake news'.",
     "source_signals": [
       "_data/projects.yml",
       "_data/publications.yml"
@@ -85,12 +55,66 @@
     "is_emergent": false
   },
   {
-    "slug": "generative-ai-and-synthetic-disinformation",
-    "name": "Generative AI & Synthetic Disinformation",
-    "description": "Emerging focus on how generative AI is used to produce persuasive or deceptive content (e.g., synthetic visuals in gambling promotion) and on forecasts of AI-driven coordinated networks ('AI swarms') threatening the information ecosystem.",
+    "slug": "electoral-integrity",
+    "name": "Elections and Civic Discourse",
+    "description": "Digital campaigning, political advertising and threats to civic discourse and electoral integrity, increasingly in multi-country comparison. It is the focus of the newly announced postdoctoral research line.",
+    "source_signals": [
+      "_data/news.yml",
+      "_data/projects.yml",
+      "_data/publications.yml"
+    ],
+    "is_emergent": false
+  },
+  {
+    "slug": "political-polarisation",
+    "name": "Polarisation and Partisanship",
+    "description": "Affective and destructive polarisation, partisan attention and engagement, and the interplay of social and traditional media. It spans work on Italy and Latin America and the planned BRIDGE project.",
     "source_signals": [
       "_data/publications.yml",
-      "_data/news.yml"
+      "_data/projects.yml"
+    ],
+    "is_emergent": false
+  },
+  {
+    "slug": "algorithmic-platform-governance",
+    "name": "Algorithms and Platform Governance",
+    "description": "Effects of ranking, recommendation, moderation and policy changes on what users see, such as Meta's political content reduction and short-video amplification. It includes systemic risk assessment and policy under the Digital Services Act.",
+    "source_signals": [
+      "_data/publications.yml",
+      "_data/projects.yml",
+      "scripts/data/bio-seed.md"
+    ],
+    "is_emergent": false
+  },
+  {
+    "slug": "platform-data-access",
+    "name": "Platform Data Access",
+    "description": "Research APIs, DSA data access, dataset limitations and the independence of platform research. Access conditions and measurement biases determine what the researcher's empirical work can observe.",
+    "source_signals": [
+      "_data/publications.yml",
+      "_data/news.yml",
+      "scripts/data/bio-seed.md"
+    ],
+    "is_emergent": false
+  },
+  {
+    "slug": "llm-computational-methods",
+    "name": "LLMs and Computational Methods",
+    "description": "Use and validation of large language models and embeddings for text classification, annotation and clustering, alongside wider digital methods in computational social science. These methods underpin current analyses of political discourse.",
+    "source_signals": [
+      "_data/publications.yml",
+      "_data/teaching.yml",
+      "scripts/config.js"
+    ],
+    "is_emergent": false
+  },
+  {
+    "slug": "news-engagement-media-system",
+    "name": "News Circulation and Engagement",
+    "description": "How news travels and attracts interaction across the hybrid media system, including Facebook engagement metrics, media partisanship and patterns of exposure. It is the foundation of the Mapping Italian News programme.",
+    "source_signals": [
+      "_data/publications.yml",
+      "_data/projects.yml"
     ],
     "is_emergent": false
   },

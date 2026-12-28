@@ -5,7 +5,7 @@ authors: ["Yuanyuan Zeng", "Dan Shao", "Yang Xu"]
 year: 2026
 doi: 10.1109/tcss.2026.3758239
 bibtex_key: Zeng2026-mw
-topics: [coordinated-inauthentic-behavior, computational-methods-and-tools]
+topics: [coordinated-behaviour, llm-computational-methods]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1109/tcss.2026.3758239

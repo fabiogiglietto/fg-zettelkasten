@@ -5,7 +5,7 @@ authors: ["Anton Elias Holt"]
 year: 2026
 doi: 10.1080/21670811.2026.2703607
 bibtex_key: Holt2026-zq
-topics: [misinformation-exposure-recalibration, platform-governance-and-data-access]
+topics: [information-disorder, algorithmic-platform-governance]
 citation_count: 0
 open_access: true
 source_url: https://doi.org/10.1080/21670811.2026.2703607

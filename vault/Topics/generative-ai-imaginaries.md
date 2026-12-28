@@ -11,8 +11,8 @@ Papers examining how generative AI is culturally imagined, discursively framed, 
 ## Papers
 
 - [[Anicker2024-vp]]
-- [[Bucher2017-qh]]
 - [[Dodds2026-df]]
+- [[Fattorini2026-bo]]
 - [[Galip2026-ix]]
 - [[Hepp2026-oi]]
 - [[Li2026-zv]]
@@ -20,9 +20,13 @@ Papers examining how generative AI is culturally imagined, discursively framed, 
 - [[Nguyen2026-vm]]
 - [[Richter2026-bt]]
 - [[Simon2012-pe]]
+- [[So2026-up]]
 - [[Stanusch2026-ec]]
 - [[Suk2026-ai]]
 - [[Topinka2026-hb]]
+- [[Tornberg2026-im]]
+- [[Tornberg2026-lc]]
+- [[Vertesi2026-lv]]
 - [[Wang2025-zy]]
 - [[Weinbrand2026-sf]]
 

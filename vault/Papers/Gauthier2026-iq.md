@@ -5,7 +5,7 @@ authors: ["Germain Gauthier", "Roland Hodler", "Philine Widmer", "Ekaterina Zhur
 year: 2026
 doi: 10.1038/s41586-026-10098-2
 bibtex_key: Gauthier2026-iq
-topics: [algorithmic-curation-and-platform-policy, political-polarization-and-partisanship]
+topics: [algorithmic-platform-governance, political-polarisation]
 citation_count: 33
 open_access: false
 source_url: https://doi.org/10.1038/s41586-026-10098-2

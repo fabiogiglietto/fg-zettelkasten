@@ -5,7 +5,7 @@ authors: ["Jennifer Oser", "John Wagner", "Nir Grinberg"]
 year: 2026
 doi: 10.1177/20563051261475920
 bibtex_key: Oser2026-tr
-topics: [conceptual-fragmentation-reviews, election-campaigns-and-political-communication]
+topics: [conceptual-fragmentation-reviews, electoral-integrity]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1177/20563051261475920

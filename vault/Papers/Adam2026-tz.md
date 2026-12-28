@@ -5,7 +5,7 @@ authors: ["Silke Adam", "Tobias Rohrbach", "Franziska Keller", "Mykola Makhortyk
 year: 2026
 doi: 10.1093/joc/jqaf033
 bibtex_key: Adam2026-tz
-topics: [conspiracy-narratives-in-media, information-disorder-and-misinformation]
+topics: [conspiracy-narratives-in-media, health-disinformation]
 citation_count: 7
 open_access: false
 source_url: https://doi.org/10.1093/joc/jqaf033

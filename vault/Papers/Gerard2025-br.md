@@ -5,7 +5,7 @@ authors: ["Patrick Gerard", "Hans W. A. Hanley", "Luca Luceri", "Emilio Ferrara"
 year: 2025
 doi: 10.1609/icwsm.v20i1.42670
 bibtex_key: Gerard2025-br
-topics: [coordinated-inauthentic-behavior, computational-network-structure-analysis]
+topics: [computational-network-structure-analysis, coordinated-behaviour]
 citation_count: 0
 open_access: true
 source_url: https://doi.org/10.1609/icwsm.v20i1.42670

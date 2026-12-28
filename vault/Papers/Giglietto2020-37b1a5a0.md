@@ -6,7 +6,7 @@ year: 2020
 doi: 10.1145/3400806.3400817
 bibtex_key: Giglietto2020-37b1a5a0
 kind: own
-topics: [coordinated-inauthentic-behavior, information-disorder-and-misinformation]
+topics: [coordinated-behaviour, information-disorder]
 citation_count: 67
 open_access: true
 source_url: https://doi.org/10.1145/3400806.3400817

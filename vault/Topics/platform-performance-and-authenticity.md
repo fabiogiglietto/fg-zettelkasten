@@ -10,16 +10,16 @@ Qualitative and mixed-methods studies examining how users negotiate authenticity
 
 ## Papers
 
+- [[Boyd2026-op]]
 - [[Cabbuag2024-me]]
 - [[Cotter2019-js]]
-- [[Di-Domenico2026-zq]]
 - [[Divon2026-wx]]
 - [[Farci2017-2a88c00e]]
 - [[Graham2026-fb]]
-- [[Li2026-zv]]
+- [[Grusauskaite2026-po]]
+- [[Hollingshead2026-vx]]
 - [[Marwick2025-ov]]
-- [[Marwick2026-ss]]
-- [[Tang2026-gu]]
+- [[Petre2019-zh]]
 - [[Volpe2026-um]]
 
 ## All papers (Dataview)

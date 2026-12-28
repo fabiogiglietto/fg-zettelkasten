@@ -5,7 +5,7 @@ authors: ["Katherine M. FitzGerald", "Daniel Whelan-Shamy", "Timothy Graham"]
 year: 2025
 doi: 10.4324/9781003628088-6
 bibtex_key: FitzGerald2025-nv
-topics: [conspiracy-narratives-in-media, coordinated-inauthentic-behavior]
+topics: [deceptive-information-operations, conspiracy-narratives-in-media]
 citation_count: 1
 open_access: false
 source_url: https://doi.org/10.4324/9781003628088-6

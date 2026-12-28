@@ -5,7 +5,7 @@ authors: ["Sandra González-Bailón", "David Lazer", "Pablo Barberá", "William 
 year: 2024
 doi: 10.15195/v11.a41
 bibtex_key: Gonzalez-Bailon2024-rq
-topics: [misinformation-exposure-recalibration, election-campaigns-and-political-communication]
+topics: [algorithmic-platform-governance, information-disorder]
 citation_count: 17
 open_access: false
 source_url: https://doi.org/10.15195/v11.a41
