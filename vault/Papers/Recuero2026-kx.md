@@ -1,14 +1,14 @@
 ---
 title: "Resilience through adaptation: The evolving storyline of disinformation narratives"
 aliases: ["Resilience through adaptation: The evolving storyline of disinformation narratives"]
-authors: ["Recuero, R", "Vinhas, O", "Bastos, M"]
+authors: ["Raquel Recuero", "Otávio Vinhas", "Marco Bastos"]
 year: 2026
-doi: 
+doi: 10.1177/17504813261519013
 bibtex_key: Recuero2026-kx
 topics: [information-disorder, electoral-integrity]
 citation_count: 0
 open_access: false
-source_url: https://scholar.google.com/scholar?q=Resilience%20through%20adaptation%3A%20The%20evolving%20storyline%20of%20disinformation%20narratives
+source_url: https://doi.org/10.1177/17504813261519013
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Recuero2026-kx.mp3
 pdf_available: true
 discovery_date: 2026-12-20T14:56:18.464763Z
@@ -16,42 +16,45 @@ discovery_date: 2026-12-20T14:56:18.464763Z
 
 # Resilience through adaptation: The evolving storyline of disinformation narratives
 
-> Recuero, R., Vinhas, O., & Bastos, M. (2026). Resilience through adaptation: The evolving storyline of disinformation narratives. *Discourse Commun.*.
+> Recuero, R., Vinhas, O., & Bastos, M. (2026). Resilience through adaptation: The evolving storyline of disinformation narratives. *Discourse & Communication*. https://doi.org/10.1177/17504813261519013
 >
-> [View paper](https://scholar.google.com/scholar?q=Resilience%20through%20adaptation%3A%20The%20evolving%20storyline%20of%20disinformation%20narratives)
+> [View paper](https://doi.org/10.1177/17504813261519013)
 
 ## Summary
 
-This paper reconceptualizes disinformation as an adaptive system of narratives rather than a collection of isolated, correctable false claims. Drawing on Critical Discourse Analysis (CDA), Recuero, Vinhas, and Bastos analyze 812 fact-checked stories from the 2018 and 2022 Brazilian presidential elections to explain why disinformation persists after debunking (p. 2). Their central argument is that disinformation achieves resilience through *intertextuality*: self-contained "micronarratives" (individual false stories) are linked to overarching ideological "macronarratives" through recurring characters, moral roles, and themes carried across electoral cycles (p. 13). Because fact-checking addresses only the surface-level micronarrative while the macronarrative remains undisturbed, debunked claims resurface in new forms rather than disappearing. The authors conclude that mitigation must move beyond reactive content moderation of individual items to confront the discursive and ideological structures — and the platform affordances — that sustain disinformation (p. 2).
+This paper asks why disinformation survives debunking by journalists and fact-checkers. The authors argue that it works as an adaptive system of narratives, a discursive practice rather than a collection of isolated false claims (p. 2). Using Critical Discourse Analysis, they examine 812 debunked claims from the 2018 and 2022 Brazilian presidential elections (p. 3). They trace how small, self-contained *micronarratives* attach to broader ideological *macronarratives* through repetition and intertextual links (p. 13). Individual claims can be refuted, but the larger storyline, with its recurring heroes, villains and moral alignments, carries over into the next electoral cycle. This challenges "transmission" and "information pollution" metaphors, which treat falsehoods as correctable units of content. The authors conclude that mitigation must address the discursive and ideological structures behind disinformation, not only moderate individual pieces reactively (p. 2).
 
 ## Key Contributions
 
-- Advances a discursive conceptualization of disinformation as an adaptive system of narratives rather than isolated "atoms of content."
-- Empirically demonstrates how intertextuality functions as a mechanism of resilience, enabling ideological storylines to persist and adapt across electoral cycles (p. 28).
-- Integrates Critical Discourse Analysis with disinformation studies to show how narratives reproduce ideological positions and asymmetrical power relations in platformed environments (p. 29).
-- Challenges linear "transmission" and "information pollution" metaphors, reframing disinformation as emotionally and morally resonant cultural narratives (p. 7).
-- Highlights the limits of content-level mitigation, offering implications for policymakers, journalists, and platform governance.
+- Reconceptualizes disinformation as an adaptive narrative system with emotional and moral resonance, embedded in struggles over meaning, legitimacy and authority.
+- Identifies intertextuality as the central mechanism of resilience, allowing narratives to adapt and persist while remaining ideologically coherent (p. 24).
+- Brings Critical Discourse Analysis into disinformation studies to show how narratives reproduce ideological positions and power relations in platformed environments.
+- Offers a critique of content-by-content mitigation relevant to policymakers, journalists and platform governance.
 
 ## Methods
 
-The authors apply Critical Discourse Analysis to a dataset of 812 debunked false claims from the 2018 and 2022 Brazilian presidential elections (p. 3). The data was collected in 2024 from three Brazilian fact-checking agencies — Lupa, Comprova, and Boatos.org — covering the January–December campaign periods of both elections (p. 12). Each fact-checked item was treated as a micronarrative and coded for characters, themes, framings, and intertextual links in order to reconstruct broader macronarratives (p. 14). Coding followed CDA processes of nomination (how actors are named), predication (what attributes are assigned), and legitimation/delegitimation, classifying characters as villains (negative predication — corruption, fraud, violence) or heroes (moral, religious, or national values) (p. 14).
+- **Approach:** Critical Discourse Analysis of 812 debunked false claims from two presidential elections (p. 3).
+- **Data:** Collected in 2024 from three Brazilian fact-checking agencies, Lupa, Comprova and Boatos.org, covering the 2018 and 2022 campaign periods (p. 12).
+- **Unit of analysis:** Each fact-checked item was coded as a micronarrative. Characters, themes, framings and intertextuality were examined to reconstruct the macronarratives (p. 14).
+- **Coding:** Based on nomination, predication and legitimation/delegitimation, with characters classed as villains or heroes by moral evaluation (p. 14).
 
 ## Findings
 
-- The content and situational context of disinformation were largely incidental, while character roles, relationships, and moral alignments remained consistent across 2018 and 2022, forming the structural backbone of evolving stories (p. 17).
-- Lula consistently occupied the primary villain role, framed as corrupt and anti-religious in 2018 and as a "mafia-like criminal" allied with organized crime in 2022 (p. 18).
-- Bolsonaro maintained a hero/victim arc, shifting from victim of a stabbing in 2018 to victim of alleged electoral fraud and institutional persecution in 2022 (p. 18).
-- The electoral fraud macronarrative grew substantially — from 115 micronarratives in 2018 to 246 in 2022 — expanding from isolated vote-machine claims to systemic, preemptive allegations against the TSE and STF (p. 22).
-- Military intervention stories rose from 15 to 54 between cycles, framing the Armed Forces as moral guardians able to intervene under a misinterpretation of Article 142 (p. 22).
-- Debunked claims did not disappear but remained active nodes in macronarratives, resurfacing in adapted forms and reinforcing established ideological positions (p. 25).
+- **Stable roles, changing content:** Specific content and situational context were largely incidental, while character roles, relationships and moral alignments stayed consistent across both elections (p. 17).
+- **Lula as villain:** He was consistently the primary villain, framed as corrupt and anti-religious in 2018 and as a mafia-like criminal in 2022 (p. 18).
+- **Bolsonaro as hero/victim:** His arc moved from stabbing victim in 2018 to victim of alleged electoral fraud and persecution in 2022 (p. 18).
+- **Growth of the fraud storyline:** The electoral fraud macronarrative rose from 115 micronarratives in 2018 to 246 in 2022, expanding from isolated claims to systemic allegations (p. 22).
+- **Military intervention:** Related stories increased from 15 to 54, casting the Armed Forces as guardians able to intervene under Article 142 (p. 22).
+- **Life after debunking:** Corrected claims remained active nodes in macronarratives and resurfaced in new forms (p. 25). Fact-checking therefore addresses the surface while the underlying macronarratives remain undisturbed (p. 28).
 
 ## Limitations
 
-- The analysis relies on fact-checked disinformation, which captures only claims selected for verification based on virality, engagement, and circulation metrics — meaning mainly widely circulated or recurring claims tend to be repeatedly debunked and thus observable (p. 26).
+- The corpus contains only fact-checked disinformation. Agencies select claims by virality, engagement and circulation, so the data favour widely circulated or recurring claims.
+- This selection may also bear on the central finding, since recurring claims are the ones most likely to be debunked repeatedly.
 
 ## Connections
 
-This paper's discursive, culture-centered account of disinformation as resonant narrative rather than correctable content aligns closely with [[Marwick2026-qd]] and [[Marwick2025-ov]], both cited here, and with work on conspiratorial and participatory meaning-making such as [[Starbird2025-jj]] and [[Grusauskaite2026-po]]. Its focus on the limits of fact-checking and the persistence of debunked claims speaks to the broader misinformation-correction literature represented by [[Lewandowsky2026-ob]], while its Brazilian electoral-integrity case and attention to fraud-and-coup narratives connect it to other studies of electoral disinformation and coordinated manipulation such as [[Pierri2026-ib]] and [[Lukito2026-nb]].
+The paper's account of claims outliving their correction offers a discursive counterpart to psychological work on the persistence of misinformation after debunking [[Lewandowsky2012-vn]]. Its focus on narrative meaning also contrasts with diffusion-centred studies of how false content spreads online [[Vosoughi2018-at]] [[Del-Vicario2016-uj]].
 
 ## Podcast
 

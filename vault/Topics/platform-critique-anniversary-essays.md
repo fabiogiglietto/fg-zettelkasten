@@ -17,6 +17,7 @@ Reflective anniversary/position essays diagnosing the current state of social me
 - [[Galip2026-ix]]
 - [[Gerbaudo2026-fo]]
 - [[Gillespie2010-as]]
+- [[Gillespie2026-bw]]
 - [[Hegarty2026-qr]]
 - [[Helmond2026-ll]]
 - [[Marwick2026-ss]]

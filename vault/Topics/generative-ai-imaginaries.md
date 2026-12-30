@@ -14,6 +14,7 @@ Papers examining how generative AI is culturally imagined, discursively framed, 
 - [[Dodds2026-df]]
 - [[Fattorini2026-bo]]
 - [[Galip2026-ix]]
+- [[Gillespie2026-bw]]
 - [[Hepp2026-oi]]
 - [[Li2026-zv]]
 - [[Manovich2026-ih]]

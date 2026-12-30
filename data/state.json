@@ -5754,10 +5754,10 @@
       "doi": "",
       "title": "Resilience through adaptation: The evolving storyline of disinformation narratives",
       "pdf_source": "drive",
-      "content_hash": "047e43804e7892171c98dfc4aa18864926e1efefd6d4a0113b0e7ea659b5404c",
+      "content_hash": "c1c0aa04bf482d8bb2847b9ac05a70d771f43a736acc549f3b2f9b06c8317699",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-12-20T15:12:59.349487+00:00",
+      "last_processed": "2026-12-30T10:15:00.810449+00:00",
       "social": {
         "mastodon": {
           "url": "https://aoir.social/@fabiogiglietto/117819289619241748",
@@ -5824,10 +5824,26 @@
           "at": "2026-12-22T12:27:46.841863+00:00"
         }
       }
+    },
+    "bibtex:Gillespie2026-bw": {
+      "note_path": "Papers/Gillespie2026-bw.md",
+      "topics": [
+        "generative-ai-imaginaries",
+        "platform-critique-anniversary-essays"
+      ],
+      "assign_fp": "dd7b6d2947dec946db844ed666934663c89cff6211699b44c399870f1619333a",
+      "doi": "10.1177/29768640261516920",
+      "title": "This is not an AI society",
+      "pdf_source": "drive",
+      "content_hash": "c2ff13cba420498bad2d00cfcb7198923139c77fdd3aa734207c2a4a80376150",
+      "podcast_linked": true,
+      "slack_posted": true,
+      "social_pending": true,
+      "last_processed": "2026-12-30T10:14:47.429379+00:00"
     }
   },
   "last_full_cluster": "2026-12-28T13:01:55.668539+00:00",
-  "papers_since_cluster": 0,
+  "papers_since_cluster": 1,
   "register_signals_hash": "981e30e39c5a5f25670d66e2a9096c61b16e752db08c2232256b71c1f2138906",
   "emergent_fp": "9eb259339457511fde64fb6511a9bd6a81cfd15a0cbb9062af1d8aadf6b7c620",
   "structure_fps": {
