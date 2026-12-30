@@ -435,6 +435,37 @@ def link_podcast(
     return True
 
 
+def refresh_podcast_links(state: dict, papers_path: Path, episodes: dict) -> list[str]:
+    """Bring the links in already-linked notes up to date; return the keys changed.
+
+    An episode is linked as soon as it exists, days or weeks before Spotify and
+    Apple publish it, and `content_hash` records only *whether* there is one. So
+    the episode pages research-radio finds later would never reach the note.
+    Compares text on disk, no Claude call. A note that inherited its episode
+    from the working paper it replaced is matched by the audio URL. A note not
+    linked yet is `link_podcast`'s job, and an inactive one is left alone.
+    """
+    from . import note_builder, state as state_mod, supersede
+
+    by_audio = {ep["audio_url"]: ep for ep in episodes.values()}
+    changed = []
+    for pid, entry in state["papers"].items():
+        key = pid.split(":", 1)[-1]
+        linked = "" if state_mod.is_inactive(entry) else supersede.podcast_url_of(
+            papers_path, key
+        )
+        episode = linked and (episodes.get(pid) or by_audio.get(linked))
+        if not episode:
+            continue
+        path = supersede.note_path(papers_path, key)
+        text = path.read_text(encoding="utf-8")
+        new_text = note_builder.apply_podcast(text, episode, entry.get("kind"))
+        if new_text != text:
+            path.write_text(new_text, encoding="utf-8")
+            changed.append(key)
+    return changed
+
+
 def digest_queued(paper, digest_scope: str) -> bool:
     """Whether a newly-seen paper is queued for a #toread digest.
 
@@ -1570,6 +1601,10 @@ def cmd_update(cfg: dict, args) -> int:
             note = note_builder.apply_notices(note, entry["notices"])
         note_builder.write_note(vault, papers_dir, paper.bibtex_key, note)
         mark_processed(entry, paper.abstract, paper.id in episodes)
+
+    relinked = refresh_podcast_links(state, Path(vault) / papers_dir, episodes)
+    if relinked:
+        print(f"  podcast links refreshed: {len(relinked)} note(s)")
 
     # Own papers are deliberately *not* counted toward papers_since_cluster:
     # the capped backfill would otherwise trigger reclusters mid-drain. They

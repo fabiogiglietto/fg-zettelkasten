@@ -3,7 +3,7 @@
 from types import SimpleNamespace
 
 from src import state as state_mod
-from src.main import classify_feed_paper, link_podcast
+from src.main import classify_feed_paper, link_podcast, refresh_podcast_links
 from src.note_builder import apply_podcast, build_paper_note
 
 EPISODE = {
@@ -67,3 +67,25 @@ def test_changed_abstract_or_missing_note_still_gets_a_full_render(tmp_path):
     assert not link_podcast(entry, path, "new abstract", EPISODE, None)
     assert entry == before
     assert path.read_text(encoding="utf-8") == _note(None)
+
+
+def test_refresh_adds_platform_links_found_after_the_note_was_linked(tmp_path):
+    later = {**EPISODE, "apple_url": "https://podcasts.apple.com/e?i=1"}
+    state = {"papers": {
+        "bibtex:A2026-ab": {"podcast_linked": True},
+        "bibtex:Winner2026-cd": {},                      # inherited the episode
+        "bibtex:Gone2026-ef": {"retracted": True},
+        "bibtex:Unlinked2026-gh": {},
+        "bibtex:NoNote2026-ij": {},
+    }}
+    notes = {"A2026-ab": _note(EPISODE), "Winner2026-cd": _note(EPISODE),
+             "Gone2026-ef": _note(EPISODE), "Unlinked2026-gh": _note(None)}
+    for key, text in notes.items():
+        (tmp_path / f"{key}.md").write_text(text, encoding="utf-8")
+    episodes = {"bibtex:A2026-ab": later}
+
+    assert refresh_podcast_links(state, tmp_path, episodes) == ["A2026-ab", "Winner2026-cd"]
+    assert (tmp_path / "A2026-ab.md").read_text(encoding="utf-8") == _note(later)
+    for key in ("Gone2026-ef", "Unlinked2026-gh"):
+        assert (tmp_path / f"{key}.md").read_text(encoding="utf-8") == notes[key]
+    assert refresh_podcast_links(state, tmp_path, episodes) == []
