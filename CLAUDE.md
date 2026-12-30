@@ -144,7 +144,8 @@ python -m src.main social-post [--dry-run] [--key KEY]  # announce new notes on 
   `main._summarize`. A *new* note is written from the full text as well as the
   summary; a re-render of an existing note uses the summary only. A new podcast
   episode is not a re-render: `main.link_podcast` edits the link in place, with
-  no Claude call. Notes cite
+  no Claude call, and `main.refresh_podcast_links` adds the episode's Spotify and
+  Apple pages on a later run, once it is published there. Notes cite
   verified pages as `(p. N)`: N is the page of the PDF file (the first page is
   1), not the journal pagination — the skill must not carry it into a
   scholarly citation unread.
