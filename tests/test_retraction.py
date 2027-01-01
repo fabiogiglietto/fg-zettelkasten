@@ -363,7 +363,7 @@ def test_structures_pass_can_be_limited_to_the_topics_a_retraction_left(
     monkeypatch.setattr(note_builder, "structure_request",
                         lambda topic, *a, **k: {"prompt": topic["slug"]})
     claude = SimpleNamespace(
-        reasoning_model="m", complete=lambda prompt: built.append(prompt) or "new")
+        structure_model="m", complete=lambda prompt: built.append(prompt) or "new")
     cfg = {"vault": {"path": str(tmp_path / "vault"), "structures_dir": "Structures"},
            "processing": {"incremental_recluster": True}}
 

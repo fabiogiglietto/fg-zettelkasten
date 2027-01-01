@@ -170,16 +170,20 @@ def test_status_checks_survive_a_blip_but_not_an_outage(batch_api, monkeypatch):
 # --- structure notes ---------------------------------------------------------
 
 class _FakeClaude:
-    reasoning_model = "m"
+    reasoning_model = "reasoning"
 
-    def __init__(self, delivered=()):
+    def __init__(self, delivered=(), structure_model="structure"):
+        self.structure_model = structure_model
         self.delivered, self.batched, self.called = delivered, [], []
+        self.models = set()
 
     def complete_batch(self, requests, max_wait_minutes):
         self.batched.append((sorted(requests), max_wait_minutes))
+        self.models |= {r["model"] for r in requests.values()}
         return {k: f"batch {k}\n" for k in self.delivered}
 
-    def complete(self, *, prompt, **kwargs):
+    def complete(self, *, prompt, model, **kwargs):
+        self.models.add(model)
         slug = prompt.splitlines()[0].removeprefix("Topic: ").lower()
         self.called.append(slug)
         return f"call {slug}\n"
@@ -213,6 +217,19 @@ def test_notes_the_batch_misses_are_written_with_normal_calls(tmp_path):
     again = _FakeClaude()
     _structures(tmp_path, again, ON, batch=True, state=state)
     assert not again.batched and not again.called
+
+
+def test_structure_notes_use_their_own_model_on_both_paths(tmp_path):
+    claude = _FakeClaude(delivered=["a"])  # "b" falls back to a normal call
+    state = _structures(tmp_path, claude, ON, batch=True)
+    assert claude.batched and claude.called == ["b"]
+    assert claude.models == {"structure"}
+
+    # Another structure model makes every note stale; that is what has to be
+    # timed against the four-weekly register refresh.
+    other = _FakeClaude(structure_model="other")
+    _structures(tmp_path, other, ON, batch=True, state=state)
+    assert other.batched == [(["a", "b"], 90)]
 
 
 @pytest.mark.parametrize("batch_cfg, batch", [({}, True), (ON, False)])

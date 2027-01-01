@@ -138,6 +138,7 @@ class ClaudeClient:
         assign_model: Optional[str] = None,
         note_model: Optional[str] = None,
         effort: Optional[dict[str, str]] = None,
+        structure_model: Optional[str] = None,
     ):
         import anthropic  # lazy import: keep the package importable pre-`pip install`
 
@@ -149,6 +150,9 @@ class ClaudeClient:
         # Paper-note bodies (the Connections paragraph lives there) get their
         # own knob so they can run on a stronger model than the other prose.
         self.note_model = note_model or reasoning_model
+        # Structure notes likewise. The id is part of their fingerprint, so a
+        # new value makes the next recluster rewrite all of them.
+        self.structure_model = structure_model or reasoning_model
         # {model id: effort level}; a model not listed is sent no effort.
         self.effort = dict(effort or {})
         # An explicit api_key still wins (tests, callers that inject one), but
