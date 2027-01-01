@@ -1,0 +1,118 @@
+@use "../../styles/variables.scss" as *;
+
+:root {
+  --masthead-height: 88px;
+
+  @media all and ($mobile) {
+    --masthead-height: 64px;
+  }
+}
+
+// The layout's header slot sits inside the centre column, so the band is lifted
+// out of the grid to span the window, and the body makes room for it.
+body:has(.masthead) {
+  padding-top: var(--masthead-height);
+
+  .page > #quartz-body .sidebar {
+    padding-top: 2.5rem;
+    height: calc(100vh - var(--masthead-height));
+
+    @media all and not ($desktop) {
+      &.right {
+        padding-top: 0;
+        height: unset;
+      }
+    }
+    @media all and ($mobile) {
+      &.left {
+        padding-top: 1rem;
+        height: unset;
+      }
+    }
+  }
+
+  .page > #quartz-body .page-header {
+    margin-top: 2.5rem;
+
+    @media all and ($mobile) {
+      margin-top: 0.5rem;
+    }
+  }
+
+  header {
+    margin: 0;
+  }
+}
+
+.masthead {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--masthead-height);
+  box-sizing: border-box;
+  // Logos are drawn for a light ground, so the band stays white in dark mode.
+  background: #fff;
+  border-bottom: 3px solid var(--secondary);
+}
+
+.masthead-inner {
+  box-sizing: border-box;
+  max-width: 1500px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+
+  @media all and ($mobile) {
+    padding: 0 1rem;
+  }
+}
+
+.masthead-logos {
+  display: flex;
+  align-items: center;
+
+  a {
+    display: flex;
+  }
+
+  a + a {
+    margin-left: 1.25rem;
+    padding-left: 1.25rem;
+    border-left: 1px solid #a4b0bf;
+  }
+
+  img {
+    display: block;
+    width: auto;
+    margin: 0;
+    border-radius: 0;
+  }
+}
+
+.masthead-label {
+  margin: 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-align: right;
+  color: #5b6472;
+
+  span + span::before {
+    content: "";
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin: 0 0.9em 0.1em 0.8em;
+    border-radius: 50%;
+    background: var(--masthead-dot, currentcolor);
+  }
+
+  @media all and ($mobile) {
+    display: none;
+  }
+}

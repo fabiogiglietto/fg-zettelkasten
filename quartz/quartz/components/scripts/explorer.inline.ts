@@ -228,7 +228,11 @@ async function setupExplorer(currentSlug: FullSlug) {
       // try to scroll to the active element if it exists
       const activeElement = explorerUl.querySelector(".active")
       if (activeElement) {
-        activeElement.scrollIntoView({ behavior: "smooth" })
+        // fg-zettelkasten: vendored edit. scrollIntoView also scrolls the page,
+        // which hides whatever sits above the sidebar (the Masthead band).
+        const offset =
+          activeElement.getBoundingClientRect().top - explorerUl.getBoundingClientRect().top
+        explorerUl.scrollTo({ top: explorerUl.scrollTop + offset, behavior: "smooth" })
       }
     }
 
