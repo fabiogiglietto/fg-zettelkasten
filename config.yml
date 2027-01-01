@@ -40,7 +40,9 @@ claude:
   # Structure notes (the hub-note narrative across a topic's papers).
   # Falls back to reasoning_model when unset. The model is part of each note's
   # fingerprint: changing it makes the next recluster rewrite every Structure.
-  structure_model: "claude-opus-5-6"
+  # Sonnet until the 18 January 2027 recluster has run, then claude-opus-5-6:
+  # the 25 January register refresh rewrites every Structure anyway.
+  structure_model: "claude-sonnet-5-6"
   # Mechanical per-paper topic classification (themes.assign_paper).
   # Falls back to reasoning_model when unset.
   assign_model: "claude-haiku-5-5"
