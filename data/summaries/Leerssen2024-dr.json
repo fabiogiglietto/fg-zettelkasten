@@ -1,0 +1,141 @@
+{
+  "abstract": "This paper applies Bernhard Rieder and Jeanette Hofmann's concept of 'platform observability' to the EU's Digital Services Act (DSA), asking how the law regulates for observability and how this differs from conventional algorithmic transparency. Reviewing the DSA's disclosure rules for content curation, content moderation and ad targeting, Leerssen finds familiar algorithmic explanation duties sitting alongside newer tools such as ad archives, researcher data access and a public database of moderation decisions. He argues that the observability-style rules are the most promising, but that they expose unresolved tensions over user privacy, the link between research and regulatory enforcement, and the design of access infrastructures.",
+  "key_claims": [
+    "Observability is a pragmatic alternative to algorithm-centred transparency: it shifts attention from explaining algorithms to real-time, automated access to data on platform behaviour and outcomes.",
+    "The two metaphors point in different directions: transparency looks inside a system, while observability can also take in its surroundings, including inputs, outputs, interventions and social context. Leerssen adds this spatial reading to Rieder and Hofmann's account.",
+    "The DSA's most innovative and promising disclosure rules are those that follow an observability-based approach.",
+    "Independent knowledge production should not be reduced to enforcement or compliance monitoring; observability needs a looser coupling with regulation that recognises wider social and democratic accountability.",
+    "Access to content in semi-public social media is a general challenge for observability policy, because contextual scrutiny of automated decisions requires specific posts and profiles that may carry privacy interests.",
+    "Algorithmic transparency and observability are not mutually exclusive; simplified user-facing disclosures can prompt deeper research using data access rights."
+  ],
+  "methods": [
+    "Conceptual review of debates on algorithmic transparency and its critics, leading to a detailed discussion of Rieder and Hofmann's observability concept.",
+    "Legal analysis of the DSA's key disclosure rules across three forms of algorithmic decision-making: content curation, content moderation and ad targeting.",
+    "Comparison of the DSA's conventional explanation rules with its observability measures for each type of system.",
+    "An analytical framework that contrasts the two paradigms by contents, audiences and aims, and formats, and structures the discussion of the DSA."
+  ],
+  "findings": [
+    "The DSA combines remnants of the algorithmic transparency paradigm with newer observability policies.",
+    "Duties to explain the 'main parameters' of recommender and ad targeting systems are unlikely to be very meaningful, since explanations for a general audience must be heavily simplified.",
+    "Article 40 creates separate access routes: regulators may request compliance data, vetted researchers may obtain platform-held data for systemic risk research, and a wider group of researchers may seek publicly available data directly from platforms.",
+    "Article 39 requires large platforms to maintain public ad repositories, and goes beyond earlier archives, which were typically limited to political ads, by covering all ads sold and requiring targeting criteria for each.",
+    "The Statement of Reasons database held over 4 billion statements in early 2024.",
+    "That database falls short of true observability: it omits the affected content and URLs, so third parties see the platform's own findings but cannot judge whether decisions were justified.",
+    "The intended audience of the DSA's transparency rules is moving from individual users and market actors towards researchers and civil society engaged in independent knowledge production.",
+    "Limiting vetted access to research on 'systemic risks' sits uneasily with academic independence, although the breadth of that category eases the tension in practice.",
+    "Disclosure formats are moving from reports to data access infrastructures such as APIs and databases, raising a trade-off between scalable tools for key topics and bespoke access serving diverse perspectives.",
+    "The DSA's content moderation rules also pursue a distinct, justificatory form of transparency that supports appeals, dispute resolution and litigation rather than observability."
+  ],
+  "contributions": [
+    "Brings legal debates on platform transparency into conversation with critical transparency studies and critical algorithm studies through the concept of observability.",
+    "Offers legal scholarship a language for explaining how and why information access matters for platform governance, beyond a preoccupation with explaining algorithms.",
+    "Extends Rieder and Hofmann's concept with an analysis of its metaphorical and spatial implications, while questioning whether the term foregrounds mediation as they claim.",
+    "Classifies the DSA's main disclosure rules for content curation, ad targeting and content moderation under algorithmic transparency or platform observability.",
+    "Identifies challenges for observability theory: semi-public content and privacy, the undertheorised relationship with law enforcement, and the infrastructural politics of data access."
+  ],
+  "limitations": [
+    "The analysis is confined to platforms and their algorithmic systems; other DSA disclosure rules, such as business user verification and reporting by regulators, trusted flaggers and dispute resolution bodies, are outside its scope.",
+    "Regulatory access under Article 40(1) is treated as an extension of conventional investigative powers and is not given special attention.",
+    "The paper does not address how the limiting clauses on trade secrecy and service security should be interpreted.",
+    "Details of several rules await forthcoming delegated acts, and many questions remain about the process for access under Article 40(12).",
+    "The DSA's observability promises depend on political will, institutional backing and robust enforcement; weak enforcement or overly strict readings of exceptions could undermine them."
+  ],
+  "framing": "The paper sits at the intersection of platform regulation law, critical transparency studies and critical algorithm studies informed by Science and Technology Studies. It builds on Rieder and Hofmann's sociotechnical, pragmatic account of observability to challenge the dominant 'opening the black box' frame in debates on platform governance.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 28,
+        "verified": true
+      },
+      {
+        "page": 25,
+        "verified": true
+      },
+      {
+        "page": 21,
+        "verified": true
+      },
+      {
+        "page": 26,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 21,
+        "verified": true
+      },
+      {
+        "page": 23,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      },
+      {
+        "page": 27,
+        "verified": true
+      },
+      {
+        "page": 25,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 20,
+    "verified": 20,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
+}
