@@ -31,6 +31,7 @@ Research APIs, DSA data access, dataset limitations and the independence of plat
 - [[Heiss2026-qv]]
 - [[Inacio-da-Silva2026-zf]]
 - [[Jurg2025-ur]]
+- [[Leerssen2024-dr]]
 - [[Lukito2026-nb]]
 - [[Matias2025-px]]
 - [[Matias2026-xi]]

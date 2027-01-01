@@ -58,6 +58,7 @@ Effects of ranking, recommendation, moderation and policy changes on what users 
 - [[Karo2026-dn]]
 - [[Kasianenko2026-tn]]
 - [[Kuznetsova2026-hw]]
+- [[Leerssen2024-dr]]
 - [[Lewandowsky2026-ob]]
 - [[Mahl2026-hc]]
 - [[McNally2025-dn]]

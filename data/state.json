@@ -714,9 +714,9 @@
         "algorithmic-platform-governance"
       ],
       "pdf_source": "drive",
-      "content_hash": "8a43d120348d59e04a6d83fed1af8d9dce0a2bf3ad991a2a27ae935f5752f0d9",
+      "content_hash": "af5492e8277391ba1df1a9b9d95da0ceeacbf53edc677caf034de73f314d0b89",
       "podcast_linked": true,
-      "last_processed": "2026-12-01T11:44:23.123655+00:00",
+      "last_processed": "2027-01-01T16:27:05.592060+00:00",
       "assign_fp": "7a7957352fb657c2c3a6ab6f73c5eea5b027e3854ed881e00bcb79077391fe13"
     },
     "bibtex:Dehghan2026-sy": {
@@ -925,9 +925,9 @@
         "information-disorder"
       ],
       "pdf_source": "drive",
-      "content_hash": "34f04d1a108b5499945b9e569ca6f20f2d54e1b8bb0ef3cc6663d7f6f3266ea3",
+      "content_hash": "1fc0c2986026e7d18da75cfd3aa7d7c440bfa51dbc7e8c4073fe3ece02775e20",
       "podcast_linked": true,
-      "last_processed": "2026-12-03T11:36:46.942256+00:00",
+      "last_processed": "2027-01-01T16:27:21.125342+00:00",
       "assign_fp": "1c22cc4db2be1586c0ab69ae49a9482e1dc1ba4dbdfaaea9ed50a6557d9206bf"
     },
     "bibtex:Bak-Coleman2026-mk": {
@@ -3449,10 +3449,10 @@
       "doi": "10.1080/21670811.2026.2703607",
       "title": "What Facebook users flag as false news: A mixed-methods investigation of user-reported links",
       "pdf_source": "drive",
-      "content_hash": "78d367c5d4125d7f7b9fb0a25481ad03345604b4fcb6ae3e555bcfcd0d134b27",
+      "content_hash": "cc6234d3c08c728fbc01ceb89e9e4db225ef3f634b7e6ef94fae3cb716280168",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-12-01T11:44:08.895651+00:00"
+      "last_processed": "2027-01-01T16:26:53.156036+00:00"
     },
     "bibtex:Fletcher2026-lv": {
       "note_path": "Papers/Fletcher2026-lv.md",
@@ -3463,10 +3463,10 @@
       "doi": "10.4324/9781003618041-6",
       "title": "What has happened to trust in news in the long run globally?",
       "pdf_source": "drive",
-      "content_hash": "80eae0317f081bd0549b6703a33e88699d97498be499a92308858aa9d7bb4e99",
+      "content_hash": "7628c8b6054eb7069a8dc10e42fddce9ddf3bffcf1b75018b4c60df0aabb9f92",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-12-01T11:43:51.469913+00:00"
+      "last_processed": "2027-01-01T16:26:38.096137+00:00"
     },
     "bibtex:Schulz2026-ts": {
       "note_path": "Papers/Schulz2026-ts.md",
@@ -3907,11 +3907,11 @@
       "doi": "10.1126/science.adk3451",
       "title": "Quantifying the impact of misinformation and vaccine-skeptical content on Facebook",
       "pdf_source": "drive",
-      "content_hash": "311e3483d5ec18763cd23771f9cb170bc79c13a09dae2bfb126f225ad740b76d",
+      "content_hash": "c3a5767e1e5a0884a0cff7c146d535dfbd352c88fd3f7f71b3892aa9dad64e11",
       "podcast_linked": false,
       "slack_posted": false,
       "slack_pending": false,
-      "last_processed": "2026-12-01T11:42:54.300498+00:00"
+      "last_processed": "2027-01-01T16:26:21.780871+00:00"
     },
     "bibtex:Guess2023-ai": {
       "note_path": "Papers/Guess2023-ai.md",
@@ -5857,10 +5857,26 @@
           "at": "2026-12-30T10:16:45.840065+00:00"
         }
       }
+    },
+    "bibtex:Leerssen2024-dr": {
+      "note_path": "Papers/Leerssen2024-dr.md",
+      "topics": [
+        "platform-data-access",
+        "algorithmic-platform-governance"
+      ],
+      "assign_fp": "438ace3b3badd9335d6ba90de9207cf2ce83b370dac66fb5f0c58eab2fe0be72",
+      "doi": "",
+      "title": "Outside the Black Box",
+      "pdf_source": "drive",
+      "content_hash": "85f86ad996ad2abf047468e377a897b5b4b104474647a3e2fe2c31e2e31709ac",
+      "podcast_linked": true,
+      "slack_posted": true,
+      "social_pending": true,
+      "last_processed": "2027-01-01T16:26:03.813523+00:00"
     }
   },
   "last_full_cluster": "2026-12-28T13:01:55.668539+00:00",
-  "papers_since_cluster": 1,
+  "papers_since_cluster": 2,
   "register_signals_hash": "981e30e39c5a5f25670d66e2a9096c61b16e752db08c2232256b71c1f2138906",
   "emergent_fp": "9eb259339457511fde64fb6511a9bd6a81cfd15a0cbb9062af1d8aadf6b7c620",
   "structure_fps": {

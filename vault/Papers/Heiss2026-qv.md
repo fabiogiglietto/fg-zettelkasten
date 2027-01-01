@@ -3,12 +3,12 @@ title: "Addressing social media platforms’ influence on academic research"
 aliases: ["Addressing social media platforms’ influence on academic research"]
 authors: ["Raffael Heiss", "Isabelle Freiling"]
 year: 2026
-doi: 10.31235/osf.io/ny2tx_v2
+doi: 10.1057/s41599-026-06690-6
 bibtex_key: Heiss2026-qv
 topics: [platform-data-access, algorithmic-platform-governance]
-citation_count: 0
+citation_count: 2
 open_access: false
-source_url: https://doi.org/10.31235/osf.io/ny2tx_v2
+source_url: https://doi.org/10.1057/s41599-026-06690-6
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Heiss2026-qv.mp3
 pdf_available: true
 discovery_date: 2026-02-15T07:10:31.064216Z
@@ -16,36 +16,45 @@ discovery_date: 2026-02-15T07:10:31.064216Z
 
 # Addressing social media platforms’ influence on academic research
 
-> Heiss, R., & Freiling, I. (2026). Addressing social media platforms’ influence on academic research. *Humanit. Soc. Sci. Commun.*, *13*, 192. https://doi.org/10.31235/osf.io/ny2tx_v2
+> Heiss, R., & Freiling, I. (2026). Addressing social media platforms’ influence on academic research. *Humanities and Social Sciences Communications*, *13*, 192. https://doi.org/10.1057/s41599-026-06690-6
 >
-> [View paper](https://doi.org/10.31235/osf.io/ny2tx_v2)
+> [View paper](https://doi.org/10.1057/s41599-026-06690-6)
 
 ## Summary
 
-This commentary argues that academic research on social media platforms is uniquely vulnerable to industry influence because platforms hold exclusive control over the data—on algorithms, content flows, and engagement—needed to study them. Unlike fields such as pharmaceuticals, tobacco, or food, where researchers can generate independent data, platform scholars are structurally dependent on the very companies they examine. Heiss and Freiling transpose the "commercial determinants of science" framework from health research onto platform studies, identify four challenges in platform-academic collaborations, and warn that these threaten the independence of evidence used in regulation and policymaking. They advocate a dual response: regulatory reform (exemplified by the EU's Digital Services Act) and stronger ethical norms plus "research on research" within the social sciences.
+This commentary argues that academic research on social media is unusually exposed to industry influence because platforms exclusively control the data needed to study them. Drawing on experience with the pharmaceutical, tobacco, and food industries, Heiss and Freiling identify four challenges in platform-academic collaborations: restricted data access, selective funding, influence that is hard to detect, and institutional entanglement. They warn that these threaten the independence of the evidence used in regulation and policymaking. Their response is twofold: regulatory reform, with the EU's Digital Services Act (DSA) as the main example, and stronger ethical norms and "research on research" within the social sciences.
 
 ## Key Contributions
 
-- Transposes the "commercial determinants of science" framework from health-related fields onto social media research.
-- Provides a structured four-challenge typology of risks in platform-academic collaborations.
-- Offers a concrete policy and community agenda: regulated data access, independent funding intermediaries, ethical guidelines, and meta-research on industry-funded studies.
-- Highlights the DSA as both a model and a cautionary case for researcher data-access regimes.
+- Extends the "commercial determinants of science" framework from health-related fields to social media research.
+- Offers a four-part typology of the risks in platform-academic collaborations, matched to lessons from other industries and recommended actions.
+- Sets out a policy and community agenda: regulated data access, independent funding intermediaries, ethical guidelines, and meta-research on industry-funded studies.
+- Treats the DSA as both a model and a cautionary case for researcher data-access regimes.
 
 ## Methods
 
-A conceptual, analytical commentary rather than an empirical study; no datasets are generated. The authors reason by analogy, drawing on prior literature documenting industry influence in pharmaceutical, tobacco, and food research. They use case-based illustration—notably the Meta–academic 2020 US election partnership, Social Science One, the Chan Zuckerberg Initiative, and Jigsaw—and synthesize their argument through a four-challenge framework (summarized in a table) that maps each challenge to lessons learned and recommended actions.
+This is a conceptual commentary, with no datasets generated or analysed. It combines:
+
+- **Comparative analogy**, drawing on literature about industry influence in pharmaceutical, tobacco, and food research (e.g., Bero, Fabbri et al., Schillinger et al.).
+- **Illustrative cases**, notably the Meta-academic partnership on the 2020 US election, Social Science One, the Chan Zuckerberg Initiative, and Jigsaw.
+- **A synthesis table** linking each of the four challenges to lessons and actions.
 
 ## Findings
 
-- Four key challenges structure platform-academic collaborations: (1) restrictive data access, (2) selective funding of researchers and topics, (3) difficulty detecting subtle influence, and (4) institutionalization of influence through long-term partnerships and intermediaries.
-- Meta's 2020 election studies illustrate how exclusive data access, undisclosed algorithm changes during the study, and platform framing of results can shape policy-relevant narratives.
-- Evidence from other industries shows industry-funded studies systematically report more industry-favorable findings.
-- Early implementation of DSA Article 40 shows platforms interpret eligibility narrowly, delay or reject applications, and provide inadequate documentation.
-- Reciprocity dynamics mean even small gifts or access provisions can subconsciously bias researchers, so open-science safeguards like preregistration are insufficient on their own.
+As this is a commentary, these are analytical conclusions rather than new empirical results.
+
+- **Data dependence sets the field apart.** Food and pharmaceutical researchers can generate independent data, whereas platforms control information on algorithms, content flows, and engagement.
+- **Influence can enter at any stage of research.** It is often subtle, and can become institutionalised through long-term funding, partnerships, and intermediary organisations.
+- **The Meta 2020 election studies show the risks.** The authors point to exclusive data access, undisclosed algorithm changes during the study, and platform framing of results as ways policy-relevant narratives can be shaped.
+- **Other industries offer a warning.** Work on sugar-sweetened beverages by Schillinger et al. shows industry-funded studies systematically reporting more industry-favourable findings.
+- **Reciprocity can bias researchers subconsciously.** Even small gifts or grants of access may have an effect.
+- **Open science practices are not enough on their own.** Preregistration does not remove platform control over data access and the framing of research questions.
+- **Early implementation of DSA Article 40 has been limited.** Platforms have interpreted eligibility narrowly, delayed or rejected applications, and provided inadequate documentation.
+- **Reform must be both external and internal.** The authors call for mandated data access with privacy safeguards and independent funding, alongside a more self-critical social science community.
 
 ## Connections
 
-This piece sits squarely within debates over platform data access and the limits of the DSA's research provisions, connecting to empirical and critical work on researcher access regimes such as [[Rieder2025-ju]], [[Rieder2026-pp]], and [[Bruns2026-yv]]. Its critique of the industry-dependent 2020 Meta election partnership and the structural power platforms wield over research resonates with platform-governance scholarship like [[Gillespie2010-as]] and [[van-Dijck2018-up]], and its concern with the independence of evidence for regulation aligns with anniversary-essay critiques of platform power in [[Baym2026-tr]] and [[Munger2025-cz]].
+The commentary's central case connects directly to outputs of the Meta 2020 US election collaboration, including [[Guess2023-ai]] and [[Guess2023-ur]], whose conditions of production it helps to scrutinise. Its concern with platform-controlled data also continues the debate over the closure of API access in [[Freelon2018-ao]] and [[Bruns2019-nr]].
 
 ## Podcast
 

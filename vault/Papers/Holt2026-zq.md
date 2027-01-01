@@ -7,7 +7,7 @@ doi: 10.1080/21670811.2026.2703607
 bibtex_key: Holt2026-zq
 topics: [information-disorder, algorithmic-platform-governance]
 citation_count: 0
-open_access: true
+open_access: false
 source_url: https://doi.org/10.1080/21670811.2026.2703607
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Holt2026-zq.mp3
 pdf_available: true
@@ -22,33 +22,40 @@ discovery_date: 2026-08-20T12:21:52.011920Z
 
 ## Summary
 
-This paper empirically examines what Facebook users actually report as "False News," motivated by Meta's January 2025 decision to abandon third-party professional fact-checking in the US in favour of Community Notes and user reporting. Using the Meta-created URL Shares dataset, the author compares three samples — user-reported links, links fact-checked as false, and a matched control sample — to assess whether user reports function as a reliable misinformation signal. The central argument is that users predominantly report polarized political content they *disagree* with, rather than content that is genuinely false, undermining the assumption that user-report-driven moderation can substitute for professional fact-checking.
+This article asks what kinds of links Facebook users have historically reported as "False News". The question gained urgency with Meta's January 2025 decision to end third-party professional fact-checking in the US in favour of Community Notes and greater reliance on user reports. Using the Meta-created URL Shares dataset, Holt compares user-reported links with links fact-checked as false and with a matched control sample. Users mostly report links that discuss or contextualize polarized political topics, not links that are outright false. Holt argues that reports therefore often register disagreement or strategic flagging, making them an unreliable substitute for professional fact-checking.
 
 ## Key Contributions
 
-- Delivers an empirical, URL-level content analysis of what users report as false, where prior work was largely theoretical, experimental, or qualitative.
-- Directly engages Meta's 2025 pivot toward user reports and Community Notes with relevant evidence.
-- Pioneers using platform-intrinsic user-report data in the URL Shares dataset as a signal of "problematic" content (previously used only to validate simulated models).
-- Provides non-US-centric evidence via a Brazilian election case and a controlled mainstream-media (BBC) comparison.
-- Extends demographic engagement research (notably age effects) to user-reported content specifically.
+- Provides a URL-level empirical analysis of what users actually report as false, in a literature that has been largely theoretical, experimental or qualitative.
+- Offers evidence directly relevant to the debate over Meta's 2025 moderation changes.
+- Uses user reports as a platform-intrinsic signal of "problematic" content. The dataset's reporting data had previously been used only to validate simulated models.
+- Extends the evidence beyond the US with a Brazil case, and adds a controlled mainstream-media comparison through the BBC.
+- Extends research on demographic engagement patterns, especially age effects, to user-reported content.
 
 ## Methods
 
-A mixed-methods design on the Meta URL Shares dataset (public URLs shared 100+ times, Jan 2017–Nov 2022). Differentially-private noisy cells were filtered to retain only statistically certain interactions (alpha < 0.001). Three samples were built: a Reported Sample (110,224 URLs, 20+ real reports), a Misinformation Sample (28,271 fact-checked-false URLs), and a Control Sample (200,000 matched non-reported, non-fact-checked URLs). Multilingual link text was translated via Meta's NLLB-200-3B within the FORT environment. Analysis combined frequency statistics, Rank Difference Scores to surface characteristic vocabulary, qualitative close reading, and interaction-pattern heatmaps by age group. Two critical case studies anchored the analysis: Brazil during the final month of the 2018 Bolsonaro election (a low-fact-checking-resource context) and the BBC.com/news domain (a high-trust source).
+- **Data:** The URL Shares dataset covers URLs shared publicly on Facebook more than 100 times between January 2017 and November 2022. Because the data are differentially private, noisy cells were filtered to keep only those with statistically certain real interactions (alpha < 0.001).
+- **Samples:**
+  - *Reported:* 110,224 URLs reported as False News, with a conservative threshold of 20+ real reports implemented through a 44-report query cutoff.
+  - *Misinformation:* 28,271 URLs fact-checked as false.
+  - *Control:* 200,000 URLs neither reported nor fact-checked, matched by top-share country.
+- **Text analysis:** Multilingual texts were machine-translated into English with NLLB-200-3B. Word frequencies and Rank Difference Scores identified common and characteristic terms, complemented by close reading and thematic grouping.
+- **Case studies:** One covers links top-shared in Brazil in October 2018, the last month of the election Bolsonaro won and a setting with few fact-checking resources. The other covers BBC News links, representing a high-trust mainstream source.
+- **Interaction patterns:** Views, clicks, shares, comments and reactions were summed by age group, normalized per view and visualized as heatmaps.
 
 ## Findings
 
-- In the 2018 Brazil case, user-reported URLs outnumbered fact-checked-false URLs 71:1 (1,568 vs. 22), showing scale but weak precision.
-- Reported Brazil links overwhelmingly concerned the two candidates, electoral processes, corruption/fraud allegations, WhatsApp smear campaigns, and the contested "gay kit" story — often contextualizing rather than asserting falsehoods.
-- Contradictory reported links existed on the same contested topic, indicating politically motivated flagging.
-- BBC reported links (239) had a narrower, more political, negative, and sensational focus (Trump, Covid-19, vaccines, Kashmir) than the diverse, neutral control links (301).
-- Reported and fact-checked-false samples overlapped only modestly (12.2% of Misinformation, 3.1% of Reported), so reports are not merely a subset of fact-checked content.
-- Older users engaged more heavily with reported URLs (more likes, comments, shares-without-clicks, angry reactions); the youngest users clicked control links more.
-- Elevated angry reactions and shares-without-clicks signal that reported content is more partisan and contested.
+- **Reports and fact-checks capture different content.** The two samples shared 3,446 URLs, equal to 12.2% of the Misinformation sample and 3.1% of the Reported sample.
+- **Reporting offers scale but weak precision.** In the Brazil case, reported URLs outnumbered fact-checked false URLs 71:1 (1,568 vs. 22).
+- **Brazilian reports centred on the election.** Of the reported links, 994 mentioned Bolsonaro and 462 Haddad. Other themes included electoral processes, corruption and fraud allegations, and WhatsApp smear campaigns.
+- **Opposing claims were both flagged.** Reported links included some claiming the contested "gay kit" was real and others saying it was false, which points to politically motivated flagging.
+- **Trusted news is not exempt.** The 239 reported BBC links focused more narrowly on politically charged topics such as Trump, Covid-19, vaccines and Kashmir. They were also more negative and sensational than the 301 more diverse, neutral and "evergreen" control links.
+- **Engagement differs by age.** Older users engaged more heavily with reported URLs, including through angry reactions and shares without clicks. The two youngest groups clicked control links more than reported ones.
+- **Crowd wisdom does not transfer straightforwardly.** Holt attributes the gap between laboratory results and real-world reporting partly to simple aggregation, varied user motivations and coordinated reporting.
 
 ## Connections
 
-This paper advances the critique that crowd-sourced flagging reflects political objection rather than factual falsity, resonating with work scrutinizing Community Notes and crowd-based moderation such as [[Allen2025-ot]] and [[Renault2025-uh]]. Its focus on the empirical realities of the URL Shares dataset connects to platform-data-access research like [[Gonzalez-Bailon2024-rq]] and [[Freelon2018-ao]], while its findings on partisan sharing and misinformation engagement speak to [[Mosleh2024-op]] and [[Budak2024-ef]].
+The paper treats flagging as a "narrow statement of objection", drawing on Gillespie's work. This places it alongside broader scholarship on platform politics and moderation, including [[Gillespie2010-as]] and [[Gillespie2022-jx]]. Its age-related engagement patterns also invite comparison with [[Guess2019-ym]] on who shares fake news on Facebook, while its concern with crowd-based moderation connects to [[Renault2025-uh]] on Community Notes.
 
 ## Podcast
 

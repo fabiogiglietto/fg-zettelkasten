@@ -1,13 +1,13 @@
 ---
 title: "don't you know that you're toxic? how influencer‐driven misinformation fuels online toxicity"
 aliases: ["don't you know that you're toxic? how influencer‐driven misinformation fuels online toxicity"]
-authors: ["Giandomenico Di Domenico", "Federico Mangiò", "Denitsa Dineva"]
+authors: ["Giandomenico Di Domenico", "Federico Mangió", "Denitsa Dineva"]
 year: 2026
 doi: 10.1002/mar.70106
 bibtex_key: Di-Domenico2026-zq
 topics: [information-disorder]
-citation_count: 2
-open_access: true
+citation_count: 1
+open_access: false
 source_url: https://doi.org/10.1002/mar.70106
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Di-Domenico2026-zq.mp3
 pdf_available: true
@@ -16,48 +16,56 @@ discovery_date: 2026-01-25T09:11:59.349818Z
 
 # don't you know that you're toxic? how influencer‐driven misinformation fuels online toxicity
 
-> Domenico, G. D., Mangiò, F., & Dineva, D. (2026). don't you know that you're toxic? how influencer‐driven misinformation fuels online toxicity. *Psychology and Marketing*. https://doi.org/10.1002/mar.70106
+> Domenico, G. D., Mangió, F., & Dineva, D. (2026). don't you know that you're toxic? how influencer‐driven misinformation fuels online toxicity. *Psychology & Marketing*. https://doi.org/10.1002/mar.70106
 >
 > [View paper](https://doi.org/10.1002/mar.70106)
 
 ## Summary
 
-This paper asks whether the *source* of brand-related misinformation — a social media influencer (SMI) versus a regular user — changes the intensity and character of toxic audience reactions. The authors argue that most misinformation research focuses on message content and cognitive bias while neglecting how source type shapes toxic engagement (p. 1). Drawing on source credibility, parasocial interaction, and social influence theories, they contend that influencer-driven misinformation does not merely produce more toxicity but reconfigures its nature and persistence through relational mechanisms, converting credibility from a persuasive asset into "an infrastructural mechanism through which toxicity is normalized" (p. 2). Using a mixed-method analysis of 101 brand-related misinformation posts and 48,821 comments, they theorize toxicity as a source-amplified, relational phenomenon sustained by two influencer-specific mechanisms — misinformation legitimation and community enmeshment — and propose ecosystem-level interventions across publishers, platforms, and people.
+This paper asks how the source of brand-related misinformation, whether a social media influencer (SMI) or a regular user, shapes the toxicity of audience responses. Using a mixed-method analysis of 101 misinformation posts and 48,821 comments, the authors find that influencer posts attract more toxicity, and that this toxicity differs in kind and is embedded in influencer-follower relationships. They argue that toxicity is a *source-amplified, relational* phenomenon rather than simply a product of message content or individual cognitive bias. Two influencer-specific mechanisms, misinformation legitimation and community enmeshment, are said to sustain toxic echo chambers by turning credibility and parasocial bonds into collective antagonism (p. 1). The argument draws on source credibility, parasocial interaction and social influence theories, and closes with interventions aimed at publishers, platforms and people.
 
 ## Key Contributions
 
-- Shows that misinformation from SMIs generates more frequent and qualitatively distinct toxicity than identical content from regular users, theorizing toxicity as a **source-amplified** outcome rather than a product of message content alone.
-- Reconceptualizes online toxicity as a **relational and performative** outcome, extending existing incivility typologies with emergent patterns — notably *flame-bait firestorms* and *toxic debunking* — specific to influencer contexts.
-- Challenges cognition-centric accounts of misinformation processing by showing that compliance, identification, and internalization operate as **collective alignment mechanisms**, so persistence stems from social reinforcement and identity dynamics rather than informational deficits (p. 2).
-- Provides a novel multiplatform, verified-misinformation dataset and a three-stage empirical protocol (automated toxicity detection, topic modeling, thematic analysis).
-- Offers ecosystem-level managerial guidance organized around three actors — publishers, platforms, and people (p. 16).
+- **Puts the source at the centre.** The paper addresses a gap in misinformation research, which has concentrated on message content and cognitive bias while neglecting how source type shapes toxic engagement (p. 1).
+- **Recasts credibility.** Credibility is treated not just as a persuasive asset but as infrastructure through which toxicity becomes normalized (p. 2).
+- **Treats toxicity as relational and performative.** Existing typologies are extended with emergent patterns such as flame-bait firestorms and toxic debunking.
+- **Challenges cognition-centric explanations.** Compliance, identification and internalization are read as collective alignment mechanisms, so misinformation persists through social reinforcement and identity dynamics, not informational deficits alone (p. 2).
+- **Offers a dataset and protocol.** It combines a multiplatform corpus of verified misinformation with automated toxicity detection, topic modeling and thematic analysis.
+- **Provides ecosystem-level guidance** for publishers, platforms and people.
 
 ## Methods
 
-The authors adopted an empirics-first approach, building a multiplatform dataset of brand-related misinformation posts and comments spanning 47 brands across nine industries over 2020–2023 (p. 2). Cases were identified via systematic keyword search of items verified by the fact-checking site Snopes, then manually screened to isolate brand references; after cleaning and bot detection this yielded 101 posts and 48,821 comments (p. 7). Source type (SMI vs. regular user) was coded with a hybrid profile- and content-based classification with high intercoder reliability (p. 9). A three-stage analytical protocol followed: (1) comment-level logistic regression for RQ1, with toxicity detected via Google's Perspective API scored 0–1 and dichotomized at a 0.6 threshold, controlling for 15 post-, brand-, platform-, and comment-level variables (p. 7); (2) a Biterm Topic Model (optimized for short texts) applied to the top quartile of comments by toxicity score, producing 41 coherent topics and category-level OLS regressions for RQ2 (p. 11); and (3) a hybrid theory-driven/inductive thematic analysis of 1,800 representative toxic comments and 45 SMI-generated posts for RQ3 (p. 7).
+The study takes an empirics-first approach, covering 47 brands in nine industries over 2020–2023 (p. 2).
+
+- **Data collection:** Cases came from a systematic keyword search of items verified by Snopes, followed by manual screening for brand references, cleaning and bot detection (p. 7).
+- **RQ1, toxicity levels:** Google's Perspective API scored comments from 0 to 1, with a 0.6 threshold separating toxic from nontoxic. Comment-level logistic regression then modeled the odds of toxicity, controlling for 15 post-, brand-, platform- and comment-level variables (p. 7).
+- **RQ2, discursive patterns:** A Biterm Topic Model, suited to short texts, was applied to the top quartile of comments by toxicity score and produced 41 coherent topics (p. 11). Regression was used alongside the topic modeling (p. 7).
+- **RQ3, influencer mechanisms:** A hybrid thematic analysis, both theory-driven and inductive, covered 1,800 representative toxic comments and 45 SMI-generated posts (p. 7).
 
 ## Findings
 
-- Posts by regular users have 44% lower odds of generating toxic comments than influencer posts (OR = 0.56, p < 0.001); predicted probability of toxicity is ~3.8% for SMI posts versus ~2.2% for user posts (p. 9).
-- A **toxicity–engagement spiral** unique to influencers emerged: for SMIs, toxicity rose with engagement, whereas for regular users engagement aligned with more civil exchanges (p. 9).
-- Influencers triggered more toxicity than users specifically in **sociopolitical** discussions (OR = 1.87), with no significant difference for commercial or health and safety content (p. 9).
-- Influencer toxicity peaked on **low-pseudonymity, identity-based platforms**, indicating it is not confined to anonymous environments (p. 9).
-- Five toxicity categories emerged: anti-brand reactions, C2C conflicts, flame-bait firestorms, toxic debunking, and trolling and flaming (p. 13).
-- Regular users' posts provoke a greater diversity of toxic behaviors and targets, while influencers' comment sections are more homogeneous and dominated by flame-bait firestorms aimed at the brand rather than the influencer (p. 13).
-- Thematic analysis identified two mechanisms — **brand-related misinformation legitimation** (via amplifying and sheltering) and **community enmeshment** (via bonding and endearing) — through which influencers cultivate toxic echo chambers, mapping onto compliance, identification, and internalization (p. 14).
+- **Influencers attract more toxicity.** Comments on regular users' posts had 44% lower odds of being toxic than those on influencer posts (p. 9).
+- **Engagement works in opposite directions.** Toxicity rose with engagement for influencers, a "toxicity–engagement spiral", whereas engagement with regular users' posts aligned with more civil exchanges (p. 9).
+- **The gap depends on topic.** Influencers triggered more toxicity in sociopolitical discussions, with no significant difference for commercial or health and safety content (p. 9).
+- **Anonymity is not a prerequisite.** Influencer toxicity peaked on low-pseudonymity, identity-based platforms (p. 9).
+- **Toxicity takes five forms:** anti-brand reactions, C2C (consumer-to-consumer) conflicts, flame-bait firestorms, toxic debunking, and trolling and flaming (p. 13).
+- **Influencer comment sections are more homogeneous.** They are dominated by flame-bait firestorms, while regular users' posts provoke a wider range of toxic behaviors and targets (p. 13).
+- **Two mechanisms cultivate toxic echo chambers** (p. 14):
+  - *Brand-related misinformation legitimation*, through amplifying and sheltering.
+  - *Community enmeshment*, through bonding and endearing.
 
 ## Limitations
 
-- The dataset may be incomplete, as collection depended on content publicly accessible at retrieval time.
-- The study did not examine the underlying psychological mechanisms or broader social factors driving toxic reactions.
-- The naturalistic design captures toxicity as it unfolds but does not establish causal mechanisms, which could be tested experimentally.
-- The typology distinguishes toxicity by form rather than intensity, leaving magnitude variation unmeasured.
-- Interactions were analyzed at a single point in time, leaving longitudinal evolution of influencer behavior unexamined.
-- The sample predominantly reflects Western, English-language environments due to reliance on the US-based fact-checker Snopes.
+- The dataset may be incomplete, since it includes only content still publicly accessible at retrieval.
+- Underlying psychological mechanisms and broader social drivers of toxic reactions were not examined.
+- The naturalistic design does not establish causal mechanisms; the authors point to controlled experiments as a next step.
+- The typology captures the form of toxicity, not its intensity.
+- Interactions were analyzed at a single point in time, so changes in influencer behavior are not visible.
+- Reliance on the US-based Snopes skews the sample toward Western, English-language environments.
 
 ## Connections
 
-This paper sits at the intersection of misinformation diffusion, elite/high-visibility sources, and platform engagement dynamics. Its argument that credibility and relational authority amplify toxic, identity-driven engagement connects to work on influencer and opinion-leader roles in information disorder such as [[Brady2026-ln]], and its emphasis on social reinforcement over informational deficit resonates with debates on correction and inoculation in [[van-der-Linden2026-jt]] and [[Lewandowsky2026-ob]]. The focus on engagement-rewarded outrage and echo-chamber formation also links to platform-dynamics research represented by [[Bouchaud2026-lr]].
+The paper's source-centred, relational account offers a counterpoint to work on the psychology of misinformation belief and correction, such as [[Pennycook2021-jq]] and [[Lewandowsky2012-vn]]. Its interest in toxic echo chambers also connects to [[Del-Vicario2016-uj]] on misinformation spreading within homogeneous communities, and it complements the diffusion focus of [[Vosoughi2018-at]] by asking what kind of audience response misinformation provokes, not how far it travels.
 
 ## Podcast
 
