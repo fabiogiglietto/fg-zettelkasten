@@ -80,10 +80,13 @@ def test_claude_client_assign_model_falls_back_to_reasoning(monkeypatch):
     client = ClaudeClient(summary_model="s", reasoning_model="r")
     assert client.assign_model == "r"
     assert client.note_model == "r"
+    assert client.structure_model == "r"
     client = ClaudeClient(summary_model="s", reasoning_model="r",
-                          assign_model="a", note_model="n")
+                          assign_model="a", note_model="n",
+                          structure_model="st")
     assert client.assign_model == "a"
     assert client.note_model == "n"
+    assert client.structure_model == "st"
 
 
 def test_credential_source_detects_federation_without_api_key(monkeypatch):

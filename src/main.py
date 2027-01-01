@@ -124,6 +124,7 @@ def _claude(cfg: dict):
         reasoning_model=cc["reasoning_model"],
         assign_model=cc.get("assign_model"),
         note_model=cc.get("note_model"),
+        structure_model=cc.get("structure_model"),
         effort=cc.get("effort"),
     )
 
@@ -832,7 +833,7 @@ def _generate_structure_notes(
             themes.summary_digest(summaries.get(k, {})) for k in sorted(member_keys)
         )
         fp = state_mod.structure_fingerprint(
-            topic, member_keys, digests, claude.reasoning_model
+            topic, member_keys, digests, claude.structure_model
         )
         note_file = Path(vault) / structures_dir / f"{topic['slug']}.md"
         if (incremental and not force
@@ -841,7 +842,7 @@ def _generate_structure_notes(
             skipped += 1
             continue
         pending.append((topic, fp, note_builder.structure_request(
-            topic, members, summaries, claude.reasoning_model
+            topic, members, summaries, claude.structure_model
         )))
 
     batch_cfg = cfg.get("processing", {}).get("structure_batch") or {}

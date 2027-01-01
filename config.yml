@@ -31,13 +31,16 @@ claude:
   # on Opus: the summary is the flagship artifact every downstream stage
   # (podcast script, notes, structure notes) builds on.
   summary_model: "claude-opus-5-6"
-  # Generative prose: register synthesis, emergent clustering and hub-note
-  # narratives.
+  # Register synthesis, emergent clustering and same-work checks.
   reasoning_model: "claude-sonnet-5-6"
   # Paper-note bodies — deliberately the best model: the Connections
   # paragraph is the kasten's intellectual glue and worth Opus rates.
   # Falls back to reasoning_model when unset.
   note_model: "claude-opus-5-6"
+  # Structure notes (the hub-note narrative across a topic's papers).
+  # Falls back to reasoning_model when unset. The model is part of each note's
+  # fingerprint: changing it makes the next recluster rewrite every Structure.
+  structure_model: "claude-opus-5-6"
   # Mechanical per-paper topic classification (themes.assign_paper).
   # Falls back to reasoning_model when unset.
   assign_model: "claude-haiku-5-5"

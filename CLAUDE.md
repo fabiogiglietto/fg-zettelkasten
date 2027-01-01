@@ -159,6 +159,9 @@ python -m src.main social-post [--dry-run] [--key KEY]  # announce new notes on 
   Structures as one half-price Message Batch (`ClaudeClient.complete_batch`),
   waiting inside the run; whatever the batch does not deliver in time, or Claude
   declines, goes through the normal call. Both are off when unset.
+  `claude.structure_model` picks the Structures' model (`reasoning_model` when
+  unset); it is in their fingerprint, so changing it rewrites them all at the
+  next recluster — merge such a change just before a register refresh.
 - Inputs are fetched live from published URLs, never local sibling working copies.
 - Run as a module: `python -m src.main`. `src/` modules use relative imports.
 - Website: `quartz/` vendors Quartz v4 (Node 22+) to publish the vault to GitHub
