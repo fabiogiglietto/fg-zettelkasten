@@ -12,9 +12,13 @@ source_url: https://doi.org/10.1126/sciadv.adz6502
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Bergeron-Boutin2026-yh.mp3
 pdf_available: true
 discovery_date: 2026-07-31T07:51:07.272601Z
+editorial_notices: [correction]
 ---
 
 # Untrustworthy sources on Facebook and Instagram in 2020: Concentrated exposure but no attitudinal effects
+
+> [!note] Corrected
+> - Correction (2027-01-01): [10.1126/sciadv.aeo9603](https://doi.org/10.1126/sciadv.aeo9603)
 
 > Bergeron-Boutin, O., Nyhan, B., Settle, J., Thorson, E., Wojcieszak, M., Brown, T., Crespo-Tenorio, A., Rivera, C. V., Allcott, H., Barberá, P., Dimmery, D., Freelon, D., Gentzkow, M., González-Bailón, S., Guess, A. M., Kennedy, E., Kim, Y. M., Lazer, D., Malhotra, N., Moehler, D., Pan, J., Thomas, D. R., Tromble, R., Wilkins, A., Xiong, B., de Jonge, C. K., Franco, A., Mason, W., Stroud, N. J., & Tucker, J. A. (2026). Untrustworthy sources on Facebook and Instagram in 2020: Concentrated exposure but no attitudinal effects. *Science Advances*, *12*. https://doi.org/10.1126/sciadv.adz6502
 >

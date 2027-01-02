@@ -3319,7 +3319,15 @@
       "content_hash": "0dedbc489af76fabc2ecd10ec527e8bf0c29e12c028cc5bf2d4bc81fc87bb457",
       "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-12-03T11:27:20.164907+00:00"
+      "last_processed": "2026-12-03T11:27:20.164907+00:00",
+      "notices": [
+        {
+          "type": "correction",
+          "doi": "10.1126/sciadv.aeo9603",
+          "date": "2027-01-01",
+          "source": "publisher"
+        }
+      ]
     },
     "bibtex:Unknown2020-d568b728": {
       "note_path": "Papers/Unknown2020-d568b728.md",
