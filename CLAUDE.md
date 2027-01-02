@@ -151,6 +151,10 @@ python -m src.main social-post [--dry-run] [--key KEY]  # announce new notes on 
   scholarly citation unread.
   Existing summaries are never upgraded in place: `resummarize KEY…` rebuilds
   them.
+- Note links: the note writer may link only papers sharing a topic, and gets each
+  one's title, authors and year next to its key (`main._related_papers`,
+  `note_builder.render_related`). Never cut that list back to bare keys: Claude
+  then guesses from the key, or names a paper of the vault without linking it.
 - Derived notes (Topics/, Structures/) are regenerated, never appended to.
 - Recluster cost: `topics.refresh_every_days` keeps the topic register for four
   weeks (date in `data/topics.meta.json`), because a new one renames topics and

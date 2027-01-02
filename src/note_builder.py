@@ -26,6 +26,13 @@ def _year_of(paper) -> str:
     return ""
 
 
+def paper_metadata(paper) -> dict[str, Any]:
+    """The fields that identify a paper to the note writer (`render_related`)."""
+    return {
+        "title": paper.title, "authors": paper.authors, "year": _year_of(paper),
+    }
+
+
 def _format_author(name: str) -> str:
     """An author name in APA form: "Eytan Bakshy" -> "Bakshy, E.",
     "Lada A. Adamic" -> "Adamic, L. A.", "Claes H. de Vreese" -> "de Vreese, C. H.",
@@ -269,10 +276,16 @@ is already set in frontmatter — do not repeat it). Include these sections:
 ## Limitations    — bullet points, only when the summary lists limitations;
                     omit the section otherwise.
 ## Connections    — 1-3 sentences placing this paper in the wider web. You are
-                    given the bibtex keys of other papers under the same
-                    topic(s); link the genuinely related ones inline as
-                    [[bibtex-key]] wikilinks. Link only real intellectual
-                    connections — if none are related, say so plainly.
+                    given the other papers under the same topic(s), one per
+                    line as `bibtex-key: title (authors, year)`; link the
+                    genuinely related ones inline as [[bibtex-key]] wikilinks.
+                    Put first those this paper itself cites or builds on:
+                    match its citations to the list by author and year. Link
+                    only real intellectual connections — if none are related,
+                    say so plainly. Do not comment on how you chose the links.
+
+Before naming another paper in any section, look for it in that list: if it is \
+there, write its [[bibtex-key]] wikilink, not just its title or authors.
 
 Only ever write a [[...]] wikilink whose target is one of the bibtex keys \
 explicitly provided to you, copied exactly. Never invent or guess a key, and \
@@ -312,11 +325,36 @@ def render_summary_for_prompt(summary: dict) -> str:
     return "\n".join(lines)
 
 
+# A citation in running text names at most this many authors before "et al.",
+# so more would only lengthen a list of 100+ papers.
+_RELATED_MAX_AUTHORS = 3
+
+
+def render_related(related: list[dict]) -> str:
+    """The linkable papers, one `- key: title (authors, year)` line each.
+
+    A bare key says too little to recognise a paper by: the note writer named
+    a listed paper in plain text instead of linking it.
+    """
+    lines = []
+    for paper in related:
+        line = f"- {paper['key']}"
+        if paper.get("title"):
+            line += f": {' '.join(str(paper['title']).split())}"
+        authors = paper.get("authors") or []
+        names = ", ".join(authors[:_RELATED_MAX_AUTHORS])
+        if len(authors) > _RELATED_MAX_AUTHORS:
+            names += " et al."
+        source = ", ".join(str(p) for p in (names, paper.get("year")) if p)
+        lines.append(f"{line} ({source})" if source else line)
+    return "\n".join(lines)
+
+
 def build_paper_note(
     paper,
     summary: dict,
     topics: list[str],
-    related_keys: list[str],
+    related: list[dict],
     podcast: Optional[dict],
     claude,
     model: str,
@@ -327,7 +365,8 @@ def build_paper_note(
     """Render a Papers/<bibtex-key>.md note (LLM-assisted).
 
     Claude writes the body — summary, contributions, methods, findings, a
-    "Connections" section with inline [[bibtex-key]] links to `related_keys`,
+    "Connections" section with inline [[bibtex-key]] links to the `related`
+    papers (`{key, title, authors, year}`, see `render_related`),
     and a "Podcast" section when `podcast` (an `episodes_client` record) is set.
     Filename is the bibtex key; the readable title goes in frontmatter `aliases`.
 
@@ -376,13 +415,13 @@ def build_paper_note(
     fm = render_frontmatter(fields)
 
     summary_json = render_summary_for_prompt(summary)
-    related = ", ".join(related_keys) if related_keys else "(none)"
+    related_list = render_related(related) or "(none)"
     topic_list = ", ".join(topics) if topics else "(unassigned)"
     prompt = (
         f"Paper title: {paper.title}\n"
         f"Authors: {', '.join(paper.authors) or 'unknown'}\n"
         f"Register topics: {topic_list}\n"
-        f"Other papers under these topics (bibtex keys): {related}\n\n"
+        f"Other papers under these topics:\n{related_list}\n\n"
         f"Structured summary:\n{summary_json}"
     )
     if source_text:
@@ -499,7 +538,7 @@ def build_tombstone_note(
     The note file survives so inbound [[wikilinks]] keep resolving and the
     published site URL keeps returning a page instead of a 404 — the reason a
     tombstone is preferable to deleting the file. `topics` is emptied so the
-    stub drops out of the Topics registers and out of `_related_keys`.
+    stub drops out of the Topics registers and out of `_related_papers`.
     """
     fields: dict[str, Any] = {}
     for key in _TOMBSTONE_KEEP:

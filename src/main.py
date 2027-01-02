@@ -369,15 +369,43 @@ def _report_grounding_flags() -> None:
     _GROUNDING_FLAGS.clear()
 
 
-def _related_keys(state: dict, paper_id: str, topics: list[str]) -> list[str]:
-    """Bibtex keys of other papers sharing at least one topic with `paper_id`."""
+def _paper_catalog(papers_path: Path, papers: list) -> dict[str, dict]:
+    """`{bibtex key: {title, authors, year}}` for the vault and this run's papers.
+
+    Read from the notes' frontmatter, because older state entries hold no title
+    and none holds authors. `papers` (the feed) adds those whose note is not
+    written yet, and wins over a note: its metadata is the fresher of the two.
+    """
+    from . import note_builder, supersede
+
+    catalog = {}
+    for path in sorted(papers_path.glob("*.md")):
+        fm = supersede.read_frontmatter(path.read_text(encoding="utf-8"))
+        if fm.get("title"):
+            catalog[path.stem] = {
+                "title": fm["title"],
+                "authors": fm.get("authors") or [],
+                "year": fm.get("year") or "",
+            }
+    for paper in papers:
+        catalog[paper.bibtex_key] = note_builder.paper_metadata(paper)
+    return catalog
+
+
+def _related_papers(
+    state: dict, paper_id: str, topics: list[str], catalog: dict[str, dict]
+) -> list[dict]:
+    """The other papers sharing a topic with `paper_id`, as the note writer sees
+    them: `{key, title, authors, year}`. The bibliographic fields are missing
+    for a paper `catalog` does not know."""
     wanted = set(topics)
     out = []
     for pid, entry in state["papers"].items():
         if pid == paper_id:
             continue
         if wanted & set(entry.get("topics", [])):
-            out.append(pid.split(":", 1)[-1])
+            key = pid.split(":", 1)[-1]
+            out.append({"key": key, **catalog.get(key, {})})
     return out
 
 
@@ -1027,9 +1055,10 @@ def cmd_bootstrap(cfg: dict, args) -> int:
 
     # 3. render paper notes, then regenerate Topics/ and Structures/.
     vault = _abs(cfg["vault"]["path"])
+    catalog = _paper_catalog(Path(vault) / papers_dir, papers)
     for paper in papers:
         entry = state["papers"][paper.id]
-        related = _related_keys(state, paper.id, entry["topics"])
+        related = _related_papers(state, paper.id, entry["topics"], catalog)
         note = note_builder.build_paper_note(
             paper, summaries[paper.bibtex_key], entry["topics"], related,
             episodes.get(paper.id), claude, claude.note_model,
@@ -1116,6 +1145,7 @@ def cmd_resummarize(cfg: dict, args) -> int:
     episodes = episodes_client.fetch_episodes(cfg["inputs"]["episodes_url"])
     papers_dir = cfg["vault"]["papers_dir"]
     vault = _abs(cfg["vault"]["path"])
+    catalog = _paper_catalog(Path(vault) / papers_dir, list(papers.values()))
 
     failed = []
     for key in keys:
@@ -1141,7 +1171,7 @@ def cmd_resummarize(cfg: dict, args) -> int:
         summary = _summarize(cfg, drive, paper, claude)
         summarizer.save_summary(summary, summaries_dir, key)
         entry["pdf_source"] = summary["pdf_source"]
-        related = _related_keys(state, paper.id, entry.get("topics", []))
+        related = _related_papers(state, paper.id, entry.get("topics", []), catalog)
         # A version of record keeps the episode made for the working paper it
         # replaced, as `update` does when it merges the two.
         episode = episodes.get(paper.id) or (
@@ -1368,6 +1398,7 @@ def cmd_update(cfg: dict, args) -> int:
     # `mark_processed`.
     touched = new_papers + changed_papers
     new_set = {id(p) for p in new_papers}
+    catalog = _paper_catalog(Path(vault) / papers_dir, papers)
     for paper in touched:
         entry = state["papers"][paper.id]
         if id(paper) not in new_set and link_podcast(
@@ -1382,7 +1413,7 @@ def cmd_update(cfg: dict, args) -> int:
         if summary is None:
             print(f"  WARN: no summary for {paper.bibtex_key}, skipping note")
             continue
-        related = _related_keys(state, paper.id, entry["topics"])
+        related = _related_papers(state, paper.id, entry["topics"], catalog)
         # research-radio produces an episode per paper id, so a published
         # version normally has none while the working paper it replaced does.
         # Carry the episode across rather than dropping the Listen link.
@@ -1574,6 +1605,9 @@ def cmd_update(cfg: dict, args) -> int:
     # only once its note is written — see `mark_processed`.
     own_touched = own_new + own_changed
     own_new_set = {id(p) for p in own_new}
+    catalog.update(
+        (p.bibtex_key, note_builder.paper_metadata(p)) for p in own_touched
+    )
     for paper in own_touched:
         entry = state["papers"][paper.id]
         if id(paper) not in own_new_set and link_podcast(
@@ -1588,7 +1622,7 @@ def cmd_update(cfg: dict, args) -> int:
         if summary is None:
             print(f"  WARN: no summary for {paper.bibtex_key}, skipping note")
             continue
-        related = _related_keys(state, paper.id, entry["topics"])
+        related = _related_papers(state, paper.id, entry["topics"], catalog)
         podcast_ep = episodes.get(paper.id)
         if podcast_ep is None and paper.bibtex_key in inherit_podcast:
             podcast_ep = {"audio_url": inherit_podcast[paper.bibtex_key]}
