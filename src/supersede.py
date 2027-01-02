@@ -908,7 +908,7 @@ def tombstone_state(
     The entry is never deleted. `update` diffs the feed against state by id, so
     a deleted entry would make the paper look brand new on the next run and the
     whole decision would be re-made. `topics` is emptied so the paper leaves the
-    registers and `_related_keys`; `slack_posted` is set so it can never enter a
+    registers and `_related_papers`; `slack_posted` is set so it can never enter a
     digest.
     """
     entry = state["papers"].get(loser_id) or {}
